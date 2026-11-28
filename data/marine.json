@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T22:35:18.0603814+00:00",
+  "updated": "2026-11-28T22:45:18.4339088+00:00",
   "buoy": {
     "station": "46211",
     "name": "Grays Harbor buoy",
@@ -10,7 +10,7 @@
     "waterF": 54.9
   },
   "bar": {
-    "issued": "2026-11-28T21:24:00+00:00",
+    "issued": "2026-11-28T22:41:00+00:00",
     "text": "Combined seas 5 to 7 ft. Bar conditions light to moderate. Maximum ebb currents will occur around 715 PM this evening, 800 AM Sunday morning and 815 PM Sunday evening. The ebb this evening will be strong.",
     "conditions": "light to moderate",
     "seas": "5 to 7 ft",
