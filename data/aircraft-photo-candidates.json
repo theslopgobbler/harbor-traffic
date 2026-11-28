@@ -221,7 +221,8 @@
     "Boeing 747 48EFSCD": "2026-11-26T10:05:15.9409708+00:00",
     "Airbus A320 251NSL": "2026-11-26T20:05:21.1693261+00:00",
     "Boeing 767 319ERBDSF": "2026-11-27T19:45:27.535333+00:00",
-    "Beech T-34A Mentor": "2026-11-27T19:55:23.8663402+00:00"
+    "Beech T-34A Mentor": "2026-11-27T19:55:23.8663402+00:00",
+    "Hughes 369 HS": "2026-11-28T21:17:38.8657052+00:00"
   },
   "candidates": [
     {
@@ -13621,7 +13622,77 @@
       "date": "2010-03-13 10:29",
       "caption": "SONY DSC",
       "found": "2026-11-27T19:55:23.8663402+00:00"
+    },
+    {
+      "model": "Hughes 369 HS",
+      "file": "File:HS.13-11 Hughes 369 Armada 01.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:HS.13-11_Hughes_369_Armada_01.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/HS.13-11_Hughes_369_Armada_01.jpg/960px-HS.13-11_Hughes_369_Armada_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Bene Riobó",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2025-07-15 11:50:44",
+      "caption": "Hughes 369 da Armada na Escola Naval de Marín.",
+      "found": "2026-11-28T21:17:38.8657052+00:00"
+    },
+    {
+      "model": "Hughes 369 HS",
+      "file": "File:Hughes 369FF, Spain - Navy JP5939781.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Hughes_369FF,_Spain_-_Navy_JP5939781.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Hughes_369FF%2C_Spain_-_Navy_JP5939781.jpg/960px-Hughes_369FF%2C_Spain_-_Navy_JP5939781.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 645,
+      "author": "Pedro Aragão",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "",
+      "caption": "",
+      "found": "2026-11-28T21:17:38.8657052+00:00"
+    },
+    {
+      "model": "Hughes 369 HS",
+      "file": "File:Hughes 369M, Spain - Navy JP5939776.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Hughes_369M,_Spain_-_Navy_JP5939776.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Hughes_369M%2C_Spain_-_Navy_JP5939776.jpg/960px-Hughes_369M%2C_Spain_-_Navy_JP5939776.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 645,
+      "author": "Pedro Aragão",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "",
+      "caption": "",
+      "found": "2026-11-28T21:17:38.8657052+00:00"
+    },
+    {
+      "model": "Hughes 369 HS",
+      "file": "File:Shenandoah - DPLA - 0b97a3c2768c50c84079e14cd7037f9d (page 1).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Shenandoah_-_DPLA_-_0b97a3c2768c50c84079e14cd7037f9d_(page_1).jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/85/Shenandoah_-_DPLA_-_0b97a3c2768c50c84079e14cd7037f9d_%28page_1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 960,
+      "h": 1466,
+      "author": "",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "",
+      "caption": "Title from item or material accompanying item.; Celebrities Studios, 1399 Broadway New York; Date supplied by cataloger.; \"Shenandoah\" was performed in New York from 1889-1890. Henry Miller played Colonel Ketchival We...",
+      "found": "2026-11-28T21:17:38.8657052+00:00"
+    },
+    {
+      "model": "Hughes 369 HS",
+      "file": "File:Shenandoah - DPLA - 0b97a3c2768c50c84079e14cd7037f9d (page 2).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Shenandoah_-_DPLA_-_0b97a3c2768c50c84079e14cd7037f9d_(page_2).jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/36/Shenandoah_-_DPLA_-_0b97a3c2768c50c84079e14cd7037f9d_%28page_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 960,
+      "h": 1480,
+      "author": "",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "",
+      "caption": "Title from item or material accompanying item.; Celebrities Studios, 1399 Broadway New York; Date supplied by cataloger.; \"Shenandoah\" was performed in New York from 1889-1890. Henry Miller played Colonel Ketchival We...",
+      "found": "2026-11-28T21:17:38.8657052+00:00"
     }
   ],
-  "updated": "2026-11-28T21:15:25.0577104+00:00"
+  "updated": "2026-11-28T21:17:38.8657052+00:00"
 }
