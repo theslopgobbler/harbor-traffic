@@ -222,7 +222,8 @@
     "Airbus A320 251NSL": "2026-11-26T20:05:21.1693261+00:00",
     "Boeing 767 319ERBDSF": "2026-11-27T19:45:27.535333+00:00",
     "Beech T-34A Mentor": "2026-11-27T19:55:23.8663402+00:00",
-    "Hughes 369 HS": "2026-11-28T21:17:38.8657052+00:00"
+    "Hughes 369 HS": "2026-11-28T21:17:38.8657052+00:00",
+    "Dassault Falcon 2000EX EASy": "2026-11-28T23:05:17.6601257+00:00"
   },
   "candidates": [
     {
@@ -13692,7 +13693,91 @@
       "date": "",
       "caption": "Title from item or material accompanying item.; Celebrities Studios, 1399 Broadway New York; Date supplied by cataloger.; \"Shenandoah\" was performed in New York from 1889-1890. Henry Miller played Colonel Ketchival We...",
       "found": "2026-11-28T21:17:38.8657052+00:00"
+    },
+    {
+      "model": "Dassault Falcon 2000EX EASy",
+      "file": "File:Dassault Falcon 2000EX EASy JetNetherlands, LUX Luxembourg (Findel), Luxembourg PP1240335736.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Dassault_Falcon_2000EX_EASy_JetNetherlands,_LUX_Luxembourg_(Findel),_Luxembourg_PP1240335736.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Dassault_Falcon_2000EX_EASy_JetNetherlands%2C_LUX_Luxembourg_%28Findel%29%2C_Luxembourg_PP1240335736.jpg/960px-Dassault_Falcon_2000EX_EASy_JetNetherlands%2C_LUX_Luxembourg_%28Findel%29%2C_Luxembourg_PP1240335736.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Peter Bakema",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "21 April 2009",
+      "caption": "PH-CHT c/n 40. ex N888NX.",
+      "found": "2026-11-28T23:05:17.6601257+00:00"
+    },
+    {
+      "model": "Dassault Falcon 2000EX EASy",
+      "file": "File:Dassault Falcon 2000EX EASy M-YJET (7382736666).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Dassault_Falcon_2000EX_EASy_M-YJET_(7382736666).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Dassault_Falcon_2000EX_EASy_M-YJET_%287382736666%29.jpg/960px-Dassault_Falcon_2000EX_EASy_M-YJET_%287382736666%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Alan Wilson",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2012-06-14 16:19",
+      "caption": "Operated by My Jet Ltd. msn 148. Departing Luton. 14-6-2012",
+      "found": "2026-11-28T23:05:17.6601257+00:00"
+    },
+    {
+      "model": "Dassault Falcon 2000EX EASy",
+      "file": "File:N771DV Dassault Falcon 2000EX EASy (20618629233).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:N771DV_Dassault_Falcon_2000EX_EASy_(20618629233).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/N771DV_Dassault_Falcon_2000EX_EASy_%2820618629233%29.jpg/960px-N771DV_Dassault_Falcon_2000EX_EASy_%2820618629233%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "flybyeigenheer",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2015-08-27 15:42:58",
+      "caption": "GVA 27.08.2015",
+      "found": "2026-11-28T23:05:17.6601257+00:00"
+    },
+    {
+      "model": "Dassault Falcon 2000EX EASy",
+      "file": "File:N785AD Dassault Falcon F.2000EX Easy (9074348377).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:N785AD_Dassault_Falcon_F.2000EX_Easy_(9074348377).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/N785AD_Dassault_Falcon_F.2000EX_Easy_%289074348377%29.jpg/960px-N785AD_Dassault_Falcon_F.2000EX_Easy_%289074348377%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 655,
+      "author": "Aeroprints.com",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2013-04-27 18:08:43",
+      "caption": "At Los Angeles International",
+      "found": "2026-11-28T23:05:17.6601257+00:00"
+    },
+    {
+      "model": "Dassault Falcon 2000EX EASy",
+      "file": "File:N785AD Dassault Falcon F.2000EX Easy (9074349713).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:N785AD_Dassault_Falcon_F.2000EX_Easy_(9074349713).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/N785AD_Dassault_Falcon_F.2000EX_Easy_%289074349713%29.jpg/960px-N785AD_Dassault_Falcon_F.2000EX_Easy_%289074349713%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 639,
+      "author": "Aeroprints.com",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2013-04-27 18:08:43",
+      "caption": "At Los Angeles International",
+      "found": "2026-11-28T23:05:17.6601257+00:00"
+    },
+    {
+      "model": "Dassault Falcon 2000EX EASy",
+      "file": "File:OY-MGO Dassault Falcon 2000EX.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:OY-MGO_Dassault_Falcon_2000EX.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/OY-MGO_Dassault_Falcon_2000EX.jpg/960px-OY-MGO_Dassault_Falcon_2000EX.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 639,
+      "author": "Mark Harkin",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2012-06-22 10:31:43",
+      "caption": "OY-MGO Dassault Falcon 2000EX",
+      "found": "2026-11-28T23:05:17.6601257+00:00"
     }
   ],
-  "updated": "2026-11-28T22:55:23.2711552+00:00"
+  "updated": "2026-11-28T23:05:17.6601257+00:00"
 }
