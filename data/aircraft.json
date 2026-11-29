@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T16:35:17.1688774+00:00",
+  "updated": "2026-11-29T16:45:21.8727604+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,29 +8,13 @@
       "reg": "N6268D",
       "type": "C172",
       "cat": "A1",
-      "alt": 1900,
-      "gs": 79.1,
-      "track": 9.46,
-      "rate": null,
-      "lat": 46.95374,
-      "lon": -122.8932,
+      "alt": 3000,
+      "gs": 87.6,
+      "track": 198.64,
+      "rate": 0,
+      "lat": 47.09843,
+      "lon": -122.8439,
       "squawk": "1200",
-      "emergency": "none",
-      "mil": false
-    },
-    {
-      "hex": "a45bfa",
-      "flight": "ASA929",
-      "reg": "N380HA",
-      "type": "A332",
-      "cat": "A5",
-      "alt": 14225,
-      "gs": 362.1,
-      "track": 225.9,
-      "rate": 2496,
-      "lat": 47.46233,
-      "lon": -122.70947,
-      "squawk": "3555",
       "emergency": "none",
       "mil": false
     }
