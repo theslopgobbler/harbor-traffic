@@ -1,20 +1,20 @@
 {
-  "updated": "2026-11-29T06:35:23.2535573+00:00",
+  "updated": "2026-11-29T06:45:12.9381496+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
-      "hex": "a2421b",
-      "flight": "N2446X",
-      "reg": "N2446X",
-      "type": "C206",
+      "hex": "a0a1d2",
+      "flight": "N14RD",
+      "reg": "N14RD",
+      "type": "PC12",
       "cat": "A1",
-      "alt": 2000,
-      "gs": 116.0,
-      "track": 246.09,
-      "rate": -2409,
-      "lat": 47.04583,
-      "lon": -122.87666,
-      "squawk": "5523",
+      "alt": 8400,
+      "gs": 264.8,
+      "track": 48.06,
+      "rate": -600,
+      "lat": 46.97301,
+      "lon": -122.74915,
+      "squawk": "4617",
       "emergency": "none",
       "mil": false
     }
