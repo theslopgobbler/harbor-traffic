@@ -1,5 +1,38 @@
 {
-  "updated": "2026-11-29T13:05:13.8188133+00:00",
+  "updated": "2026-11-29T13:15:20.3599175+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "acd644",
+      "flight": "UPS5987",
+      "reg": "N926UP",
+      "type": null,
+      "cat": "A5",
+      "alt": 14150,
+      "gs": 356.4,
+      "track": 349.98,
+      "rate": 0,
+      "lat": 46.69835,
+      "lon": -122.8311,
+      "squawk": "4663",
+      "emergency": "none",
+      "mil": false
+    },
+    {
+      "hex": "aaf927",
+      "flight": "N806LF",
+      "reg": "N806LF",
+      "type": "EC35",
+      "cat": "A7",
+      "alt": 3150,
+      "gs": 112.0,
+      "track": 210.0,
+      "rate": 0,
+      "lat": 47.07367,
+      "lon": -122.81419,
+      "squawk": "0374",
+      "emergency": null,
+      "mil": false
+    }
+  ]
 }
