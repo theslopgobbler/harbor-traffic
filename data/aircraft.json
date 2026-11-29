@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T09:35:15.0124285+00:00",
+  "updated": "2026-11-29T09:45:16.2394238+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,29 +8,13 @@
       "reg": "N806LF",
       "type": "EC35",
       "cat": "A7",
-      "alt": 6075,
-      "gs": 132.6,
-      "track": 5.62,
+      "alt": 6100,
+      "gs": 136.6,
+      "track": 5.46,
       "rate": 0,
-      "lat": 47.44789,
-      "lon": -122.83642,
-      "squawk": "3543",
-      "emergency": "none",
-      "mil": false
-    },
-    {
-      "hex": "ad3fd7",
-      "flight": "N953AL",
-      "reg": "N953AL",
-      "type": "EC35",
-      "cat": "A7",
-      "alt": 1550,
-      "gs": 118.9,
-      "track": 12.63,
-      "rate": 64,
-      "lat": 47.28385,
-      "lon": -122.79785,
-      "squawk": "5543",
+      "lat": 47.83377,
+      "lon": -122.78257,
+      "squawk": "6414",
       "emergency": "none",
       "mil": false
     }
