@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T04:05:19.5252065+00:00",
+  "updated": "2026-11-29T04:15:13.7396122+00:00",
   "source": "WSDOT Weather Stations",
   "stations": [
     {
@@ -7,56 +7,56 @@
       "name": "Rock Candy Mountain on SR 8",
       "lat": 47.0338,
       "lon": -123.0971,
-      "temp": 41.9,
-      "wind": 0,
-      "gust": 2,
-      "dir": "SSE",
+      "temp": 41.72,
+      "wind": 1,
+      "gust": 1,
+      "dir": "SE",
       "vis": 1,
       "precip": null,
       "humidity": 99,
-      "time": "2026-11-29T03:45:00.0000000+00:00"
+      "time": "2026-11-29T04:00:00.0000000+00:00"
     },
     {
       "id": 2280,
       "name": "Cosmopolis Hill on US 101",
       "lat": 46.9343,
       "lon": -123.7282,
-      "temp": 44.6,
+      "temp": 44.24,
       "wind": 5,
-      "gust": 17,
+      "gust": 14,
       "dir": "N",
       "vis": 1,
       "precip": null,
       "humidity": null,
-      "time": "2026-11-29T03:45:00.0000000+00:00"
+      "time": "2026-11-29T04:00:00.0000000+00:00"
     },
     {
       "id": 2281,
       "name": "State Camp Hill on US 101",
       "lat": 47.1402,
       "lon": -123.8922,
-      "temp": 46.4,
-      "wind": 4,
-      "gust": 10,
-      "dir": "E",
+      "temp": 46.22,
+      "wind": 2,
+      "gust": 7,
+      "dir": "ENE",
       "vis": 1,
       "precip": null,
-      "humidity": 82,
-      "time": "2026-11-29T03:45:00.0000000+00:00"
+      "humidity": 83,
+      "time": "2026-11-29T04:00:00.0000000+00:00"
     },
     {
       "id": 2956,
       "name": "Queets on US 101",
       "lat": 47.5358,
       "lon": -124.333,
-      "temp": 44.78,
+      "temp": 44.6,
       "wind": 1,
       "gust": 2,
-      "dir": "E",
+      "dir": "NNE",
       "vis": 1,
       "precip": null,
       "humidity": 99,
-      "time": "2026-11-29T03:45:00.0000000+00:00"
+      "time": "2026-11-29T04:00:00.0000000+00:00"
     },
     {
       "id": 2957,
@@ -66,25 +66,25 @@
       "temp": 43.16,
       "wind": 2,
       "gust": 3,
-      "dir": "WSW",
+      "dir": "W",
       "vis": 1,
       "precip": null,
       "humidity": 100,
-      "time": "2026-11-29T03:45:00.0000000+00:00"
+      "time": "2026-11-29T04:00:00.0000000+00:00"
     },
     {
       "id": 2958,
       "name": "Pt. Grenville on SR 109",
       "lat": 47.3029,
       "lon": -124.2504,
-      "temp": 44.06,
+      "temp": 43.34,
       "wind": 1,
-      "gust": 4,
-      "dir": "NNE",
+      "gust": 3,
+      "dir": "NNW",
       "vis": 1,
       "precip": null,
       "humidity": null,
-      "time": "2026-11-29T03:45:00.0000000+00:00"
+      "time": "2026-11-29T04:00:00.0000000+00:00"
     },
     {
       "id": 3776,
@@ -92,13 +92,13 @@
       "lat": 46.80226113,
       "lon": -123.007164104,
       "temp": 45.32,
-      "wind": 5,
-      "gust": 11,
-      "dir": "NNE",
+      "wind": 6,
+      "gust": 9,
+      "dir": "N",
       "vis": 1,
       "precip": null,
       "humidity": 98,
-      "time": "2026-11-29T03:45:00.0000000+00:00"
+      "time": "2026-11-29T04:00:00.0000000+00:00"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T04:05:19.5252065+00:00",
+  "updated": "2026-11-29T04:15:13.7396122+00:00",
   "buoy": {
     "station": "46211",
     "name": "Grays Harbor buoy",
@@ -37,13 +37,13 @@
     },
     {
       "event": "Gale Watch",
-      "area": "Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm",
+      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm",
       "ends": "2026-12-01T00:00:00+00:00",
       "headline": "Gale Watch issued November 28 at 1:24PM PST until November 30 at 4:00PM PST by NWS Portland OR"
     },
     {
       "event": "Gale Watch",
-      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm",
+      "area": "Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm",
       "ends": "2026-12-01T00:00:00+00:00",
       "headline": "Gale Watch issued November 28 at 1:24PM PST until November 30 at 4:00PM PST by NWS Portland OR"
     },
