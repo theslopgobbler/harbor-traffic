@@ -1,11 +1,11 @@
 {
-  "updated": "2026-11-29T09:25:18.1098646+00:00",
+  "updated": "2026-11-29T09:35:15.0124285+00:00",
   "buoy": {
     "station": "46211",
     "name": "Grays Harbor buoy",
-    "time": "2026-11-29T08:26:00.0000000+00:00",
+    "time": "2026-11-29T08:56:00.0000000+00:00",
     "waveFt": 4.3,
-    "periodS": 13.0,
+    "periodS": 12.0,
     "dirDeg": 274.0,
     "waterF": 54.5
   },
@@ -19,45 +19,45 @@
   "alerts": [
     {
       "event": "Gale Watch",
-      "area": "Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm; Waters from Cape Falcon to Cape Foulweather OR from 10 to 60 nm; Waters from Cape Foulweather to Florence OR from 10 to 60 nm",
-      "ends": "2026-12-01T06:00:00+00:00",
-      "headline": "Gale Watch issued November 29 at 1:19AM PST until November 30 at 10:00PM PST by NWS Portland OR"
-    },
-    {
-      "event": "Gale Watch",
-      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Coastal waters from Cape Falcon to Cape Foulweather OR out 10 nm; Coastal waters from Cape Foulweather to Florence OR out 10 nm",
-      "ends": "2026-12-01T06:00:00+00:00",
-      "headline": "Gale Watch issued November 29 at 1:19AM PST until November 30 at 10:00PM PST by NWS Portland OR"
-    },
-    {
-      "event": "Small Craft Advisory",
-      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Coastal waters from Cape Falcon to Cape Foulweather OR out 10 nm; Coastal waters from Cape Foulweather to Florence OR out 10 nm",
-      "ends": "2026-11-30T06:00:00+00:00",
-      "headline": "Small Craft Advisory issued November 29 at 1:19AM PST until November 29 at 10:00PM PST by NWS Portland OR"
-    },
-    {
-      "event": "Small Craft Advisory",
-      "area": "Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm; Waters from Cape Falcon to Cape Foulweather OR from 10 to 60 nm; Waters from Cape Foulweather to Florence OR from 10 to 60 nm",
-      "ends": "2026-11-30T06:00:00+00:00",
-      "headline": "Small Craft Advisory issued November 29 at 1:19AM PST until November 29 at 10:00PM PST by NWS Portland OR"
-    },
-    {
-      "event": "Gale Watch",
       "area": "Coastal Waters From Point Grenville To Cape Shoalwater Out 10 Nm; Coastal Waters From Point Grenville To Cape Shoalwater 10 To 60 Nm",
       "ends": "2026-12-01T09:00:00+00:00",
-      "headline": "Gale Watch issued November 28 at 6:27PM PST until December 1 at 1:00AM PST by NWS Seattle WA"
-    },
-    {
-      "event": "Small Craft Advisory",
-      "area": "Coastal Waters From Point Grenville To Cape Shoalwater Out 10 Nm; Coastal Waters From Point Grenville To Cape Shoalwater 10 To 60 Nm",
-      "ends": "2026-11-30T18:00:00+00:00",
-      "headline": "Small Craft Advisory issued November 28 at 6:27PM PST until November 30 at 10:00AM PST by NWS Seattle WA"
+      "headline": "Gale Watch issued November 29 at 1:26AM PST until December 1 at 1:00AM PST by NWS Seattle WA"
     },
     {
       "event": "Small Craft Advisory",
       "area": "Coastal Waters From Cape Flattery To James Island Out 10 Nm; Coastal Waters From James Island To Point Grenville Out 10 Nm; Coastal Waters From Cape Flattery To James Island 10 To 60 Nm; Waters From James Island To Point Grenville 10 To 60 Nm",
       "ends": "2026-11-30T18:00:00+00:00",
-      "headline": "Small Craft Advisory issued November 28 at 6:27PM PST until November 30 at 10:00AM PST by NWS Seattle WA"
+      "headline": "Small Craft Advisory issued November 29 at 1:26AM PST until November 30 at 10:00AM PST by NWS Seattle WA"
+    },
+    {
+      "event": "Small Craft Advisory",
+      "area": "Coastal Waters From Point Grenville To Cape Shoalwater Out 10 Nm; Coastal Waters From Point Grenville To Cape Shoalwater 10 To 60 Nm",
+      "ends": "2026-11-30T18:00:00+00:00",
+      "headline": "Small Craft Advisory issued November 29 at 1:26AM PST until November 30 at 10:00AM PST by NWS Seattle WA"
+    },
+    {
+      "event": "Gale Watch",
+      "area": "Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm; Waters from Cape Falcon to Cape Foulweather OR from 10 to 60 nm; Waters from Cape Foulweather to Florence OR from 10 to 60 nm",
+      "ends": "2026-12-01T06:00:00+00:00",
+      "headline": "Gale Watch issued November 29 at 1:19AM PST until November 30 at 10:00PM PST by NWS Portland OR"
+    },
+    {
+      "event": "Gale Watch",
+      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Coastal waters from Cape Falcon to Cape Foulweather OR out 10 nm; Coastal waters from Cape Foulweather to Florence OR out 10 nm",
+      "ends": "2026-12-01T06:00:00+00:00",
+      "headline": "Gale Watch issued November 29 at 1:19AM PST until November 30 at 10:00PM PST by NWS Portland OR"
+    },
+    {
+      "event": "Small Craft Advisory",
+      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Coastal waters from Cape Falcon to Cape Foulweather OR out 10 nm; Coastal waters from Cape Foulweather to Florence OR out 10 nm",
+      "ends": "2026-11-30T06:00:00+00:00",
+      "headline": "Small Craft Advisory issued November 29 at 1:19AM PST until November 29 at 10:00PM PST by NWS Portland OR"
+    },
+    {
+      "event": "Small Craft Advisory",
+      "area": "Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm; Waters from Cape Falcon to Cape Foulweather OR from 10 to 60 nm; Waters from Cape Foulweather to Florence OR from 10 to 60 nm",
+      "ends": "2026-11-30T06:00:00+00:00",
+      "headline": "Small Craft Advisory issued November 29 at 1:19AM PST until November 29 at 10:00PM PST by NWS Portland OR"
     }
   ]
 }
