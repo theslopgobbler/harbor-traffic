@@ -227,7 +227,8 @@
     "Boeing 737NG 8EH/W": "2026-11-29T03:25:15.63372+00:00",
     "Boeing 737NG 932ER/W": "2026-11-29T05:15:21.1865279+00:00",
     "Dassault Falcon 7X": "2026-11-29T19:55:15.9426116+00:00",
-    "Boeing 747 4R7F": "2026-11-29T22:25:16.5067058+00:00"
+    "Boeing 747 4R7F": "2026-11-29T22:25:16.5067058+00:00",
+    "DAHER-SOCATA TBM 900": "2026-11-29T23:55:17.2885730+00:00"
   },
   "candidates": [
     {
@@ -13949,7 +13950,91 @@
       "date": "13 November 2007",
       "caption": "Action shot with an equally interesting background.",
       "found": "2026-11-29T22:25:16.5067058+00:00"
+    },
+    {
+      "model": "DAHER-SOCATA TBM 900",
+      "file": "File:Daher-Socata TBM 900 Air to Air.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Daher-Socata_TBM_900_Air_to_Air.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Daher-Socata_TBM_900_Air_to_Air.jpg/960px-Daher-Socata_TBM_900_Air_to_Air.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 686,
+      "author": "Michael Mainiero",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2015-07-26",
+      "caption": "A Socata TBM 900 photographed in flight. The photo was taken in 2015 during the EAA AirVenture Oshkosh event. It was shot mid-air from a Beechcraft A36 Bonanza.",
+      "found": "2026-11-29T23:55:17.2885730+00:00"
+    },
+    {
+      "model": "DAHER-SOCATA TBM 900",
+      "file": "File:N900EH TBM-900 (20549416113).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:N900EH_TBM-900_(20549416113).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/N900EH_TBM-900_%2820549416113%29.jpg/960px-N900EH_TBM-900_%2820549416113%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 638,
+      "author": "Mark Harkin",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2015-08-31 15:23",
+      "caption": "N900EH Daher Socata TBM-900 on delivery through Prestwick",
+      "found": "2026-11-29T23:55:17.2885730+00:00"
+    },
+    {
+      "model": "DAHER-SOCATA TBM 900",
+      "file": "File:Socata TBM-850.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Socata_TBM-850.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Socata_TBM-850.jpg/960px-Socata_TBM-850.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "Wengen",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "2008-03-02 19:32:42",
+      "caption": "Socata TBM-850 (reg. LZ-TBM)",
+      "found": "2026-11-29T23:55:17.2885730+00:00"
+    },
+    {
+      "model": "DAHER-SOCATA TBM 900",
+      "file": "File:TBM-850 N850BN 29sep14 LFBO.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:TBM-850_N850BN_29sep14_LFBO.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/TBM-850_N850BN_29sep14_LFBO.jpg/960px-TBM-850_N850BN_29sep14_LFBO.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 648,
+      "author": "Gyrostat",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "29 September 2014, 11:49:44",
+      "caption": "",
+      "found": "2026-11-29T23:55:17.2885730+00:00"
+    },
+    {
+      "model": "DAHER-SOCATA TBM 900",
+      "file": "File:TBM900.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:TBM900.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/TBM900.jpg/960px-TBM900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 708,
+      "author": "FlugKerl2",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2014-08-01 10:34:17",
+      "caption": "Socata TBM 900",
+      "found": "2026-11-29T23:55:17.2885730+00:00"
+    },
+    {
+      "model": "DAHER-SOCATA TBM 900",
+      "file": "File:VH-MRJ Socata TBM-850 Strategic Air Charter (8350535879).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:VH-MRJ_Socata_TBM-850_Strategic_Air_Charter_(8350535879).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/VH-MRJ_Socata_TBM-850_Strategic_Air_Charter_%288350535879%29.jpg/960px-VH-MRJ_Socata_TBM-850_Strategic_Air_Charter_%288350535879%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Robert Frola",
+      "license": "GFDL",
+      "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+      "date": "2009-03-14",
+      "caption": "Strategic Air Charter VH-MRJ Socata TBM-850 (700N) c/n 389 - Australian International Airshow 10-15 March 2009. File: VH-MRJ_YMAV_20090314_6072",
+      "found": "2026-11-29T23:55:17.2885730+00:00"
     }
   ],
-  "updated": "2026-11-29T23:45:18.3070169+00:00"
+  "updated": "2026-11-29T23:55:17.2885730+00:00"
 }
