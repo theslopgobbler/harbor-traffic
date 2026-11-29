@@ -1,22 +1,5 @@
 {
-  "updated": "2026-11-29T14:55:20.0191110+00:00",
+  "updated": "2026-11-29T15:05:13.3865114+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "ac7ce1",
-      "flight": "SWA3831",
-      "reg": "N9031W",
-      "type": null,
-      "cat": "A3",
-      "alt": 13700,
-      "gs": 364.9,
-      "track": 225.89,
-      "rate": 2048,
-      "lat": 47.41988,
-      "lon": -122.77384,
-      "squawk": "6621",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
