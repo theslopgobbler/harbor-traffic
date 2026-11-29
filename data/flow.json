@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T19:45:17.9854791+00:00",
+  "updated": "2026-11-29T19:55:15.9426116+00:00",
   "source": "WSDOT Traffic Flow",
   "fields": "lat,lon,level,milepost,direction,road",
   "stations": [
@@ -366,7 +366,7 @@
     [
       47.05959,
       -122.78869,
-      1,
+      2,
       110.8,
       "NB",
       "I-5"

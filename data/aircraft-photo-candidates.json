@@ -225,7 +225,8 @@
     "Hughes 369 HS": "2026-11-28T21:17:38.8657052+00:00",
     "Dassault Falcon 2000EX EASy": "2026-11-28T23:05:17.6601257+00:00",
     "Boeing 737NG 8EH/W": "2026-11-29T03:25:15.63372+00:00",
-    "Boeing 737NG 932ER/W": "2026-11-29T05:15:21.1865279+00:00"
+    "Boeing 737NG 932ER/W": "2026-11-29T05:15:21.1865279+00:00",
+    "Dassault Falcon 7X": "2026-11-29T19:55:15.9426116+00:00"
   },
   "candidates": [
     {
@@ -13779,7 +13780,91 @@
       "date": "2012-06-22 10:31:43",
       "caption": "OY-MGO Dassault Falcon 2000EX",
       "found": "2026-11-28T23:05:17.6601257+00:00"
+    },
+    {
+      "model": "Dassault Falcon 7X",
+      "file": "File:Dassault Falcon 7X.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Dassault_Falcon_7X.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Dassault_Falcon_7X.jpg/960px-Dassault_Falcon_7X.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Dmitry A. Mottl",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "2007-06-18",
+      "caption": "Dassault Falcon 7X at Paris Air Show 2007",
+      "found": "2026-11-29T19:55:15.9426116+00:00"
+    },
+    {
+      "model": "Dassault Falcon 7X",
+      "file": "File:Dassault Falcon 7X - PR-SVN on taxiway at LFBT airport.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Dassault_Falcon_7X_-_PR-SVN_on_taxiway_at_LFBT_airport.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Dassault_Falcon_7X_-_PR-SVN_on_taxiway_at_LFBT_airport.jpg/960px-Dassault_Falcon_7X_-_PR-SVN_on_taxiway_at_LFBT_airport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Hugo LUC",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "01/05/2024",
+      "caption": "Dassault Falcon 7X - PR-SVN on taxiway at LFBT airport",
+      "found": "2026-11-29T19:55:15.9426116+00:00"
+    },
+    {
+      "model": "Dassault Falcon 7X",
+      "file": "File:Dassault Falcon 7X N73KT FDK MD1.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Dassault_Falcon_7X_N73KT_FDK_MD1.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Dassault_Falcon_7X_N73KT_FDK_MD1.jpg/960px-Dassault_Falcon_7X_N73KT_FDK_MD1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 499,
+      "author": "Acroterion",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2023-01-23",
+      "caption": "Dassault Falcon 7X N73KT at Frederick Municipal Airport, Maryland, in the morning",
+      "found": "2026-11-29T19:55:15.9426116+00:00"
+    },
+    {
+      "model": "Dassault Falcon 7X",
+      "file": "File:Dassault Falcon 7X N73KT FDK MD2.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Dassault_Falcon_7X_N73KT_FDK_MD2.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Dassault_Falcon_7X_N73KT_FDK_MD2.jpg/960px-Dassault_Falcon_7X_N73KT_FDK_MD2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 424,
+      "author": "Acroterion",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2023-01-23",
+      "caption": "Dassault Falcon 7X N73KT at Frederick Municipal Airport, Maryland, at midday",
+      "found": "2026-11-29T19:55:15.9426116+00:00"
+    },
+    {
+      "model": "Dassault Falcon 7X",
+      "file": "File:Dassault Falcon 7X N73KT FDK MD3.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Dassault_Falcon_7X_N73KT_FDK_MD3.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Dassault_Falcon_7X_N73KT_FDK_MD3.jpg/960px-Dassault_Falcon_7X_N73KT_FDK_MD3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 449,
+      "author": "Acroterion",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2023-01-23",
+      "caption": "Dassault Falcon 7X N73KT at Frederick Municipal Airport, Maryland, in the late afternoon",
+      "found": "2026-11-29T19:55:15.9426116+00:00"
+    },
+    {
+      "model": "Dassault Falcon 7X",
+      "file": "File:Dassault Falcon 7X N73KT FDK MD4.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Dassault_Falcon_7X_N73KT_FDK_MD4.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Dassault_Falcon_7X_N73KT_FDK_MD4.jpg/960px-Dassault_Falcon_7X_N73KT_FDK_MD4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 384,
+      "author": "Acroterion",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2023-01-23",
+      "caption": "Dassault Falcon 7X N73KT at Frederick Municipal Airport, Maryland, in the late afternoon",
+      "found": "2026-11-29T19:55:15.9426116+00:00"
     }
   ],
-  "updated": "2026-11-29T19:45:17.9854791+00:00"
+  "updated": "2026-11-29T19:55:15.9426116+00:00"
 }
