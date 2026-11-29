@@ -412,7 +412,7 @@
     "477133900": "2026-11-28T17:55:24.02169+00:00",
     "563168500": "2026-11-28T19:05:25.4949403+00:00",
     "538011495": "2026-11-28T20:45:22.9598654+00:00",
-    "538012377": "2026-10-30T02:46:00.224671+00:00",
+    "538012377": "2026-11-29T02:55:13.6052582+00:00",
     "368481420": "2026-10-30T04:45:57.8909886+00:00",
     "352006548": "2026-10-30T04:55:58.4260801+00:00",
     "538010248": "2026-10-30T04:55:58.4260801+00:00",
@@ -7060,7 +7060,67 @@
       "date": "2021-06-15 12:41:11",
       "caption": "Bulk carrier Irongate at the Kwinana Bulk Terminal, Western Australia. The jetty in front is the long-derelict BHP Jetty No. 1.",
       "found": "2026-11-28T19:05:25.4949403+00:00"
+    },
+    {
+      "mmsi": "538012377",
+      "ship": "UNION SAPPHIRE",
+      "file": "File:Union Sapphire maps of river Schelde.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Union_Sapphire_maps_of_river_Schelde.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Union_Sapphire_maps_of_river_Schelde.jpg/1280px-Union_Sapphire_maps_of_river_Schelde.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 1707,
+      "author": "Alfvanbeem",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "2005-01-11",
+      "caption": "Photographed in the drydocks of Antwerp, Belgium.",
+      "found": "2026-11-29T02:55:13.6052582+00:00"
+    },
+    {
+      "mmsi": "538012377",
+      "ship": "UNION SAPPHIRE",
+      "file": "File:Union Sapphire p4 in the drydocks at Antwerp, Belgium 11-Jan-2005.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Union_Sapphire_p4_in_the_drydocks_at_Antwerp,_Belgium_11-Jan-2005.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Union_Sapphire_p4_in_the_drydocks_at_Antwerp%2C_Belgium_11-Jan-2005.jpg/1280px-Union_Sapphire_p4_in_the_drydocks_at_Antwerp%2C_Belgium_11-Jan-2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 960,
+      "author": "Alfvanbeem",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "2005-01-11",
+      "caption": "Photographed in the drydocks of Antwerp, Belgium.",
+      "found": "2026-11-29T02:55:13.6052582+00:00"
+    },
+    {
+      "mmsi": "538012377",
+      "ship": "UNION SAPPHIRE",
+      "file": "File:Union Sapphire p5 in the drydocks at Antwerp, Belgium 11-Jan-2005.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Union_Sapphire_p5_in_the_drydocks_at_Antwerp,_Belgium_11-Jan-2005.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Union_Sapphire_p5_in_the_drydocks_at_Antwerp%2C_Belgium_11-Jan-2005.jpg/1280px-Union_Sapphire_p5_in_the_drydocks_at_Antwerp%2C_Belgium_11-Jan-2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 960,
+      "author": "Alfvanbeem",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "2005-01-11",
+      "caption": "Photographed in the drydocks of Antwerp, Belgium.",
+      "found": "2026-11-29T02:55:13.6052582+00:00"
+    },
+    {
+      "mmsi": "538012377",
+      "ship": "UNION SAPPHIRE",
+      "file": "File:Union Sapphire p6 in the drydocks at Antwerp, Belgium 11-Jan-2005.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Union_Sapphire_p6_in_the_drydocks_at_Antwerp,_Belgium_11-Jan-2005.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Union_Sapphire_p6_in_the_drydocks_at_Antwerp%2C_Belgium_11-Jan-2005.jpg/1280px-Union_Sapphire_p6_in_the_drydocks_at_Antwerp%2C_Belgium_11-Jan-2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 960,
+      "author": "Alfvanbeem",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "2005-01-11",
+      "caption": "Photographed in the drydocks of Antwerp, Belgium.",
+      "found": "2026-11-29T02:55:13.6052582+00:00"
     }
   ],
-  "updated": "2026-11-29T02:45:18.4765624+00:00"
+  "updated": "2026-11-29T02:55:13.6052582+00:00"
 }
