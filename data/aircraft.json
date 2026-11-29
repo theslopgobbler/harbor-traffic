@@ -1,22 +1,5 @@
 {
-  "updated": "2026-11-29T15:25:16.4762266+00:00",
+  "updated": "2026-11-29T15:35:18.0679893+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "a32867",
-      "flight": "SKW3695",
-      "reg": "N302SY",
-      "type": "E75L",
-      "cat": "A3",
-      "alt": 13575,
-      "gs": 347.2,
-      "track": 15.88,
-      "rate": -1792,
-      "lat": 46.78076,
-      "lon": -122.73322,
-      "squawk": "4725",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
