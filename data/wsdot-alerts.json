@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T22:25:16.5067058+00:00",
+  "updated": "2026-11-29T22:35:17.7573497+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -438,27 +438,6 @@
           47.29942
         ]
       ]
-    },
-    {
-      "id": 728025,
-      "kind": "collision",
-      "category": "Collision",
-      "priority": "Highest",
-      "headline": "Collision on I-5 northbound at milepost 109.1 near Martin Way E beginning at 1:35 pm on November 29, 2026 until further notice. The left lane is blocked.",
-      "description": "",
-      "link": null,
-      "road": "005",
-      "roadLabel": "I-5",
-      "direction": "N",
-      "milepost": 109.1,
-      "lat": 47.048266269,
-      "lon": -122.819331314,
-      "lat2": 0,
-      "lon2": 0,
-      "county": "Thurston",
-      "start": "2026-11-29T21:35:00.0000000+00:00",
-      "end": null,
-      "updated": "2026-11-29T22:17:37.4630000+00:00"
     },
     {
       "id": 692593,

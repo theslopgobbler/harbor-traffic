@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T22:25:16.5067058+00:00",
+  "updated": "2026-11-29T22:35:17.7573497+00:00",
   "buoy": {
     "station": "46211",
     "name": "Grays Harbor buoy",
@@ -37,27 +37,27 @@
     },
     {
       "event": "Gale Warning",
-      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm",
+      "area": "Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm",
       "ends": "2026-12-01T03:00:00+00:00",
       "headline": "Gale Warning issued November 29 at 12:05PM PST until November 30 at 7:00PM PST by NWS Portland OR"
+    },
+    {
+      "event": "Small Craft Advisory",
+      "area": "Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm",
+      "ends": "2026-11-30T06:00:00+00:00",
+      "headline": "Small Craft Advisory issued November 29 at 12:05PM PST until November 29 at 10:00PM PST by NWS Portland OR"
+    },
+    {
+      "event": "Small Craft Advisory",
+      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm",
+      "ends": "2026-11-30T06:00:00+00:00",
+      "headline": "Small Craft Advisory issued November 29 at 12:05PM PST until November 29 at 10:00PM PST by NWS Portland OR"
     },
     {
       "event": "Gale Warning",
-      "area": "Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm",
+      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm",
       "ends": "2026-12-01T03:00:00+00:00",
       "headline": "Gale Warning issued November 29 at 12:05PM PST until November 30 at 7:00PM PST by NWS Portland OR"
-    },
-    {
-      "event": "Small Craft Advisory",
-      "area": "Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm",
-      "ends": "2026-11-30T06:00:00+00:00",
-      "headline": "Small Craft Advisory issued November 29 at 12:05PM PST until November 29 at 10:00PM PST by NWS Portland OR"
-    },
-    {
-      "event": "Small Craft Advisory",
-      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm",
-      "ends": "2026-11-30T06:00:00+00:00",
-      "headline": "Small Craft Advisory issued November 29 at 12:05PM PST until November 29 at 10:00PM PST by NWS Portland OR"
     }
   ]
 }
