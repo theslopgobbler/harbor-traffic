@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T08:35:21.5291447+00:00",
+  "updated": "2026-11-30T08:45:19.7682455+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -9,11 +9,11 @@
       "type": "SR22",
       "cat": "A1",
       "alt": 7450,
-      "gs": 120.1,
-      "track": 194.96,
+      "gs": 113.9,
+      "track": 196.84,
       "rate": 0,
-      "lat": 46.83664,
-      "lon": -122.95838,
+      "lat": 46.51425,
+      "lon": -123.08471,
       "squawk": "4762",
       "emergency": "none",
       "mil": false
