@@ -1,22 +1,5 @@
 {
-  "updated": "2026-11-30T08:45:19.7682455+00:00",
+  "updated": "2026-11-30T08:55:15.1602107+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "a798d1",
-      "flight": "N589RC",
-      "reg": "N589RC",
-      "type": "SR22",
-      "cat": "A1",
-      "alt": 7450,
-      "gs": 113.9,
-      "track": 196.84,
-      "rate": 0,
-      "lat": 46.51425,
-      "lon": -123.08471,
-      "squawk": "4762",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
