@@ -1,22 +1,5 @@
 {
-  "updated": "2026-11-30T23:36:07.8100178+00:00",
+  "updated": "2026-11-30T23:46:14.5184759+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "a3da0d",
-      "flight": "N34727",
-      "reg": "N34727",
-      "type": "C177",
-      "cat": "A1",
-      "alt": 2250,
-      "gs": 127.6,
-      "track": 29.58,
-      "rate": -640,
-      "lat": 47.43869,
-      "lon": -122.81376,
-      "squawk": "4741",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
