@@ -1,22 +1,5 @@
 {
-  "updated": "2026-11-30T15:56:10.4191926+00:00",
+  "updated": "2026-11-30T16:06:04.0791276+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "a86f1f",
-      "flight": "N64205",
-      "reg": "N64205",
-      "type": "C180",
-      "cat": "A1",
-      "alt": 4725,
-      "gs": 115.6,
-      "track": 149.89,
-      "rate": -675,
-      "lat": 47.51955,
-      "lon": -122.77489,
-      "squawk": "4655",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
