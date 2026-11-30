@@ -1,7 +1,28 @@
 {
-  "updated": "2026-11-30T19:06:04.5452506+00:00",
+  "updated": "2026-11-30T19:16:03.9320853+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
+    {
+      "id": 631745,
+      "kind": "work",
+      "category": "Maintenance",
+      "priority": "Medium",
+      "headline": "The climbing lane on northbound US 101 approaching Cosi Hill is closed.",
+      "description": "",
+      "link": null,
+      "road": "101",
+      "roadLabel": "US 101",
+      "direction": "N",
+      "milepost": 77.3,
+      "lat": 46.922830762,
+      "lon": -123.718605673,
+      "lat2": 0,
+      "lon2": 0,
+      "county": null,
+      "start": "2025-01-13T18:36:00.0000000+00:00",
+      "end": "2026-12-31T18:36:00.0000000+00:00",
+      "updated": "2025-01-13T18:39:15.4830000+00:00"
+    },
     {
       "id": 727680,
       "kind": "work",
@@ -235,27 +256,6 @@
           47.6917
         ]
       ]
-    },
-    {
-      "id": 728118,
-      "kind": "work",
-      "category": "Road work",
-      "priority": "High",
-      "headline": "Road work on US 101 both directions at milepost 184.5 near Jefferson/Clallam County Line beginning at 10:30 am on November 30, 2026 until about 3:30 pm.",
-      "description": "",
-      "link": null,
-      "road": "101",
-      "roadLabel": "US 101",
-      "direction": "B",
-      "milepost": 184.5,
-      "lat": 47.879744939,
-      "lon": -124.350752575,
-      "lat2": 0,
-      "lon2": 0,
-      "county": "Jefferson",
-      "start": "2026-11-30T18:30:00.0000000+00:00",
-      "end": "2026-11-30T23:30:00.0000000+00:00",
-      "updated": "2026-11-30T18:32:48.7100000+00:00"
     },
     {
       "id": 718841,
@@ -737,6 +737,27 @@
       "updated": "2026-10-27T17:29:08.9430000+00:00"
     },
     {
+      "id": 728118,
+      "kind": "work",
+      "category": "Road work",
+      "priority": "High",
+      "headline": "Road work on US 101 both directions at milepost 184.5 near Jefferson/Clallam County Line beginning at 10:30 am on November 30, 2026 until about 3:30 pm.",
+      "description": "",
+      "link": null,
+      "road": "101",
+      "roadLabel": "US 101",
+      "direction": "B",
+      "milepost": 184.5,
+      "lat": 47.879744939,
+      "lon": -124.350752575,
+      "lat2": 0,
+      "lon2": 0,
+      "county": "Jefferson",
+      "start": "2026-11-30T18:30:00.0000000+00:00",
+      "end": "2026-11-30T23:30:00.0000000+00:00",
+      "updated": "2026-11-30T18:32:48.7100000+00:00"
+    },
+    {
       "id": 698912,
       "kind": "work",
       "category": "Construction",
@@ -777,27 +798,6 @@
       "start": "2026-11-30T17:33:00.0000000+00:00",
       "end": "2026-11-30T22:00:00.0000000+00:00",
       "updated": "2026-11-30T17:35:48.7330000+00:00"
-    },
-    {
-      "id": 631745,
-      "kind": "work",
-      "category": "Maintenance",
-      "priority": "Medium",
-      "headline": "The climbing lane on northbound US 101 approaching Cosi Hill is closed.",
-      "description": "",
-      "link": null,
-      "road": "101",
-      "roadLabel": "US 101",
-      "direction": "N",
-      "milepost": 77.3,
-      "lat": 46.922830762,
-      "lon": -123.718605673,
-      "lat2": 0,
-      "lon2": 0,
-      "county": null,
-      "start": "2025-01-13T18:36:00.0000000+00:00",
-      "end": "2026-12-31T18:36:00.0000000+00:00",
-      "updated": "2025-01-13T18:39:15.4830000+00:00"
     }
   ]
 }
