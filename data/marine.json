@@ -1,16 +1,16 @@
 {
-  "updated": "2026-11-30T20:55:59.3538549+00:00",
+  "updated": "2026-11-30T21:06:04.4045675+00:00",
   "buoy": {
     "station": "46211",
     "name": "Grays Harbor buoy",
-    "time": "2026-11-30T19:56:00.0000000+00:00",
-    "waveFt": 10.5,
-    "periodS": 11.0,
-    "dirDeg": 226.0,
+    "time": "2026-11-30T20:26:00.0000000+00:00",
+    "waveFt": 9.8,
+    "periodS": 12.0,
+    "dirDeg": 225.0,
     "waterF": 54.5
   },
   "bar": {
-    "issued": "2026-11-30T19:27:00+00:00",
+    "issued": "2026-11-30T21:00:00+00:00",
     "text": "...SMALL CRAFT ADVISORY IN EFFECT THROUGH TUESDAY MORNING... Combined seas 4 to 7 ft, building to 8 to 11 ft by late this morning. Bar conditions light to moderate, becoming rough. Maximum ebb currents will occur around 915 PM Monday, 1015 AM Tuesday, and 1030 PM Tuesday.",
     "conditions": "light to moderate, becoming rough",
     "seas": "4 to 7 ft, building to 8 to 11 ft by late this morning",
@@ -18,16 +18,16 @@
   },
   "alerts": [
     {
-      "event": "Hazardous Seas Warning",
-      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm",
-      "ends": "2026-12-01T21:00:00+00:00",
-      "headline": "Hazardous Seas Warning issued November 30 at 12:30PM PST until December 1 at 1:00PM PST by NWS Portland OR"
-    },
-    {
       "event": "Gale Warning",
       "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm",
       "ends": "2026-12-01T03:00:00+00:00",
       "headline": "Gale Warning issued November 30 at 12:30PM PST until November 30 at 7:00PM PST by NWS Portland OR"
+    },
+    {
+      "event": "Hazardous Seas Warning",
+      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm",
+      "ends": "2026-12-01T21:00:00+00:00",
+      "headline": "Hazardous Seas Warning issued November 30 at 12:30PM PST until December 1 at 1:00PM PST by NWS Portland OR"
     },
     {
       "event": "Small Craft Advisory",
