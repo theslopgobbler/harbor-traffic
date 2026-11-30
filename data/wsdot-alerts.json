@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T10:05:17.3610424+00:00",
+  "updated": "2026-11-30T10:15:19.0859433+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -480,27 +480,6 @@
       "start": "2026-05-20T20:40:00.0000000+00:00",
       "end": "2026-12-31T21:40:00.0000000+00:00",
       "updated": "2026-10-27T17:29:08.9430000+00:00"
-    },
-    {
-      "id": 728052,
-      "kind": "collision",
-      "category": "Collision",
-      "priority": "Highest",
-      "headline": "Collision on SR 107 both directions at milepost 6.76 near Boat Launch Rd beginning at 9:15 pm on November 29, 2026 until further notice.  Road is closed.",
-      "description": "",
-      "link": null,
-      "road": "107",
-      "roadLabel": "SR 107",
-      "direction": "B",
-      "milepost": 6.76,
-      "lat": 46.958864854,
-      "lon": -123.603235853,
-      "lat2": 0,
-      "lon2": 0,
-      "county": "Grays Harbor",
-      "start": "2026-11-30T05:15:00.0000000+00:00",
-      "end": null,
-      "updated": "2026-11-30T05:18:44.4930000+00:00"
     },
     {
       "id": 698912,
