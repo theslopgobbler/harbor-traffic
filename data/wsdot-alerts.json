@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T16:26:02.7869509+00:00",
+  "updated": "2026-11-30T16:36:00.0530067+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -683,6 +683,27 @@
       "start": "2026-05-20T20:40:00.0000000+00:00",
       "end": "2026-12-31T21:40:00.0000000+00:00",
       "updated": "2026-10-27T17:29:08.9430000+00:00"
+    },
+    {
+      "id": 728089,
+      "kind": "collision",
+      "category": "Collision",
+      "priority": "Highest",
+      "headline": "Collision on I-5 southbound at milepost 109.9 near Carpenter Rd NE beginning at 8:12 am on November 30, 2026 until further notice.",
+      "description": "",
+      "link": null,
+      "road": "005",
+      "roadLabel": "I-5",
+      "direction": "S",
+      "milepost": 109.9,
+      "lat": 47.056585253,
+      "lon": -122.807392858,
+      "lat2": 0,
+      "lon2": 0,
+      "county": "Pierce",
+      "start": "2026-11-30T16:12:00.0000000+00:00",
+      "end": null,
+      "updated": "2026-11-30T16:33:16.4230000+00:00"
     },
     {
       "id": 698912,
