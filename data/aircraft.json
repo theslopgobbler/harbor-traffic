@@ -1,5 +1,22 @@
 {
-  "updated": "2026-11-30T03:25:17.3784892+00:00",
+  "updated": "2026-11-30T03:35:19.2792491+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "a2cfa2",
+      "flight": "SKW3897",
+      "reg": "N280SY",
+      "type": "E75L",
+      "cat": "A3",
+      "alt": 14075,
+      "gs": 365.1,
+      "track": 358.59,
+      "rate": -2176,
+      "lat": 46.73144,
+      "lon": -122.73671,
+      "squawk": "3203",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
