@@ -1,22 +1,5 @@
 {
-  "updated": "2026-11-30T20:06:01.4543887+00:00",
+  "updated": "2026-11-30T20:16:05.4285290+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "a114a9",
-      "flight": "N169RW",
-      "reg": "N169RW",
-      "type": "BE20",
-      "cat": "A1",
-      "alt": 9700,
-      "gs": 276.9,
-      "track": 57.69,
-      "rate": -1204,
-      "lat": 47.00393,
-      "lon": -122.7063,
-      "squawk": "3766",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
