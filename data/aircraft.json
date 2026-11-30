@@ -1,20 +1,20 @@
 {
-  "updated": "2026-11-30T02:45:19.3819974+00:00",
+  "updated": "2026-11-30T02:55:21.2178810+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
-      "hex": "a34d56",
-      "flight": "N3113N",
-      "reg": "N3113N",
-      "type": "BE33",
-      "cat": "A1",
-      "alt": 1575,
-      "gs": 93.4,
-      "track": 12.99,
-      "rate": 1088,
-      "lat": 47.50335,
-      "lon": -122.75729,
-      "squawk": "1200",
+      "hex": "ad5621",
+      "flight": "ALFT",
+      "reg": "N959AL",
+      "type": "EC35",
+      "cat": "A7",
+      "alt": 1625,
+      "gs": 98.7,
+      "track": 213.85,
+      "rate": 64,
+      "lat": 47.52653,
+      "lon": -122.73278,
+      "squawk": "5542",
       "emergency": "none",
       "mil": false
     }
