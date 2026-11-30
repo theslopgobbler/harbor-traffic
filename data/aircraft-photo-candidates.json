@@ -228,7 +228,8 @@
     "Boeing 737NG 932ER/W": "2026-11-29T05:15:21.1865279+00:00",
     "Dassault Falcon 7X": "2026-11-29T19:55:15.9426116+00:00",
     "Boeing 747 4R7F": "2026-11-29T22:25:16.5067058+00:00",
-    "DAHER-SOCATA TBM 900": "2026-11-29T23:55:17.288573+00:00"
+    "DAHER-SOCATA TBM 900": "2026-11-29T23:55:17.288573+00:00",
+    "Cessna Citation Mustang": "2026-11-30T02:25:22.8385159+00:00"
   },
   "candidates": [
     {
@@ -14034,7 +14035,91 @@
       "date": "2009-03-14",
       "caption": "Strategic Air Charter VH-MRJ Socata TBM-850 (700N) c/n 389 - Australian International Airshow 10-15 March 2009. File: VH-MRJ_YMAV_20090314_6072",
       "found": "2026-11-29T23:55:17.288573+00:00"
+    },
+    {
+      "model": "Cessna Citation Mustang",
+      "file": "File:Cessna 510 Citation Mustang (N610PT, cn 510-0172) (12-8-2022).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_510_Citation_Mustang_(N610PT,_cn_510-0172)_(12-8-2022).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Cessna_510_Citation_Mustang_%28N610PT%2C_cn_510-0172%29_%2812-8-2022%29.jpg/960px-Cessna_510_Citation_Mustang_%28N610PT%2C_cn_510-0172%29_%2812-8-2022%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 641,
+      "author": "ZLEA",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "2022-12-08",
+      "caption": "A Cessna Citation Mustang at Daytona Beach International Airport.",
+      "found": "2026-11-30T02:25:22.8385159+00:00"
+    },
+    {
+      "model": "Cessna Citation Mustang",
+      "file": "File:Cessna Citation Mustang N1693L.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_Citation_Mustang_N1693L.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Cessna_Citation_Mustang_N1693L.jpg/960px-Cessna_Citation_Mustang_N1693L.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 718,
+      "author": "N7912 at English Wikipedia",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "date": "2007-10-08",
+      "caption": "Cessna Citation Mustang N1693L",
+      "found": "2026-11-30T02:25:22.8385159+00:00"
+    },
+    {
+      "model": "Cessna Citation Mustang",
+      "file": "File:Cessna Citation Mustang N416CM.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_Citation_Mustang_N416CM.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Cessna_Citation_Mustang_N416CM.jpg/960px-Cessna_Citation_Mustang_N416CM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Juergen Lehle",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "date": "2007-09-22",
+      "caption": "Cessna 510 Citation Mustang N416CM",
+      "found": "2026-11-30T02:25:22.8385159+00:00"
+    },
+    {
+      "model": "Cessna Citation Mustang",
+      "file": "File:Deurne Cessna Citation Mustang.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Deurne_Cessna_Citation_Mustang.JPG",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Deurne_Cessna_Citation_Mustang.JPG/960px-Deurne_Cessna_Citation_Mustang.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 545,
+      "author": "Ad Meskens",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2014-03-08",
+      "caption": "Flying Group Luxembourg Cessna 510 Citation Mustang LX-FGC (cn 510-0192) at Antwerp International Airport .",
+      "found": "2026-11-30T02:25:22.8385159+00:00"
+    },
+    {
+      "model": "Cessna Citation Mustang",
+      "file": "File:G-KLNW Cessna Citation Mustang @MAN, June 2012.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:G-KLNW_Cessna_Citation_Mustang_@MAN,_June_2012.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/G-KLNW_Cessna_Citation_Mustang_%40MAN%2C_June_2012.jpg/960px-G-KLNW_Cessna_Citation_Mustang_%40MAN%2C_June_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 623,
+      "author": "RHL Images from England",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2012-06-07 16:02",
+      "caption": "Manchester 7/6/12",
+      "found": "2026-11-30T02:25:22.8385159+00:00"
+    },
+    {
+      "model": "Cessna Citation Mustang",
+      "file": "File:OE-FNP Cessna Citation Mustang 510 GlobeAir AG (31337265061).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:OE-FNP_Cessna_Citation_Mustang_510_GlobeAir_AG_(31337265061).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/OE-FNP_Cessna_Citation_Mustang_510_GlobeAir_AG_%2831337265061%29.jpg/960px-OE-FNP_Cessna_Citation_Mustang_510_GlobeAir_AG_%2831337265061%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "James from Cheltenham, Gloucestershire",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2016-12-01 13:16",
+      "caption": "At Gloucestershire Airport.",
+      "found": "2026-11-30T02:25:22.8385159+00:00"
     }
   ],
-  "updated": "2026-11-30T02:15:15.9797161+00:00"
+  "updated": "2026-11-30T02:25:22.8385159+00:00"
 }
