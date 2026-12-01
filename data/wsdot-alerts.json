@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T18:05:59.8422472+00:00",
+  "updated": "2026-12-01T18:16:14.3853043+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -859,6 +859,27 @@
       ]
     },
     {
+      "id": 692593,
+      "kind": "work",
+      "category": "Maintenance",
+      "priority": "High",
+      "headline": "Reduced speeds and one-way alternating traffic controlled by a signal is in place until further notice on US 101 near Cedar Creek at milepost 165.",
+      "description": "",
+      "link": null,
+      "road": "101",
+      "roadLabel": "US 101",
+      "direction": "B",
+      "milepost": 164.95,
+      "lat": 47.710427666,
+      "lon": -124.410772805,
+      "lat2": 0,
+      "lon2": 0,
+      "county": null,
+      "start": "2026-04-03T13:36:00.0000000+00:00",
+      "end": "2026-12-31T16:00:00.0000000+00:00",
+      "updated": "2026-04-03T13:43:00.9300000+00:00"
+    },
+    {
       "id": 728335,
       "kind": "work",
       "category": "Road work",
@@ -1273,27 +1294,6 @@
       ]
     },
     {
-      "id": 692593,
-      "kind": "work",
-      "category": "Maintenance",
-      "priority": "High",
-      "headline": "Reduced speeds and one-way alternating traffic controlled by a signal is in place until further notice on US 101 near Cedar Creek at milepost 165.",
-      "description": "",
-      "link": null,
-      "road": "101",
-      "roadLabel": "US 101",
-      "direction": "B",
-      "milepost": 164.95,
-      "lat": 47.710427666,
-      "lon": -124.410772805,
-      "lat2": 0,
-      "lon2": 0,
-      "county": null,
-      "start": "2026-04-03T13:36:00.0000000+00:00",
-      "end": "2026-12-31T16:00:00.0000000+00:00",
-      "updated": "2026-04-03T13:43:00.9300000+00:00"
-    },
-    {
       "id": 728118,
       "kind": "work",
       "category": "Road work",
@@ -1397,6 +1397,27 @@
       "start": "2025-01-13T18:36:00.0000000+00:00",
       "end": "2026-12-31T18:36:00.0000000+00:00",
       "updated": "2025-01-13T18:39:15.4830000+00:00"
+    },
+    {
+      "id": 728361,
+      "kind": "work",
+      "category": "Road work",
+      "priority": "High",
+      "headline": "Road work on I-5 northbound at milepost 104.55 near Deschutes Way On-Ramp To NB I-5 beginning at 10:08 am on December 1, 2026 until about 3:00 pm.",
+      "description": "",
+      "link": null,
+      "road": "005",
+      "roadLabel": "I-5",
+      "direction": "N",
+      "milepost": 104.55,
+      "lat": 47.023745515,
+      "lon": -122.90299861,
+      "lat2": 0,
+      "lon2": 0,
+      "county": "Thurston",
+      "start": "2026-12-01T18:08:00.0000000+00:00",
+      "end": "2026-12-01T23:00:00.0000000+00:00",
+      "updated": "2026-12-01T18:12:43.8870000+00:00"
     },
     {
       "id": 728329,
