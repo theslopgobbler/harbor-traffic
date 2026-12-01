@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T14:16:03.7892146+00:00",
+  "updated": "2026-12-01T14:26:03.4845933+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -704,6 +704,27 @@
       "start": "2026-05-20T20:40:00.0000000+00:00",
       "end": "2026-12-31T21:40:00.0000000+00:00",
       "updated": "2026-10-27T17:29:08.9430000+00:00"
+    },
+    {
+      "id": 728308,
+      "kind": "other",
+      "category": "Trees down",
+      "priority": "Highest",
+      "headline": "Trees reported down on SR 3 southbound at milepost 0.7 near Mill Creek Rd SE beginning at 6:19 am on December 1, 2026 until further notice.",
+      "description": "",
+      "link": null,
+      "road": "003",
+      "roadLabel": "SR 3",
+      "direction": "S",
+      "milepost": 0.7,
+      "lat": 47.189893768,
+      "lon": -123.098417863,
+      "lat2": 0,
+      "lon2": 0,
+      "county": "Mason",
+      "start": "2026-12-01T14:19:00.0000000+00:00",
+      "end": null,
+      "updated": "2026-12-01T14:20:32.1000000+00:00"
     },
     {
       "id": 698912,
