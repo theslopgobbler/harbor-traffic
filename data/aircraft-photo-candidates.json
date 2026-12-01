@@ -231,7 +231,8 @@
     "DAHER-SOCATA TBM 900": "2026-11-29T23:55:17.288573+00:00",
     "Cessna Citation Mustang": "2026-11-30T02:25:22.8385159+00:00",
     "Raytheon Aircraft Company 125 800XPi": "2026-12-01T01:25:59.7640492+00:00",
-    "Boeing 777 36NER": "2026-12-01T06:16:03.7622995+00:00"
+    "Boeing 777 36NER": "2026-12-01T06:16:03.7622995+00:00",
+    "Boeing CC-177 Globemaster III": "2026-12-01T16:16:12.1270650+00:00"
   },
   "candidates": [
     {
@@ -14205,7 +14206,91 @@
       "date": "2022-03-19 13:09:54",
       "caption": "c/n 41819, l/n 1197 Built 2014 Seen departing on flight TK1980 / THY8HU to Istanbul London Heathrow Airport, UK 19th March 2022",
       "found": "2026-12-01T06:16:03.7622995+00:00"
+    },
+    {
+      "model": "Boeing CC-177 Globemaster III",
+      "file": "File:20190327 C-17 Globemaster Tail 10-0218 Kadena AB-33.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:20190327_C-17_Globemaster_Tail_10-0218_Kadena_AB-33.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/20190327_C-17_Globemaster_Tail_10-0218_Kadena_AB-33.jpg/960px-20190327_C-17_Globemaster_Tail_10-0218_Kadena_AB-33.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Balon Greyjoy",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "2019-03-27 16:52:28",
+      "caption": "A Boeing C-17 Globemaster III, tail number 10-0218, on final approach at Kadena Air Base in Okinawa, Japan. This aircraft is assigned to the 62nd Airlift Wing and the 446th Airlift Wing at Joint Base Lewis-McChord in ...",
+      "found": "2026-12-01T16:16:12.1270650+00:00"
+    },
+    {
+      "model": "Boeing CC-177 Globemaster III",
+      "file": "File:20190327 C-17 Globemaster Tail 10-0218 Kadena AB-37.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:20190327_C-17_Globemaster_Tail_10-0218_Kadena_AB-37.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/20190327_C-17_Globemaster_Tail_10-0218_Kadena_AB-37.jpg/960px-20190327_C-17_Globemaster_Tail_10-0218_Kadena_AB-37.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Balon Greyjoy",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "2019-03-27 16:52:29",
+      "caption": "A Boeing C-17 Globemaster III, tail number 10-0218, on final approach at Kadena Air Base in Okinawa, Japan. This aircraft is assigned to the 62nd Airlift Wing and the 446th Airlift Wing at Joint Base Lewis-McChord in ...",
+      "found": "2026-12-01T16:16:12.1270650+00:00"
+    },
+    {
+      "model": "Boeing CC-177 Globemaster III",
+      "file": "File:Boeing CC-177 Globemaster III - 177704 - Canadian Forces - Cologne Bonn Airport-5509.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Boeing_CC-177_Globemaster_III_-_177704_-_Canadian_Forces_-_Cologne_Bonn_Airport-5509.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Boeing_CC-177_Globemaster_III_-_177704_-_Canadian_Forces_-_Cologne_Bonn_Airport-5509.jpg/960px-Boeing_CC-177_Globemaster_III_-_177704_-_Canadian_Forces_-_Cologne_Bonn_Airport-5509.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 540,
+      "author": "Raimond Spekking",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2017-06-29",
+      "caption": "Boeing CC-177 Globemaster III - 177704 - Canadian Forces - Cologne Bonn Airport",
+      "found": "2026-12-01T16:16:12.1270650+00:00"
+    },
+    {
+      "model": "Boeing CC-177 Globemaster III",
+      "file": "File:C-17 aircraft over over the Blue Ridge Mountains 2005.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:C-17_aircraft_over_over_the_Blue_Ridge_Mountains_2005.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/C-17_aircraft_over_over_the_Blue_Ridge_Mountains_2005.jpg/960px-C-17_aircraft_over_over_the_Blue_Ridge_Mountains_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 705,
+      "author": "Staff Sgt. Jacob N. Bailey, U.S. Air Force",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "2005-12-20",
+      "caption": "Thirteen C-17 Globemaster III aircraft fly over the Blue Ridge Mountains in Virginia during low level tactical training Dec. 20, 2005. These C-17 planes are assigned to the 437th and 315th Airlift Wings at Charleston ...",
+      "found": "2026-12-01T16:16:12.1270650+00:00"
+    },
+    {
+      "model": "Boeing CC-177 Globemaster III",
+      "file": "File:C-17 test sortie.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:C-17_test_sortie.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/C-17_test_sortie.jpg/960px-C-17_test_sortie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 686,
+      "author": "U.S. Air Force",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "2007-03-22",
+      "caption": "A U.S. Air Force C-17 Globemaster III T-1 flies over Owens Valley, California, for a test sortie. Edwards Air Force Base, California, welcomed the aircraft home after 208 days of life-extension modifications in San An...",
+      "found": "2026-12-01T16:16:12.1270650+00:00"
+    },
+    {
+      "model": "Boeing CC-177 Globemaster III",
+      "file": "File:C17 DF-SD-06-03299.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:C17_DF-SD-06-03299.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/C17_DF-SD-06-03299.jpg/960px-C17_DF-SD-06-03299.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 705,
+      "author": "photo by Staff Sgt. Jacob N. Bailey, U.S. Air Force",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "2005-12-20",
+      "caption": "Thirteen C-17 Globemaster III aircraft fly over the Blue Ridge Mountains in Virginia during low level tactical training Dec. 20, 2005. These C-17 planes are assigned to the 437th and 315th Airlift Wings at Charleston ...",
+      "found": "2026-12-01T16:16:12.1270650+00:00"
     }
   ],
-  "updated": "2026-12-01T16:06:03.7089432+00:00"
+  "updated": "2026-12-01T16:16:12.1270650+00:00"
 }
