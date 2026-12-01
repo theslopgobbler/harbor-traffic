@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T09:46:04.1072852+00:00",
+  "updated": "2026-12-01T09:56:04.1047294+00:00",
   "source": "WSDOT Traffic Flow",
   "fields": "lat,lon,level,milepost,direction,road",
   "stations": [
