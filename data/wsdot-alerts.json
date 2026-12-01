@@ -1,7 +1,59 @@
 {
-  "updated": "2026-12-01T10:06:02.2324778+00:00",
+  "updated": "2026-12-01T10:15:59.5805067+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
+    {
+      "id": 727680,
+      "kind": "work",
+      "category": "Maintenance",
+      "priority": "Medium",
+      "headline": "From 9 a.m. to 4 p.m. Tuesday, Dec. 1, eastbound US 12 will close approaching the Wynoochee River Bridge. During the closure westbound US 12 will be reconfigured for two-way travel for bridge deck repairs. Travelers can expect shifted lanes and reduced speed approaching the bridge while work is underway.",
+      "description": "",
+      "link": null,
+      "road": "012",
+      "roadLabel": "US 12",
+      "direction": "B",
+      "milepost": 8.2,
+      "lat": 46.976559833,
+      "lon": -123.646744587,
+      "lat2": 46.976568664,
+      "lon2": -123.638305683,
+      "county": null,
+      "start": "2026-11-25T00:21:00.0000000+00:00",
+      "end": "2026-12-01T17:00:00.0000000+00:00",
+      "updated": "2026-11-30T17:25:28.8470000+00:00",
+      "path": [
+        [
+          -123.646744587,
+          46.976559833
+        ],
+        [
+          -123.638305683,
+          46.976568664
+        ]
+      ]
+    },
+    {
+      "id": 722911,
+      "kind": "work",
+      "category": "Maintenance",
+      "priority": "Medium",
+      "headline": "Monday, Nov. 2 through Thursday, Dec. 10: Travelers in both directions of SR 6 between Mauerman Road (milepost 29.7) and Stevens Road (milepost 33.1) will take turns moving through a single lane each day from 7 a.m. to 5:30 p.m., for tree trimming around power lines. Flaggers will direct travelers through the work zone. Slow down, have patience and expect delays.",
+      "description": "",
+      "link": null,
+      "road": "006",
+      "roadLabel": "SR 6",
+      "direction": "B",
+      "milepost": 29.7,
+      "lat": 46.63089991,
+      "lon": -123.274432045,
+      "lat2": 46.63089991,
+      "lon2": -123.274432045,
+      "county": null,
+      "start": "2026-11-02T13:00:00.0000000+00:00",
+      "end": "2026-12-11T01:30:00.0000000+00:00",
+      "updated": "2026-11-30T20:37:19.2870000+00:00"
+    },
     {
       "id": 640018,
       "kind": "work",
@@ -204,79 +256,6 @@
           47.6917
         ]
       ]
-    },
-    {
-      "id": 631745,
-      "kind": "work",
-      "category": "Maintenance",
-      "priority": "Medium",
-      "headline": "The climbing lane on northbound US 101 approaching Cosi Hill is closed.",
-      "description": "",
-      "link": null,
-      "road": "101",
-      "roadLabel": "US 101",
-      "direction": "N",
-      "milepost": 77.3,
-      "lat": 46.922830762,
-      "lon": -123.718605673,
-      "lat2": 0,
-      "lon2": 0,
-      "county": null,
-      "start": "2025-01-13T18:36:00.0000000+00:00",
-      "end": "2026-12-31T18:36:00.0000000+00:00",
-      "updated": "2025-01-13T18:39:15.4830000+00:00"
-    },
-    {
-      "id": 727680,
-      "kind": "work",
-      "category": "Maintenance",
-      "priority": "Medium",
-      "headline": "From 9 a.m. to 4 p.m. Tuesday, Dec. 1, eastbound US 12 will close approaching the Wynoochee River Bridge. During the closure westbound US 12 will be reconfigured for two-way travel for bridge deck repairs. Travelers can expect shifted lanes and reduced speed approaching the bridge while work is underway.",
-      "description": "",
-      "link": null,
-      "road": "012",
-      "roadLabel": "US 12",
-      "direction": "B",
-      "milepost": 8.2,
-      "lat": 46.976559833,
-      "lon": -123.646744587,
-      "lat2": 46.976568664,
-      "lon2": -123.638305683,
-      "county": null,
-      "start": "2026-11-25T00:21:00.0000000+00:00",
-      "end": "2026-12-01T17:00:00.0000000+00:00",
-      "updated": "2026-11-30T17:25:28.8470000+00:00",
-      "path": [
-        [
-          -123.646744587,
-          46.976559833
-        ],
-        [
-          -123.638305683,
-          46.976568664
-        ]
-      ]
-    },
-    {
-      "id": 722911,
-      "kind": "work",
-      "category": "Maintenance",
-      "priority": "Medium",
-      "headline": "Monday, Nov. 2 through Thursday, Dec. 10: Travelers in both directions of SR 6 between Mauerman Road (milepost 29.7) and Stevens Road (milepost 33.1) will take turns moving through a single lane each day from 7 a.m. to 5:30 p.m., for tree trimming around power lines. Flaggers will direct travelers through the work zone. Slow down, have patience and expect delays.",
-      "description": "",
-      "link": null,
-      "road": "006",
-      "roadLabel": "SR 6",
-      "direction": "B",
-      "milepost": 29.7,
-      "lat": 46.63089991,
-      "lon": -123.274432045,
-      "lat2": 46.63089991,
-      "lon2": -123.274432045,
-      "county": null,
-      "start": "2026-11-02T13:00:00.0000000+00:00",
-      "end": "2026-12-11T01:30:00.0000000+00:00",
-      "updated": "2026-11-30T20:37:19.2870000+00:00"
     },
     {
       "id": 718841,
@@ -746,6 +725,27 @@
       "start": "2026-05-20T20:52:00.0000000+00:00",
       "end": "2026-12-31T21:52:00.0000000+00:00",
       "updated": "2026-10-27T17:24:59.6700000+00:00"
+    },
+    {
+      "id": 631745,
+      "kind": "work",
+      "category": "Maintenance",
+      "priority": "Medium",
+      "headline": "The climbing lane on northbound US 101 approaching Cosi Hill is closed.",
+      "description": "",
+      "link": null,
+      "road": "101",
+      "roadLabel": "US 101",
+      "direction": "N",
+      "milepost": 77.3,
+      "lat": 46.922830762,
+      "lon": -123.718605673,
+      "lat2": 0,
+      "lon2": 0,
+      "county": null,
+      "start": "2025-01-13T18:36:00.0000000+00:00",
+      "end": "2026-12-31T18:36:00.0000000+00:00",
+      "updated": "2025-01-13T18:39:15.4830000+00:00"
     }
   ]
 }
