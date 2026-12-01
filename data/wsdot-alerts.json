@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T21:26:11.0845379+00:00",
+  "updated": "2026-12-01T21:36:11.3593960+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -1330,27 +1330,6 @@
       "start": "2025-01-13T18:36:00.0000000+00:00",
       "end": "2026-12-31T18:36:00.0000000+00:00",
       "updated": "2025-01-13T18:39:15.4830000+00:00"
-    },
-    {
-      "id": 728361,
-      "kind": "work",
-      "category": "Road work",
-      "priority": "High",
-      "headline": "Road work on I-5 northbound at milepost 104.55 near Deschutes Way On-Ramp To NB I-5 beginning at 10:08 am on December 1, 2026 until about 3:00 pm.",
-      "description": "",
-      "link": null,
-      "road": "005",
-      "roadLabel": "I-5",
-      "direction": "N",
-      "milepost": 104.55,
-      "lat": 47.023745515,
-      "lon": -122.90299861,
-      "lat2": 0,
-      "lon2": 0,
-      "county": "Thurston",
-      "start": "2026-12-01T18:08:00.0000000+00:00",
-      "end": "2026-12-01T23:00:00.0000000+00:00",
-      "updated": "2026-12-01T18:12:43.8870000+00:00"
     },
     {
       "id": 728329,
