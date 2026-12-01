@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T12:46:02.4368939+00:00",
+  "updated": "2026-12-01T12:56:04.1497435+00:00",
   "source": "WSDOT Weather Stations",
   "stations": [
     {
@@ -7,14 +7,14 @@
       "name": "Rock Candy Mountain on SR 8",
       "lat": 47.0338,
       "lon": -123.0971,
-      "temp": 44.96,
-      "wind": 2,
-      "gust": 7,
+      "temp": 44.78,
+      "wind": 3,
+      "gust": 14,
       "dir": "SSE",
       "vis": 1,
       "precip": null,
       "humidity": 96,
-      "time": "2026-12-01T12:30:00.0000000+00:00"
+      "time": "2026-12-01T12:45:00.0000000+00:00"
     },
     {
       "id": 2280,
