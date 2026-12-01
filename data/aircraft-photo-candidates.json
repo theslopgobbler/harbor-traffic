@@ -234,7 +234,8 @@
     "Boeing 777 36NER": "2026-12-01T06:16:03.7622995+00:00",
     "Boeing CC-177 Globemaster III": "2026-12-01T16:16:12.127065+00:00",
     "Diamond Aircraft DA62": "2026-12-01T16:36:04.5975751+00:00",
-    "Cessna 162": "2026-12-01T17:26:06.5981371+00:00"
+    "Cessna 162": "2026-12-01T17:26:06.5981371+00:00",
+    "Bombardier Learjet 40 XR": "2026-12-01T21:26:11.0845379+00:00"
   },
   "candidates": [
     {
@@ -14460,7 +14461,91 @@
       "date": "2010-10-31",
       "caption": "Cessna 162 Skycatcher serial number 16200010 at the Ottawa Flying Club",
       "found": "2026-12-01T17:26:06.5981371+00:00"
+    },
+    {
+      "model": "Bombardier Learjet 40 XR",
+      "file": "File:D-cnik (1850232066).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:D-cnik_(1850232066).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/D-cnik_%281850232066%29.jpg/960px-D-cnik_%281850232066%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 532,
+      "author": "scott wright",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "November 04, 2007 at 03:06",
+      "caption": "",
+      "found": "2026-12-01T21:26:11.0845379+00:00"
+    },
+    {
+      "model": "Bombardier Learjet 40 XR",
+      "file": "File:Learjet 40 (N301RJ, cn 054) (1-26-2023).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Learjet_40_(N301RJ,_cn_054)_(1-26-2023).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Learjet_40_%28N301RJ%2C_cn_054%29_%281-26-2023%29.jpg/960px-Learjet_40_%28N301RJ%2C_cn_054%29_%281-26-2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2023-01-26",
+      "caption": "A Learjet 40 at Daytona Beach International Airport.",
+      "found": "2026-12-01T21:26:11.0845379+00:00"
+    },
+    {
+      "model": "Bombardier Learjet 40 XR",
+      "file": "File:Learjet 40 AN2112426.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Learjet_40_AN2112426.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Learjet_40_AN2112426.jpg/960px-Learjet_40_AN2112426.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Andre Wadman",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "14 May 2012",
+      "caption": "",
+      "found": "2026-12-01T21:26:11.0845379+00:00"
+    },
+    {
+      "model": "Bombardier Learjet 40 XR",
+      "file": "File:Learjet 40 D-CVJN @FAB, July 2008.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Learjet_40_D-CVJN_@FAB,_July_2008.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Learjet_40_D-CVJN_%40FAB%2C_July_2008.jpg/960px-Learjet_40_D-CVJN_%40FAB%2C_July_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 643,
+      "author": "allen watkin from London, UK",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2008-07-14 10:38",
+      "caption": "Lewis Hamilton just out of shot :-)",
+      "found": "2026-12-01T21:26:11.0845379+00:00"
+    },
+    {
+      "model": "Bombardier Learjet 40 XR",
+      "file": "File:Learjet 40 planform.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Learjet_40_planform.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Learjet_40_planform.jpg/960px-Learjet_40_planform.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 738,
+      "author": "Josh Beasley from Smyrna, TN, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2009-11-13 11:00",
+      "caption": "Planform view of a Flexjet airline Bombardier Learjet 40",
+      "found": "2026-12-01T21:26:11.0845379+00:00"
+    },
+    {
+      "model": "Bombardier Learjet 40 XR",
+      "file": "File:XC-TJN Learjet 40 (7635491080).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:XC-TJN_Learjet_40_(7635491080).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/XC-TJN_Learjet_40_%287635491080%29.jpg/960px-XC-TJN_Learjet_40_%287635491080%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Aeroprints.com",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2010-05-06 21:47:25",
+      "caption": "At Toluca",
+      "found": "2026-12-01T21:26:11.0845379+00:00"
     }
   ],
-  "updated": "2026-12-01T21:16:06.7432872+00:00"
+  "updated": "2026-12-01T21:26:11.0845379+00:00"
 }
