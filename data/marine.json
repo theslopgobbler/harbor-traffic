@@ -1,39 +1,45 @@
 {
-  "updated": "2026-12-01T22:56:05.6276553+00:00",
+  "updated": "2026-12-01T23:06:04.2892212+00:00",
   "buoy": {
     "station": "46211",
     "name": "Grays Harbor buoy",
-    "time": "2026-12-01T21:56:00.0000000+00:00",
-    "waveFt": 9.8,
+    "time": "2026-12-01T22:26:00.0000000+00:00",
+    "waveFt": 10.5,
     "periodS": 15.0,
     "dirDeg": 281.0,
     "waterF": 54.5
   },
   "bar": {
-    "issued": "2026-12-01T09:53:00+00:00",
-    "text": "...SMALL CRAFT ADVISORY IN EFFECT THROUGH THIS AFTERNOON... Combined seas 10 to 12 ft. Bar conditions rough. Maximum ebb currents will occur around 1015 AM this morning, 1030 PM tonight and 1115 AM late Wednesday morning.",
-    "conditions": "rough",
-    "seas": "10 to 12 ft",
+    "issued": "2026-12-01T22:59:00+00:00",
+    "text": "...SMALL CRAFT ADVISORY IN EFFECT UNTIL 4 PM PST THIS AFTERNOON... Combined seas 10 to 12 ft, decreasing to 8 to 9 feet tonight. Bar conditions rough becoming moderate. Maximum ebb currents will occur around 1030 PM tonight, 1115 AM Wednesday morning, and 1130 PM Wednesday.",
+    "conditions": "rough becoming moderate",
+    "seas": "10 to 12 ft, decreasing to 8 to 9 feet tonight",
     "ebb": null
   },
   "alerts": [
     {
       "event": "Small Craft Advisory",
-      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Coastal waters from Cape Falcon to Cape Foulweather OR out 10 nm; Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm; Waters from Cape Falcon to Cape Foulweather OR from 10 to 60 nm",
-      "ends": "2026-12-02T06:00:00+00:00",
-      "headline": "Small Craft Advisory issued December 1 at 12:24PM PST until December 1 at 10:00PM PST by NWS Portland OR"
-    },
-    {
-      "event": "Small Craft Advisory",
       "area": "Coastal Waters From Cape Flattery To James Island Out 10 Nm; Coastal Waters From James Island To Point Grenville Out 10 Nm; Coastal Waters From Point Grenville To Cape Shoalwater Out 10 Nm; Coastal Waters From Cape Flattery To James Island 10 To 60 Nm; Waters From James Island To Point Grenville 10 To 60 Nm; Coastal Waters From Point Grenville To Cape Shoalwater 10 To 60 Nm",
-      "ends": "2026-12-02T00:00:00+00:00",
-      "headline": "Small Craft Advisory issued December 1 at 9:20AM PST until December 1 at 4:00PM PST by NWS Seattle WA"
+      "ends": "2026-12-03T18:00:00+00:00",
+      "headline": "Small Craft Advisory issued December 1 at 2:59PM PST until December 3 at 10:00AM PST by NWS Seattle WA"
     },
     {
       "event": "Small Craft Advisory",
       "area": "Grays Harbor Bar",
       "ends": "2026-12-02T00:00:00+00:00",
-      "headline": "Small Craft Advisory issued December 1 at 9:20AM PST until December 1 at 4:00PM PST by NWS Seattle WA"
+      "headline": "Small Craft Advisory issued December 1 at 2:59PM PST until December 1 at 4:00PM PST by NWS Seattle WA"
+    },
+    {
+      "event": "Small Craft Advisory",
+      "area": "Coastal Waters From Cape Flattery To James Island Out 10 Nm; Coastal Waters From James Island To Point Grenville Out 10 Nm; Coastal Waters From Point Grenville To Cape Shoalwater Out 10 Nm; Coastal Waters From Cape Flattery To James Island 10 To 60 Nm; Waters From James Island To Point Grenville 10 To 60 Nm; Coastal Waters From Point Grenville To Cape Shoalwater 10 To 60 Nm",
+      "ends": "2026-12-02T00:00:00+00:00",
+      "headline": "Small Craft Advisory issued December 1 at 2:59PM PST until December 1 at 4:00PM PST by NWS Seattle WA"
+    },
+    {
+      "event": "Small Craft Advisory",
+      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Coastal waters from Cape Falcon to Cape Foulweather OR out 10 nm; Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm; Waters from Cape Falcon to Cape Foulweather OR from 10 to 60 nm",
+      "ends": "2026-12-02T06:00:00+00:00",
+      "headline": "Small Craft Advisory issued December 1 at 12:24PM PST until December 1 at 10:00PM PST by NWS Portland OR"
     }
   ]
 }

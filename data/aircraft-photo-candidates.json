@@ -236,7 +236,8 @@
     "Diamond Aircraft DA62": "2026-12-01T16:36:04.5975751+00:00",
     "Cessna 162": "2026-12-01T17:26:06.5981371+00:00",
     "Bombardier Learjet 40 XR": "2026-12-01T21:26:11.0845379+00:00",
-    "Vans Aircraft Inc RV-12IS": "2026-12-01T22:16:04.5021877+00:00"
+    "Vans Aircraft Inc RV-12IS": "2026-12-01T22:16:04.5021877+00:00",
+    "Diamond Aircraft Diamond Star DA40": "2026-12-01T23:06:04.2892212+00:00"
   },
   "candidates": [
     {
@@ -14546,7 +14547,91 @@
       "date": "2010-05-06 21:47:25",
       "caption": "At Toluca",
       "found": "2026-12-01T21:26:11.0845379+00:00"
+    },
+    {
+      "model": "Diamond Aircraft Diamond Star DA40",
+      "file": "File:Diamond DA40 Diamond Star (N205DS, cn 40.205) (4-13-2024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Diamond_DA40_Diamond_Star_(N205DS,_cn_40.205)_(4-13-2024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Diamond_DA40_Diamond_Star_%28N205DS%2C_cn_40.205%29_%284-13-2024%29.jpg/960px-Diamond_DA40_Diamond_Star_%28N205DS%2C_cn_40.205%29_%284-13-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-04-13",
+      "caption": "Diamond DA40 Diamond Star N205DS at 2024 Sun 'n Fun, Lakeland Linder International Airport.",
+      "found": "2026-12-01T23:06:04.2892212+00:00"
+    },
+    {
+      "model": "Diamond Aircraft Diamond Star DA40",
+      "file": "File:Diamond DA40 Diamond Star (N808ET, cn 40.808) (4-13-2024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Diamond_DA40_Diamond_Star_(N808ET,_cn_40.808)_(4-13-2024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Diamond_DA40_Diamond_Star_%28N808ET%2C_cn_40.808%29_%284-13-2024%29.jpg/960px-Diamond_DA40_Diamond_Star_%28N808ET%2C_cn_40.808%29_%284-13-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-04-13",
+      "caption": "Diamond DA40 Diamond Star N808ET at 2024 Sun 'n Fun, Lakeland Linder International Airport.",
+      "found": "2026-12-01T23:06:04.2892212+00:00"
+    },
+    {
+      "model": "Diamond Aircraft Diamond Star DA40",
+      "file": "File:Diamond DA40 Diamond Star (N956MT, cn 40.1237) (4-9-2024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Diamond_DA40_Diamond_Star_(N956MT,_cn_40.1237)_(4-9-2024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Diamond_DA40_Diamond_Star_%28N956MT%2C_cn_40.1237%29_%284-9-2024%29.jpg/960px-Diamond_DA40_Diamond_Star_%28N956MT%2C_cn_40.1237%29_%284-9-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-04-09",
+      "caption": "Diamond DA40 Diamond Star N956MT at 2024 Sun 'n Fun, Lakeland Linder International Airport.",
+      "found": "2026-12-01T23:06:04.2892212+00:00"
+    },
+    {
+      "model": "Diamond Aircraft Diamond Star DA40",
+      "file": "File:Diamond DA40 Diamond Star N808ER Leaving VGT.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Diamond_DA40_Diamond_Star_N808ER_Leaving_VGT.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Diamond_DA40_Diamond_Star_N808ER_Leaving_VGT.jpg/960px-Diamond_DA40_Diamond_Star_N808ER_Leaving_VGT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Noah Wulf",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2020-01-07 16:49:07",
+      "caption": "A Diamond DA40 Diamond Star (N808ER) leaving North Las Vegas Airport.",
+      "found": "2026-12-01T23:06:04.2892212+00:00"
+    },
+    {
+      "model": "Diamond Aircraft Diamond Star DA40",
+      "file": "File:Diamond DA40 NG Diamond Star (N255DA, cn 40.NC145) (4-13-2024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Diamond_DA40_NG_Diamond_Star_(N255DA,_cn_40.NC145)_(4-13-2024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Diamond_DA40_NG_Diamond_Star_%28N255DA%2C_cn_40.NC145%29_%284-13-2024%29.jpg/960px-Diamond_DA40_NG_Diamond_Star_%28N255DA%2C_cn_40.NC145%29_%284-13-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-04-13",
+      "caption": "Diamond DA40 NG Diamond Star N255DA at 2024 Sun 'n Fun, Lakeland Linder International Airport.",
+      "found": "2026-12-01T23:06:04.2892212+00:00"
+    },
+    {
+      "model": "Diamond Aircraft Diamond Star DA40",
+      "file": "File:Diamond DA40 NG Diamond Star (N479WP, cn 40.NC175) (4-13-2024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Diamond_DA40_NG_Diamond_Star_(N479WP,_cn_40.NC175)_(4-13-2024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Diamond_DA40_NG_Diamond_Star_%28N479WP%2C_cn_40.NC175%29_%284-13-2024%29.jpg/960px-Diamond_DA40_NG_Diamond_Star_%28N479WP%2C_cn_40.NC175%29_%284-13-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-04-13",
+      "caption": "Diamond DA40 NG Diamond Star N479WP at 2024 Sun 'n Fun, Lakeland Linder International Airport.",
+      "found": "2026-12-01T23:06:04.2892212+00:00"
     }
   ],
-  "updated": "2026-12-01T22:56:05.6276553+00:00"
+  "updated": "2026-12-01T23:06:04.2892212+00:00"
 }
