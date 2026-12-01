@@ -232,7 +232,8 @@
     "Cessna Citation Mustang": "2026-11-30T02:25:22.8385159+00:00",
     "Raytheon Aircraft Company 125 800XPi": "2026-12-01T01:25:59.7640492+00:00",
     "Boeing 777 36NER": "2026-12-01T06:16:03.7622995+00:00",
-    "Boeing CC-177 Globemaster III": "2026-12-01T16:16:12.127065+00:00"
+    "Boeing CC-177 Globemaster III": "2026-12-01T16:16:12.127065+00:00",
+    "Diamond Aircraft DA62": "2026-12-01T16:36:04.5975751+00:00"
   },
   "candidates": [
     {
@@ -14290,7 +14291,91 @@
       "date": "2005-12-20",
       "caption": "Thirteen C-17 Globemaster III aircraft fly over the Blue Ridge Mountains in Virginia during low level tactical training Dec. 20, 2005. These C-17 planes are assigned to the 437th and 315th Airlift Wings at Charleston ...",
       "found": "2026-12-01T16:16:12.127065+00:00"
+    },
+    {
+      "model": "Diamond Aircraft DA62",
+      "file": "File:Diamond DA62, AERO 2018, Friedrichshafen (1X7A4399-HDR).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Diamond_DA62,_AERO_2018,_Friedrichshafen_(1X7A4399-HDR).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Diamond_DA62%2C_AERO_2018%2C_Friedrichshafen_%281X7A4399-HDR%29.jpg/960px-Diamond_DA62%2C_AERO_2018%2C_Friedrichshafen_%281X7A4399-HDR%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Matti Blume",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2018-04-18",
+      "caption": "Fuselage with open doors of a Diamond DA62 at AERO Friedrichshafen 2018",
+      "found": "2026-12-01T16:36:04.5975751+00:00"
+    },
+    {
+      "model": "Diamond Aircraft DA62",
+      "file": "File:Diamond DA62 G-VNAV IMG 8761.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Diamond_DA62_G-VNAV_IMG_8761.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Diamond_DA62_G-VNAV_IMG_8761.jpg/960px-Diamond_DA62_G-VNAV_IMG_8761.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 542,
+      "author": "Ronnie Robertson",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2021-02-03 14:52:01",
+      "caption": "At Sumburgh Airport",
+      "found": "2026-12-01T16:36:04.5975751+00:00"
+    },
+    {
+      "model": "Diamond Aircraft DA62",
+      "file": "File:Diamond DA62 G-VNAV IMG 8769.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Diamond_DA62_G-VNAV_IMG_8769.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Diamond_DA62_G-VNAV_IMG_8769.jpg/960px-Diamond_DA62_G-VNAV_IMG_8769.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 555,
+      "author": "Ronnie Robertson",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2021-02-03 14:52:12",
+      "caption": "At Sumburgh Airport",
+      "found": "2026-12-01T16:36:04.5975751+00:00"
+    },
+    {
+      "model": "Diamond Aircraft DA62",
+      "file": "File:Diamond DA62 G-VNAV IMG 8778.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Diamond_DA62_G-VNAV_IMG_8778.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Diamond_DA62_G-VNAV_IMG_8778.jpg/960px-Diamond_DA62_G-VNAV_IMG_8778.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 490,
+      "author": "Ronnie Robertson",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2021-02-03 14:54:35",
+      "caption": "At Sumburgh Airport",
+      "found": "2026-12-01T16:36:04.5975751+00:00"
+    },
+    {
+      "model": "Diamond Aircraft DA62",
+      "file": "File:Diamond DA62 G-VNAV IMG 8789.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Diamond_DA62_G-VNAV_IMG_8789.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Diamond_DA62_G-VNAV_IMG_8789.jpg/960px-Diamond_DA62_G-VNAV_IMG_8789.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 577,
+      "author": "Ronnie Robertson",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2021-02-03 14:56:08",
+      "caption": "At Sumburgh Airport",
+      "found": "2026-12-01T16:36:04.5975751+00:00"
+    },
+    {
+      "model": "Diamond Aircraft DA62",
+      "file": "File:EBACE 2019, Le Grand-Saconnex (EB190149).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:EBACE_2019,_Le_Grand-Saconnex_(EB190149).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/EBACE_2019%2C_Le_Grand-Saconnex_%28EB190149%29.jpg/960px-EBACE_2019%2C_Le_Grand-Saconnex_%28EB190149%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Matti Blume",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2019-05-20",
+      "caption": "EBACE 2019, Palexpo , Switzerland",
+      "found": "2026-12-01T16:36:04.5975751+00:00"
     }
   ],
-  "updated": "2026-12-01T16:26:04.7040349+00:00"
+  "updated": "2026-12-01T16:36:04.5975751+00:00"
 }
