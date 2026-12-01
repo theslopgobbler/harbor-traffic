@@ -230,7 +230,8 @@
     "Boeing 747 4R7F": "2026-11-29T22:25:16.5067058+00:00",
     "DAHER-SOCATA TBM 900": "2026-11-29T23:55:17.288573+00:00",
     "Cessna Citation Mustang": "2026-11-30T02:25:22.8385159+00:00",
-    "Raytheon Aircraft Company 125 800XPi": "2026-12-01T01:25:59.7640492+00:00"
+    "Raytheon Aircraft Company 125 800XPi": "2026-12-01T01:25:59.7640492+00:00",
+    "Boeing 777 36NER": "2026-12-01T06:16:03.7622995+00:00"
   },
   "candidates": [
     {
@@ -14120,7 +14121,91 @@
       "date": "2016-12-01 13:16",
       "caption": "At Gloucestershire Airport.",
       "found": "2026-11-30T02:25:22.8385159+00:00"
+    },
+    {
+      "model": "Boeing 777 36NER",
+      "file": "File:20251024 Boeing 777-36NER(SF) of Kalitta Air (N778CK) on final approach at HKG.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:20251024_Boeing_777-36NER(SF)_of_Kalitta_Air_(N778CK)_on_final_approach_at_HKG.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/20251024_Boeing_777-36NER%28SF%29_of_Kalitta_Air_%28N778CK%29_on_final_approach_at_HKG.jpg/960px-20251024_Boeing_777-36NER%28SF%29_of_Kalitta_Air_%28N778CK%29_on_final_approach_at_HKG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2025-10-24 17:58:00",
+      "caption": "Boeing 777-36NER(SF) of Kalitta Air (N778CK) on final approach at HKG",
+      "found": "2026-12-01T06:16:03.7622995+00:00"
+    },
+    {
+      "model": "Boeing 777 36NER",
+      "file": "File:Boeing 777-36NER, Emirates JP6717816.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Boeing_777-36NER,_Emirates_JP6717816.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Boeing_777-36NER%2C_Emirates_JP6717816.jpg/960px-Boeing_777-36NER%2C_Emirates_JP6717816.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 653,
+      "author": "Aldo Bidini",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "18 November 2009",
+      "caption": "",
+      "found": "2026-12-01T06:16:03.7622995+00:00"
+    },
+    {
+      "model": "Boeing 777 36NER",
+      "file": "File:Boeing 777-36NER, Emirates JP7008345.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Boeing_777-36NER,_Emirates_JP7008345.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Boeing_777-36NER%2C_Emirates_JP7008345.jpg/960px-Boeing_777-36NER%2C_Emirates_JP7008345.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 653,
+      "author": "Aldo Bidini",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "12 December 2010",
+      "caption": "",
+      "found": "2026-12-01T06:16:03.7622995+00:00"
+    },
+    {
+      "model": "Boeing 777 36NER",
+      "file": "File:Boeing 777-36NER, Emirates JP7330959.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Boeing_777-36NER,_Emirates_JP7330959.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Boeing_777-36NER%2C_Emirates_JP7330959.jpg/960px-Boeing_777-36NER%2C_Emirates_JP7330959.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 648,
+      "author": "Aldo Bidini",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "8 February 2012",
+      "caption": "",
+      "found": "2026-12-01T06:16:03.7622995+00:00"
+    },
+    {
+      "model": "Boeing 777 36NER",
+      "file": "File:Boeing 777-36NER, Emirates JP7718097.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Boeing_777-36NER,_Emirates_JP7718097.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Boeing_777-36NER%2C_Emirates_JP7718097.jpg/960px-Boeing_777-36NER%2C_Emirates_JP7718097.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 639,
+      "author": "shimin",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "5 May 2012",
+      "caption": "",
+      "found": "2026-12-01T06:16:03.7622995+00:00"
+    },
+    {
+      "model": "Boeing 777 36NER",
+      "file": "File:Boeing 777-36NER ‘TC-LKB’ Turkish Airlines 2.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Boeing_777-36NER_%E2%80%98TC-LKB%E2%80%99_Turkish_Airlines_2.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Boeing_777-36NER_%E2%80%98TC-LKB%E2%80%99_Turkish_Airlines_2.jpg/960px-Boeing_777-36NER_%E2%80%98TC-LKB%E2%80%99_Turkish_Airlines_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Alan Wilson",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2022-03-19 13:09:54",
+      "caption": "c/n 41819, l/n 1197 Built 2014 Seen departing on flight TK1980 / THY8HU to Istanbul London Heathrow Airport, UK 19th March 2022",
+      "found": "2026-12-01T06:16:03.7622995+00:00"
     }
   ],
-  "updated": "2026-12-01T06:06:01.2396793+00:00"
+  "updated": "2026-12-01T06:16:03.7622995+00:00"
 }

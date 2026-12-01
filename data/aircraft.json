@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-01T06:06:01.2396793+00:00",
+  "updated": "2026-12-01T06:16:03.7622995+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "7580d5",
+      "flight": "PAL125",
+      "reg": "RP-C7777",
+      "type": "B77W",
+      "cat": "A5",
+      "alt": 12375,
+      "gs": 350.6,
+      "track": 248.41,
+      "rate": 1216,
+      "lat": 47.28891,
+      "lon": -122.87206,
+      "squawk": "6662",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
