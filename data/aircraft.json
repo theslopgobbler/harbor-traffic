@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-01T02:56:01.6979725+00:00",
+  "updated": "2026-12-01T03:06:02.0728062+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "aa3091",
+      "flight": "N756CM",
+      "reg": "N756CM",
+      "type": "CL60",
+      "cat": "A2",
+      "alt": 8375,
+      "gs": 340.3,
+      "track": 357.64,
+      "rate": -2500,
+      "lat": 46.90027,
+      "lon": -122.89787,
+      "squawk": "2360",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
