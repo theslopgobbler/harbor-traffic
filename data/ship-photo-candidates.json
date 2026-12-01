@@ -431,7 +431,7 @@
     "538007029": "2026-11-30T13:26:11.4407679+00:00",
     "357359000": "2026-11-30T14:36:04.7258959+00:00",
     "357353000": "2026-11-30T17:46:12.085925+00:00",
-    "232038703": "2026-11-01T00:15:27.6411889+00:00",
+    "232038703": "2026-12-01T00:16:02.1105451+00:00",
     "366999661": "2026-11-01T02:25:27.8769051+00:00",
     "338110000": "2026-11-01T02:25:27.8769051+00:00",
     "338334445": "2026-11-01T03:45:26.9684807+00:00",
@@ -7208,7 +7208,52 @@
       "date": "2008-07-13 11:42:43",
       "caption": "Valletta",
       "found": "2026-11-29T15:35:18.0679893+00:00"
+    },
+    {
+      "mmsi": "232038703",
+      "ship": "IONIAN SEA",
+      "file": "File:Ionian Sea in São Francisco do Sul, Brazil, 2025 01.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Ionian_Sea_in_S%C3%A3o_Francisco_do_Sul,_Brazil,_2025_01.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Ionian_Sea_in_S%C3%A3o_Francisco_do_Sul%2C_Brazil%2C_2025_01.jpg/1280px-Ionian_Sea_in_S%C3%A3o_Francisco_do_Sul%2C_Brazil%2C_2025_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 960,
+      "author": "Stanglavine",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2025-02-22 17:00:22",
+      "caption": "Ionian Sea in São Francisco do Sul, Brazil, 2025",
+      "found": "2026-12-01T00:16:02.1105451+00:00"
+    },
+    {
+      "mmsi": "232038703",
+      "ship": "IONIAN SEA",
+      "file": "File:Ionian Sea in São Francisco do Sul, Brazil, 2025 02.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Ionian_Sea_in_S%C3%A3o_Francisco_do_Sul,_Brazil,_2025_02.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Ionian_Sea_in_S%C3%A3o_Francisco_do_Sul%2C_Brazil%2C_2025_02.jpg/1280px-Ionian_Sea_in_S%C3%A3o_Francisco_do_Sul%2C_Brazil%2C_2025_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 960,
+      "author": "Stanglavine",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2025-02-22 17:14:33",
+      "caption": "Ionian Sea in São Francisco do Sul, Brazil, 2025",
+      "found": "2026-12-01T00:16:02.1105451+00:00"
+    },
+    {
+      "mmsi": "232038703",
+      "ship": "IONIAN SEA",
+      "file": "File:Ionian Sea in São Francisco do Sul, Brazil, 2025 03.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Ionian_Sea_in_S%C3%A3o_Francisco_do_Sul,_Brazil,_2025_03.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Ionian_Sea_in_S%C3%A3o_Francisco_do_Sul%2C_Brazil%2C_2025_03.jpg/1280px-Ionian_Sea_in_S%C3%A3o_Francisco_do_Sul%2C_Brazil%2C_2025_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 960,
+      "author": "Stanglavine",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2025-02-22 17:14:50",
+      "caption": "Ionian Sea in São Francisco do Sul, Brazil, 2025",
+      "found": "2026-12-01T00:16:02.1105451+00:00"
     }
   ],
-  "updated": "2026-12-01T00:06:12.6476679+00:00"
+  "updated": "2026-12-01T00:16:02.1105451+00:00"
 }
