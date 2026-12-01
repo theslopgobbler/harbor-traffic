@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-01T01:06:05.5100862+00:00",
+  "updated": "2026-12-01T01:16:04.8094392+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "a6237b",
-      "flight": "N495JH",
-      "reg": "N495JH",
-      "type": "E55P",
-      "cat": "A2",
-      "alt": 5500,
-      "gs": 311.0,
-      "track": 21.7,
-      "rate": -128,
-      "lat": 47.14601,
-      "lon": -122.79658,
-      "squawk": "4774",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
