@@ -233,7 +233,8 @@
     "Raytheon Aircraft Company 125 800XPi": "2026-12-01T01:25:59.7640492+00:00",
     "Boeing 777 36NER": "2026-12-01T06:16:03.7622995+00:00",
     "Boeing CC-177 Globemaster III": "2026-12-01T16:16:12.127065+00:00",
-    "Diamond Aircraft DA62": "2026-12-01T16:36:04.5975751+00:00"
+    "Diamond Aircraft DA62": "2026-12-01T16:36:04.5975751+00:00",
+    "Cessna 162": "2026-12-01T17:26:06.5981371+00:00"
   },
   "candidates": [
     {
@@ -14375,7 +14376,91 @@
       "date": "2019-05-20",
       "caption": "EBACE 2019, Palexpo , Switzerland",
       "found": "2026-12-01T16:36:04.5975751+00:00"
+    },
+    {
+      "model": "Cessna 162",
+      "file": "File:Cessna 162 Riddle.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_162_Riddle.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Cessna_162_Riddle.jpg/960px-Cessna_162_Riddle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 563,
+      "author": "FlugKerl2",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2011-07-25",
+      "caption": "Embry Riddle 162",
+      "found": "2026-12-01T17:26:06.5981371+00:00"
+    },
+    {
+      "model": "Cessna 162",
+      "file": "File:Cessna 162 Skycatcher (N6072G, cn 16200289) (11-18-2024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_162_Skycatcher_(N6072G,_cn_16200289)_(11-18-2024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Cessna_162_Skycatcher_%28N6072G%2C_cn_16200289%29_%2811-18-2024%29.jpg/960px-Cessna_162_Skycatcher_%28N6072G%2C_cn_16200289%29_%2811-18-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-11-18",
+      "caption": "Cessna 162 Skycatcher (N6072G, cn 16200289)",
+      "found": "2026-12-01T17:26:06.5981371+00:00"
+    },
+    {
+      "model": "Cessna 162",
+      "file": "File:Cessna 162 Skycatcher (N6072G, cn 16200289) (2-23-2022).png",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_162_Skycatcher_(N6072G,_cn_16200289)_(2-23-2022).png",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Cessna_162_Skycatcher_%28N6072G%2C_cn_16200289%29_%282-23-2022%29.png/960px-Cessna_162_Skycatcher_%28N6072G%2C_cn_16200289%29_%282-23-2022%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "ZLEA",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "2022-02-23",
+      "caption": "Cessna 162 at ERAU",
+      "found": "2026-12-01T17:26:06.5981371+00:00"
+    },
+    {
+      "model": "Cessna 162",
+      "file": "File:Cessna 162 Skycatcher (N6072G, cn 16200289) (3-28-2022).png",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_162_Skycatcher_(N6072G,_cn_16200289)_(3-28-2022).png",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Cessna_162_Skycatcher_%28N6072G%2C_cn_16200289%29_%283-28-2022%29.png/960px-Cessna_162_Skycatcher_%28N6072G%2C_cn_16200289%29_%283-28-2022%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2022-03-28",
+      "caption": "Cessna 162 at ERAU",
+      "found": "2026-12-01T17:26:06.5981371+00:00"
+    },
+    {
+      "model": "Cessna 162",
+      "file": "File:Cessna 162 Skycatcher (N6073W, cn 16200291) (11-18-2024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_162_Skycatcher_(N6073W,_cn_16200291)_(11-18-2024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Cessna_162_Skycatcher_%28N6073W%2C_cn_16200291%29_%2811-18-2024%29.jpg/960px-Cessna_162_Skycatcher_%28N6073W%2C_cn_16200291%29_%2811-18-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-11-18",
+      "caption": "Cessna 162 Skycatcher (N6073W, cn 16200291)",
+      "found": "2026-12-01T17:26:06.5981371+00:00"
+    },
+    {
+      "model": "Cessna 162",
+      "file": "File:Cessna 162 Skycatcher N5201K 1010.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_162_Skycatcher_N5201K_1010.JPG",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Cessna_162_Skycatcher_N5201K_1010.JPG/960px-Cessna_162_Skycatcher_N5201K_1010.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "Ahunt",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "2010-10-31",
+      "caption": "Cessna 162 Skycatcher serial number 16200010 at the Ottawa Flying Club",
+      "found": "2026-12-01T17:26:06.5981371+00:00"
     }
   ],
-  "updated": "2026-12-01T17:16:02.9341696+00:00"
+  "updated": "2026-12-01T17:26:06.5981371+00:00"
 }
