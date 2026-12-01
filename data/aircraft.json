@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-01T08:36:03.5224271+00:00",
+  "updated": "2026-12-01T08:46:04.8655840+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "8990f3",
-      "flight": "CAL021",
-      "reg": "B-18906",
-      "type": "A359",
-      "cat": "A5",
-      "alt": 13900,
-      "gs": 384.8,
-      "track": 318.69,
-      "rate": 2240,
-      "lat": 47.63475,
-      "lon": -122.9035,
-      "squawk": "3530",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
