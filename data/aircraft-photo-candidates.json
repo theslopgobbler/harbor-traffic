@@ -243,7 +243,8 @@
     "Cessna 182T Skylane": "2026-12-02T17:06:11.4542122+00:00",
     "Bennett Taves SLING TSI": "2026-12-02T17:46:11.7518225+00:00",
     "Piper PA-24 250 Comanche": "2026-12-02T18:06:10.0898763+00:00",
-    "Beech S35": "2026-12-02T18:56:10.6723281+00:00"
+    "Beech S35": "2026-12-02T18:56:10.6723281+00:00",
+    "Beech B-55": "2026-12-02T20:46:11.8896629+00:00"
   },
   "candidates": [
     {
@@ -14889,7 +14890,91 @@
       "date": "2025-02-05 16:07",
       "caption": "MFR Year 1964 North Las Vegas Airport KVGT Photo: TDelCoro February 5, 2025",
       "found": "2026-12-02T18:56:10.6723281+00:00"
+    },
+    {
+      "model": "Beech B-55",
+      "file": "File:Beech C-45 Expeditor silhouette 110kB.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Beech_C-45_Expeditor_silhouette_110kB.png",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/50/Beech_C-45_Expeditor_silhouette_110kB.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 960,
+      "h": 1116,
+      "author": "Beech C-45 Expeditor silhouette.jpg : TSRL - a 110kB *.jpg derivative work: aaa3-other - a 8kB *.png",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "1954",
+      "caption": "Silhouette of the Beech C-45.",
+      "found": "2026-12-02T20:46:11.8896629+00:00"
+    },
+    {
+      "model": "Beech B-55",
+      "file": "File:Beech Forest (AU), Great Otway National Park, Beauchamp Falls -- 2019 -- 1271.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beech_Forest_(AU),_Great_Otway_National_Park,_Beauchamp_Falls_--_2019_--_1271.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Beech_Forest_%28AU%29%2C_Great_Otway_National_Park%2C_Beauchamp_Falls_--_2019_--_1271.jpg/960px-Beech_Forest_%28AU%29%2C_Great_Otway_National_Park%2C_Beauchamp_Falls_--_2019_--_1271.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "Taken on 13 October 2019, 11:55",
+      "caption": "Beauchamp Falls in Great Otway National Park , Beech Forest , Victoria , Australia Efforts to protect Great Otway National Park began in the early 1900s, when the first areas of lush rainforest and coastal landscapes ...",
+      "found": "2026-12-02T20:46:11.8896629+00:00"
+    },
+    {
+      "model": "Beech B-55",
+      "file": "File:Beech Forest (AU), Great Otway National Park, Beauchamp Falls -- 2019 -- 1293.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beech_Forest_(AU),_Great_Otway_National_Park,_Beauchamp_Falls_--_2019_--_1293.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Beech_Forest_%28AU%29%2C_Great_Otway_National_Park%2C_Beauchamp_Falls_--_2019_--_1293.jpg/960px-Beech_Forest_%28AU%29%2C_Great_Otway_National_Park%2C_Beauchamp_Falls_--_2019_--_1293.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 1440,
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "Taken on 13 October 2019, 12:09",
+      "caption": "Beauchamp Falls in Great Otway National Park , Beech Forest , Victoria , Australia Efforts to protect Great Otway National Park began in the early 1900s, when the first areas of lush rainforest and coastal landscapes ...",
+      "found": "2026-12-02T20:46:11.8896629+00:00"
+    },
+    {
+      "model": "Beech B-55",
+      "file": "File:Beech Hill Road - geograph.org.uk - 2872133.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beech_Hill_Road_-_geograph.org.uk_-_2872133.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Beech_Hill_Road_-_geograph.org.uk_-_2872133.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 960,
+      "h": 720,
+      "author": "Sandy B",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2012-03-27",
+      "caption": "Beech Hill Road",
+      "found": "2026-12-02T20:46:11.8896629+00:00"
+    },
+    {
+      "model": "Beech B-55",
+      "file": "File:Snow Scene in Alnmouth, near Beech Lodge B^B - panoramio.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Snow_Scene_in_Alnmouth,_near_Beech_Lodge_B%5EB_-_panoramio.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Snow_Scene_in_Alnmouth%2C_near_Beech_Lodge_B%5EB_-_panoramio.jpg/960px-Snow_Scene_in_Alnmouth%2C_near_Beech_Lodge_B%5EB_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "Celia P",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "Taken on 7 January 2010",
+      "caption": "Snow Scene in Alnmouth, near Beech Lodge B&amp;B",
+      "found": "2026-12-02T20:46:11.8896629+00:00"
+    },
+    {
+      "model": "Beech B-55",
+      "file": "File:St Mary's Church - Beech Hill - geograph.org.uk - 2870538.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:St_Mary%27s_Church_-_Beech_Hill_-_geograph.org.uk_-_2870538.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/45/St_Mary%27s_Church_-_Beech_Hill_-_geograph.org.uk_-_2870538.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 960,
+      "h": 720,
+      "author": "Sandy B",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2012-03-27",
+      "caption": "St Mary's Church - Beech Hill",
+      "found": "2026-12-02T20:46:11.8896629+00:00"
     }
   ],
-  "updated": "2026-12-02T20:36:26.3941129+00:00"
+  "updated": "2026-12-02T20:46:11.8896629+00:00"
 }
