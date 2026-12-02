@@ -242,7 +242,8 @@
     "Kodiak Aircraft Company Kodiak 100-III": "2026-12-02T03:56:10.2003159+00:00",
     "Cessna 182T Skylane": "2026-12-02T17:06:11.4542122+00:00",
     "Bennett Taves SLING TSI": "2026-12-02T17:46:11.7518225+00:00",
-    "Piper PA-24 250 Comanche": "2026-12-02T18:06:10.0898763+00:00"
+    "Piper PA-24 250 Comanche": "2026-12-02T18:06:10.0898763+00:00",
+    "Beech S35": "2026-12-02T18:56:10.6723281+00:00"
   },
   "candidates": [
     {
@@ -14804,7 +14805,91 @@
       "date": "Early 1960's",
       "caption": "Aircraft Untitled Piper PA-24-250 Comanche Reg.: SE-EDF MSN: 24-2921 Location &amp; Date London - Gatwick (LGW / EGKK) England, United Kingdom - Early 1960's Caption This old picture of a Swedish registered Comanche h...",
       "found": "2026-12-02T18:06:10.0898763+00:00"
+    },
+    {
+      "model": "Beech S35",
+      "file": "File:Beech S35 Bonanza AN1136736.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beech_S35_Bonanza_AN1136736.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Beech_S35_Bonanza_AN1136736.jpg/960px-Beech_S35_Bonanza_AN1136736.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 693,
+      "author": "Renato Spilimbergo Carvalho",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "17 September 2006",
+      "caption": "Spotter [Fuji FinePix S7000]",
+      "found": "2026-12-02T18:56:10.6723281+00:00"
+    },
+    {
+      "model": "Beech S35",
+      "file": "File:Beech S35 Bonanza AN1159367.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beech_S35_Bonanza_AN1159367.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Beech_S35_Bonanza_AN1159367.jpg/960px-Beech_S35_Bonanza_AN1159367.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Alain Rioux",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "14 July 2006",
+      "caption": "This 1964 built Bonanza is one of the many American registered aircraft parked in Northwestern Ontario this summer",
+      "found": "2026-12-02T18:56:10.6723281+00:00"
+    },
+    {
+      "model": "Beech S35",
+      "file": "File:Beech S35 Bonanza AN2016287.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beech_S35_Bonanza_AN2016287.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Beech_S35_Bonanza_AN2016287.jpg/960px-Beech_S35_Bonanza_AN2016287.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 659,
+      "author": "André Dupont (Mexico Air Spotters)",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "13 October 2011",
+      "caption": "Del/9/5/1964 Former Jose E Garcia as YV-T-YTY Never Crashed the airplane was brought by Mr Adriano Adrián La Rosa for 60.000 bolívares and was sold by el negro Escobar at Barcelona Airport, The Airplane its on the Chr...",
+      "found": "2026-12-02T18:56:10.6723281+00:00"
+    },
+    {
+      "model": "Beech S35",
+      "file": "File:Beech S35 Bonanza ZS-EKT (15284802023).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beech_S35_Bonanza_ZS-EKT_(15284802023).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Beech_S35_Bonanza_ZS-EKT_%2815284802023%29.jpg/960px-Beech_S35_Bonanza_ZS-EKT_%2815284802023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 568,
+      "author": "Bob Adams from Amanzimtoti, South Africa",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2014-11-29 09:23",
+      "caption": "Beech S35 Bonanza ZS-EKT",
+      "found": "2026-12-02T18:56:10.6723281+00:00"
+    },
+    {
+      "model": "Beech S35",
+      "file": "File:N774DF Beech S35 Bonanza s n D-7395 (51871183968).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:N774DF_Beech_S35_Bonanza_s_n_D-7395_(51871183968).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/N774DF_Beech_S35_Bonanza_s_n_D-7395_%2851871183968%29.jpg/960px-N774DF_Beech_S35_Bonanza_s_n_D-7395_%2851871183968%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 495,
+      "author": "Tomás Del Coro from Fabulous Las Vegas, Nevada, USA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2022-02-05 14:46",
+      "caption": "North Las Vegas Airport KVGT, VGT Photo: Tomás Del Coro February 5, 2022",
+      "found": "2026-12-02T18:56:10.6723281+00:00"
+    },
+    {
+      "model": "Beech S35",
+      "file": "File:N774DF Beech S35 Bonanza s n D-7395 (54318254176).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:N774DF_Beech_S35_Bonanza_s_n_D-7395_(54318254176).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/N774DF_Beech_S35_Bonanza_s_n_D-7395_%2854318254176%29.jpg/960px-N774DF_Beech_S35_Bonanza_s_n_D-7395_%2854318254176%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 505,
+      "author": "Tomás Del Coro from Fabulous Las Vegas, Nevada, USA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2025-02-05 16:07",
+      "caption": "MFR Year 1964 North Las Vegas Airport KVGT Photo: TDelCoro February 5, 2025",
+      "found": "2026-12-02T18:56:10.6723281+00:00"
     }
   ],
-  "updated": "2026-12-02T18:46:13.4544768+00:00"
+  "updated": "2026-12-02T18:56:10.6723281+00:00"
 }
