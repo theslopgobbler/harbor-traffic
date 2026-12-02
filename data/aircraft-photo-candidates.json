@@ -246,7 +246,8 @@
     "Beech S35": "2026-12-02T18:56:10.6723281+00:00",
     "Beech B-55": "2026-12-02T20:46:11.8896629+00:00",
     "Boeing 737MAX 7": "2026-12-02T20:56:14.5821585+00:00",
-    "Schweizer 269 C": "2026-12-02T21:16:14.6404992+00:00"
+    "Schweizer 269 C": "2026-12-02T21:16:14.6404992+00:00",
+    "Stemme Ag STEMME S 12": "2026-12-02T21:26:11.3162289+00:00"
   },
   "candidates": [
     {
@@ -15060,7 +15061,21 @@
       "date": "2006-11-18 00:00:44",
       "caption": "Aeropower Schweizer 269C-1 (Model 300C) c/n 0180. The Schweizer 300 (formerly Hughes 300) family of light utility helicopters was originally produced by Hughes Helicopters, as a development of the Hughes 269. Now manu...",
       "found": "2026-12-02T21:16:14.6404992+00:00"
+    },
+    {
+      "model": "Stemme Ag STEMME S 12",
+      "file": "File:N11SK Stemme AG Stemme S 12 Glider Twin Voyager s n 12-030 (49572633102).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:N11SK_Stemme_AG_Stemme_S_12_Glider_Twin_Voyager_s_n_12-030_(49572633102).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/N11SK_Stemme_AG_Stemme_S_12_Glider_Twin_Voyager_s_n_12-030_%2849572633102%29.jpg/960px-N11SK_Stemme_AG_Stemme_S_12_Glider_Twin_Voyager_s_n_12-030_%2849572633102%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 603,
+      "author": "Tomás Del Coro from Fabulous Las Vegas, Nevada, USA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2020-02-15 15:25",
+      "caption": "North Las Vegas Airport (IATA: VGT, ICAO: KVGT,) Photo: TDelCoro February 15, 2020",
+      "found": "2026-12-02T21:26:11.3162289+00:00"
     }
   ],
-  "updated": "2026-12-02T21:16:14.6404992+00:00"
+  "updated": "2026-12-02T21:26:11.3162289+00:00"
 }
