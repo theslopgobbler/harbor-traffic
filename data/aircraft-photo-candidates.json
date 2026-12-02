@@ -245,7 +245,8 @@
     "Piper PA-24 250 Comanche": "2026-12-02T18:06:10.0898763+00:00",
     "Beech S35": "2026-12-02T18:56:10.6723281+00:00",
     "Beech B-55": "2026-12-02T20:46:11.8896629+00:00",
-    "Boeing 737MAX 7": "2026-12-02T20:56:14.5821585+00:00"
+    "Boeing 737MAX 7": "2026-12-02T20:56:14.5821585+00:00",
+    "Schweizer 269 C": "2026-12-02T21:16:14.6404992+00:00"
   },
   "candidates": [
     {
@@ -14975,7 +14976,91 @@
       "date": "2012-03-27",
       "caption": "St Mary's Church - Beech Hill",
       "found": "2026-12-02T20:46:11.8896629+00:00"
+    },
+    {
+      "model": "Schweizer 269 C",
+      "file": "File:Hughes 269 C (D-HBEE).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Hughes_269_C_(D-HBEE).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Hughes_269_C_%28D-HBEE%29.jpg/960px-Hughes_269_C_%28D-HBEE%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 609,
+      "author": "Huhu Uet",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2009-04-19",
+      "caption": "Hughes 269 C (auch Schweizer 300C/Sikorsky S-300) über Uetersen, Schleswig-Holstein (Deutschland)",
+      "found": "2026-12-02T21:16:14.6404992+00:00"
+    },
+    {
+      "model": "Schweizer 269 C",
+      "file": "File:Schweizer 300C-1 (269C-1) registration C-GZGG.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Schweizer_300C-1_(269C-1)_registration_C-GZGG.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Schweizer_300C-1_%28269C-1%29_registration_C-GZGG.jpg/960px-Schweizer_300C-1_%28269C-1%29_registration_C-GZGG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 719,
+      "author": "Pete Webber",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2011-05-01",
+      "caption": "A Schweizer 300C-1 (269C-1) with Canadian registration C-GZGG.",
+      "found": "2026-12-02T21:16:14.6404992+00:00"
+    },
+    {
+      "model": "Schweizer 269 C",
+      "file": "File:Schweizer 300 (269B) registration C-XCAL.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Schweizer_300_(269B)_registration_C-XCAL.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Schweizer_300_%28269B%29_registration_C-XCAL.jpg/960px-Schweizer_300_%28269B%29_registration_C-XCAL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Pete Webber",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2011-05-01",
+      "caption": "A Schweizer 300 (269B), Canadian registration C-XCAL.",
+      "found": "2026-12-02T21:16:14.6404992+00:00"
+    },
+    {
+      "model": "Schweizer 269 C",
+      "file": "File:VH-RSI Schweizer 269C-1 (Model 300C) Aeropower (10358637784).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:VH-RSI_Schweizer_269C-1_(Model_300C)_Aeropower_(10358637784).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/VH-RSI_Schweizer_269C-1_%28Model_300C%29_Aeropower_%2810358637784%29.jpg/960px-VH-RSI_Schweizer_269C-1_%28Model_300C%29_Aeropower_%2810358637784%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Robert Frola",
+      "license": "GFDL",
+      "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+      "date": "2007-08-12 00:00:48",
+      "caption": "Aeropower Schweizer 269C-1 (Model 300C) c/n 0180 - Location Redcliffe Aerodrome, QLD. File: VH-RSI_YRED_20070812_9244 Set: YRED 12.08.07 Tags: VH-RSI; YRED; 2007; Aeropower; Schweizer; Hughes; Schweizer 300; Nikon D70...",
+      "found": "2026-12-02T21:16:14.6404992+00:00"
+    },
+    {
+      "model": "Schweizer 269 C",
+      "file": "File:VH-RSI Schweizer 269C-1 (Model 300C) Aeropower (8681807434).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:VH-RSI_Schweizer_269C-1_(Model_300C)_Aeropower_(8681807434).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/VH-RSI_Schweizer_269C-1_%28Model_300C%29_Aeropower_%288681807434%29.jpg/960px-VH-RSI_Schweizer_269C-1_%28Model_300C%29_Aeropower_%288681807434%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 651,
+      "author": "Robert Frola",
+      "license": "GFDL",
+      "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+      "date": "2006-11-18 00:00:23",
+      "caption": "Aeropower Schweizer 269C-1 (Model 300C) c/n 0180. The 300C was powered by a 190 hp (141 kW) Lycoming HIO-360-D1A and had a larger diameter main rotor (26 ft 10 in compared to 25 ft 4 in). The larger rotor and engine g...",
+      "found": "2026-12-02T21:16:14.6404992+00:00"
+    },
+    {
+      "model": "Schweizer 269 C",
+      "file": "File:VH-RSI Schweizer 269C-1 (Model 300C) Aeropower (8681833890).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:VH-RSI_Schweizer_269C-1_(Model_300C)_Aeropower_(8681833890).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/VH-RSI_Schweizer_269C-1_%28Model_300C%29_Aeropower_%288681833890%29.jpg/960px-VH-RSI_Schweizer_269C-1_%28Model_300C%29_Aeropower_%288681833890%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 1444,
+      "author": "Robert Frola",
+      "license": "GFDL",
+      "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+      "date": "2006-11-18 00:00:44",
+      "caption": "Aeropower Schweizer 269C-1 (Model 300C) c/n 0180. The Schweizer 300 (formerly Hughes 300) family of light utility helicopters was originally produced by Hughes Helicopters, as a development of the Hughes 269. Now manu...",
+      "found": "2026-12-02T21:16:14.6404992+00:00"
     }
   ],
-  "updated": "2026-12-02T21:06:16.3117290+00:00"
+  "updated": "2026-12-02T21:16:14.6404992+00:00"
 }
