@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-02T15:16:10.1496611+00:00",
+  "updated": "2026-12-02T15:26:11.5876160+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "a12f70",
-      "flight": "UAL499",
-      "reg": "N17594",
-      "type": "B739",
-      "cat": "A3",
-      "alt": 13725,
-      "gs": 330.0,
-      "track": 269.48,
-      "rate": 2176,
-      "lat": 47.31519,
-      "lon": -122.74482,
-      "squawk": "1616",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
