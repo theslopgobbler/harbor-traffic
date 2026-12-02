@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T22:06:11.3463640+00:00",
+  "updated": "2026-12-02T22:16:10.8041358+00:00",
   "buoy": {
     "station": "46211",
     "name": "Grays Harbor buoy",
@@ -10,10 +10,10 @@
     "waterF": 53.6
   },
   "bar": {
-    "issued": "2026-12-02T09:27:00+00:00",
-    "text": "Combined seas 4 to 6 ft, increasing to 6 to 8 feet late this afternoon. Bar conditions generally light becoming moderate late this afternoon. Maximum ebb currents will occur around 1115 AM late this morning, 1130 PM tonight and 1215 Thursday afternoon.",
-    "conditions": "generally light becoming moderate late this afternoon",
-    "seas": "4 to 6 ft, increasing to 6 to 8 feet late this afternoon",
+    "issued": "2026-12-02T22:10:00+00:00",
+    "text": "Combined seas 4 to 6 ft, increasing to 6 to 8 feet late tonight. Bar conditions generally light becoming moderate late this evening. Maximum ebb currents will occur around 1130 PM tonight 1215 PM Thursday and 1230 AM Friday.",
+    "conditions": "generally light becoming moderate late this evening",
+    "seas": "4 to 6 ft, increasing to 6 to 8 feet late tonight",
     "ebb": null
   },
   "alerts": [
