@@ -241,7 +241,8 @@
     "Boeing 747 419BDSF": "2026-12-02T02:46:09.1886481+00:00",
     "Kodiak Aircraft Company Kodiak 100-III": "2026-12-02T03:56:10.2003159+00:00",
     "Cessna 182T Skylane": "2026-12-02T17:06:11.4542122+00:00",
-    "Bennett Taves SLING TSI": "2026-12-02T17:46:11.7518225+00:00"
+    "Bennett Taves SLING TSI": "2026-12-02T17:46:11.7518225+00:00",
+    "Piper PA-24 250 Comanche": "2026-12-02T18:06:10.0898763+00:00"
   },
   "candidates": [
     {
@@ -14719,7 +14720,91 @@
       "date": "2007-03-31 00:00:54",
       "caption": "VH-KHW Cessna 182T Skylane c/n 18281680 - Location Redcliffe Aerodrome, QLD. File: VH-KHW_YRED_20070331_7174",
       "found": "2026-12-02T17:06:11.4542122+00:00"
+    },
+    {
+      "model": "Piper PA-24 250 Comanche",
+      "file": "File:Piper PA-24-250 Comanche (N5290P, cn 24-330) (4-12-2024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-24-250_Comanche_(N5290P,_cn_24-330)_(4-12-2024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Piper_PA-24-250_Comanche_%28N5290P%2C_cn_24-330%29_%284-12-2024%29.jpg/960px-Piper_PA-24-250_Comanche_%28N5290P%2C_cn_24-330%29_%284-12-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-04-12",
+      "caption": "Piper PA-24-250 Comanche N5290P at 2024 Sun 'n Fun, Lakeland Linder International Airport.",
+      "found": "2026-12-02T18:06:10.0898763+00:00"
+    },
+    {
+      "model": "Piper PA-24 250 Comanche",
+      "file": "File:Piper PA-24-250 Comanche (N5474P, cn 24-531) (4-11-2024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-24-250_Comanche_(N5474P,_cn_24-531)_(4-11-2024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Piper_PA-24-250_Comanche_%28N5474P%2C_cn_24-531%29_%284-11-2024%29.jpg/960px-Piper_PA-24-250_Comanche_%28N5474P%2C_cn_24-531%29_%284-11-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-04-11",
+      "caption": "Piper PA-24-250 Comanche N5474P at 2024 Sun 'n Fun, Lakeland Linder International Airport.",
+      "found": "2026-12-02T18:06:10.0898763+00:00"
+    },
+    {
+      "model": "Piper PA-24 250 Comanche",
+      "file": "File:Piper PA-24-250 Comanche AN0248607.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-24-250_Comanche_AN0248607.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Piper_PA-24-250_Comanche_AN0248607.jpg/960px-Piper_PA-24-250_Comanche_AN0248607.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 663,
+      "author": "Alan D R Brown",
+      "license": "GFDL",
+      "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+      "date": "1990 ",
+      "caption": "",
+      "found": "2026-12-02T18:06:10.0898763+00:00"
+    },
+    {
+      "model": "Piper PA-24 250 Comanche",
+      "file": "File:Piper PA-24-250 Comanche AN1803160.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-24-250_Comanche_AN1803160.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Piper_PA-24-250_Comanche_AN1803160.jpg/960px-Piper_PA-24-250_Comanche_AN1803160.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Felix Goetting",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "7 August 2010",
+      "caption": "",
+      "found": "2026-12-02T18:06:10.0898763+00:00"
+    },
+    {
+      "model": "Piper PA-24 250 Comanche",
+      "file": "File:Piper PA-24-250 Comanche AN2136111.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-24-250_Comanche_AN2136111.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Piper_PA-24-250_Comanche_AN2136111.jpg/960px-Piper_PA-24-250_Comanche_AN2136111.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Steve Fitzgerald",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "24 August 1976 ",
+      "caption": "Built in 1960, this aircraft was destroyed in a fatal accident on 12th May 2001 at Osea Island, Essex after the two pilots were overcome by carbon monoxide poisoning from a leaking exhaust stub. The aircraft was seen ...",
+      "found": "2026-12-02T18:06:10.0898763+00:00"
+    },
+    {
+      "model": "Piper PA-24 250 Comanche",
+      "file": "File:Untitled Piper PA-24-250 Comanche SE-EDF.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Untitled_Piper_PA-24-250_Comanche_SE-EDF.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Untitled_Piper_PA-24-250_Comanche_SE-EDF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 960,
+      "h": 530,
+      "author": "Brian Robbins",
+      "license": "GFDL",
+      "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+      "date": "Early 1960's",
+      "caption": "Aircraft Untitled Piper PA-24-250 Comanche Reg.: SE-EDF MSN: 24-2921 Location &amp; Date London - Gatwick (LGW / EGKK) England, United Kingdom - Early 1960's Caption This old picture of a Swedish registered Comanche h...",
+      "found": "2026-12-02T18:06:10.0898763+00:00"
     }
   ],
-  "updated": "2026-12-02T17:56:07.0790713+00:00"
+  "updated": "2026-12-02T18:06:10.0898763+00:00"
 }
