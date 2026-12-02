@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T05:16:12.1847310+00:00",
+  "updated": "2026-12-02T05:26:14.0816088+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,31 +8,15 @@
       "reg": "N392S",
       "type": "BE35",
       "cat": "A1",
-      "alt": 950,
-      "gs": 88.3,
-      "track": 189.78,
-      "rate": -592,
-      "lat": 47.01123,
-      "lon": -122.8921,
+      "alt": 3025,
+      "gs": 147.0,
+      "track": 6.64,
+      "rate": 74,
+      "lat": 47.16091,
+      "lon": -122.88609,
       "squawk": "4710",
       "emergency": "none",
       "mil": false
-    },
-    {
-      "hex": "ae535d",
-      "flight": "R20421",
-      "reg": "11-20421",
-      "type": "H60",
-      "cat": "A7",
-      "alt": 5075,
-      "gs": 146.0,
-      "track": 36.09,
-      "rate": 64,
-      "lat": 47.06697,
-      "lon": -122.83137,
-      "squawk": "4666",
-      "emergency": "none",
-      "mil": true
     }
   ]
 }
