@@ -251,7 +251,8 @@
     "On Mark A-26C Invader Marketeer": "2026-12-02T21:46:10.0195014+00:00",
     "Daubert Gary D VANS RV-8": "2026-12-02T22:06:11.346364+00:00",
     "Diamond Aircraft Ind Gmbh DA 62": "2026-12-02T22:16:10.8041358+00:00",
-    "Donlan Paul Vendley GLASAIR II FT": "2026-12-02T23:16:15.2862190+00:00"
+    "Donlan Paul Vendley GLASAIR II FT": "2026-12-02T23:16:15.286219+00:00",
+    "Cessna 182M": "2026-12-02T23:26:10.4809698+00:00"
   },
   "candidates": [
     {
@@ -15093,7 +15094,91 @@
       "date": "10 November 1989 ",
       "caption": "(Ex USAF 44-35710) Seen here in a rather sorry condition prior to being immaculately restored to its former glory as a A-26C.",
       "found": "2026-12-02T21:46:10.0195014+00:00"
+    },
+    {
+      "model": "Cessna 182M",
+      "file": "File:Cessna 182M (N71225, cn 18259540) (4-13-2024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_182M_(N71225,_cn_18259540)_(4-13-2024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cessna_182M_%28N71225%2C_cn_18259540%29_%284-13-2024%29.jpg/960px-Cessna_182M_%28N71225%2C_cn_18259540%29_%284-13-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-04-13",
+      "caption": "Cessna 182M N71225 at 2024 Sun 'n Fun, Lakeland Linder International Airport.",
+      "found": "2026-12-02T23:26:10.4809698+00:00"
+    },
+    {
+      "model": "Cessna 182M",
+      "file": "File:Cessna 182M Skylane, Private JP6830718.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_182M_Skylane,_Private_JP6830718.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Cessna_182M_Skylane%2C_Private_JP6830718.jpg/960px-Cessna_182M_Skylane%2C_Private_JP6830718.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Peter Bakema",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "18 April 2010",
+      "caption": "",
+      "found": "2026-12-02T23:26:10.4809698+00:00"
+    },
+    {
+      "model": "Cessna 182M",
+      "file": "File:Cessna 182M Skylane 3-view line drawing.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_182M_Skylane_3-view_line_drawing.png",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Cessna_182M_Skylane_3-view_line_drawing.png/960px-Cessna_182M_Skylane_3-view_line_drawing.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 1298,
+      "author": "Cessna Aircraft Company",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "1960s ",
+      "caption": "A 3-view line drawing of the Cessna 182M Skylane.",
+      "found": "2026-12-02T23:26:10.4809698+00:00"
+    },
+    {
+      "model": "Cessna 182M",
+      "file": "File:Cessna 182M Skylane AN1047974.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_182M_Skylane_AN1047974.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Cessna_182M_Skylane_AN1047974.jpg/960px-Cessna_182M_Skylane_AN1047974.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "Andre Wadman",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "1 May 2006",
+      "caption": "Ex.N71314.",
+      "found": "2026-12-02T23:26:10.4809698+00:00"
+    },
+    {
+      "model": "Cessna 182M",
+      "file": "File:Cessna 182M ZS-PJB (25162861754).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_182M_ZS-PJB_(25162861754).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Cessna_182M_ZS-PJB_%2825162861754%29.jpg/960px-Cessna_182M_ZS-PJB_%2825162861754%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 536,
+      "author": "Bob Adams from Amanzimtoti, South Africa",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2016-03-14 13:42",
+      "caption": "Cessna 182M ZS-PJB",
+      "found": "2026-12-02T23:26:10.4809698+00:00"
+    },
+    {
+      "model": "Cessna 182M",
+      "file": "File:Cessna 182M ZS-PJB (26278325305).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_182M_ZS-PJB_(26278325305).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Cessna_182M_ZS-PJB_%2826278325305%29.jpg/960px-Cessna_182M_ZS-PJB_%2826278325305%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 619,
+      "author": "Bob Adams from Amanzimtoti, South Africa",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2016-04-06 11:47",
+      "caption": "Cessna 182M ZS-PJB",
+      "found": "2026-12-02T23:26:10.4809698+00:00"
     }
   ],
-  "updated": "2026-12-02T23:16:15.2862190+00:00"
+  "updated": "2026-12-02T23:26:10.4809698+00:00"
 }
