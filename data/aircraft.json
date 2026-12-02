@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-02T16:06:13.5763692+00:00",
+  "updated": "2026-12-02T16:16:23.1090831+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "a74892",
-      "flight": "N569CG",
-      "reg": "N569CG",
-      "type": "C680",
-      "cat": "A2",
-      "alt": 1500,
-      "gs": 108.9,
-      "track": 190.59,
-      "rate": -576,
-      "lat": 47.03883,
-      "lon": -122.88435,
-      "squawk": "2451",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
