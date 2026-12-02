@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T05:46:06.3631088+00:00",
+  "updated": "2026-12-02T05:56:10.9097145+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,13 +8,13 @@
       "reg": "N392S",
       "type": "BE35",
       "cat": "A1",
-      "alt": 3000,
-      "gs": 142.8,
-      "track": 65.59,
-      "rate": 131,
-      "lat": 47.23139,
-      "lon": -123.06561,
-      "squawk": "4710",
+      "alt": 525,
+      "gs": 78.8,
+      "track": 33.08,
+      "rate": null,
+      "lat": 47.48204,
+      "lon": -122.77263,
+      "squawk": "1200",
       "emergency": "none",
       "mil": false
     }
