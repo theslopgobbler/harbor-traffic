@@ -239,7 +239,8 @@
     "Vans Aircraft Inc RV-12IS": "2026-12-01T22:16:04.5021877+00:00",
     "Diamond Aircraft Diamond Star DA40": "2026-12-01T23:06:04.2892212+00:00",
     "Boeing 747 419BDSF": "2026-12-02T02:46:09.1886481+00:00",
-    "Kodiak Aircraft Company Kodiak 100-III": "2026-12-02T03:56:10.2003159+00:00"
+    "Kodiak Aircraft Company Kodiak 100-III": "2026-12-02T03:56:10.2003159+00:00",
+    "Cessna 182T Skylane": "2026-12-02T17:06:11.4542122+00:00"
   },
   "candidates": [
     {
@@ -14633,7 +14634,91 @@
       "date": "2024-04-13",
       "caption": "Diamond DA40 NG Diamond Star N479WP at 2024 Sun 'n Fun, Lakeland Linder International Airport.",
       "found": "2026-12-01T23:06:04.2892212+00:00"
+    },
+    {
+      "model": "Cessna 182T Skylane",
+      "file": "File:Cessna 182T Skylane (N254CE, cn 18283254) (4-9-2024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_182T_Skylane_(N254CE,_cn_18283254)_(4-9-2024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Cessna_182T_Skylane_%28N254CE%2C_cn_18283254%29_%284-9-2024%29.jpg/960px-Cessna_182T_Skylane_%28N254CE%2C_cn_18283254%29_%284-9-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-04-09",
+      "caption": "Cessna 182T Skylane N254CE at 2024 Sun 'n Fun, Lakeland Linder International Airport.",
+      "found": "2026-12-02T17:06:11.4542122+00:00"
+    },
+    {
+      "model": "Cessna 182T Skylane",
+      "file": "File:Cessna 182T Skylane (N7141C, cn 18282375) (4-9-2024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_182T_Skylane_(N7141C,_cn_18282375)_(4-9-2024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Cessna_182T_Skylane_%28N7141C%2C_cn_18282375%29_%284-9-2024%29.jpg/960px-Cessna_182T_Skylane_%28N7141C%2C_cn_18282375%29_%284-9-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-04-09",
+      "caption": "Cessna 182T Skylane N7141C at 2024 Sun 'n Fun, Lakeland Linder International Airport.",
+      "found": "2026-12-02T17:06:11.4542122+00:00"
+    },
+    {
+      "model": "Cessna 182T Skylane",
+      "file": "File:Cessna 182T Skylane (N956CP, cn 18282409) (8-23-2024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_182T_Skylane_(N956CP,_cn_18282409)_(8-23-2024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Cessna_182T_Skylane_%28N956CP%2C_cn_18282409%29_%288-23-2024%29.jpg/960px-Cessna_182T_Skylane_%28N956CP%2C_cn_18282409%29_%288-23-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-08-23",
+      "caption": "Cessna 182T Skylane N956CP at Daytona Beach International Airport.",
+      "found": "2026-12-02T17:06:11.4542122+00:00"
+    },
+    {
+      "model": "Cessna 182T Skylane",
+      "file": "File:Cessna 182T Skylane AN1100476.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_182T_Skylane_AN1100476.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Cessna_182T_Skylane_AN1100476.jpg/960px-Cessna_182T_Skylane_AN1100476.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 644,
+      "author": "Alain Rioux",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "14 July 2006",
+      "caption": "Operated by Compass Aviation. Almost brand new Skylane (manufactured in 2005) in a very smart livery. It is just one of many American registered aircraft that can be seen in Northwestern Ontario during the summer months",
+      "found": "2026-12-02T17:06:11.4542122+00:00"
+    },
+    {
+      "model": "Cessna 182T Skylane",
+      "file": "File:Cessna 182T Skylane AN1597806.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_182T_Skylane_AN1597806.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Cessna_182T_Skylane_AN1597806.jpg/960px-Cessna_182T_Skylane_AN1597806.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Igor Dvurekov",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "10 October 2009",
+      "caption": "",
+      "found": "2026-12-02T17:06:11.4542122+00:00"
+    },
+    {
+      "model": "Cessna 182T Skylane",
+      "file": "File:VH-KHW Cessna 182T Skylane (12164220204).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:VH-KHW_Cessna_182T_Skylane_(12164220204).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/VH-KHW_Cessna_182T_Skylane_%2812164220204%29.jpg/960px-VH-KHW_Cessna_182T_Skylane_%2812164220204%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 625,
+      "author": "Robert Frola",
+      "license": "GFDL",
+      "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+      "date": "2007-03-31 00:00:54",
+      "caption": "VH-KHW Cessna 182T Skylane c/n 18281680 - Location Redcliffe Aerodrome, QLD. File: VH-KHW_YRED_20070331_7174",
+      "found": "2026-12-02T17:06:11.4542122+00:00"
     }
   ],
-  "updated": "2026-12-02T16:56:18.1572041+00:00"
+  "updated": "2026-12-02T17:06:11.4542122+00:00"
 }
