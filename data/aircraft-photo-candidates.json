@@ -247,7 +247,8 @@
     "Beech B-55": "2026-12-02T20:46:11.8896629+00:00",
     "Boeing 737MAX 7": "2026-12-02T20:56:14.5821585+00:00",
     "Schweizer 269 C": "2026-12-02T21:16:14.6404992+00:00",
-    "Stemme Ag STEMME S 12": "2026-12-02T21:26:11.3162289+00:00"
+    "Stemme Ag STEMME S 12": "2026-12-02T21:26:11.3162289+00:00",
+    "On Mark A-26C Invader Marketeer": "2026-12-02T21:46:10.0195014+00:00"
   },
   "candidates": [
     {
@@ -15075,7 +15076,21 @@
       "date": "2020-02-15 15:25",
       "caption": "North Las Vegas Airport (IATA: VGT, ICAO: KVGT,) Photo: TDelCoro February 15, 2020",
       "found": "2026-12-02T21:26:11.3162289+00:00"
+    },
+    {
+      "model": "On Mark A-26C Invader Marketeer",
+      "file": "File:On Mark Marketeer (A-26-B-26) AN1539490.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:On_Mark_Marketeer_(A-26-B-26)_AN1539490.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/On_Mark_Marketeer_%28A-26-B-26%29_AN1539490.jpg/960px-On_Mark_Marketeer_%28A-26-B-26%29_AN1539490.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 636,
+      "author": "Mike Freer - Touchdown-aviation",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "10 November 1989 ",
+      "caption": "(Ex USAF 44-35710) Seen here in a rather sorry condition prior to being immaculately restored to its former glory as a A-26C.",
+      "found": "2026-12-02T21:46:10.0195014+00:00"
     }
   ],
-  "updated": "2026-12-02T21:36:07.2901746+00:00"
+  "updated": "2026-12-02T21:46:10.0195014+00:00"
 }
