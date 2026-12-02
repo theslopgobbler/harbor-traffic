@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-02T15:46:10.2407913+00:00",
+  "updated": "2026-12-02T15:56:08.0508760+00:00",
   "buoy": {
     "station": "46211",
     "name": "Grays Harbor buoy",
-    "time": "2026-12-02T14:56:00.0000000+00:00",
+    "time": "2026-12-02T15:26:00.0000000+00:00",
     "waveFt": 5.9,
     "periodS": 13.0,
-    "dirDeg": 286.0,
-    "waterF": 53.6
+    "dirDeg": 281.0,
+    "waterF": 53.8
   },
   "bar": {
     "issued": "2026-12-02T09:27:00+00:00",
@@ -25,13 +25,13 @@
     },
     {
       "event": "Small Craft Advisory",
-      "area": "Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm",
+      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Coastal waters from Cape Falcon to Cape Foulweather OR out 10 nm; Waters from Cape Falcon to Cape Foulweather OR from 10 to 60 nm",
       "ends": "2026-12-04T12:00:00+00:00",
       "headline": "Small Craft Advisory issued December 2 at 1:04AM PST until December 4 at 4:00AM PST by NWS Portland OR"
     },
     {
       "event": "Small Craft Advisory",
-      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Coastal waters from Cape Falcon to Cape Foulweather OR out 10 nm; Waters from Cape Falcon to Cape Foulweather OR from 10 to 60 nm",
+      "area": "Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm",
       "ends": "2026-12-04T12:00:00+00:00",
       "headline": "Small Craft Advisory issued December 2 at 1:04AM PST until December 4 at 4:00AM PST by NWS Portland OR"
     }
