@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T16:26:10.9928759+00:00",
+  "updated": "2026-12-02T16:36:10.7232736+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -791,6 +791,27 @@
       "start": "2025-01-13T18:36:00.0000000+00:00",
       "end": "2026-12-31T18:36:00.0000000+00:00",
       "updated": "2025-01-13T18:39:15.4830000+00:00"
+    },
+    {
+      "id": 728452,
+      "kind": "work",
+      "category": "Road work",
+      "priority": "High",
+      "headline": "Road work on SR 105 both directions at milepost 41.4 beginning at 8:33 am on December 2, 2026 until about 1:00 pm.",
+      "description": "",
+      "link": null,
+      "road": "105",
+      "roadLabel": "SR 105",
+      "direction": "B",
+      "milepost": 41.4,
+      "lat": 46.927579638,
+      "lon": -123.92868573,
+      "lat2": 0,
+      "lon2": 0,
+      "county": "Grays Harbor",
+      "start": "2026-12-02T16:33:00.0000000+00:00",
+      "end": "2026-12-02T21:00:00.0000000+00:00",
+      "updated": "2026-12-02T16:35:17.3600000+00:00"
     },
     {
       "id": 728437,
