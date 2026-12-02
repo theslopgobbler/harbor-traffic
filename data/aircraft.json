@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T01:36:11.1311290+00:00",
+  "updated": "2026-12-02T01:46:15.0804528+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,14 +8,14 @@
       "reg": "N189Y",
       "type": "DA42",
       "cat": "A1",
-      "alt": 4050,
-      "gs": 119.5,
-      "track": 260.85,
-      "rate": 0,
-      "lat": 47.1357,
-      "lon": -123.42014,
-      "squawk": "4731",
-      "emergency": "none",
+      "alt": 2100,
+      "gs": 102.1,
+      "track": 261.55,
+      "rate": -192,
+      "lat": 46.99234,
+      "lon": -123.74993,
+      "squawk": null,
+      "emergency": null,
       "mil": false
     }
   ]
