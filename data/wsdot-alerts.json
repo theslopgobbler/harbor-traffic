@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T12:16:07.3347677+00:00",
+  "updated": "2026-12-03T12:26:23.3998904+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -694,27 +694,6 @@
       "start": "2025-01-13T18:36:00.0000000+00:00",
       "end": "2026-12-31T18:36:00.0000000+00:00",
       "updated": "2025-01-13T18:39:15.4830000+00:00"
-    },
-    {
-      "id": 728504,
-      "kind": "work",
-      "category": "Road work",
-      "priority": "High",
-      "headline": "Road work on US 12 both directions at milepost 46 near Sargent Rd. SW beginning at 6:30 pm on December 2, 2026 until about 4:00 am on December 3, 2026.",
-      "description": "",
-      "link": null,
-      "road": "012",
-      "roadLabel": "US 12",
-      "direction": "B",
-      "milepost": 46.0,
-      "lat": 46.80245533,
-      "lon": -123.02000886,
-      "lat2": 0,
-      "lon2": 0,
-      "county": "Thurston",
-      "start": "2026-12-03T02:30:00.0000000+00:00",
-      "end": "2026-12-03T12:00:00.0000000+00:00",
-      "updated": "2026-12-03T02:34:31.8930000+00:00"
     },
     {
       "id": 584226,
