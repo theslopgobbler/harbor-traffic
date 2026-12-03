@@ -1,5 +1,38 @@
 {
-  "updated": "2026-12-03T17:45:33.2483167+00:00",
+  "updated": "2026-12-03T17:55:37.7761999+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "aca1da",
+      "flight": "ASA393",
+      "reg": "N913AK",
+      "type": "B39M",
+      "cat": "A3",
+      "alt": 14175,
+      "gs": 374.9,
+      "track": 248.57,
+      "rate": 1664,
+      "lat": 47.24093,
+      "lon": -123.04878,
+      "squawk": "1505",
+      "emergency": "none",
+      "mil": false
+    },
+    {
+      "hex": "a9afa0",
+      "flight": "TDY1992",
+      "reg": "N723KP",
+      "type": "PC12",
+      "cat": "A1",
+      "alt": 12100,
+      "gs": 246.9,
+      "track": 40.4,
+      "rate": -128,
+      "lat": 47.01976,
+      "lon": -122.84074,
+      "squawk": "4722",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
