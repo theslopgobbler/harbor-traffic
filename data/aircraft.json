@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-03T07:16:06.7955338+00:00",
+  "updated": "2026-12-03T07:26:14.3811201+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "aae5c7",
-      "flight": "N801CA",
-      "reg": null,
-      "type": null,
-      "cat": "A1",
-      "alt": 6125,
-      "gs": 186.9,
-      "track": 10.17,
-      "rate": 0,
-      "lat": 47.67,
-      "lon": -122.75165,
-      "squawk": "4653",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
