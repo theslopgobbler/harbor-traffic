@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T07:06:10.6814276+00:00",
+  "updated": "2026-12-03T07:16:06.7955338+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -9,11 +9,11 @@
       "type": null,
       "cat": "A1",
       "alt": 6125,
-      "gs": 183.4,
-      "track": 11.0,
-      "rate": -64,
-      "lat": 47.16334,
-      "lon": -122.89039,
+      "gs": 186.9,
+      "track": 10.17,
+      "rate": 0,
+      "lat": 47.67,
+      "lon": -122.75165,
       "squawk": "4653",
       "emergency": "none",
       "mil": false
