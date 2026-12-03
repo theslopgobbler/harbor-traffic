@@ -256,7 +256,8 @@
     "Cessna 150G": "2026-12-02T23:46:12.1463487+00:00",
     "Cessna 172M Skyhawk": "2026-12-02T23:46:12.1463487+00:00",
     "Piper PA-23 Aztec 250F": "2026-12-03T00:36:10.8745606+00:00",
-    "Cessna 172": "2026-12-03T01:06:09.6364838+00:00"
+    "Cessna 172": "2026-12-03T01:06:09.6364838+00:00",
+    "Boeing 787-10 Dreamliner": "2026-12-03T21:25:36.9449322+00:00"
   },
   "candidates": [
     {
@@ -15490,7 +15491,91 @@
       "date": "2025-03-26 18:53:09",
       "caption": "Cessna 172 Skyhawk",
       "found": "2026-12-03T01:06:09.6364838+00:00"
+    },
+    {
+      "model": "Boeing 787-10 Dreamliner",
+      "file": "File:N12006 AIRCRAFT Boeing 787-10 Dreamliner -1.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:N12006_AIRCRAFT_Boeing_787-10_Dreamliner_-1.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/N12006_AIRCRAFT_Boeing_787-10_Dreamliner_-1.jpg/960px-N12006_AIRCRAFT_Boeing_787-10_Dreamliner_-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 540,
+      "author": "Sg1959",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2026-03-08",
+      "caption": "Frankfurt Flughafen Zeppelinheim N12006 AIRCRAFT Boeing 787-10 Dreamliner AIRLINE United Airlines OPERATOR United Airlines TYPE CODE B78X",
+      "found": "2026-12-03T21:25:36.9449322+00:00"
+    },
+    {
+      "model": "Boeing 787-10 Dreamliner",
+      "file": "File:N12006 AIRCRAFT Boeing 787-10 Dreamliner -2.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:N12006_AIRCRAFT_Boeing_787-10_Dreamliner_-2.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/N12006_AIRCRAFT_Boeing_787-10_Dreamliner_-2.jpg/960px-N12006_AIRCRAFT_Boeing_787-10_Dreamliner_-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 540,
+      "author": "Sg1959",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2026-03-08",
+      "caption": "Frankfurt Flughafen Zeppelinheim N12006 AIRCRAFT Boeing 787-10 Dreamliner AIRLINE United Airlines OPERATOR United Airlines TYPE CODE B78X",
+      "found": "2026-12-03T21:25:36.9449322+00:00"
+    },
+    {
+      "model": "Boeing 787-10 Dreamliner",
+      "file": "File:Qatar Airways Boeing 787-8 Dreamliner A7-BCA MUC 2015 04.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Qatar_Airways_Boeing_787-8_Dreamliner_A7-BCA_MUC_2015_04.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Qatar_Airways_Boeing_787-8_Dreamliner_A7-BCA_MUC_2015_04.jpg/960px-Qatar_Airways_Boeing_787-8_Dreamliner_A7-BCA_MUC_2015_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 540,
+      "author": "Julian Herzog ( Website )",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "date": "Taken on 20 February 2015, 15:04:54",
+      "caption": "Qatar Airways Boeing 787-8 Dreamliner (reg. A7-BCA, msn 38319/57) at Munich Airport (IATA: MUC; ICAO: EDDM) departing 08R.",
+      "found": "2026-12-03T21:25:36.9449322+00:00"
+    },
+    {
+      "model": "Boeing 787-10 Dreamliner",
+      "file": "File:Qatar Airways Boeing 787-8 Dreamliner A7-BCF MUC 2015 01.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Qatar_Airways_Boeing_787-8_Dreamliner_A7-BCF_MUC_2015_01.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Qatar_Airways_Boeing_787-8_Dreamliner_A7-BCF_MUC_2015_01.jpg/960px-Qatar_Airways_Boeing_787-8_Dreamliner_A7-BCF_MUC_2015_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 600,
+      "author": "Julian Herzog ( Website )",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "date": "Taken on 20 February 2015, 10:52:32",
+      "caption": "Qatar Airways Boeing 787-8 Dreamliner (reg. A7-BCF, msn 38324/109) at Munich Airport (IATA: MUC; ICAO: EDDM).",
+      "found": "2026-12-03T21:25:36.9449322+00:00"
+    },
+    {
+      "model": "Boeing 787-10 Dreamliner",
+      "file": "File:Qatar Airways Boeing 787-8 Dreamliner A7-BCF MUC 2015 02.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Qatar_Airways_Boeing_787-8_Dreamliner_A7-BCF_MUC_2015_02.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Qatar_Airways_Boeing_787-8_Dreamliner_A7-BCF_MUC_2015_02.jpg/960px-Qatar_Airways_Boeing_787-8_Dreamliner_A7-BCF_MUC_2015_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 600,
+      "author": "Julian Herzog ( Website )",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "date": "Taken on 20 February 2015, 10:52:35",
+      "caption": "Qatar Airways Boeing 787-8 Dreamliner (reg. A7-BCF, msn 38324/109) at Munich Airport (IATA: MUC; ICAO: EDDM).",
+      "found": "2026-12-03T21:25:36.9449322+00:00"
+    },
+    {
+      "model": "Boeing 787-10 Dreamliner",
+      "file": "File:Qatar Airways Boeing 787-8 Dreamliner A7-BCF MUC 2015 03.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Qatar_Airways_Boeing_787-8_Dreamliner_A7-BCF_MUC_2015_03.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Qatar_Airways_Boeing_787-8_Dreamliner_A7-BCF_MUC_2015_03.jpg/960px-Qatar_Airways_Boeing_787-8_Dreamliner_A7-BCF_MUC_2015_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 540,
+      "author": "Julian Herzog ( Website )",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "date": "Taken on 20 February 2015, 10:52:36",
+      "caption": "Qatar Airways Boeing 787-8 Dreamliner (reg. A7-BCF, msn 38324/109) at Munich Airport (IATA: MUC; ICAO: EDDM).",
+      "found": "2026-12-03T21:25:36.9449322+00:00"
     }
   ],
-  "updated": "2026-12-03T21:15:34.9458741+00:00"
+  "updated": "2026-12-03T21:25:36.9449322+00:00"
 }
