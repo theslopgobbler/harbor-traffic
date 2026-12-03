@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T21:05:34.7102157+00:00",
+  "updated": "2026-12-03T21:15:34.9458741+00:00",
   "buoy": {
     "station": "46211",
     "name": "Grays Harbor buoy",
@@ -10,18 +10,18 @@
     "waterF": 53.6
   },
   "bar": {
-    "issued": "2026-12-03T09:30:00+00:00",
-    "text": "...SMALL CRAFT ADVISORY IN EFFECT FROM 1 PM PST THIS AFTERNOON THROUGH FRIDAY MORNING... Combined seas around 8 ft, increasing to 10 to 12 feet tonight. Bar conditions moderate becoming rough tonight. Maximum ebb currents will occur around 1215 PM Thursday, 1230 AM Friday, and 100 PM Friday.",
+    "issued": "2026-12-03T21:02:00+00:00",
+    "text": "...SMALL CRAFT ADVISORY IN EFFECT THROUGH FRIDAY MORNING... Combined seas around 8 to 9 ft, increasing to 10 to 12 feet this evening. Bar conditions moderate becoming rough tonight. Maximum ebb currents will occur around 1230 AM Friday, 100 PM Friday, and 130 AM Saturday.",
     "conditions": "moderate becoming rough tonight",
-    "seas": "around 8 ft, increasing to 10 to 12 feet tonight",
+    "seas": "around 8 to 9 ft, increasing to 10 to 12 feet this evening",
     "ebb": null
   },
   "alerts": [
     {
       "event": "Small Craft Advisory",
-      "area": "Grays Harbor Bar",
-      "ends": "2026-12-04T18:00:00+00:00",
-      "headline": "Small Craft Advisory issued December 3 at 12:51PM PST until December 4 at 10:00AM PST by NWS Seattle WA"
+      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm",
+      "ends": "2026-12-06T06:00:00+00:00",
+      "headline": "Small Craft Advisory issued December 3 at 1:04PM PST until December 5 at 10:00PM PST by NWS Portland OR"
     },
     {
       "event": "Small Craft Advisory",
@@ -31,9 +31,9 @@
     },
     {
       "event": "Small Craft Advisory",
-      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm",
-      "ends": "2026-12-05T00:00:00+00:00",
-      "headline": "Small Craft Advisory issued December 3 at 12:30AM PST until December 4 at 4:00PM PST by NWS Portland OR"
+      "area": "Grays Harbor Bar",
+      "ends": "2026-12-04T18:00:00+00:00",
+      "headline": "Small Craft Advisory issued December 3 at 12:51PM PST until December 4 at 10:00AM PST by NWS Seattle WA"
     }
   ]
 }
