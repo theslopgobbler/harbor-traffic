@@ -254,7 +254,8 @@
     "Donlan Paul Vendley GLASAIR II FT": "2026-12-02T23:16:15.286219+00:00",
     "Cessna 182M": "2026-12-02T23:26:10.4809698+00:00",
     "Cessna 150G": "2026-12-02T23:46:12.1463487+00:00",
-    "Cessna 172M Skyhawk": "2026-12-02T23:46:12.1463487+00:00"
+    "Cessna 172M Skyhawk": "2026-12-02T23:46:12.1463487+00:00",
+    "Piper PA-23 Aztec 250F": "2026-12-03T00:36:10.8745606+00:00"
   },
   "candidates": [
     {
@@ -15348,7 +15349,63 @@
       "date": "2010-08-29 00:00:11",
       "caption": "VH-DXE Cessna 172M Skyhawk c/n 17262248 - Day 2 Watts Bridge Airfield Festival of Flight 'The Vintage Experience' 2010. File: VH-DXE_YWSG_20100829_3529",
       "found": "2026-12-02T23:46:12.1463487+00:00"
+    },
+    {
+      "model": "Piper PA-23 Aztec 250F",
+      "file": "File:Israel-04535 - Piper PA-23 Aztec 250F (33621782586).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Israel-04535_-_Piper_PA-23_Aztec_250F_(33621782586).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Israel-04535_-_Piper_PA-23_Aztec_250F_%2833621782586%29.jpg/960px-Israel-04535_-_Piper_PA-23_Aztec_250F_%2833621782586%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Dennis G. Jarvis",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2016-10-03 03:02",
+      "caption": "Small plane (Piper PA-23 Aztec 250F) landing at Sde Dov Airport, near the Reading Power Station.",
+      "found": "2026-12-03T00:36:10.8745606+00:00"
+    },
+    {
+      "model": "Piper PA-23 Aztec 250F",
+      "file": "File:Piper PA-23-250F Aztec F 'Blue Crew' (N507JB, cn 27-7954051) (4-13-2024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-23-250F_Aztec_F_%27Blue_Crew%27_(N507JB,_cn_27-7954051)_(4-13-2024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Piper_PA-23-250F_Aztec_F_%27Blue_Crew%27_%28N507JB%2C_cn_27-7954051%29_%284-13-2024%29.jpg/960px-Piper_PA-23-250F_Aztec_F_%27Blue_Crew%27_%28N507JB%2C_cn_27-7954051%29_%284-13-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-04-13",
+      "caption": "Piper PA-23-250F Aztec F N507JB 'Blue Crew' at 2024 Sun 'n Fun, Lakeland Linder International Airport.",
+      "found": "2026-12-03T00:36:10.8745606+00:00"
+    },
+    {
+      "model": "Piper PA-23 Aztec 250F",
+      "file": "File:Piper PA-23-250F Aztec F (N2441M, cn 27-7954059) (11-10-2024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-23-250F_Aztec_F_(N2441M,_cn_27-7954059)_(11-10-2024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Piper_PA-23-250F_Aztec_F_%28N2441M%2C_cn_27-7954059%29_%2811-10-2024%29.jpg/960px-Piper_PA-23-250F_Aztec_F_%28N2441M%2C_cn_27-7954059%29_%2811-10-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-11-10",
+      "caption": "Piper PA-23-250F Aztec F (N2441M, cn 27-7954059) at 2024 Stuart Air Show, Witham Field.",
+      "found": "2026-12-03T00:36:10.8745606+00:00"
+    },
+    {
+      "model": "Piper PA-23 Aztec 250F",
+      "file": "File:Piper PA-23-250F Aztec F (N6645A, cn 27-7954029) (2-12-2026).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-23-250F_Aztec_F_(N6645A,_cn_27-7954029)_(2-12-2026).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Piper_PA-23-250F_Aztec_F_%28N6645A%2C_cn_27-7954029%29_%282-12-2026%29.jpg/960px-Piper_PA-23-250F_Aztec_F_%28N6645A%2C_cn_27-7954029%29_%282-12-2026%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2026-02-12",
+      "caption": "Piper PA-23-250F Aztec F (N6645A, cn 27-7954029) at Daytona Beach International Airport.",
+      "found": "2026-12-03T00:36:10.8745606+00:00"
     }
   ],
-  "updated": "2026-12-03T00:26:06.5155434+00:00"
+  "updated": "2026-12-03T00:36:10.8745606+00:00"
 }
