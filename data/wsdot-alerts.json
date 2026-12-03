@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T19:25:46.2762128+00:00",
+  "updated": "2026-12-03T19:35:39.7139283+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -225,6 +225,27 @@
           47.6917
         ]
       ]
+    },
+    {
+      "id": 728561,
+      "kind": "work",
+      "category": "Road work",
+      "priority": "High",
+      "headline": "Road work on US 101 both directions at milepost 361 near SR 8 beginning at 8:31 am on December 3, 2026 until about 3:00 pm.",
+      "description": "",
+      "link": null,
+      "road": "101",
+      "roadLabel": "US 101",
+      "direction": "B",
+      "milepost": 361.0,
+      "lat": 47.061876069,
+      "lon": -123.015492053,
+      "lat2": 0,
+      "lon2": 0,
+      "county": "Thurston",
+      "start": "2026-12-03T16:31:00.0000000+00:00",
+      "end": "2026-12-03T23:00:00.0000000+00:00",
+      "updated": "2026-12-03T16:32:59.9200000+00:00"
     },
     {
       "id": 718841,
@@ -736,27 +757,6 @@
       "start": "2025-01-13T18:36:00.0000000+00:00",
       "end": "2026-12-31T18:36:00.0000000+00:00",
       "updated": "2025-01-13T18:39:15.4830000+00:00"
-    },
-    {
-      "id": 728561,
-      "kind": "work",
-      "category": "Road work",
-      "priority": "High",
-      "headline": "Road work on US 101 both directions at milepost 361 near SR 8 beginning at 8:31 am on December 3, 2026 until about 3:00 pm.",
-      "description": "",
-      "link": null,
-      "road": "101",
-      "roadLabel": "US 101",
-      "direction": "B",
-      "milepost": 361.0,
-      "lat": 47.061876069,
-      "lon": -123.015492053,
-      "lat2": 0,
-      "lon2": 0,
-      "county": "Thurston",
-      "start": "2026-12-03T16:31:00.0000000+00:00",
-      "end": "2026-12-03T23:00:00.0000000+00:00",
-      "updated": "2026-12-03T16:32:59.9200000+00:00"
     },
     {
       "id": 584226,
