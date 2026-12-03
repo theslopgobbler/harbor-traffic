@@ -255,7 +255,8 @@
     "Cessna 182M": "2026-12-02T23:26:10.4809698+00:00",
     "Cessna 150G": "2026-12-02T23:46:12.1463487+00:00",
     "Cessna 172M Skyhawk": "2026-12-02T23:46:12.1463487+00:00",
-    "Piper PA-23 Aztec 250F": "2026-12-03T00:36:10.8745606+00:00"
+    "Piper PA-23 Aztec 250F": "2026-12-03T00:36:10.8745606+00:00",
+    "Cessna 172": "2026-12-03T01:06:09.6364838+00:00"
   },
   "candidates": [
     {
@@ -15405,7 +15406,91 @@
       "date": "2026-02-12",
       "caption": "Piper PA-23-250F Aztec F (N6645A, cn 27-7954029) at Daytona Beach International Airport.",
       "found": "2026-12-03T00:36:10.8745606+00:00"
+    },
+    {
+      "model": "Cessna 172",
+      "file": "File:702 Helicopters Cessna 172 Skyhawk N19804.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:702_Helicopters_Cessna_172_Skyhawk_N19804.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/702_Helicopters_Cessna_172_Skyhawk_N19804.jpg/960px-702_Helicopters_Cessna_172_Skyhawk_N19804.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Noah Wulf",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2019-11-13 17:31:36",
+      "caption": "A Cessna 172 Skyhawk (N19804) of 702 Helicopters on approach for North Las Vegas Airport.",
+      "found": "2026-12-03T01:06:09.6364838+00:00"
+    },
+    {
+      "model": "Cessna 172",
+      "file": "File:CC-STA (Cessna 172 of the Temuco Air club).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:CC-STA_(Cessna_172_of_the_Temuco_Air_club).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/CC-STA_%28Cessna_172_of_the_Temuco_Air_club%29.jpg/960px-CC-STA_%28Cessna_172_of_the_Temuco_Air_club%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 540,
+      "author": "TRTPUWU",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "date": "2024-03-02 12:32:15",
+      "caption": "A picture of the left side of a cessna 172 operated by the temuco air club)",
+      "found": "2026-12-03T01:06:09.6364838+00:00"
+    },
+    {
+      "model": "Cessna 172",
+      "file": "File:Cessna, Strausberg (P1090026).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna,_Strausberg_(P1090026).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Cessna%2C_Strausberg_%28P1090026%29.jpg/960px-Cessna%2C_Strausberg_%28P1090026%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "Matti Blume",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2019-06-08 13:05:50",
+      "caption": "Cessna 172 at Strausberg airfield",
+      "found": "2026-12-03T01:06:09.6364838+00:00"
+    },
+    {
+      "model": "Cessna 172",
+      "file": "File:Cessna 172 - S2-AFH - Galaxy Flying Academy Ltd - HSIA.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_172_-_S2-AFH_-_Galaxy_Flying_Academy_Ltd_-_HSIA.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Cessna_172_-_S2-AFH_-_Galaxy_Flying_Academy_Ltd_-_HSIA.jpg/960px-Cessna_172_-_S2-AFH_-_Galaxy_Flying_Academy_Ltd_-_HSIA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 540,
+      "author": "Md Shaifuzzaman Ayon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2021-10-13",
+      "caption": "Cessna 172 - S2-AFH - Galaxy Flying Academy Ltd - HSIA.",
+      "found": "2026-12-03T01:06:09.6364838+00:00"
+    },
+    {
+      "model": "Cessna 172",
+      "file": "File:Cessna 172 Skyhawk, S2-AFH.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_172_Skyhawk,_S2-AFH.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Cessna_172_Skyhawk%2C_S2-AFH.jpg/960px-Cessna_172_Skyhawk%2C_S2-AFH.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 564,
+      "author": "Md Shaifuzzaman",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2019-08-25 12:11:43",
+      "caption": "Cessna 172 Skyhawk, S2-AFH",
+      "found": "2026-12-03T01:06:09.6364838+00:00"
+    },
+    {
+      "model": "Cessna 172",
+      "file": "File:Cessna 172 Skyhawk.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_172_Skyhawk.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Cessna_172_Skyhawk.jpg/960px-Cessna_172_Skyhawk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "Oleg Yunakov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2025-03-26 18:53:09",
+      "caption": "Cessna 172 Skyhawk",
+      "found": "2026-12-03T01:06:09.6364838+00:00"
     }
   ],
-  "updated": "2026-12-03T00:56:12.7336901+00:00"
+  "updated": "2026-12-03T01:06:09.6364838+00:00"
 }
