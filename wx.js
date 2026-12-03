@@ -1073,6 +1073,16 @@
   // ---- boat photos: your own (ships/photos.json, made by scripts/ship-photos.ps1, plus a few from Wikimedia Commons
   // added by hand) and Commons photos the collector found that you approved on the stats page (the relay keeps
   // the yes/no list). Shown in the boat's popup with the photographer's credit and license.
+  // (Dec 3) photos are picked automatically now, no review: per boat / per model, your own photo if you gave one (it
+  // replaces the rest); else ones you said USE to; else the first one the collector found that you haven't turned down
+  // and that looks right (the boat's name, or most of the model's name, is in the file name or caption). Same rule in
+  // stats.html, which lists what's on the map with a DON'T USE button (the next one takes its place)
+  const PH_SKIP = new Set(['MV', 'THE', 'OF', 'FV', 'USCGC', 'SS', 'MS', 'M', 'V', 'F', 'LR', 'ER', 'SR', 'STD', 'AIRCRAFT']);
+  const phNorm = (s) => String(s || '').toUpperCase().replace(/[^A-Z0-9]+/g, ' ').trim();
+  const phToks = (s) => phNorm(s).split(' ').filter((t) => t.length >= 2 && !PH_SKIP.has(t));
+  const phText = (c) => ` ${phNorm(String(c.file || '').replace(/^File:/, '') + ' ' + (c.caption || ''))} `;
+  const phLooksRight = (c, name, all) => { const t = phToks(name); if (!t.length) return false; const x = phText(c);
+  const hit = t.filter((w) => x.includes(` ${w} `)).length; return all ? hit === t.length : hit / t.length >= 0.5; };
   let shipPhotos = {}, photosAt = 0;
   const safeUrl = (u) => (/^(ships\/[\w.-]+|https:\/\/(upload|thumb)\.wikimedia\.org\/[^\s"'<>]+)$/.test(u || '') ? u : null);
   async function loadShipPhotos() {
@@ -1084,12 +1094,16 @@
       relay ? fetch(`${relay}/ship-photos`, { cache: 'no-store' }).then((r) => (r.ok ? r.json() : {})).catch(() => ({})) : {}]);
     const out = {};
     for (const [mmsi, list] of Object.entries(own.photos || {})) out[mmsi] = [...list];
-    const yes = new Set((dec.decisions || []).filter((d) => d.ok).map((d) => `${d.mmsi}|${d.file}`));
-    for (const c of cand.candidates || []) {
-      if (!yes.has(`${c.mmsi}|${c.file}`)) continue;
-      const have = (out[c.mmsi] ||= []);
-      if (!have.some((p) => p.file === c.file)) have.push({ src: c.thumb, w: c.w, h: c.h, caption: c.caption, credit: c.author, license: c.license,
-        licenseUrl: c.licenseUrl, page: c.page, file: c.file, source: 'commons' });
+    const ok = new Map((dec.decisions || []).map((d) => [`${d.mmsi}|${d.file}`, d.ok]));
+    const by = {};
+    for (const c of cand.candidates || []) (by[c.mmsi] ||= []).push(c);
+    const ph = (c) => ({ src: c.thumb, w: c.w, h: c.h, caption: c.caption, credit: c.author, license: c.license,
+      licenseUrl: c.licenseUrl, page: c.page, file: c.file, source: 'commons' });
+    for (const [mmsi, list] of Object.entries(by)) {
+      if (out[mmsi]?.length) continue; // (your own photo wins)
+      const yes = list.filter((c) => ok.get(`${mmsi}|${c.file}`));
+      const pick = yes.length ? yes : list.filter((c) => ok.get(`${mmsi}|${c.file}`) == null && phLooksRight(c, c.ship, true)).slice(0, 1);
+      if (pick.length) out[mmsi] = pick.map(ph);
     }
     shipPhotos = out;
   }

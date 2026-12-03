@@ -192,8 +192,9 @@
     <section id="shipSec">
       <h1 style="margin-top:36px">SHIP PHOTOS · FROM WIKIMEDIA COMMONS</h1>
       <p class="note">Free photos the collector found for boats it has heard (filed on Commons under the boat's name or IMO number).
-        Nothing shows on the map until you say USE. Check that it's really this boat (names get reused) and that the photo is any good.
-        Your own photos go in harbor-traffic/photos/ instead (see scripts/ship_photos.py).</p>
+        Picked automatically (Dec 3): the first one whose file name or caption has the boat's name, unless you said USE to others.
+        DON'T USE takes one off and the next one goes up. Your own photo for a boat replaces these (harbor-traffic/photos/, see
+        scripts/ship_photos.py).</p>
       <div class="msg" id="shipMsg"></div>
       <div id="shipPending" class="shots"></div>
       <div id="shipDone">
@@ -206,8 +207,8 @@
     <section id="planeSec">
       <h1 style="margin-top:36px">AIRCRAFT PHOTOS · FOR REFERENCE, FROM WIKIMEDIA COMMONS</h1>
       <p class="note">One set per model (all Black Hawks share one), shown in the aircraft's popup as "for reference (same type,
-        not this aircraft)". The collector searches Commons for models it has seen, two a run. Nothing shows until you say USE.
-        Pick photos that clearly show the model, and skip any that look like the very aircraft that flies here.</p>
+        not this aircraft)". The collector searches Commons for models it has seen, two a run. Picked automatically (Dec 3): the
+        first one naming most of the model, unless you said USE to others. DON'T USE takes one off and the next one goes up.</p>
       <div class="msg" id="planeMsg"></div>
       <div id="planePending" class="shots"></div>
       <div>
@@ -413,7 +414,17 @@
         <td>${map(s.lat, s.lon)}</td></tr>`).join('') || '<tr><td colspan="4">NONE YET (THE LIST OF BOATS STARTED OCT 4)</td></tr>';
     } catch { $('#goneBoatSum').textContent = 'BOATS (NOT AVAILABLE YET)'; }
   }
-  // ---- ship photos to review: what the collector found on Commons, minus what's already decided or on the map
+  // (Dec 3) photos are picked automatically now, no review: per boat / per model, your own photo if you gave one (it
+  // replaces the rest); else ones you said USE to; else the first one the collector found that you haven't turned down
+  // and that looks right (the boat's name, or most of the model's name, is in the file name or caption). Same rule in
+  // stats.html, which lists what's on the map with a DON'T USE button (the next one takes its place)
+  const PH_SKIP = new Set(['MV', 'THE', 'OF', 'FV', 'USCGC', 'SS', 'MS', 'M', 'V', 'F', 'LR', 'ER', 'SR', 'STD', 'AIRCRAFT']);
+  const phNorm = (s) => String(s || '').toUpperCase().replace(/[^A-Z0-9]+/g, ' ').trim();
+  const phToks = (s) => phNorm(s).split(' ').filter((t) => t.length >= 2 && !PH_SKIP.has(t));
+  const phText = (c) => ` ${phNorm(String(c.file || '').replace(/^File:/, '') + ' ' + (c.caption || ''))} `;
+  const phLooksRight = (c, name, all) => { const t = phToks(name); if (!t.length) return false; const x = phText(c);
+  const hit = t.filter((w) => x.includes(` ${w} `)).length; return all ? hit === t.length : hit / t.length >= 0.5; };
+  // ---- ship photos: what the collector found on Commons, and which one the map shows for each boat
   let shipData = null;
   async function loadShipReview() {
     if (!key || $('#out').hidden) return;
@@ -434,15 +445,20 @@
       <b>${esc(c.ship)}</b><span class="d">MMSI ${esc(c.mmsi)} · ${esc(c.author || 'unknown')} · ${esc(c.license)}${c.date ? ' · ' + esc(c.date) : ''}</span>
       ${c.caption ? `<span class="d">${esc(c.caption)}</span>` : ''}<div class="btns">${buttons}</div></div>`;
     const btn = (c, ok, label) => `<button type="button" data-ship-photo="${esc(c.file)}" data-mmsi="${esc(c.mmsi)}" data-ok="${ok}">${label}</button>`;
-    const pending = d.cand.filter((c) => !onMap(c) && !(`${c.mmsi}|${c.file}` in d.dec));
-    const used = d.cand.filter((c) => d.dec[`${c.mmsi}|${c.file}`] === 1);
+    // (no review queue since Dec 3: the map picks, as in wx.js; listed here is what it shows, with DON'T USE)
+    const by = {}; for (const c of d.cand) (by[c.mmsi] ||= []).push(c);
+    const used = [];
+    for (const [mmsi, list] of Object.entries(by)) {
+      if ((d.own[mmsi] || []).length) continue;
+      const yes = list.filter((c) => d.dec[`${mmsi}|${c.file}`] === 1);
+      used.push(...(yes.length ? yes : list.filter((c) => !(`${mmsi}|${c.file}` in d.dec) && phLooksRight(c, c.ship, true)).slice(0, 1)));
+    }
     const no = d.cand.filter((c) => d.dec[`${c.mmsi}|${c.file}`] === 0);
-    $('#shipPending').innerHTML = pending.map((c) => card(c, btn(c, 1, 'USE') + btn(c, 0, 'DON\'T USE'))).join('')
-      || '<p class="note">NOTHING NEW TO REVIEW. THE COLLECTOR LOOKS UP A FEW BOATS EACH RUN, AND EACH ONE AGAIN MONTHLY.</p>';
+    $('#shipPending').innerHTML = '';
     // decided ones: one short row each (small picture, boat, credit, one button), folded away until opened
     const row = (c, button) => `<tr><td class="thumb"><a href="${esc(c.page)}" target="_blank" rel="noopener"><img src="${esc(c.thumb)}" alt="" loading="lazy"></a></td>
       <td class="left">${esc(c.ship)}<br><span class="d">MMSI ${esc(c.mmsi)} · ${esc(c.author || 'unknown')}</span></td><td>${button}</td></tr>`;
-    $('#shipUsed').innerHTML = used.map((c) => row(c, btn(c, 'null', 'TAKE OFF'))).join('') || '<tr><td class="left d">NONE YET (BESIDES ONES ADDED BY HAND).</td></tr>';
+    $('#shipUsed').innerHTML = used.map((c) => row(c, btn(c, 0, 'DON\'T USE'))).join('') || '<tr><td class="left d">NONE YET (BESIDES ONES ADDED BY HAND).</td></tr>';
     $('#shipNo').innerHTML = no.map((c) => row(c, btn(c, 'null', 'REVIEW AGAIN'))).join('');
     $('#shipUsedSum').textContent = `ON THE MAP (${used.length})`;
     $('#shipNoSum').textContent = `TURNED DOWN (${no.length})`;
@@ -480,13 +496,18 @@
       <b>${esc(c.model)}</b><span class="d">${esc(c.author || 'unknown')} · ${esc(c.license)}${c.date ? ' · ' + esc(c.date) : ''}</span>
       ${c.caption ? `<span class="d">${esc(c.caption)}</span>` : ''}<div class="btns">${buttons}</div></div>`;
     const btn = (c, ok, label) => `<button type="button" data-plane-photo="${esc(c.file)}" data-model="${esc(c.model)}" data-ok="${ok}">${label}</button>`;
-    const pending = d.cand.filter((c) => !(k(c) in d.dec));
-    const used = d.cand.filter((c) => d.dec[k(c)] === 1), no = d.cand.filter((c) => d.dec[k(c)] === 0);
-    $('#planePending').innerHTML = pending.map((c) => card(c, btn(c, 1, 'USE') + btn(c, 0, 'DON\'T USE'))).join('')
-      || '<p class="note">NOTHING NEW TO REVIEW. THE COLLECTOR LOOKS UP TWO AIRCRAFT MODELS EACH RUN, AND EACH ONE AGAIN EVERY 60 DAYS.</p>';
+    // (no review queue since Dec 3: the map picks, as in air.js; listed here is what it shows, with DON'T USE)
+    const by = {}; for (const c of d.cand) (by[c.model] ||= []).push(c);
+    const used = [];
+    for (const [model, list] of Object.entries(by)) {
+      const yes = list.filter((c) => d.dec[k(c)] === 1);
+      used.push(...(yes.length ? yes : list.filter((c) => !(k(c) in d.dec) && phLooksRight(c, model, false)).slice(0, 1)));
+    }
+    const no = d.cand.filter((c) => d.dec[k(c)] === 0);
+    $('#planePending').innerHTML = '';
     const row = (c, button) => `<tr><td class="thumb"><a href="${esc(c.page)}" target="_blank" rel="noopener"><img src="${esc(c.thumb)}" alt="" loading="lazy"></a></td>
       <td class="left">${esc(c.model)}<br><span class="d">${esc(c.author || 'unknown')}</span></td><td>${button}</td></tr>`;
-    $('#planeUsed').innerHTML = used.map((c) => row(c, btn(c, 'null', 'TAKE OFF'))).join('') || '<tr><td class="left d">NONE YET (BESIDES ONES ADDED BY HAND).</td></tr>';
+    $('#planeUsed').innerHTML = used.map((c) => row(c, btn(c, 0, 'DON\'T USE'))).join('') || '<tr><td class="left d">NONE YET (BESIDES ONES ADDED BY HAND).</td></tr>';
     $('#planeNo').innerHTML = no.map((c) => row(c, btn(c, 'null', 'REVIEW AGAIN'))).join('');
     $('#planeUsedSum').textContent = `ON THE MAP (${used.length})`;
     $('#planeNoSum').textContent = `TURNED DOWN (${no.length})`;
