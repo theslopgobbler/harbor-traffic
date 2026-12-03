@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-03T06:36:19.1143200+00:00",
+  "updated": "2026-12-03T06:46:19.3613300+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "a89953",
+      "flight": "QXE2461",
+      "reg": "N653QX",
+      "type": "E75L",
+      "cat": "A3",
+      "alt": 14825,
+      "gs": 313.7,
+      "track": 260.09,
+      "rate": 1792,
+      "lat": 47.31341,
+      "lon": -122.77074,
+      "squawk": "4624",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
