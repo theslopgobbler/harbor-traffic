@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T15:26:10.2464308+00:00",
+  "updated": "2026-12-03T15:35:36.1604996+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,12 +8,12 @@
       "reg": "N5588F",
       "type": "P28A",
       "cat": "A1",
-      "alt": 2850,
-      "gs": 62.2,
-      "track": 152.2,
-      "rate": 128,
-      "lat": 46.74464,
-      "lon": -123.01014,
+      "alt": 2600,
+      "gs": 121.8,
+      "track": 17.69,
+      "rate": -64,
+      "lat": 46.70758,
+      "lon": -123.00671,
       "squawk": "1200",
       "emergency": "none",
       "mil": false
