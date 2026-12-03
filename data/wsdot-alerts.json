@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T09:16:10.2816316+00:00",
+  "updated": "2026-12-03T09:26:08.8112252+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -694,27 +694,6 @@
       "start": "2025-01-13T18:36:00.0000000+00:00",
       "end": "2026-12-31T18:36:00.0000000+00:00",
       "updated": "2025-01-13T18:39:15.4830000+00:00"
-    },
-    {
-      "id": 728520,
-      "kind": "work",
-      "category": "Road work",
-      "priority": "High",
-      "headline": "Road work on SR 105 southbound at milepost 48 near S Boone St beginning at 9:55 pm on December 2, 2026 until about 6:30 am on December 3, 2026.",
-      "description": "",
-      "link": null,
-      "road": "105",
-      "roadLabel": "SR 105",
-      "direction": "S",
-      "milepost": 48.0,
-      "lat": 46.960305848,
-      "lon": -123.803635905,
-      "lat2": 0,
-      "lon2": 0,
-      "county": "Grays Harbor",
-      "start": "2026-12-03T05:55:00.0000000+00:00",
-      "end": "2026-12-03T14:30:00.0000000+00:00",
-      "updated": "2026-12-03T05:57:49.5900000+00:00"
     },
     {
       "id": 728504,
