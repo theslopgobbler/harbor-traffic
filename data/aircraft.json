@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T15:06:15.6937363+00:00",
+  "updated": "2026-12-03T15:16:12.1739065+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,13 +8,29 @@
       "reg": "N5588F",
       "type": "P28A",
       "cat": "A1",
-      "alt": 2725,
-      "gs": 123.0,
-      "track": 315.0,
-      "rate": 192,
-      "lat": 46.77629,
-      "lon": -122.97416,
+      "alt": 2675,
+      "gs": 125.9,
+      "track": 340.99,
+      "rate": 0,
+      "lat": 46.75534,
+      "lon": -122.97861,
       "squawk": "1200",
+      "emergency": "none",
+      "mil": false
+    },
+    {
+      "hex": "a9afa0",
+      "flight": "TDY1992",
+      "reg": "N723KP",
+      "type": "PC12",
+      "cat": "A1",
+      "alt": 13350,
+      "gs": 282.3,
+      "track": 21.84,
+      "rate": -960,
+      "lat": 46.8916,
+      "lon": -122.84004,
+      "squawk": "4742",
       "emergency": "none",
       "mil": false
     }
