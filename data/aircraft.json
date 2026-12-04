@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T17:25:34.7521459+00:00",
+  "updated": "2026-12-04T17:35:38.8613522+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,29 +8,13 @@
       "reg": "N3041B",
       "type": "P32R",
       "cat": "A1",
-      "alt": 3725,
-      "gs": 132.8,
-      "track": 219.81,
-      "rate": 0,
-      "lat": 46.92638,
-      "lon": -122.958,
+      "alt": 3450,
+      "gs": 108.2,
+      "track": 253.91,
+      "rate": 640,
+      "lat": 46.65782,
+      "lon": -123.06947,
       "squawk": "4651",
-      "emergency": "none",
-      "mil": false
-    },
-    {
-      "hex": "a0efca",
-      "flight": "GFY164",
-      "reg": "N16ES",
-      "type": "DA42",
-      "cat": "A1",
-      "alt": 1850,
-      "gs": 142.8,
-      "track": 39.6,
-      "rate": -704,
-      "lat": 47.36113,
-      "lon": -122.77046,
-      "squawk": "4617",
       "emergency": "none",
       "mil": false
     }
