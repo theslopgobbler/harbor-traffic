@@ -1,939 +1,207 @@
 {
-  "updated": "2026-12-04T21:15:35.1144707+00:00",
+  "updated": "2026-12-04T21:25:32.0316660+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
-      "id": 728709,
+      "id": 693084,
+      "kind": "work",
+      "category": "Construction",
+      "priority": "Medium",
+      "headline": "The temporary traffic lights on SR 109 near Canyon Way have been removed for winter. Travelers will see a temporary speed limit of 40 mph between mileposts 36.19 and 36.63. The new speed limit is enforceable as soon as signs are uncovered. Work is scheduled to resume in spring 2027. Read more on the project webpage.",
+      "description": "",
+      "link": "https://wsdot.wa.gov/construction-planning/search-projects/sr-109-ocean-city-taholah-remove-fish-barriers",
+      "road": "109",
+      "roadLabel": "SR 109",
+      "direction": "B",
+      "milepost": 36.3,
+      "lat": 47.298400431,
+      "lon": -124.245612655,
+      "lat2": 47.299438615,
+      "lon2": -124.247091536,
+      "county": null,
+      "start": "2026-04-08T14:05:00.0000000+00:00",
+      "end": "2026-12-31T15:05:00.0000000+00:00",
+      "updated": "2026-11-20T20:35:39.9670000+00:00",
+      "path": [
+        [
+          -124.2456,
+          47.2984
+        ],
+        [
+          -124.24624,
+          47.29884
+        ],
+        [
+          -124.24674,
+          47.29919
+        ],
+        [
+          -124.24706,
+          47.29942
+        ],
+        [
+          -124.24706,
+          47.29942
+        ]
+      ]
+    },
+    {
+      "id": 692593,
+      "kind": "work",
+      "category": "Maintenance",
+      "priority": "High",
+      "headline": "Reduced speeds and one-way alternating traffic controlled by a signal is in place until further notice on US 101 near Cedar Creek at milepost 165.",
+      "description": "",
+      "link": null,
+      "road": "101",
+      "roadLabel": "US 101",
+      "direction": "B",
+      "milepost": 164.95,
+      "lat": 47.710427666,
+      "lon": -124.410772805,
+      "lat2": 0,
+      "lon2": 0,
+      "county": null,
+      "start": "2026-04-03T13:36:00.0000000+00:00",
+      "end": "2026-12-31T16:00:00.0000000+00:00",
+      "updated": "2026-04-03T13:43:00.9300000+00:00"
+    },
+    {
+      "id": 698910,
+      "kind": "work",
+      "category": "Construction",
+      "priority": "Medium",
+      "headline": "Expect daytime single-lane alternating traffic on SR 109 at milepost 33.8 north of Moclips. Crews are working on landscaping and other final touches for a fish passage project. Read more on the project webpage.",
+      "description": "",
+      "link": "https://wsdot.wa.gov/construction-planning/search-projects/sr-109-ocean-city-taholah-remove-fish-barriers",
+      "road": "109",
+      "roadLabel": "SR 109",
+      "direction": "B",
+      "milepost": 33.87,
+      "lat": 47.266481174,
+      "lon": -124.2255995,
+      "lat2": 0,
+      "lon2": 0,
+      "county": null,
+      "start": "2026-05-20T20:40:00.0000000+00:00",
+      "end": "2026-12-31T21:40:00.0000000+00:00",
+      "updated": "2026-10-27T17:29:08.9430000+00:00"
+    },
+    {
+      "id": 728673,
       "kind": "work",
       "category": "Road work",
       "priority": "High",
-      "headline": "Road work on US 12 eastbound from milepost 15 near Monte Brady Rd [East-End] to milepost 10 near Montesano West City Limits beginning at 11:31 am on December 4, 2026 until about 3:30 pm.",
+      "headline": "Road work on US 101 at milepost 189.37 near Mansfield Rd beginning at 7:57 am on December 4, 2026 until about 4:00 pm.",
       "description": "",
       "link": null,
-      "road": "012",
-      "roadLabel": "US 12",
-      "direction": "E",
-      "milepost": 15.0,
-      "lat": 46.99495971,
-      "lon": -123.509270985,
-      "lat2": 46.97316175,
-      "lon2": -123.609480717,
-      "county": "Grays Harbor",
-      "start": "2026-12-04T19:31:00.0000000+00:00",
-      "end": "2026-12-04T23:30:00.0000000+00:00",
-      "updated": "2026-12-04T19:31:42.4970000+00:00",
+      "road": "101",
+      "roadLabel": "US 101",
+      "direction": null,
+      "milepost": 189.37,
+      "lat": 47.927885608,
+      "lon": -124.409487237,
+      "lat2": 0,
+      "lon2": 0,
+      "county": "Clallam",
+      "start": "2026-12-04T15:57:00.0000000+00:00",
+      "end": "2026-12-05T00:00:00.0000000+00:00",
+      "updated": "2026-12-04T15:58:13.3100000+00:00"
+    },
+    {
+      "id": 698912,
+      "kind": "work",
+      "category": "Construction",
+      "priority": "Medium",
+      "headline": "Expect daytime single-lane alternating on SR 109 at milepost 37 near Taholah. Crews are working on landscaping and other final touches for a fish passage project. Read more on the project webpage.",
+      "description": "",
+      "link": "https://wsdot.wa.gov/construction-planning/search-projects/sr-109-ocean-city-taholah-remove-fish-barriers",
+      "road": "109",
+      "roadLabel": "SR 109",
+      "direction": "B",
+      "milepost": 37.43,
+      "lat": 47.3103662,
+      "lon": -124.261741123,
+      "lat2": 0,
+      "lon2": 0,
+      "county": null,
+      "start": "2026-05-20T20:52:00.0000000+00:00",
+      "end": "2026-12-31T21:52:00.0000000+00:00",
+      "updated": "2026-10-27T17:24:59.6700000+00:00"
+    },
+    {
+      "id": 631745,
+      "kind": "work",
+      "category": "Maintenance",
+      "priority": "Medium",
+      "headline": "The climbing lane on northbound US 101 approaching Cosi Hill is closed.",
+      "description": "",
+      "link": null,
+      "road": "101",
+      "roadLabel": "US 101",
+      "direction": "N",
+      "milepost": 77.3,
+      "lat": 46.922830762,
+      "lon": -123.718605673,
+      "lat2": 0,
+      "lon2": 0,
+      "county": null,
+      "start": "2025-01-13T18:36:00.0000000+00:00",
+      "end": "2026-12-31T18:36:00.0000000+00:00",
+      "updated": "2025-01-13T18:39:15.4830000+00:00"
+    },
+    {
+      "id": 584226,
+      "kind": "work",
+      "category": "Construction",
+      "priority": "Medium",
+      "headline": "Expect daytime single-lane alternating traffic on US 101 at the Jefferson-Clallam county line. The speed limit is reduced to 25 mph between mileposts 184 and 185. Read more about this fish passage work on the project webpage.",
+      "description": "",
+      "link": "https://wsdot.wa.gov/construction-planning/search-projects/us-101-may-creek-vic-dowans-creek-rd-remove-fish-barrier",
+      "road": "101",
+      "roadLabel": "US 101",
+      "direction": "B",
+      "milepost": 184.51,
+      "lat": 47.879865785,
+      "lon": -124.350871258,
+      "lat2": 47.882385359,
+      "lon2": -124.352948325,
+      "county": null,
+      "start": "2024-02-29T19:18:00.0000000+00:00",
+      "end": "2026-12-31T19:18:00.0000000+00:00",
+      "updated": "2026-10-16T19:28:43.2900000+00:00",
       "path": [
         [
-          -123.50927,
-          46.99496
+          -124.35089,
+          47.8799
         ],
         [
-          -123.50566,
-          46.99635
+          -124.35156,
+          47.88062
         ],
         [
-          -123.5052,
-          46.99652
+          -124.3517,
+          47.88084
         ],
         [
-          -123.50455,
-          46.99676
+          -124.35189,
+          47.88102
         ],
         [
-          -123.50355,
-          46.9971
+          -124.35229,
+          47.8815
         ],
         [
-          -123.50254,
-          46.9974
+          -124.35237,
+          47.88162
         ],
         [
-          -123.50161,
-          46.99766
+          -124.35296,
+          47.88238
         ],
         [
-          -123.50076,
-          46.99788
-        ],
-        [
-          -123.50038,
-          46.99798
-        ],
-        [
-          -123.49952,
-          46.99823
-        ],
-        [
-          -123.499,
-          46.99837
-        ],
-        [
-          -123.49822,
-          46.99858
-        ],
-        [
-          -123.49757,
-          46.99875
-        ],
-        [
-          -123.49696,
-          46.99889
-        ],
-        [
-          -123.49638,
-          46.99902
-        ],
-        [
-          -123.49569,
-          46.99914
-        ],
-        [
-          -123.49504,
-          46.99926
-        ],
-        [
-          -123.49415,
-          46.99941
-        ],
-        [
-          -123.49257,
-          46.99967
-        ],
-        [
-          -123.49207,
-          46.99976
-        ],
-        [
-          -123.49107,
-          46.99993
-        ],
-        [
-          -123.49059,
-          46.99999
-        ],
-        [
-          -123.49023,
-          47.00002
-        ],
-        [
-          -123.49004,
-          47.00004
-        ],
-        [
-          -123.48956,
-          47.00007
-        ],
-        [
-          -123.48928,
-          47.00007
-        ],
-        [
-          -123.48883,
-          47.00006
-        ],
-        [
-          -123.48856,
-          47.00004
-        ],
-        [
-          -123.48811,
-          47.0
-        ],
-        [
-          -123.48772,
-          46.99996
-        ],
-        [
-          -123.48688,
-          46.99988
-        ],
-        [
-          -123.48586,
-          46.99977
-        ],
-        [
-          -123.48468,
-          46.99966
-        ],
-        [
-          -123.48347,
-          46.99953
-        ],
-        [
-          -123.48248,
-          46.99942
-        ],
-        [
-          -123.4818,
-          46.99935
-        ],
-        [
-          -123.48165,
-          46.99933
-        ],
-        [
-          -123.48164,
-          46.99946
-        ],
-        [
-          -123.48164,
-          46.99951
-        ],
-        [
-          -123.48219,
-          46.99958
-        ],
-        [
-          -123.48308,
-          46.99968
-        ],
-        [
-          -123.48384,
-          46.99976
-        ],
-        [
-          -123.48452,
-          46.99983
-        ],
-        [
-          -123.48505,
-          46.99989
-        ],
-        [
-          -123.48572,
-          46.99995
-        ],
-        [
-          -123.48654,
-          47.00003
-        ],
-        [
-          -123.48762,
-          47.00014
-        ],
-        [
-          -123.48813,
-          47.00018
-        ],
-        [
-          -123.4886,
-          47.00021
-        ],
-        [
-          -123.48918,
-          47.00023
-        ],
-        [
-          -123.4893,
-          47.00023
-        ],
-        [
-          -123.4898,
-          47.00022
-        ],
-        [
-          -123.49025,
-          47.00019
-        ],
-        [
-          -123.49061,
-          47.00016
-        ],
-        [
-          -123.49107,
-          47.0001
-        ],
-        [
-          -123.49157,
-          47.00003
-        ],
-        [
-          -123.49273,
-          46.99983
-        ],
-        [
-          -123.4943,
-          46.99957
-        ],
-        [
-          -123.4956,
-          46.99935
-        ],
-        [
-          -123.49631,
-          46.99922
-        ],
-        [
-          -123.49701,
-          46.99908
-        ],
-        [
-          -123.49765,
-          46.99892
-        ],
-        [
-          -123.4983,
-          46.99875
-        ],
-        [
-          -123.49903,
-          46.99856
-        ],
-        [
-          -123.49925,
-          46.9985
-        ],
-        [
-          -123.50071,
-          46.99808
-        ],
-        [
-          -123.5008,
-          46.99806
-        ],
-        [
-          -123.50149,
-          46.99787
-        ],
-        [
-          -123.50221,
-          46.99767
-        ],
-        [
-          -123.50294,
-          46.99747
-        ],
-        [
-          -123.50416,
-          46.99709
-        ],
-        [
-          -123.50467,
-          46.99693
-        ],
-        [
-          -123.50515,
-          46.99676
-        ],
-        [
-          -123.50581,
-          46.99652
-        ],
-        [
-          -123.50672,
-          46.99617
-        ],
-        [
-          -123.50985,
-          46.99498
-        ],
-        [
-          -123.5105,
-          46.99476
-        ],
-        [
-          -123.51124,
-          46.9945
-        ],
-        [
-          -123.51267,
-          46.99404
-        ],
-        [
-          -123.51373,
-          46.99374
-        ],
-        [
-          -123.51563,
-          46.99324
-        ],
-        [
-          -123.51569,
-          46.99322
-        ],
-        [
-          -123.51576,
-          46.99321
-        ],
-        [
-          -123.5175,
-          46.99276
-        ],
-        [
-          -123.5201,
-          46.99207
-        ],
-        [
-          -123.52378,
-          46.9911
-        ],
-        [
-          -123.52559,
-          46.99062
-        ],
-        [
-          -123.52672,
-          46.99032
-        ],
-        [
-          -123.52761,
-          46.9901
-        ],
-        [
-          -123.5289,
-          46.98985
-        ],
-        [
-          -123.53156,
-          46.98939
-        ],
-        [
-          -123.53203,
-          46.98931
-        ],
-        [
-          -123.53426,
-          46.98892
-        ],
-        [
-          -123.53543,
-          46.98869
-        ],
-        [
-          -123.53724,
-          46.98823
-        ],
-        [
-          -123.54001,
-          46.98753
-        ],
-        [
-          -123.54162,
-          46.98712
-        ],
-        [
-          -123.5437,
-          46.98658
-        ],
-        [
-          -123.54515,
-          46.98622
-        ],
-        [
-          -123.54739,
-          46.98564
-        ],
-        [
-          -123.54858,
-          46.98534
-        ],
-        [
-          -123.55026,
-          46.98492
-        ],
-        [
-          -123.55215,
-          46.98442
-        ],
-        [
-          -123.55286,
-          46.98425
-        ],
-        [
-          -123.55392,
-          46.98399
-        ],
-        [
-          -123.55418,
-          46.98393
-        ],
-        [
-          -123.55559,
-          46.98366
-        ],
-        [
-          -123.55628,
-          46.98355
-        ],
-        [
-          -123.55684,
-          46.98348
-        ],
-        [
-          -123.55698,
-          46.98347
-        ],
-        [
-          -123.55871,
-          46.98332
-        ],
-        [
-          -123.55922,
-          46.98327
-        ],
-        [
-          -123.56059,
-          46.98317
-        ],
-        [
-          -123.56272,
-          46.983
-        ],
-        [
-          -123.56295,
-          46.98298
-        ],
-        [
-          -123.56862,
-          46.98254
-        ],
-        [
-          -123.56978,
-          46.98242
-        ],
-        [
-          -123.57061,
-          46.98232
-        ],
-        [
-          -123.57135,
-          46.9822
-        ],
-        [
-          -123.57215,
-          46.98204
-        ],
-        [
-          -123.57256,
-          46.98195
-        ],
-        [
-          -123.57299,
-          46.98186
-        ],
-        [
-          -123.57514,
-          46.98134
-        ],
-        [
-          -123.57532,
-          46.9813
-        ],
-        [
-          -123.57694,
-          46.98092
-        ],
-        [
-          -123.57864,
-          46.9805
-        ],
-        [
-          -123.58067,
-          46.98003
-        ],
-        [
-          -123.58147,
-          46.97988
-        ],
-        [
-          -123.58258,
-          46.97977
-        ],
-        [
-          -123.58611,
-          46.97946
-        ],
-        [
-          -123.58665,
-          46.97942
-        ],
-        [
-          -123.59241,
-          46.97871
-        ],
-        [
-          -123.59276,
-          46.97866
-        ],
-        [
-          -123.59303,
-          46.9786
-        ],
-        [
-          -123.59344,
-          46.97852
-        ],
-        [
-          -123.59381,
-          46.97843
-        ],
-        [
-          -123.59417,
-          46.97834
-        ],
-        [
-          -123.59476,
-          46.97814
-        ],
-        [
-          -123.5951,
-          46.97799
-        ],
-        [
-          -123.59544,
-          46.97784
-        ],
-        [
-          -123.59564,
-          46.97775
-        ],
-        [
-          -123.5965,
-          46.97731
-        ],
-        [
-          -123.59763,
-          46.97674
-        ],
-        [
-          -123.59787,
-          46.97662
-        ],
-        [
-          -123.59817,
-          46.97647
-        ],
-        [
-          -123.59845,
-          46.97635
-        ],
-        [
-          -123.59881,
-          46.97623
-        ],
-        [
-          -123.59905,
-          46.97615
-        ],
-        [
-          -123.59943,
-          46.97603
-        ],
-        [
-          -123.59974,
-          46.97595
-        ],
-        [
-          -123.59999,
-          46.97589
-        ],
-        [
-          -123.60068,
-          46.97569
-        ],
-        [
-          -123.60125,
-          46.97554
-        ],
-        [
-          -123.60331,
-          46.97497
-        ],
-        [
-          -123.60484,
-          46.97452
-        ],
-        [
-          -123.60747,
-          46.9738
-        ],
-        [
-          -123.60804,
-          46.97365
-        ],
-        [
-          -123.60857,
-          46.97352
-        ],
-        [
-          -123.60867,
-          46.9735
-        ],
-        [
-          -123.60921,
-          46.97338
-        ],
-        [
-          -123.60972,
-          46.97332
-        ],
-        [
-          -123.60995,
-          46.9733
-        ],
-        [
-          -123.61023,
-          46.97327
-        ],
-        [
-          -123.61074,
-          46.97325
-        ],
-        [
-          -123.61126,
-          46.97324
-        ],
-        [
-          -123.61176,
-          46.97326
-        ],
-        [
-          -123.61208,
-          46.97328
-        ],
-        [
-          -123.61246,
-          46.97331
-        ],
-        [
-          -123.61278,
-          46.97335
-        ],
-        [
-          -123.61339,
-          46.97347
-        ],
-        [
-          -123.61372,
-          46.97354
-        ],
-        [
-          -123.61585,
-          46.97409
-        ],
-        [
-          -123.61661,
-          46.9743
-        ],
-        [
-          -123.61792,
-          46.97465
-        ],
-        [
-          -123.61917,
-          46.97498
-        ],
-        [
-          -123.62023,
-          46.97533
-        ],
-        [
-          -123.62086,
-          46.97552
-        ],
-        [
-          -123.62168,
-          46.97578
-        ],
-        [
-          -123.62206,
-          46.97589
-        ],
-        [
-          -123.62238,
-          46.976
-        ],
-        [
-          -123.62252,
-          46.97606
-        ],
-        [
-          -123.6226,
-          46.97611
-        ],
-        [
-          -123.62267,
-          46.97618
-        ],
-        [
-          -123.62271,
-          46.97625
-        ],
-        [
-          -123.62273,
-          46.97631
-        ],
-        [
-          -123.62272,
-          46.97639
-        ],
-        [
-          -123.62272,
-          46.97658
-        ],
-        [
-          -123.62178,
-          46.97656
-        ],
-        [
-          -123.6214,
-          46.97657
-        ],
-        [
-          -123.62132,
-          46.97657
-        ],
-        [
-          -123.62102,
-          46.97658
-        ],
-        [
-          -123.62103,
-          46.97634
-        ],
-        [
-          -123.62109,
-          46.97618
-        ],
-        [
-          -123.62129,
-          46.97588
-        ],
-        [
-          -123.62172,
-          46.97514
-        ],
-        [
-          -123.62196,
-          46.97471
-        ],
-        [
-          -123.62221,
-          46.97478
-        ],
-        [
-          -123.6224,
-          46.97485
-        ],
-        [
-          -123.62255,
-          46.97494
-        ],
-        [
-          -123.62264,
-          46.97504
-        ],
-        [
-          -123.62268,
-          46.97513
-        ],
-        [
-          -123.62267,
-          46.9752
-        ],
-        [
-          -123.62263,
-          46.97528
-        ],
-        [
-          -123.62257,
-          46.97534
-        ],
-        [
-          -123.62248,
-          46.97539
-        ],
-        [
-          -123.62238,
-          46.97542
-        ],
-        [
-          -123.62229,
-          46.97544
-        ],
-        [
-          -123.62218,
-          46.97544
-        ],
-        [
-          -123.62203,
-          46.97543
-        ],
-        [
-          -123.62137,
-          46.97528
-        ],
-        [
-          -123.6204,
-          46.97506
-        ],
-        [
-          -123.61926,
-          46.97481
-        ],
-        [
-          -123.61802,
-          46.97448
-        ],
-        [
-          -123.61672,
-          46.97414
-        ],
-        [
-          -123.61594,
-          46.97393
-        ],
-        [
-          -123.61535,
-          46.97377
-        ],
-        [
-          -123.6138,
-          46.97337
-        ],
-        [
-          -123.61351,
-          46.97331
-        ],
-        [
-          -123.61314,
-          46.97324
-        ],
-        [
-          -123.61281,
-          46.97319
-        ],
-        [
-          -123.61253,
-          46.97315
-        ],
-        [
-          -123.61218,
-          46.97311
-        ],
-        [
-          -123.61144,
-          46.97306
-        ],
-        [
-          -123.61046,
-          46.97306
-        ],
-        [
-          -123.60976,
-          46.97311
-        ],
-        [
-          -123.60966,
-          46.97313
-        ],
-        [
-          -123.60948,
-          46.97315
-        ],
-        [
-          -123.60948,
-          46.97315
+          -124.35296,
+          47.88238
         ]
       ]
     },
@@ -1500,209 +768,6 @@
         [
           -124.25011,
           47.8099
-        ]
-      ]
-    },
-    {
-      "id": 693084,
-      "kind": "work",
-      "category": "Construction",
-      "priority": "Medium",
-      "headline": "The temporary traffic lights on SR 109 near Canyon Way have been removed for winter. Travelers will see a temporary speed limit of 40 mph between mileposts 36.19 and 36.63. The new speed limit is enforceable as soon as signs are uncovered. Work is scheduled to resume in spring 2027. Read more on the project webpage.",
-      "description": "",
-      "link": "https://wsdot.wa.gov/construction-planning/search-projects/sr-109-ocean-city-taholah-remove-fish-barriers",
-      "road": "109",
-      "roadLabel": "SR 109",
-      "direction": "B",
-      "milepost": 36.3,
-      "lat": 47.298400431,
-      "lon": -124.245612655,
-      "lat2": 47.299438615,
-      "lon2": -124.247091536,
-      "county": null,
-      "start": "2026-04-08T14:05:00.0000000+00:00",
-      "end": "2026-12-31T15:05:00.0000000+00:00",
-      "updated": "2026-11-20T20:35:39.9670000+00:00",
-      "path": [
-        [
-          -124.2456,
-          47.2984
-        ],
-        [
-          -124.24624,
-          47.29884
-        ],
-        [
-          -124.24674,
-          47.29919
-        ],
-        [
-          -124.24706,
-          47.29942
-        ],
-        [
-          -124.24706,
-          47.29942
-        ]
-      ]
-    },
-    {
-      "id": 692593,
-      "kind": "work",
-      "category": "Maintenance",
-      "priority": "High",
-      "headline": "Reduced speeds and one-way alternating traffic controlled by a signal is in place until further notice on US 101 near Cedar Creek at milepost 165.",
-      "description": "",
-      "link": null,
-      "road": "101",
-      "roadLabel": "US 101",
-      "direction": "B",
-      "milepost": 164.95,
-      "lat": 47.710427666,
-      "lon": -124.410772805,
-      "lat2": 0,
-      "lon2": 0,
-      "county": null,
-      "start": "2026-04-03T13:36:00.0000000+00:00",
-      "end": "2026-12-31T16:00:00.0000000+00:00",
-      "updated": "2026-04-03T13:43:00.9300000+00:00"
-    },
-    {
-      "id": 698910,
-      "kind": "work",
-      "category": "Construction",
-      "priority": "Medium",
-      "headline": "Expect daytime single-lane alternating traffic on SR 109 at milepost 33.8 north of Moclips. Crews are working on landscaping and other final touches for a fish passage project. Read more on the project webpage.",
-      "description": "",
-      "link": "https://wsdot.wa.gov/construction-planning/search-projects/sr-109-ocean-city-taholah-remove-fish-barriers",
-      "road": "109",
-      "roadLabel": "SR 109",
-      "direction": "B",
-      "milepost": 33.87,
-      "lat": 47.266481174,
-      "lon": -124.2255995,
-      "lat2": 0,
-      "lon2": 0,
-      "county": null,
-      "start": "2026-05-20T20:40:00.0000000+00:00",
-      "end": "2026-12-31T21:40:00.0000000+00:00",
-      "updated": "2026-10-27T17:29:08.9430000+00:00"
-    },
-    {
-      "id": 728673,
-      "kind": "work",
-      "category": "Road work",
-      "priority": "High",
-      "headline": "Road work on US 101 at milepost 189.37 near Mansfield Rd beginning at 7:57 am on December 4, 2026 until about 4:00 pm.",
-      "description": "",
-      "link": null,
-      "road": "101",
-      "roadLabel": "US 101",
-      "direction": null,
-      "milepost": 189.37,
-      "lat": 47.927885608,
-      "lon": -124.409487237,
-      "lat2": 0,
-      "lon2": 0,
-      "county": "Clallam",
-      "start": "2026-12-04T15:57:00.0000000+00:00",
-      "end": "2026-12-05T00:00:00.0000000+00:00",
-      "updated": "2026-12-04T15:58:13.3100000+00:00"
-    },
-    {
-      "id": 698912,
-      "kind": "work",
-      "category": "Construction",
-      "priority": "Medium",
-      "headline": "Expect daytime single-lane alternating on SR 109 at milepost 37 near Taholah. Crews are working on landscaping and other final touches for a fish passage project. Read more on the project webpage.",
-      "description": "",
-      "link": "https://wsdot.wa.gov/construction-planning/search-projects/sr-109-ocean-city-taholah-remove-fish-barriers",
-      "road": "109",
-      "roadLabel": "SR 109",
-      "direction": "B",
-      "milepost": 37.43,
-      "lat": 47.3103662,
-      "lon": -124.261741123,
-      "lat2": 0,
-      "lon2": 0,
-      "county": null,
-      "start": "2026-05-20T20:52:00.0000000+00:00",
-      "end": "2026-12-31T21:52:00.0000000+00:00",
-      "updated": "2026-10-27T17:24:59.6700000+00:00"
-    },
-    {
-      "id": 631745,
-      "kind": "work",
-      "category": "Maintenance",
-      "priority": "Medium",
-      "headline": "The climbing lane on northbound US 101 approaching Cosi Hill is closed.",
-      "description": "",
-      "link": null,
-      "road": "101",
-      "roadLabel": "US 101",
-      "direction": "N",
-      "milepost": 77.3,
-      "lat": 46.922830762,
-      "lon": -123.718605673,
-      "lat2": 0,
-      "lon2": 0,
-      "county": null,
-      "start": "2025-01-13T18:36:00.0000000+00:00",
-      "end": "2026-12-31T18:36:00.0000000+00:00",
-      "updated": "2025-01-13T18:39:15.4830000+00:00"
-    },
-    {
-      "id": 584226,
-      "kind": "work",
-      "category": "Construction",
-      "priority": "Medium",
-      "headline": "Expect daytime single-lane alternating traffic on US 101 at the Jefferson-Clallam county line. The speed limit is reduced to 25 mph between mileposts 184 and 185. Read more about this fish passage work on the project webpage.",
-      "description": "",
-      "link": "https://wsdot.wa.gov/construction-planning/search-projects/us-101-may-creek-vic-dowans-creek-rd-remove-fish-barrier",
-      "road": "101",
-      "roadLabel": "US 101",
-      "direction": "B",
-      "milepost": 184.51,
-      "lat": 47.879865785,
-      "lon": -124.350871258,
-      "lat2": 47.882385359,
-      "lon2": -124.352948325,
-      "county": null,
-      "start": "2024-02-29T19:18:00.0000000+00:00",
-      "end": "2026-12-31T19:18:00.0000000+00:00",
-      "updated": "2026-10-16T19:28:43.2900000+00:00",
-      "path": [
-        [
-          -124.35089,
-          47.8799
-        ],
-        [
-          -124.35156,
-          47.88062
-        ],
-        [
-          -124.3517,
-          47.88084
-        ],
-        [
-          -124.35189,
-          47.88102
-        ],
-        [
-          -124.35229,
-          47.8815
-        ],
-        [
-          -124.35237,
-          47.88162
-        ],
-        [
-          -124.35296,
-          47.88238
-        ],
-        [
-          -124.35296,
-          47.88238
         ]
       ]
     }
