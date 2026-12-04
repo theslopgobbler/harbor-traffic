@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-04T05:45:38.7439205+00:00",
+  "updated": "2026-12-04T05:55:38.2522038+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "aa7bea",
+      "flight": "DAL2635",
+      "reg": "N775DE",
+      "type": "B738",
+      "cat": "A3",
+      "alt": 12150,
+      "gs": 378.7,
+      "track": 237.95,
+      "rate": 2752,
+      "lat": 47.29559,
+      "lon": -122.83669,
+      "squawk": "3530",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
