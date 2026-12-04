@@ -264,7 +264,8 @@
     "Mooney M.20J Model 201": "2026-12-04T22:05:37.2513849+00:00",
     "Doug Heimburger SLING TSI": "2026-12-04T22:05:37.2513849+00:00",
     "Beech Bonanza F33A": "2026-12-04T22:15:40.0855399+00:00",
-    "Mount B/Wilts G VANS RV9A": "2026-12-04T22:55:37.0623445+00:00"
+    "Mount B/Wilts G VANS RV9A": "2026-12-04T22:55:37.0623445+00:00",
+    "Cirrus Design SR22T": "2026-12-04T23:25:41.3091748+00:00"
   },
   "candidates": [
     {
@@ -15834,7 +15835,91 @@
       "date": "2013-04-21 22:46:02",
       "caption": "At Albuquerque International",
       "found": "2026-12-04T22:15:40.0855399+00:00"
+    },
+    {
+      "model": "Cirrus Design SR22T",
+      "file": "File:2023 Royal International Air Tattoo HB-KGC (53079561174).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:2023_Royal_International_Air_Tattoo_HB-KGC_(53079561174).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/2023_Royal_International_Air_Tattoo_HB-KGC_%2853079561174%29.jpg/960px-2023_Royal_International_Air_Tattoo_HB-KGC_%2853079561174%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Mike Burdett from CROMER, UK",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2023-07-16 10:45",
+      "caption": "HB-KGC Cirrus Design SR22T at Fairford 16/07/2023",
+      "found": "2026-12-04T23:25:41.3091748+00:00"
+    },
+    {
+      "model": "Cirrus Design SR22T",
+      "file": "File:Cirrus Design Corp (N20GH) Cirrus SR22T G7 GTS taxiing at Wagga Wagga Airport.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cirrus_Design_Corp_(N20GH)_Cirrus_SR22T_G7_GTS_taxiing_at_Wagga_Wagga_Airport.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Cirrus_Design_Corp_%28N20GH%29_Cirrus_SR22T_G7_GTS_taxiing_at_Wagga_Wagga_Airport.jpg/960px-Cirrus_Design_Corp_%28N20GH%29_Cirrus_SR22T_G7_GTS_taxiing_at_Wagga_Wagga_Airport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Bidgee",
+      "license": "CC BY-SA 3.0 au",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/au/deed.en",
+      "date": "2024-06-22 16:39:04",
+      "caption": "Cirrus Design Corp (N20GH) Cirrus SR22T G7 GTS taxiing at Wagga Wagga Airport.",
+      "found": "2026-12-04T23:25:41.3091748+00:00"
+    },
+    {
+      "model": "Cirrus Design SR22T",
+      "file": "File:Cirrus Design Corp (N20GH) Cirrus SR22T G7 GTS taxiing at Wagga Wagga Airport (3).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cirrus_Design_Corp_(N20GH)_Cirrus_SR22T_G7_GTS_taxiing_at_Wagga_Wagga_Airport_(3).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Cirrus_Design_Corp_%28N20GH%29_Cirrus_SR22T_G7_GTS_taxiing_at_Wagga_Wagga_Airport_%283%29.jpg/960px-Cirrus_Design_Corp_%28N20GH%29_Cirrus_SR22T_G7_GTS_taxiing_at_Wagga_Wagga_Airport_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Bidgee",
+      "license": "CC BY-SA 3.0 au",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/au/deed.en",
+      "date": "2024-06-22 16:56:35",
+      "caption": "Cirrus Design Corp (N20GH) Cirrus SR22T G7 GTS taxiing at Wagga Wagga Airport.",
+      "found": "2026-12-04T23:25:41.3091748+00:00"
+    },
+    {
+      "model": "Cirrus Design SR22T",
+      "file": "File:Mannheim City Airport - Cirrus Design SR22T GTS - N980RJ - 2019-02-25 17-21-32.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Mannheim_City_Airport_-_Cirrus_Design_SR22T_GTS_-_N980RJ_-_2019-02-25_17-21-32.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Mannheim_City_Airport_-_Cirrus_Design_SR22T_GTS_-_N980RJ_-_2019-02-25_17-21-32.jpg/960px-Mannheim_City_Airport_-_Cirrus_Design_SR22T_GTS_-_N980RJ_-_2019-02-25_17-21-32.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 615,
+      "author": "Photographs by Radosław Drożdżewski (User:Zwiadowca21)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2019-02-25 17:21:32",
+      "caption": "aircraft at Mannheim City Airport",
+      "found": "2026-12-04T23:25:41.3091748+00:00"
+    },
+    {
+      "model": "Cirrus Design SR22T",
+      "file": "File:N472JJ (46779486735).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:N472JJ_(46779486735).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/N472JJ_%2846779486735%29.jpg/960px-N472JJ_%2846779486735%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Mike Burdett from CROMER, UK",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2019-04-25 13:00",
+      "caption": "N472JJ Cirrus Design SR22T @ Friedrichshafen 10/04/2019",
+      "found": "2026-12-04T23:25:41.3091748+00:00"
+    },
+    {
+      "model": "Cirrus Design SR22T",
+      "file": "File:N479BC (43960059965).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:N479BC_(43960059965).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/N479BC_%2843960059965%29.jpg/960px-N479BC_%2843960059965%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 647,
+      "author": "Mike Burdett from CROMER, UK",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2018-09-23 21:21",
+      "caption": "N479BC Cirrus Design SR22T @ Sywell 31/08/2018",
+      "found": "2026-12-04T23:25:41.3091748+00:00"
     }
   ],
-  "updated": "2026-12-04T23:20:51.6059873+00:00"
+  "updated": "2026-12-04T23:25:41.3091748+00:00"
 }
