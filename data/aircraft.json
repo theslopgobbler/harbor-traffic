@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-04T16:35:34.1969035+00:00",
+  "updated": "2026-12-04T16:45:35.3350995+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "a0efca",
+      "flight": "GFY164",
+      "reg": "N16ES",
+      "type": "DA42",
+      "cat": "A1",
+      "alt": 5275,
+      "gs": 96.0,
+      "track": 261.62,
+      "rate": 1152,
+      "lat": 47.2197,
+      "lon": -122.74866,
+      "squawk": "4617",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
