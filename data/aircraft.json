@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T02:25:47.5153589+00:00",
+  "updated": "2026-12-04T02:35:43.6114670+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,47 +8,31 @@
       "reg": "N297PL",
       "type": "C172",
       "cat": "A1",
-      "alt": 5000,
-      "gs": 98.1,
-      "track": 87.66,
-      "rate": 64,
-      "lat": 46.95534,
-      "lon": -123.74712,
+      "alt": 5050,
+      "gs": 95.9,
+      "track": 73.64,
+      "rate": 192,
+      "lat": 46.96795,
+      "lon": -123.34041,
       "squawk": "4701",
       "emergency": "none",
       "mil": false
     },
     {
-      "hex": "ae56b2",
-      "flight": "R20586",
-      "reg": "13-20586",
-      "type": "H60",
-      "cat": "A7",
-      "alt": 600,
-      "gs": 56.9,
-      "track": 198.43,
-      "rate": -384,
-      "lat": 46.92522,
-      "lon": -122.73431,
-      "squawk": "0001",
+      "hex": "aae5c7",
+      "flight": "N801CA",
+      "reg": null,
+      "type": null,
+      "cat": "A1",
+      "alt": 4975,
+      "gs": 166.0,
+      "track": 179.31,
+      "rate": 0,
+      "lat": 47.8098,
+      "lon": -122.76257,
+      "squawk": "4713",
       "emergency": "none",
-      "mil": true
-    },
-    {
-      "hex": "ae4cee",
-      "flight": "BXCAR73",
-      "reg": "09-08073",
-      "type": "H47",
-      "cat": "A7",
-      "alt": 1500,
-      "gs": 104.1,
-      "track": 168.37,
-      "rate": -153,
-      "lat": 47.34446,
-      "lon": -122.7213,
-      "squawk": "1200",
-      "emergency": "none",
-      "mil": true
+      "mil": false
     }
   ]
 }
