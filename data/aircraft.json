@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-04T04:55:35.4782956+00:00",
+  "updated": "2026-12-04T05:05:35.1646890+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "ac3de2",
+      "flight": "N888ZX",
+      "reg": "N888ZX",
+      "type": "BE20",
+      "cat": "A1",
+      "alt": 7425,
+      "gs": 189.9,
+      "track": 98.17,
+      "rate": 1984,
+      "lat": 46.69922,
+      "lon": -122.77235,
+      "squawk": "4621",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
