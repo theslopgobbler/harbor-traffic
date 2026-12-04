@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-04T21:45:37.5796764+00:00",
+  "updated": "2026-12-04T21:55:36.8834783+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "ae2fab",
+      "flight": "RCH193",
+      "reg": "08-8199",
+      "type": "C17",
+      "cat": null,
+      "alt": 11125,
+      "gs": 277.0,
+      "track": 3.0,
+      "rate": -1536,
+      "lat": 46.53938,
+      "lon": -122.91982,
+      "squawk": "3402",
+      "emergency": null,
+      "mil": true
+    }
+  ]
 }
