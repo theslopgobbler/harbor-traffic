@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-04T04:25:46.3559641+00:00",
+  "updated": "2026-12-04T04:35:46.6241418+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
-      "hex": "ac62f3",
-      "flight": "SWA425",
-      "reg": "N8979L",
-      "type": "B38M",
-      "cat": "A3",
-      "alt": 11725,
-      "gs": 333.8,
-      "track": 225.97,
-      "rate": 3008,
-      "lat": 47.2825,
-      "lon": -122.77518,
-      "squawk": "3543",
+      "hex": "aaaade",
+      "flight": "GFY4787",
+      "reg": "N787DM",
+      "type": "DA40",
+      "cat": "A1",
+      "alt": 1950,
+      "gs": 122.4,
+      "track": 157.42,
+      "rate": 0,
+      "lat": 47.49343,
+      "lon": -122.70236,
+      "squawk": "1200",
       "emergency": "none",
       "mil": false
     }
