@@ -1,7 +1,28 @@
 {
-  "updated": "2026-12-04T14:25:32.4845042+00:00",
+  "updated": "2026-12-04T14:35:34.2618862+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
+    {
+      "id": 631745,
+      "kind": "work",
+      "category": "Maintenance",
+      "priority": "Medium",
+      "headline": "The climbing lane on northbound US 101 approaching Cosi Hill is closed.",
+      "description": "",
+      "link": null,
+      "road": "101",
+      "roadLabel": "US 101",
+      "direction": "N",
+      "milepost": 77.3,
+      "lat": 46.922830762,
+      "lon": -123.718605673,
+      "lat2": 0,
+      "lon2": 0,
+      "county": null,
+      "start": "2025-01-13T18:36:00.0000000+00:00",
+      "end": "2026-12-31T18:36:00.0000000+00:00",
+      "updated": "2025-01-13T18:39:15.4830000+00:00"
+    },
     {
       "id": 722911,
       "kind": "work",
@@ -654,6 +675,27 @@
       "updated": "2026-04-03T13:43:00.9300000+00:00"
     },
     {
+      "id": 728667,
+      "kind": "collision",
+      "category": "Collision",
+      "priority": "Highest",
+      "headline": "Collision on US 101 southbound at milepost 353.81 near Skookum Creek beginning at 6:23 am on December 4, 2026 until further notice. Traffic is being alternated.",
+      "description": "",
+      "link": null,
+      "road": "101",
+      "roadLabel": "US 101",
+      "direction": "S",
+      "milepost": 353.81,
+      "lat": 47.126224731,
+      "lon": -123.099937923,
+      "lat2": 0,
+      "lon2": 0,
+      "county": "Mason",
+      "start": "2026-12-04T14:23:00.0000000+00:00",
+      "end": null,
+      "updated": "2026-12-04T14:28:56.1700000+00:00"
+    },
+    {
       "id": 698912,
       "kind": "work",
       "category": "Construction",
@@ -694,27 +736,6 @@
       "start": "2026-12-04T01:02:00.0000000+00:00",
       "end": "2026-12-04T21:00:00.0000000+00:00",
       "updated": "2026-12-04T01:03:50.8300000+00:00"
-    },
-    {
-      "id": 631745,
-      "kind": "work",
-      "category": "Maintenance",
-      "priority": "Medium",
-      "headline": "The climbing lane on northbound US 101 approaching Cosi Hill is closed.",
-      "description": "",
-      "link": null,
-      "road": "101",
-      "roadLabel": "US 101",
-      "direction": "N",
-      "milepost": 77.3,
-      "lat": 46.922830762,
-      "lon": -123.718605673,
-      "lat2": 0,
-      "lon2": 0,
-      "county": null,
-      "start": "2025-01-13T18:36:00.0000000+00:00",
-      "end": "2026-12-31T18:36:00.0000000+00:00",
-      "updated": "2025-01-13T18:39:15.4830000+00:00"
     }
   ]
 }
