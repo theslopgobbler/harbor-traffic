@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T01:25:45.4877622+00:00",
+  "updated": "2026-12-04T01:35:33.9133826+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -9,30 +9,30 @@
       "type": null,
       "cat": "A7",
       "alt": 1250,
-      "gs": 89.6,
-      "track": 218.66,
-      "rate": -64,
-      "lat": 47.30424,
-      "lon": -122.95659,
+      "gs": 98.8,
+      "track": 25.79,
+      "rate": 0,
+      "lat": 47.30612,
+      "lon": -122.91415,
       "squawk": "1200",
       "emergency": "none",
       "mil": false
     },
     {
-      "hex": "a0efca",
-      "flight": "GFY164",
-      "reg": "N16ES",
-      "type": "DA42",
-      "cat": "A1",
-      "alt": 2500,
-      "gs": 151.6,
-      "track": 25.38,
-      "rate": -640,
-      "lat": 47.33995,
-      "lon": -122.89011,
-      "squawk": "4656",
+      "hex": "ae4cee",
+      "flight": "BXCAR73",
+      "reg": "09-08073",
+      "type": "H47",
+      "cat": "A7",
+      "alt": 2150,
+      "gs": 101.0,
+      "track": 308.57,
+      "rate": 640,
+      "lat": 47.12659,
+      "lon": -122.86649,
+      "squawk": "1200",
       "emergency": "none",
-      "mil": false
+      "mil": true
     }
   ]
 }
