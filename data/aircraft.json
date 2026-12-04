@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-04T06:45:34.7486312+00:00",
+  "updated": "2026-12-04T06:55:39.9668979+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "ae67d6",
-      "flight": "",
-      "reg": null,
-      "type": null,
-      "cat": null,
-      "alt": 13200,
-      "gs": 295.7,
-      "track": 33.69,
-      "rate": -1600,
-      "lat": 47.90155,
-      "lon": -123.22456,
-      "squawk": "2770",
-      "emergency": "none",
-      "mil": true
-    }
-  ]
+  "aircraft": []
 }
