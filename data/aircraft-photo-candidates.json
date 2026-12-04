@@ -259,7 +259,8 @@
     "Cessna 172": "2026-12-03T01:06:09.6364838+00:00",
     "Boeing 787-10 Dreamliner": "2026-12-03T21:25:36.9449322+00:00",
     "Scottish Aviation Limited 125": "2026-12-04T17:45:38.0913276+00:00",
-    "Pilatus PC-12": "2026-12-04T18:45:36.9921702+00:00"
+    "Pilatus PC-12": "2026-12-04T18:45:36.9921702+00:00",
+    "Grumman American AA-5A Cheetah": "2026-12-04T19:25:38.3284227+00:00"
   },
   "candidates": [
     {
@@ -15661,7 +15662,91 @@
       "date": "2022-06-02",
       "caption": "Diamond DA42 and Pilatus PC-12 at Essen-Mülheim Airport",
       "found": "2026-12-04T18:45:36.9921702+00:00"
+    },
+    {
+      "model": "Grumman American AA-5A Cheetah",
+      "file": "File:Grumman American AA-5A Cheetah (N244ST, cn AA5A-0138) (4-13-2024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Grumman_American_AA-5A_Cheetah_(N244ST,_cn_AA5A-0138)_(4-13-2024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Grumman_American_AA-5A_Cheetah_%28N244ST%2C_cn_AA5A-0138%29_%284-13-2024%29.jpg/960px-Grumman_American_AA-5A_Cheetah_%28N244ST%2C_cn_AA5A-0138%29_%284-13-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-04-13",
+      "caption": "Grumman American AA-5A Cheetah N244ST",
+      "found": "2026-12-04T19:25:38.3284227+00:00"
+    },
+    {
+      "model": "Grumman American AA-5A Cheetah",
+      "file": "File:Grumman American AA-5A Cheetah (N26073, cn AA5A-0414) (4-13-2024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Grumman_American_AA-5A_Cheetah_(N26073,_cn_AA5A-0414)_(4-13-2024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Grumman_American_AA-5A_Cheetah_%28N26073%2C_cn_AA5A-0414%29_%284-13-2024%29.jpg/960px-Grumman_American_AA-5A_Cheetah_%28N26073%2C_cn_AA5A-0414%29_%284-13-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-04-13",
+      "caption": "Grumman American AA-5A Cheetah N26073",
+      "found": "2026-12-04T19:25:38.3284227+00:00"
+    },
+    {
+      "model": "Grumman American AA-5A Cheetah",
+      "file": "File:Grumman American AA-5A Cheetah (N9863U, cn AA5A-0263) (4-13-2024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Grumman_American_AA-5A_Cheetah_(N9863U,_cn_AA5A-0263)_(4-13-2024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Grumman_American_AA-5A_Cheetah_%28N9863U%2C_cn_AA5A-0263%29_%284-13-2024%29.jpg/960px-Grumman_American_AA-5A_Cheetah_%28N9863U%2C_cn_AA5A-0263%29_%284-13-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-04-13",
+      "caption": "Grumman American AA-5A Cheetah N9863U",
+      "found": "2026-12-04T19:25:38.3284227+00:00"
+    },
+    {
+      "model": "Grumman American AA-5A Cheetah",
+      "file": "File:Grumman American AA-5A Cheetah 3-view line drawing.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Grumman_American_AA-5A_Cheetah_3-view_line_drawing.png",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Grumman_American_AA-5A_Cheetah_3-view_line_drawing.png/960px-Grumman_American_AA-5A_Cheetah_3-view_line_drawing.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 1398,
+      "author": "Grumman American Aviation Corporation",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "1975-09",
+      "caption": "A 3-view line drawing of the Grumman American AA-5A Cheetah and AA-5B Tiger.",
+      "found": "2026-12-04T19:25:38.3284227+00:00"
+    },
+    {
+      "model": "Grumman American AA-5A Cheetah",
+      "file": "File:Grumman American AA-5A Cheetah AN0703995.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Grumman_American_AA-5A_Cheetah_AN0703995.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Grumman_American_AA-5A_Cheetah_AN0703995.jpg/960px-Grumman_American_AA-5A_Cheetah_AN0703995.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 634,
+      "author": "Alan D R Brown",
+      "license": "GFDL",
+      "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+      "date": "July 2004",
+      "caption": "",
+      "found": "2026-12-04T19:25:38.3284227+00:00"
+    },
+    {
+      "model": "Grumman American AA-5A Cheetah",
+      "file": "File:Grumman American AA-5A Cheetah ‘N26292’ (54524287753).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Grumman_American_AA-5A_Cheetah_%E2%80%98N26292%E2%80%99_(54524287753).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Grumman_American_AA-5A_Cheetah_%E2%80%98N26292%E2%80%99_%2854524287753%29.jpg/960px-Grumman_American_AA-5A_Cheetah_%E2%80%98N26292%E2%80%99_%2854524287753%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Alan Wilson from Peterborough, Cambs, UK",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2023-04-20 12:15",
+      "caption": "c/n AA5A-0508 Built in 1977 Seen on display at AERO Friedrichshafen 2023. Friedrichshafen Airport, Baden-Württemberg, Germany. 20th April 2023",
+      "found": "2026-12-04T19:25:38.3284227+00:00"
     }
   ],
-  "updated": "2026-12-04T19:15:40.2272728+00:00"
+  "updated": "2026-12-04T19:25:38.3284227+00:00"
 }
