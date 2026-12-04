@@ -258,7 +258,8 @@
     "Piper PA-23 Aztec 250F": "2026-12-03T00:36:10.8745606+00:00",
     "Cessna 172": "2026-12-03T01:06:09.6364838+00:00",
     "Boeing 787-10 Dreamliner": "2026-12-03T21:25:36.9449322+00:00",
-    "Scottish Aviation Limited 125": "2026-12-04T17:45:38.0913276+00:00"
+    "Scottish Aviation Limited 125": "2026-12-04T17:45:38.0913276+00:00",
+    "Pilatus PC-12": "2026-12-04T18:45:36.9921702+00:00"
   },
   "candidates": [
     {
@@ -15576,7 +15577,91 @@
       "date": "Taken on 20 February 2015, 10:52:36",
       "caption": "Qatar Airways Boeing 787-8 Dreamliner (reg. A7-BCF, msn 38324/109) at Munich Airport (IATA: MUC; ICAO: EDDM).",
       "found": "2026-12-03T21:25:36.9449322+00:00"
+    },
+    {
+      "model": "Pilatus PC-12",
+      "file": "File:EBACE 2019, Le Grand-Saconnex (EB190163).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:EBACE_2019,_Le_Grand-Saconnex_(EB190163).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/EBACE_2019%2C_Le_Grand-Saconnex_%28EB190163%29.jpg/960px-EBACE_2019%2C_Le_Grand-Saconnex_%28EB190163%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 540,
+      "author": "Matti Blume",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2019-05-20",
+      "caption": "Pilatus PC-12NG at EBACE 2019, Palexpo, Switzerland",
+      "found": "2026-12-04T18:45:36.9921702+00:00"
+    },
+    {
+      "model": "Pilatus PC-12",
+      "file": "File:Pilatus PC-12NG, EBACE 2018, Le Grand-Saconnex (BL7C0407).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Pilatus_PC-12NG,_EBACE_2018,_Le_Grand-Saconnex_(BL7C0407).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Pilatus_PC-12NG%2C_EBACE_2018%2C_Le_Grand-Saconnex_%28BL7C0407%29.jpg/960px-Pilatus_PC-12NG%2C_EBACE_2018%2C_Le_Grand-Saconnex_%28BL7C0407%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 1440,
+      "author": "Matti Blume",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2018-05-28",
+      "caption": "Tail fin of a Pilatus PC-12NG at EBACE 2018",
+      "found": "2026-12-04T18:45:36.9921702+00:00"
+    },
+    {
+      "model": "Pilatus PC-12",
+      "file": "File:Pilatus PC-12NG, EBACE 2018, Le Grand-Saconnex (BL7C0408).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Pilatus_PC-12NG,_EBACE_2018,_Le_Grand-Saconnex_(BL7C0408).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Pilatus_PC-12NG%2C_EBACE_2018%2C_Le_Grand-Saconnex_%28BL7C0408%29.jpg/960px-Pilatus_PC-12NG%2C_EBACE_2018%2C_Le_Grand-Saconnex_%28BL7C0408%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Matti Blume",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2018-05-28",
+      "caption": "Blended winglet of a Pilatus PC-12NG at EBACE 2018",
+      "found": "2026-12-04T18:45:36.9921702+00:00"
+    },
+    {
+      "model": "Pilatus PC-12",
+      "file": "File:Pilatus PC-12NG, EBACE 2018, Le Grand-Saconnex (BL7C0409).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Pilatus_PC-12NG,_EBACE_2018,_Le_Grand-Saconnex_(BL7C0409).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Pilatus_PC-12NG%2C_EBACE_2018%2C_Le_Grand-Saconnex_%28BL7C0409%29.jpg/960px-Pilatus_PC-12NG%2C_EBACE_2018%2C_Le_Grand-Saconnex_%28BL7C0409%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Matti Blume",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2018-05-28",
+      "caption": "Pilatus PC-12NG",
+      "found": "2026-12-04T18:45:36.9921702+00:00"
+    },
+    {
+      "model": "Pilatus PC-12",
+      "file": "File:Pilatus PC-12NG N834NG FDK MD2.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Pilatus_PC-12NG_N834NG_FDK_MD2.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Pilatus_PC-12NG_N834NG_FDK_MD2.jpg/960px-Pilatus_PC-12NG_N834NG_FDK_MD2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 1164,
+      "author": "Acroterion",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2019-05-10",
+      "caption": "Pilatus PC-12NG N834NG at the 2019 AOPA Fly-In, Frederick Municipal Airport, Maryland, USA",
+      "found": "2026-12-04T18:45:36.9921702+00:00"
+    },
+    {
+      "model": "Pilatus PC-12",
+      "file": "File:Pilatus PC-12 (G-TRAT) & Diamond DA42 (D-GOMH), Mülheim an der Ruhr ESS (DE) -- 2022 -- 0016.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Pilatus_PC-12_(G-TRAT)_%26_Diamond_DA42_(D-GOMH),_M%C3%BClheim_an_der_Ruhr_ESS_(DE)_--_2022_--_0016.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Pilatus_PC-12_%28G-TRAT%29_%26_Diamond_DA42_%28D-GOMH%29%2C_M%C3%BClheim_an_der_Ruhr_ESS_%28DE%29_--_2022_--_0016.jpg/960px-Pilatus_PC-12_%28G-TRAT%29_%26_Diamond_DA42_%28D-GOMH%29%2C_M%C3%BClheim_an_der_Ruhr_ESS_%28DE%29_--_2022_--_0016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Anil Öztas",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2022-06-02",
+      "caption": "Diamond DA42 and Pilatus PC-12 at Essen-Mülheim Airport",
+      "found": "2026-12-04T18:45:36.9921702+00:00"
     }
   ],
-  "updated": "2026-12-04T18:35:36.1564962+00:00"
+  "updated": "2026-12-04T18:45:36.9921702+00:00"
 }
