@@ -262,7 +262,8 @@
     "Pilatus PC-12": "2026-12-04T18:45:36.9921702+00:00",
     "Grumman American AA-5A Cheetah": "2026-12-04T19:25:38.3284227+00:00",
     "Mooney M.20J Model 201": "2026-12-04T22:05:37.2513849+00:00",
-    "Doug Heimburger SLING TSI": "2026-12-04T22:05:37.2513849+00:00"
+    "Doug Heimburger SLING TSI": "2026-12-04T22:05:37.2513849+00:00",
+    "Beech Bonanza F33A": "2026-12-04T22:15:40.0855399+00:00"
   },
   "candidates": [
     {
@@ -15748,7 +15749,91 @@
       "date": "2023-04-20 12:15",
       "caption": "c/n AA5A-0508 Built in 1977 Seen on display at AERO Friedrichshafen 2023. Friedrichshafen Airport, Baden-Württemberg, Germany. 20th April 2023",
       "found": "2026-12-04T19:25:38.3284227+00:00"
+    },
+    {
+      "model": "Beech Bonanza F33A",
+      "file": "File:Beech F33A Bonanza AN0692875.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beech_F33A_Bonanza_AN0692875.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Beech_F33A_Bonanza_AN0692875.jpg/960px-Beech_F33A_Bonanza_AN0692875.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 616,
+      "author": "Alan D R Brown",
+      "license": "GFDL",
+      "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+      "date": "July 2004",
+      "caption": "",
+      "found": "2026-12-04T22:15:40.0855399+00:00"
+    },
+    {
+      "model": "Beech Bonanza F33A",
+      "file": "File:Beech F33A Bonanza AN1082270.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beech_F33A_Bonanza_AN1082270.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Beech_F33A_Bonanza_AN1082270.jpg/960px-Beech_F33A_Bonanza_AN1082270.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 701,
+      "author": "Renato Spilimbergo Carvalho",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "12 July 2006",
+      "caption": "[Fuji FinePix S7000]",
+      "found": "2026-12-04T22:15:40.0855399+00:00"
+    },
+    {
+      "model": "Beech Bonanza F33A",
+      "file": "File:Beech F33A Bonanza AN1953771.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beech_F33A_Bonanza_AN1953771.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Beech_F33A_Bonanza_AN1953771.jpg/960px-Beech_F33A_Bonanza_AN1953771.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 691,
+      "author": "Renato Spilimbergo Carvalho",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "28 August 2010",
+      "caption": "",
+      "found": "2026-12-04T22:15:40.0855399+00:00"
+    },
+    {
+      "model": "Beech Bonanza F33A",
+      "file": "File:Beech F33A Bonanza AN2253770.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beech_F33A_Bonanza_AN2253770.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Beech_F33A_Bonanza_AN2253770.jpg/960px-Beech_F33A_Bonanza_AN2253770.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 692,
+      "author": "Renato Spilimbergo Carvalho",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "24 August 2012",
+      "caption": "",
+      "found": "2026-12-04T22:15:40.0855399+00:00"
+    },
+    {
+      "model": "Beech Bonanza F33A",
+      "file": "File:N26RT Beech F33A Bonanza (8582455666).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:N26RT_Beech_F33A_Bonanza_(8582455666).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/N26RT_Beech_F33A_Bonanza_%288582455666%29.jpg/960px-N26RT_Beech_F33A_Bonanza_%288582455666%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Aeroprints.com",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2012-07-01 08:16:45",
+      "caption": "At RAF Waddington",
+      "found": "2026-12-04T22:15:40.0855399+00:00"
+    },
+    {
+      "model": "Beech Bonanza F33A",
+      "file": "File:N3078B Beech F33A Bonanza (8736552076).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:N3078B_Beech_F33A_Bonanza_(8736552076).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/N3078B_Beech_F33A_Bonanza_%288736552076%29.jpg/960px-N3078B_Beech_F33A_Bonanza_%288736552076%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Aeroprints.com",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2013-04-21 22:46:02",
+      "caption": "At Albuquerque International",
+      "found": "2026-12-04T22:15:40.0855399+00:00"
     }
   ],
-  "updated": "2026-12-04T22:05:37.2513849+00:00"
+  "updated": "2026-12-04T22:15:40.0855399+00:00"
 }
