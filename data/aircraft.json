@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-05T01:05:37.7727059+00:00",
+  "updated": "2026-12-05T01:15:39.1099366+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
-      "hex": "a20bf5",
-      "flight": "N2308E",
-      "reg": "N2308E",
-      "type": "C172",
+      "hex": "a8f10e",
+      "flight": "N6753B",
+      "reg": "N6753B",
+      "type": "PA22",
       "cat": "A1",
-      "alt": 2700,
-      "gs": 94.3,
-      "track": 17.28,
-      "rate": 0,
-      "lat": 47.20926,
-      "lon": -122.80421,
-      "squawk": "4621",
+      "alt": 1600,
+      "gs": 81.5,
+      "track": 29.4,
+      "rate": -448,
+      "lat": 47.49522,
+      "lon": -122.74379,
+      "squawk": "1200",
       "emergency": "none",
       "mil": false
     }
