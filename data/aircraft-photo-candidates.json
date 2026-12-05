@@ -268,7 +268,8 @@
     "Cirrus Design SR22T": "2026-12-04T23:25:41.3091748+00:00",
     "Cirrus Design SR22": "2026-12-05T15:45:20.8277376+00:00",
     "Beech 58TC": "2026-12-05T16:35:19.2450504+00:00",
-    "Cessna R172K Hawk XP": "2026-12-05T18:55:23.1413+00:00"
+    "Cessna R172K Hawk XP": "2026-12-05T18:55:23.1413+00:00",
+    "Piper PA-28 180 Cherokee C": "2026-12-05T20:25:22.1826037+00:00"
   },
   "candidates": [
     {
@@ -16118,7 +16119,91 @@
       "date": "2017-09-23",
       "caption": "Oberon Aviation Services (VH-JQQ) Cessna R172K Hawk XP at Wagga Wagga Airport .",
       "found": "2026-12-05T18:55:23.1413+00:00"
+    },
+    {
+      "model": "Piper PA-28 180 Cherokee C",
+      "file": "File:G-AVBG Piper PA-28-180 Cherokee C (9686910646).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:G-AVBG_Piper_PA-28-180_Cherokee_C_(9686910646).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/G-AVBG_Piper_PA-28-180_Cherokee_C_%289686910646%29.jpg/960px-G-AVBG_Piper_PA-28-180_Cherokee_C_%289686910646%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Aeroprints.com",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2013-08-31 12:19:00",
+      "caption": "At Sywell Airfield",
+      "found": "2026-12-05T20:25:22.1826037+00:00"
+    },
+    {
+      "model": "Piper PA-28 180 Cherokee C",
+      "file": "File:Piper PA-28-150 Cherokee C 3-view line drawing.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-28-150_Cherokee_C_3-view_line_drawing.png",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Piper_PA-28-150_Cherokee_C_3-view_line_drawing.png/960px-Piper_PA-28-150_Cherokee_C_3-view_line_drawing.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 1391,
+      "author": "Publications Department, Piper Aircraft Corporation",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "1968-04",
+      "caption": "A 3-view line drawing of the Piper PA-28-150, PA-28-160 and PA-28-180 Cherokee Cs.",
+      "found": "2026-12-05T20:25:22.1826037+00:00"
+    },
+    {
+      "model": "Piper PA-28 180 Cherokee C",
+      "file": "File:Piper PA-28-180(mod) Cherokee C AN1119554.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-28-180(mod)_Cherokee_C_AN1119554.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Piper_PA-28-180%28mod%29_Cherokee_C_AN1119554.jpg/960px-Piper_PA-28-180%28mod%29_Cherokee_C_AN1119554.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Konstantin von Wedelstaedt",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "5 September 2006",
+      "caption": "Colorful little guy.",
+      "found": "2026-12-05T20:25:22.1826037+00:00"
+    },
+    {
+      "model": "Piper PA-28 180 Cherokee C",
+      "file": "File:Piper PA-28-180C Cherokee C (N8920J, cn 28-2937) (7-30-2023).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-28-180C_Cherokee_C_(N8920J,_cn_28-2937)_(7-30-2023).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Piper_PA-28-180C_Cherokee_C_%28N8920J%2C_cn_28-2937%29_%287-30-2023%29.jpg/960px-Piper_PA-28-180C_Cherokee_C_%28N8920J%2C_cn_28-2937%29_%287-30-2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2023-07-30",
+      "caption": "Piper PA-28-180 Cherokee at 2023 EAA AirVenture Oshkosh, Wittman Regional Airport.",
+      "found": "2026-12-05T20:25:22.1826037+00:00"
+    },
+    {
+      "model": "Piper PA-28 180 Cherokee C",
+      "file": "File:Piper PA-28-180C Cherokee C (N9749J, cn 28-3935) (11-5-2022).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-28-180C_Cherokee_C_(N9749J,_cn_28-3935)_(11-5-2022).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Piper_PA-28-180C_Cherokee_C_%28N9749J%2C_cn_28-3935%29_%2811-5-2022%29.jpg/960px-Piper_PA-28-180C_Cherokee_C_%28N9749J%2C_cn_28-3935%29_%2811-5-2022%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2022-11-05",
+      "caption": "A Piper PA-28-180 Cherokee at Daytona Beach International Airport.",
+      "found": "2026-12-05T20:25:22.1826037+00:00"
+    },
+    {
+      "model": "Piper PA-28 180 Cherokee C",
+      "file": "File:Piper PA-28-180 Cherokee C Private, LEY Lelystad, Netherlands PP1142188160.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-28-180_Cherokee_C_Private,_LEY_Lelystad,_Netherlands_PP1142188160.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Piper_PA-28-180_Cherokee_C_Private%2C_LEY_Lelystad%2C_Netherlands_PP1142188160.jpg/960px-Piper_PA-28-180_Cherokee_C_Private%2C_LEY_Lelystad%2C_Netherlands_PP1142188160.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Peter Bakema",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "12 March 2006",
+      "caption": "N8325W c/n 28-2502. Built in 1965.",
+      "found": "2026-12-05T20:25:22.1826037+00:00"
     }
   ],
-  "updated": "2026-12-05T20:15:21.7627697+00:00"
+  "updated": "2026-12-05T20:25:22.1826037+00:00"
 }
