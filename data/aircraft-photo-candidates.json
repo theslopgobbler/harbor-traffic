@@ -266,7 +266,8 @@
     "Beech Bonanza F33A": "2026-12-04T22:15:40.0855399+00:00",
     "Mount B/Wilts G VANS RV9A": "2026-12-04T22:55:37.0623445+00:00",
     "Cirrus Design SR22T": "2026-12-04T23:25:41.3091748+00:00",
-    "Cirrus Design SR22": "2026-12-05T15:45:20.8277376+00:00"
+    "Cirrus Design SR22": "2026-12-05T15:45:20.8277376+00:00",
+    "Beech 58TC": "2026-12-05T16:35:19.2450504+00:00"
   },
   "candidates": [
     {
@@ -16004,7 +16005,35 @@
       "date": "2011-03-29 04:57",
       "caption": "Las Vegas - McCarran International (LAS / KLAS) USA - Nevada, March 29, 2011 Photo: Tomás Del Coro",
       "found": "2026-12-05T15:45:20.8277376+00:00"
+    },
+    {
+      "model": "Beech 58TC",
+      "file": "File:N2720A Beech 58TC Baron s n TK-69 (54313984185).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:N2720A_Beech_58TC_Baron_s_n_TK-69_(54313984185).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/N2720A_Beech_58TC_Baron_s_n_TK-69_%2854313984185%29.jpg/960px-N2720A_Beech_58TC_Baron_s_n_TK-69_%2854313984185%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 481,
+      "author": "Tomás Del Coro from Fabulous Las Vegas, Nevada, USA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2025-01-31 14:10",
+      "caption": "MFR 1978 North Las Vegas Airport KVGT Photo: TDelCoro January 31, 2025",
+      "found": "2026-12-05T16:35:19.2450504+00:00"
+    },
+    {
+      "model": "Beech 58TC",
+      "file": "File:N558AB.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:N558AB.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/N558AB.jpg/960px-N558AB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 371,
+      "author": "Alec BHX/KKC",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2020-07-12 12:09:43",
+      "caption": "Beech 58TC at Turweston, Bucks.,12/07/20.",
+      "found": "2026-12-05T16:35:19.2450504+00:00"
     }
   ],
-  "updated": "2026-12-05T16:25:19.2450866+00:00"
+  "updated": "2026-12-05T16:35:19.2450504+00:00"
 }
