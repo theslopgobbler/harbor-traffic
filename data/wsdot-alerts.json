@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T13:45:24.5956189+00:00",
+  "updated": "2026-12-05T13:55:25.7665871+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -673,27 +673,6 @@
       "start": "2026-05-20T20:52:00.0000000+00:00",
       "end": "2026-12-31T21:52:00.0000000+00:00",
       "updated": "2026-10-27T17:24:59.6700000+00:00"
-    },
-    {
-      "id": 728834,
-      "kind": "collision",
-      "category": "Collision",
-      "priority": "Highest",
-      "headline": "Collision on I-5 southbound at milepost 108.39 near Sleater-Kinney Rd beginning at 5:04 am on December 5, 2026 until further notice. Right lane is blocked.",
-      "description": "",
-      "link": null,
-      "road": "005",
-      "roadLabel": "I-5",
-      "direction": "S",
-      "milepost": 108.39,
-      "lat": 47.045975274,
-      "lon": -122.833728258,
-      "lat2": 0,
-      "lon2": 0,
-      "county": "Thurston",
-      "start": "2026-12-05T13:04:00.0000000+00:00",
-      "end": null,
-      "updated": "2026-12-05T13:05:06.3400000+00:00"
     },
     {
       "id": 631745,
