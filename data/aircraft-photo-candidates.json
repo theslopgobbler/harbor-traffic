@@ -269,7 +269,8 @@
     "Cirrus Design SR22": "2026-12-05T15:45:20.8277376+00:00",
     "Beech 58TC": "2026-12-05T16:35:19.2450504+00:00",
     "Cessna R172K Hawk XP": "2026-12-05T18:55:23.1413+00:00",
-    "Piper PA-28 180 Cherokee C": "2026-12-05T20:25:22.1826037+00:00"
+    "Piper PA-28 180 Cherokee C": "2026-12-05T20:25:22.1826037+00:00",
+    "Piper PA-28-160": "2026-12-05T21:05:27.3708300+00:00"
   },
   "candidates": [
     {
@@ -16203,7 +16204,91 @@
       "date": "12 March 2006",
       "caption": "N8325W c/n 28-2502. Built in 1965.",
       "found": "2026-12-05T20:25:22.1826037+00:00"
+    },
+    {
+      "model": "Piper PA-28-160",
+      "file": "File:Piper PA-28-160 Cherokee (N5438W, cn 28-514) (4-11-2024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-28-160_Cherokee_(N5438W,_cn_28-514)_(4-11-2024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Piper_PA-28-160_Cherokee_%28N5438W%2C_cn_28-514%29_%284-11-2024%29.jpg/960px-Piper_PA-28-160_Cherokee_%28N5438W%2C_cn_28-514%29_%284-11-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-04-11",
+      "caption": "Piper PA-28-160 Cherokee (N5438W, cn 28-514) at 2024 Sun 'n Fun, Lakeland Linder International Airport.",
+      "found": "2026-12-05T21:05:27.3708300+00:00"
+    },
+    {
+      "model": "Piper PA-28-160",
+      "file": "File:Piper PA-28-160 Cherokee AN0270138.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-28-160_Cherokee_AN0270138.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Piper_PA-28-160_Cherokee_AN0270138.jpg/960px-Piper_PA-28-160_Cherokee_AN0270138.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 641,
+      "author": "Alan D R Brown",
+      "license": "GFDL",
+      "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+      "date": "1998 ",
+      "caption": "",
+      "found": "2026-12-05T21:05:27.3708300+00:00"
+    },
+    {
+      "model": "Piper PA-28-160",
+      "file": "File:Piper PA-28-160 Cherokee B (N5677W, cn 28-909) (7-29-2023).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-28-160_Cherokee_B_(N5677W,_cn_28-909)_(7-29-2023).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Piper_PA-28-160_Cherokee_B_%28N5677W%2C_cn_28-909%29_%287-29-2023%29.jpg/960px-Piper_PA-28-160_Cherokee_B_%28N5677W%2C_cn_28-909%29_%287-29-2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2023-07-29",
+      "caption": "Piper PA-28-160 at 2023 EAA AirVenture Oshkosh, Wittman Regional Airport.",
+      "found": "2026-12-05T21:05:27.3708300+00:00"
+    },
+    {
+      "model": "Piper PA-28-160",
+      "file": "File:Piper PA 28-160 (D-EPCM) 01.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA_28-160_(D-EPCM)_01.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Piper_PA_28-160_%28D-EPCM%29_01.jpg/960px-Piper_PA_28-160_%28D-EPCM%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 477,
+      "author": "Huhu Uet",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "date": "2010-10-10",
+      "caption": "PA-28-160 (D-EPCM) auf dem Flugplatz Uetersen",
+      "found": "2026-12-05T21:05:27.3708300+00:00"
+    },
+    {
+      "model": "Piper PA-28-160",
+      "file": "File:Piper PA 28-160 (D-EPCM) 02.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA_28-160_(D-EPCM)_02.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Piper_PA_28-160_%28D-EPCM%29_02.jpg/960px-Piper_PA_28-160_%28D-EPCM%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 498,
+      "author": "Huhu Uet",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "date": "2010-10-10",
+      "caption": "PA-28-160 (D-EPCM) auf dem Flugplatz Uetersen",
+      "found": "2026-12-05T21:05:27.3708300+00:00"
+    },
+    {
+      "model": "Piper PA-28-160",
+      "file": "File:Piper PA 28-160 (D-EPCM) 03.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA_28-160_(D-EPCM)_03.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Piper_PA_28-160_%28D-EPCM%29_03.jpg/960px-Piper_PA_28-160_%28D-EPCM%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 539,
+      "author": "Huhu Uet",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "date": "2010-10-10",
+      "caption": "PA-28-160 (D-EPCM) auf dem Flugplatz Uetersen",
+      "found": "2026-12-05T21:05:27.3708300+00:00"
     }
   ],
-  "updated": "2026-12-05T20:55:23.4590283+00:00"
+  "updated": "2026-12-05T21:05:27.3708300+00:00"
 }
