@@ -478,7 +478,7 @@
     "338499233": "2026-12-05T12:35:22.9219183+00:00",
     "338494072": "2026-12-05T17:35:20.2971983+00:00",
     "367059190": "2026-12-05T19:15:25.4354131+00:00",
-    "366932130": "2026-11-05T19:45:24.5856297+00:00",
+    "366932130": "2026-12-05T19:55:20.3890738+00:00",
     "369970080": "2026-11-05T20:55:21.4497132+00:00",
     "338442155": "2026-11-05T22:15:27.7081153+00:00",
     "370363000": "2026-11-06T01:15:26.8219069+00:00",
@@ -7591,7 +7591,37 @@
       "date": "2025-04-09 13:50:51",
       "caption": "Bo Brusco (tugboat, 2014)and the Florida, bound for Tacoma, Washington.",
       "found": "2026-12-05T16:55:22.8000593+00:00"
+    },
+    {
+      "mmsi": "366932130",
+      "ship": "KATHERINE H",
+      "file": "File:20 1015 137 Tugboat.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:20_1015_137_Tugboat.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/20_1015_137_Tugboat.jpg/1280px-20_1015_137_Tugboat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 887,
+      "author": "John M Feit",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2020-10-15 14:49:53",
+      "caption": "Looking across the \"Fremont Cut\" of the Lake Washington Ship Canal from Fremont to the Foss Shipyard on North Queen Anne. The view here is from the shoreline street end at the west end of NW 39th Street, number 137 on...",
+      "found": "2026-12-05T19:55:20.3890738+00:00"
+    },
+    {
+      "mmsi": "366932130",
+      "ship": "KATHERINE H",
+      "file": "File:Barbara Foss, a diesel powered tugboat, at sea, n.d. (5709744367).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Barbara_Foss,_a_diesel_powered_tugboat,_at_sea,_n.d._(5709744367).jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Barbara_Foss%2C_a_diesel_powered_tugboat%2C_at_sea%2C_n.d._%285709744367%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 1280,
+      "h": 1080,
+      "author": "IMLS Digital Collections &amp; Content",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2011-05-11 09:12",
+      "caption": "Description: A Miki Miki Tug [Puget Sound Maritime Historical Society Note]. On side of boat in image: Barbara Foss. Sign in image: Tide Water Associated Oil Company. Ship information supplied by Puget Sound Maritime ...",
+      "found": "2026-12-05T19:55:20.3890738+00:00"
     }
   ],
-  "updated": "2026-12-05T19:45:23.5516399+00:00"
+  "updated": "2026-12-05T19:55:20.3890738+00:00"
 }
