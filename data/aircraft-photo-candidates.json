@@ -278,7 +278,8 @@
     "Piper PA-24 260 Comanche C": "2026-12-05T22:25:23.7458065+00:00",
     "Piper J-3 C-65 Cub": "2026-12-05T23:15:21.2846642+00:00",
     "Piper PA-32R 300 Lance": "2026-12-05T23:45:21.2622623+00:00",
-    "Cessna 414A Chancellor": "2026-12-05T23:45:21.2622623+00:00"
+    "Cessna 414A Chancellor": "2026-12-05T23:45:21.2622623+00:00",
+    "Piper PA-28 181 Archer II": "2026-12-05T23:55:22.0247243+00:00"
   },
   "candidates": [
     {
@@ -16884,7 +16885,91 @@
       "date": "2008-08-28 18:27",
       "caption": "Cessna 414A Chancellor N84DA",
       "found": "2026-12-05T23:45:21.2622623+00:00"
+    },
+    {
+      "model": "Piper PA-28 181 Archer II",
+      "file": "File:Piper Archer, Strausberg (P1090021).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_Archer,_Strausberg_(P1090021).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Piper_Archer%2C_Strausberg_%28P1090021%29.jpg/960px-Piper_Archer%2C_Strausberg_%28P1090021%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "Matti Blume",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2019-06-08 13:03:51",
+      "caption": "Berlin/Brandenburg in 2019",
+      "found": "2026-12-05T23:55:22.0247243+00:00"
+    },
+    {
+      "model": "Piper PA-28 181 Archer II",
+      "file": "File:Piper Archer, Strausberg (P1090023).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_Archer,_Strausberg_(P1090023).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Piper_Archer%2C_Strausberg_%28P1090023%29.jpg/960px-Piper_Archer%2C_Strausberg_%28P1090023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "Matti Blume",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2019-06-08 13:04:17",
+      "caption": "Rear view of a Piper Archer II at Strausberg Airfield",
+      "found": "2026-12-05T23:55:22.0247243+00:00"
+    },
+    {
+      "model": "Piper PA-28 181 Archer II",
+      "file": "File:Piper Archer, Strausberg (P1090024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_Archer,_Strausberg_(P1090024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Piper_Archer%2C_Strausberg_%28P1090024%29.jpg/960px-Piper_Archer%2C_Strausberg_%28P1090024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "Matti Blume",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2019-06-08 13:04:37",
+      "caption": "Piper Archer II at Strausberg Airfield",
+      "found": "2026-12-05T23:55:22.0247243+00:00"
+    },
+    {
+      "model": "Piper PA-28 181 Archer II",
+      "file": "File:Piper PA-28, Worms (P1180549).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-28,_Worms_(P1180549).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Piper_PA-28%2C_Worms_%28P1180549%29.jpg/960px-Piper_PA-28%2C_Worms_%28P1180549%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Matti Blume",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+      "date": "2024-05-04 11:32:35",
+      "caption": "Piper PA-28 (D-EITU) at Worms airfield",
+      "found": "2026-12-05T23:55:22.0247243+00:00"
+    },
+    {
+      "model": "Piper PA-28 181 Archer II",
+      "file": "File:Piper PA-28-181 Archer II (N531NA, cn 28-7790414) (3-7-2024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-28-181_Archer_II_(N531NA,_cn_28-7790414)_(3-7-2024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Piper_PA-28-181_Archer_II_%28N531NA%2C_cn_28-7790414%29_%283-7-2024%29.jpg/960px-Piper_PA-28-181_Archer_II_%28N531NA%2C_cn_28-7790414%29_%283-7-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-03-07",
+      "caption": "Piper PA-28-181 Archer II N531NA at Daytona Beach International Airport.",
+      "found": "2026-12-05T23:55:22.0247243+00:00"
+    },
+    {
+      "model": "Piper PA-28 181 Archer II",
+      "file": "File:Piper PA-28-181 Cherokee Archer II 3-view line drawing.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-28-181_Cherokee_Archer_II_3-view_line_drawing.png",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Piper_PA-28-181_Cherokee_Archer_II_3-view_line_drawing.png/960px-Piper_PA-28-181_Cherokee_Archer_II_3-view_line_drawing.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 1198,
+      "author": "Publications Department, Piper Aircraft Corporation",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "1976-06-18",
+      "caption": "A 3-view line drawing of the Piper PA-28-181 Cherokee Archer II.",
+      "found": "2026-12-05T23:55:22.0247243+00:00"
     }
   ],
-  "updated": "2026-12-05T23:45:21.2622623+00:00"
+  "updated": "2026-12-05T23:55:22.0247243+00:00"
 }
