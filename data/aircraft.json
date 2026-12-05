@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-05T03:05:32.0256058+00:00",
+  "updated": "2026-12-05T03:15:36.7449139+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "a9b70e",
+      "flight": "TDY925",
+      "reg": "N725KP",
+      "type": "PC12",
+      "cat": "A1",
+      "alt": 12650,
+      "gs": 235.0,
+      "track": 349.46,
+      "rate": -960,
+      "lat": 46.87756,
+      "lon": -122.87686,
+      "squawk": "4613",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
