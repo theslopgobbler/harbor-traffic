@@ -267,7 +267,8 @@
     "Mount B/Wilts G VANS RV9A": "2026-12-04T22:55:37.0623445+00:00",
     "Cirrus Design SR22T": "2026-12-04T23:25:41.3091748+00:00",
     "Cirrus Design SR22": "2026-12-05T15:45:20.8277376+00:00",
-    "Beech 58TC": "2026-12-05T16:35:19.2450504+00:00"
+    "Beech 58TC": "2026-12-05T16:35:19.2450504+00:00",
+    "Cessna R172K Hawk XP": "2026-12-05T18:55:23.1413000+00:00"
   },
   "candidates": [
     {
@@ -16033,7 +16034,91 @@
       "date": "2020-07-12 12:09:43",
       "caption": "Beech 58TC at Turweston, Bucks.,12/07/20.",
       "found": "2026-12-05T16:35:19.2450504+00:00"
+    },
+    {
+      "model": "Cessna R172K Hawk XP",
+      "file": "File:Cessna R172K Hawk XP II, Flugklubbur Islands AN1805664.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_R172K_Hawk_XP_II,_Flugklubbur_Islands_AN1805664.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Cessna_R172K_Hawk_XP_II%2C_Flugklubbur_Islands_AN1805664.jpg/960px-Cessna_R172K_Hawk_XP_II%2C_Flugklubbur_Islands_AN1805664.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Felix Goetting",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "Taken on 20 August 2010",
+      "caption": "",
+      "found": "2026-12-05T18:55:23.1413000+00:00"
+    },
+    {
+      "model": "Cessna R172K Hawk XP",
+      "file": "File:Cessna R172K Hawk XP II AN2216560.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_R172K_Hawk_XP_II_AN2216560.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Cessna_R172K_Hawk_XP_II_AN2216560.jpg/960px-Cessna_R172K_Hawk_XP_II_AN2216560.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Igor Dvurekov",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "12 January 2013",
+      "caption": "",
+      "found": "2026-12-05T18:55:23.1413000+00:00"
+    },
+    {
+      "model": "Cessna R172K Hawk XP",
+      "file": "File:Cessna R172K Hawk XP VH-IVU 74 Sunbury St Geebung IMGP5099.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_R172K_Hawk_XP_VH-IVU_74_Sunbury_St_Geebung_IMGP5099.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Cessna_R172K_Hawk_XP_VH-IVU_74_Sunbury_St_Geebung_IMGP5099.jpg/960px-Cessna_R172K_Hawk_XP_VH-IVU_74_Sunbury_St_Geebung_IMGP5099.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 960,
+      "author": "John Robert McPherson",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2012-05-26 12:37:28",
+      "caption": "Cessna R172K Hawk XP VH-IVU 74 Sunbury St Geebung",
+      "found": "2026-12-05T18:55:23.1413000+00:00"
+    },
+    {
+      "model": "Cessna R172K Hawk XP",
+      "file": "File:Oberon Aviation (VH-DLA) Cessna R172K Hawk XP parked on the tarmac at Wagga Wagga Airport.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Oberon_Aviation_(VH-DLA)_Cessna_R172K_Hawk_XP_parked_on_the_tarmac_at_Wagga_Wagga_Airport.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Oberon_Aviation_%28VH-DLA%29_Cessna_R172K_Hawk_XP_parked_on_the_tarmac_at_Wagga_Wagga_Airport.jpg/960px-Oberon_Aviation_%28VH-DLA%29_Cessna_R172K_Hawk_XP_parked_on_the_tarmac_at_Wagga_Wagga_Airport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Bidgee",
+      "license": "CC BY-SA 3.0 au",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/au/deed.en",
+      "date": "2014-03-13",
+      "caption": "Oberon Aviation (VH-DLA) Cessna R172K Hawk XP parked on the tarmac at Wagga Wagga Airport .",
+      "found": "2026-12-05T18:55:23.1413000+00:00"
+    },
+    {
+      "model": "Cessna R172K Hawk XP",
+      "file": "File:Oberon Aviation Services (VH-DLN) Cessna R172K Hawk XP II taxiing at Wagga Wagga Airport.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Oberon_Aviation_Services_(VH-DLN)_Cessna_R172K_Hawk_XP_II_taxiing_at_Wagga_Wagga_Airport.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Oberon_Aviation_Services_%28VH-DLN%29_Cessna_R172K_Hawk_XP_II_taxiing_at_Wagga_Wagga_Airport.jpg/960px-Oberon_Aviation_Services_%28VH-DLN%29_Cessna_R172K_Hawk_XP_II_taxiing_at_Wagga_Wagga_Airport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Bidgee",
+      "license": "CC BY-SA 3.0 au",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/au/deed.en",
+      "date": "2015-03-10",
+      "caption": "Oberon Aviation Services (VH-DLN) Cessna R172K Hawk XP II taxiing at Wagga Wagga Airport .",
+      "found": "2026-12-05T18:55:23.1413000+00:00"
+    },
+    {
+      "model": "Cessna R172K Hawk XP",
+      "file": "File:Oberon Aviation Services (VH-JQQ) Cessna R172K Hawk XP at Wagga Wagga Airport.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Oberon_Aviation_Services_(VH-JQQ)_Cessna_R172K_Hawk_XP_at_Wagga_Wagga_Airport.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Oberon_Aviation_Services_%28VH-JQQ%29_Cessna_R172K_Hawk_XP_at_Wagga_Wagga_Airport.jpg/960px-Oberon_Aviation_Services_%28VH-JQQ%29_Cessna_R172K_Hawk_XP_at_Wagga_Wagga_Airport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Bidgee",
+      "license": "CC BY-SA 3.0 au",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/au/deed.en",
+      "date": "2017-09-23",
+      "caption": "Oberon Aviation Services (VH-JQQ) Cessna R172K Hawk XP at Wagga Wagga Airport .",
+      "found": "2026-12-05T18:55:23.1413000+00:00"
     }
   ],
-  "updated": "2026-12-05T18:45:21.2763919+00:00"
+  "updated": "2026-12-05T18:55:23.1413000+00:00"
 }
