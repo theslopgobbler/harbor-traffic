@@ -270,7 +270,7 @@
     "Beech 58TC": "2026-12-05T16:35:19.2450504+00:00",
     "Cessna R172K Hawk XP": "2026-12-05T18:55:23.1413+00:00",
     "Piper PA-28 180 Cherokee C": "2026-12-05T20:25:22.1826037+00:00",
-    "Piper PA-28-160": "2026-12-05T21:05:27.3708300+00:00"
+    "Piper PA-28-160": "2026-12-05T21:05:27.37083+00:00"
   },
   "candidates": [
     {
@@ -16217,7 +16217,7 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "date": "2024-04-11",
       "caption": "Piper PA-28-160 Cherokee (N5438W, cn 28-514) at 2024 Sun 'n Fun, Lakeland Linder International Airport.",
-      "found": "2026-12-05T21:05:27.3708300+00:00"
+      "found": "2026-12-05T21:05:27.37083+00:00"
     },
     {
       "model": "Piper PA-28-160",
@@ -16231,7 +16231,7 @@
       "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
       "date": "1998 ",
       "caption": "",
-      "found": "2026-12-05T21:05:27.3708300+00:00"
+      "found": "2026-12-05T21:05:27.37083+00:00"
     },
     {
       "model": "Piper PA-28-160",
@@ -16245,7 +16245,7 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "date": "2023-07-29",
       "caption": "Piper PA-28-160 at 2023 EAA AirVenture Oshkosh, Wittman Regional Airport.",
-      "found": "2026-12-05T21:05:27.3708300+00:00"
+      "found": "2026-12-05T21:05:27.37083+00:00"
     },
     {
       "model": "Piper PA-28-160",
@@ -16259,7 +16259,7 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
       "date": "2010-10-10",
       "caption": "PA-28-160 (D-EPCM) auf dem Flugplatz Uetersen",
-      "found": "2026-12-05T21:05:27.3708300+00:00"
+      "found": "2026-12-05T21:05:27.37083+00:00"
     },
     {
       "model": "Piper PA-28-160",
@@ -16273,7 +16273,7 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
       "date": "2010-10-10",
       "caption": "PA-28-160 (D-EPCM) auf dem Flugplatz Uetersen",
-      "found": "2026-12-05T21:05:27.3708300+00:00"
+      "found": "2026-12-05T21:05:27.37083+00:00"
     },
     {
       "model": "Piper PA-28-160",
@@ -16287,8 +16287,8 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
       "date": "2010-10-10",
       "caption": "PA-28-160 (D-EPCM) auf dem Flugplatz Uetersen",
-      "found": "2026-12-05T21:05:27.3708300+00:00"
+      "found": "2026-12-05T21:05:27.37083+00:00"
     }
   ],
-  "updated": "2026-12-05T21:05:27.3708300+00:00"
+  "updated": "2026-12-05T21:15:22.9410401+00:00"
 }
