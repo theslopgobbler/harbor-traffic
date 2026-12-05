@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-05T14:15:30.9240656+00:00",
+  "updated": "2026-12-05T14:25:22.5267375+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "ac4749",
+      "flight": "N890WA",
+      "reg": "N890WA",
+      "type": "PC12",
+      "cat": "A1",
+      "alt": 11625,
+      "gs": 245.3,
+      "track": 40.7,
+      "rate": 0,
+      "lat": 46.99067,
+      "lon": -122.87764,
+      "squawk": "4675",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
