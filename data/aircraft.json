@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-05T08:35:19.3891079+00:00",
+  "updated": "2026-12-05T08:45:21.7349392+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "71ba09",
-      "flight": "KAL048",
-      "reg": "HL7209",
-      "type": "B789",
-      "cat": "A5",
-      "alt": 14475,
-      "gs": 329.7,
-      "track": 319.3,
-      "rate": 2857,
-      "lat": 47.52174,
-      "lon": -122.75665,
-      "squawk": "6617",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
