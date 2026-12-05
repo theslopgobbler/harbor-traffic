@@ -275,7 +275,8 @@
     "Cessna 170A": "2026-12-05T21:32:58.3182579+00:00",
     "Gerber Clifford B VANS RV-10": "2026-12-05T22:05:23.3402418+00:00",
     "Cessna 172S Skyhawk SP": "2026-12-05T22:15:27.221891+00:00",
-    "Piper PA-24 260 Comanche C": "2026-12-05T22:25:23.7458065+00:00"
+    "Piper PA-24 260 Comanche C": "2026-12-05T22:25:23.7458065+00:00",
+    "Piper J-3 C-65 Cub": "2026-12-05T23:15:21.2846642+00:00"
   },
   "candidates": [
     {
@@ -16629,7 +16630,91 @@
       "date": "2009-03-11 00:00:01",
       "caption": "VH-PDZ Piper PA-24-260 Comanche C c/n 24-4933. Stripped back to bare metal for a new paint job - Boonah Airport. File: VH-PDZ_YBOA_20090311_5021 Tags: VH-PDZ; YBOA; 2009; Piper; Piper PA-24; Nikon D70",
       "found": "2026-12-05T22:25:23.7458065+00:00"
+    },
+    {
+      "model": "Piper J-3 C-65 Cub",
+      "file": "File:24-4633 Piper J-3C-65 Cub (7566395426).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:24-4633_Piper_J-3C-65_Cub_(7566395426).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/24-4633_Piper_J-3C-65_Cub_%287566395426%29.jpg/960px-24-4633_Piper_J-3C-65_Cub_%287566395426%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 1444,
+      "author": "Robert Frola",
+      "license": "GFDL",
+      "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+      "date": "2007-10-13 00:00:43",
+      "caption": "24-4633 Piper J-3C-65 Cub c/n 11891. Inside the cockpit of a Piper Cub. The aircraft has far fewer instruments than most modern aircraft - Caboolture Aerodrome. File: 24-4633_YCAB_20071013_0286",
+      "found": "2026-12-05T23:15:21.2846642+00:00"
+    },
+    {
+      "model": "Piper J-3 C-65 Cub",
+      "file": "File:Piper J-3C-65 Cub AN1154975.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_J-3C-65_Cub_AN1154975.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Piper_J-3C-65_Cub_AN1154975.jpg/960px-Piper_J-3C-65_Cub_AN1154975.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 638,
+      "author": "Alain Rioux",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "10 July 2006",
+      "caption": "1946 built Cub on floats",
+      "found": "2026-12-05T23:15:21.2846642+00:00"
+    },
+    {
+      "model": "Piper J-3 C-65 Cub",
+      "file": "File:Piper J.3C-65 Cub ‘G-BVAF’ (32714647720).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_J.3C-65_Cub_%E2%80%98G-BVAF%E2%80%99_(32714647720).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Piper_J.3C-65_Cub_%E2%80%98G-BVAF%E2%80%99_%2832714647720%29.jpg/960px-Piper_J.3C-65_Cub_%E2%80%98G-BVAF%E2%80%99_%2832714647720%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Alan Wilson from Stilton, Peterborough, Cambs, UK",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2016-05-22 16:04",
+      "caption": "c/n 4645. Built 1940. Seen during the Chipmunk 70th Anniversary event. Old Warden, Bedfordshire, UK. 22nd May 2016.",
+      "found": "2026-12-05T23:15:21.2846642+00:00"
+    },
+    {
+      "model": "Piper J-3 C-65 Cub",
+      "file": "File:Piper J.3C-65 Cub ‘NC35773’.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_J.3C-65_Cub_%E2%80%98NC35773%E2%80%99.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Piper_J.3C-65_Cub_%E2%80%98NC35773%E2%80%99.jpg/960px-Piper_J.3C-65_Cub_%E2%80%98NC35773%E2%80%99.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "HawkeyeUK",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2015-05-07 10:12:54",
+      "caption": "c/n 6578 Built 1941 Having flown around 6,000 hours, this Cub was privately restored in 1975 and donated to the Smithsonian Institute in 1977. It is seen on display in the Steven F. Udvar Hazy Center as part of the Na...",
+      "found": "2026-12-05T23:15:21.2846642+00:00"
+    },
+    {
+      "model": "Piper J-3 C-65 Cub",
+      "file": "File:Piper J.3C-65 Cub ‘NC35773’ - 51207489933.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_J.3C-65_Cub_%E2%80%98NC35773%E2%80%99_-_51207489933.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Piper_J.3C-65_Cub_%E2%80%98NC35773%E2%80%99_-_51207489933.jpg/960px-Piper_J.3C-65_Cub_%E2%80%98NC35773%E2%80%99_-_51207489933.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "HawkeyeUK",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2015-05-07 11:33:38",
+      "caption": "c/n 6578 Built 1941 Having flown around 6,000 hours, this Cub was privately restored in 1975 and donated to the Smithsonian Institute in 1977. It is seen on display in the Steven F. Udvar Hazy Center as part of the Na...",
+      "found": "2026-12-05T23:15:21.2846642+00:00"
+    },
+    {
+      "model": "Piper J-3 C-65 Cub",
+      "file": "File:VH-IMR Piper J-3C-65 Cub (9252289235).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:VH-IMR_Piper_J-3C-65_Cub_(9252289235).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/VH-IMR_Piper_J-3C-65_Cub_%289252289235%29.jpg/960px-VH-IMR_Piper_J-3C-65_Cub_%289252289235%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 1398,
+      "author": "Robert Frola",
+      "license": "GFDL",
+      "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+      "date": "2008-08-30 00:03:34",
+      "caption": "Piper J-3C-65 Cub c/n 19610 - Watts Bridge Airfield Festival of Flight 'The Vintage Experience' 2008. File: VH-IMR_YWSG_20080830_2582 Set: Festival of Flight 2008 Tags: VH-IMR; YWSG; 2008; Festival of Flight 2008; coc...",
+      "found": "2026-12-05T23:15:21.2846642+00:00"
     }
   ],
-  "updated": "2026-12-05T23:05:17.9883215+00:00"
+  "updated": "2026-12-05T23:15:21.2846642+00:00"
 }
