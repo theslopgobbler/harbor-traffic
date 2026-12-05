@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-05T17:15:19.4667367+00:00",
+  "updated": "2026-12-05T17:25:25.4675385+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "a3c51a",
-      "flight": "DAL3034",
-      "reg": "N342DU",
-      "type": null,
-      "cat": "A3",
-      "alt": 11875,
-      "gs": 334.0,
-      "track": 269.14,
-      "rate": 2700,
-      "lat": 47.31486,
-      "lon": -122.74537,
-      "squawk": "6672",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
