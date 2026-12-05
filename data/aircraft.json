@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T16:35:19.2450504+00:00",
+  "updated": "2026-12-05T16:45:24.1986751+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,13 +8,13 @@
       "reg": "N1896L",
       "type": "B58T",
       "cat": "A1",
-      "alt": 5600,
-      "gs": 178.1,
-      "track": 1.61,
+      "alt": 4100,
+      "gs": 173.8,
+      "track": 291.25,
       "rate": 0,
-      "lat": 47.53519,
-      "lon": -122.70686,
-      "squawk": "4610",
+      "lat": 47.98055,
+      "lon": -122.94863,
+      "squawk": "1200",
       "emergency": "none",
       "mil": false
     }
