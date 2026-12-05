@@ -274,7 +274,8 @@
     "Cessna A185F Skywagon 185": "2026-12-05T21:32:58.3182579+00:00",
     "Cessna 170A": "2026-12-05T21:32:58.3182579+00:00",
     "Gerber Clifford B VANS RV-10": "2026-12-05T22:05:23.3402418+00:00",
-    "Cessna 172S Skyhawk SP": "2026-12-05T22:15:27.2218910+00:00"
+    "Cessna 172S Skyhawk SP": "2026-12-05T22:15:27.221891+00:00",
+    "Piper PA-24 260 Comanche C": "2026-12-05T22:25:23.7458065+00:00"
   },
   "candidates": [
     {
@@ -16473,7 +16474,7 @@
       "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
       "date": "2 April 2010",
       "caption": "",
-      "found": "2026-12-05T22:15:27.2218910+00:00"
+      "found": "2026-12-05T22:15:27.221891+00:00"
     },
     {
       "model": "Cessna 172S Skyhawk SP",
@@ -16487,7 +16488,7 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "date": "2024-08-23",
       "caption": "Cessna 172S Skyhawk SP N6065M at Daytona Beach International Airport.",
-      "found": "2026-12-05T22:15:27.2218910+00:00"
+      "found": "2026-12-05T22:15:27.221891+00:00"
     },
     {
       "model": "Cessna 172S Skyhawk SP",
@@ -16501,7 +16502,7 @@
       "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "date": "2024-12-13 12:31:06",
       "caption": "N345B 1998 Cessna 172S Skyhawk at Lancaster Airport (KLNS)",
-      "found": "2026-12-05T22:15:27.2218910+00:00"
+      "found": "2026-12-05T22:15:27.221891+00:00"
     },
     {
       "model": "Cessna 172S Skyhawk SP",
@@ -16515,7 +16516,7 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "date": "2022-04-04",
       "caption": "S2-AEP - Cessna 172S Skyhawk SP - Arirang Aviation - VGHS.",
-      "found": "2026-12-05T22:15:27.2218910+00:00"
+      "found": "2026-12-05T22:15:27.221891+00:00"
     },
     {
       "model": "Cessna 172S Skyhawk SP",
@@ -16529,7 +16530,7 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "date": "2021-10-07 22:06:31",
       "caption": "S2-AEP - Cessna 172S Skyhawk SP - Youngone - HSIA.",
-      "found": "2026-12-05T22:15:27.2218910+00:00"
+      "found": "2026-12-05T22:15:27.221891+00:00"
     },
     {
       "model": "Cessna 172S Skyhawk SP",
@@ -16543,8 +16544,92 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "date": "2022-05-21 13:26:26",
       "caption": "A Cessna 172S Skyhawk SP registered as VH-YOP, seen at Jandakot Airport/YPJT.",
-      "found": "2026-12-05T22:15:27.2218910+00:00"
+      "found": "2026-12-05T22:15:27.221891+00:00"
+    },
+    {
+      "model": "Piper PA-24 260 Comanche C",
+      "file": "File:Piper PA-24-260C Comanche C (N9398P, cn 24-4902) (5-27-2023).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-24-260C_Comanche_C_(N9398P,_cn_24-4902)_(5-27-2023).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Piper_PA-24-260C_Comanche_C_%28N9398P%2C_cn_24-4902%29_%285-27-2023%29.jpg/960px-Piper_PA-24-260C_Comanche_C_%28N9398P%2C_cn_24-4902%29_%285-27-2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2023-05-27",
+      "caption": "Piper PA-24-260C at Ankeny Regional Airport.",
+      "found": "2026-12-05T22:25:23.7458065+00:00"
+    },
+    {
+      "model": "Piper PA-24 260 Comanche C",
+      "file": "File:Piper PA-24-260 Comanche B Private, GVA Geneva (Geneve-Cointrin), Switzerland PP1345825569.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-24-260_Comanche_B_Private,_GVA_Geneva_(Geneve-Cointrin),_Switzerland_PP1345825569.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Piper_PA-24-260_Comanche_B_Private%2C_GVA_Geneva_%28Geneve-Cointrin%29%2C_Switzerland_PP1345825569.jpg/960px-Piper_PA-24-260_Comanche_B_Private%2C_GVA_Geneva_%28Geneve-Cointrin%29%2C_Switzerland_PP1345825569.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Peter Bakema",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "25 July 2012",
+      "caption": "N37HE c/n 24-4514. Built in 1966.",
+      "found": "2026-12-05T22:25:23.7458065+00:00"
+    },
+    {
+      "model": "Piper PA-24 260 Comanche C",
+      "file": "File:Selkirk Pastoral Co (VH-EKB) Piper PA-24-260 Comanche C at Wagga Wagga Airport.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Selkirk_Pastoral_Co_(VH-EKB)_Piper_PA-24-260_Comanche_C_at_Wagga_Wagga_Airport.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Selkirk_Pastoral_Co_%28VH-EKB%29_Piper_PA-24-260_Comanche_C_at_Wagga_Wagga_Airport.jpg/960px-Selkirk_Pastoral_Co_%28VH-EKB%29_Piper_PA-24-260_Comanche_C_at_Wagga_Wagga_Airport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Bidgee",
+      "license": "CC BY-SA 3.0 au",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/au/deed.en",
+      "date": "2018-07-11 16:49:05",
+      "caption": "Selkirk Pastoral Co (VH-EKB) Piper PA-24-260 Comanche C‎ at Wagga Wagga Airport .",
+      "found": "2026-12-05T22:25:23.7458065+00:00"
+    },
+    {
+      "model": "Piper PA-24 260 Comanche C",
+      "file": "File:VH-PDZ Piper PA-24-260 Comanche C (10224102434).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:VH-PDZ_Piper_PA-24-260_Comanche_C_(10224102434).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/VH-PDZ_Piper_PA-24-260_Comanche_C_%2810224102434%29.jpg/960px-VH-PDZ_Piper_PA-24-260_Comanche_C_%2810224102434%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Robert Frola",
+      "license": "GFDL",
+      "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+      "date": "2009-03-11 00:00:00",
+      "caption": "VH-PDZ Piper PA-24-260 Comanche C c/n 24-4933 - Boonah Airport. File: VH-PDZ_YBOA_20090311_5020 Tags: VH-PDZ; YBOA; 2009; Piper; Piper PA-24; Nikon D70",
+      "found": "2026-12-05T22:25:23.7458065+00:00"
+    },
+    {
+      "model": "Piper PA-24 260 Comanche C",
+      "file": "File:VH-PDZ Piper PA-24-260 Comanche C (10224113664).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:VH-PDZ_Piper_PA-24-260_Comanche_C_(10224113664).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/VH-PDZ_Piper_PA-24-260_Comanche_C_%2810224113664%29.jpg/960px-VH-PDZ_Piper_PA-24-260_Comanche_C_%2810224113664%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Robert Frola",
+      "license": "GFDL",
+      "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+      "date": "2009-03-11 00:00:02",
+      "caption": "VH-PDZ Piper PA-24-260 Comanche C c/n 24-4933 - Boonah Airport. File: VH-PDZ_YBOA_20090311_5023 Tags: VH-PDZ; YBOA; 2009; Piper; Piper PA-24; Nikon D70",
+      "found": "2026-12-05T22:25:23.7458065+00:00"
+    },
+    {
+      "model": "Piper PA-24 260 Comanche C",
+      "file": "File:VH-PDZ Piper PA-24-260 Comanche C (10224291753).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:VH-PDZ_Piper_PA-24-260_Comanche_C_(10224291753).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/VH-PDZ_Piper_PA-24-260_Comanche_C_%2810224291753%29.jpg/960px-VH-PDZ_Piper_PA-24-260_Comanche_C_%2810224291753%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Robert Frola",
+      "license": "GFDL",
+      "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+      "date": "2009-03-11 00:00:01",
+      "caption": "VH-PDZ Piper PA-24-260 Comanche C c/n 24-4933. Stripped back to bare metal for a new paint job - Boonah Airport. File: VH-PDZ_YBOA_20090311_5021 Tags: VH-PDZ; YBOA; 2009; Piper; Piper PA-24; Nikon D70",
+      "found": "2026-12-05T22:25:23.7458065+00:00"
     }
   ],
-  "updated": "2026-12-05T22:15:27.2218910+00:00"
+  "updated": "2026-12-05T22:25:23.7458065+00:00"
 }
