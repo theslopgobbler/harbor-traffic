@@ -657,7 +657,8 @@
     "367128220": "2026-12-04T15:25:40.9641284+00:00",
     "205426000": "2026-12-04T15:45:35.9583809+00:00",
     "352003736": "2026-12-04T15:55:36.06691+00:00",
-    "260500914": "2026-12-05T13:15:21.9820384+00:00"
+    "260500914": "2026-12-05T13:15:21.9820384+00:00",
+    "367642530": "2026-12-05T16:55:22.8000593+00:00"
   },
   "candidates": [
     {
@@ -7514,7 +7515,82 @@
       "date": "2009-08-09 16:30",
       "caption": "San Pedro - Port of Los Angeles, California",
       "found": "2026-12-04T16:35:34.1969035+00:00"
+    },
+    {
+      "mmsi": "367642530",
+      "ship": "BO BRUSCO",
+      "file": "File:200515-N-PH222-1083 (49910212027).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:200515-N-PH222-1083_(49910212027).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/200515-N-PH222-1083_%2849910212027%29.jpg/1280px-200515-N-PH222-1083_%2849910212027%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 914,
+      "author": "Navy Medicine from Washington, DC, USA",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "2020-05-15 00:00",
+      "caption": "200515-N-PH222-1083 LOS ANGELES (May 15, 2020) The hospital ship USNS Mercy (T-AH 19) departs Los Angeles May 15. Mercy deployed in support of the nation's COVID-19 response efforts, and served as a referral hospital ...",
+      "found": "2026-12-05T16:55:22.8000593+00:00"
+    },
+    {
+      "mmsi": "367642530",
+      "ship": "BO BRUSCO",
+      "file": "File:200515-N-PH222-1128 (49909913231).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:200515-N-PH222-1128_(49909913231).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/200515-N-PH222-1128_%2849909913231%29.jpg/1280px-200515-N-PH222-1128_%2849909913231%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 720,
+      "author": "Navy Medicine from Washington, DC, USA",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "2020-05-15 00:00",
+      "caption": "200515-N-PH222-1128 LOS ANGELES (May 15, 2020) The hospital ship USNS Mercy (T-AH 19) departs Los Angeles May 15. Mercy deployed in support of the nation's COVID-19 response efforts, and served as a referral hospital ...",
+      "found": "2026-12-05T16:55:22.8000593+00:00"
+    },
+    {
+      "mmsi": "367642530",
+      "ship": "BO BRUSCO",
+      "file": "File:200515-N-PH222-1210 (49909393393).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:200515-N-PH222-1210_(49909393393).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/200515-N-PH222-1210_%2849909393393%29.jpg/1280px-200515-N-PH222-1210_%2849909393393%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 914,
+      "author": "Navy Medicine from Washington, DC, USA",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "2020-05-15 00:00",
+      "caption": "200515-N-PH222-1210 LOS ANGELES (May 15, 2020) The hospital ship USNS Mercy (T-AH 19) departs Los Angeles May 15. Mercy deployed in support of the nation's COVID-19 response efforts, and served as a referral hospital ...",
+      "found": "2026-12-05T16:55:22.8000593+00:00"
+    },
+    {
+      "mmsi": "367642530",
+      "ship": "BO BRUSCO",
+      "file": "File:200515-N-PH222-1269 (49909913126).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:200515-N-PH222-1269_(49909913126).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/200515-N-PH222-1269_%2849909913126%29.jpg/1280px-200515-N-PH222-1269_%2849909913126%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 720,
+      "author": "Navy Medicine from Washington, DC, USA",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "2020-05-15 00:00",
+      "caption": "200515-N-PH222-1269 LOS ANGELES (May 15, 2020) Sailors aboard the hospital ship USNS Mercy (T-AH 19) render honors to the Battleship USS Iowa Museum as Mercy departs Los Angeles May 15. Mercy deployed in support of th...",
+      "found": "2026-12-05T16:55:22.8000593+00:00"
+    },
+    {
+      "mmsi": "367642530",
+      "ship": "BO BRUSCO",
+      "file": "File:MV Florida 4190.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:MV_Florida_4190.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/MV_Florida_4190.jpg/1280px-MV_Florida_4190.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 853,
+      "author": "Chris Light",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2025-04-09 13:50:51",
+      "caption": "Bo Brusco (tugboat, 2014)and the Florida, bound for Tacoma, Washington.",
+      "found": "2026-12-05T16:55:22.8000593+00:00"
     }
   ],
-  "updated": "2026-12-05T16:45:24.1986751+00:00"
+  "updated": "2026-12-05T16:55:22.8000593+00:00"
 }
