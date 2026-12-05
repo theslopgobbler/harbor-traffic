@@ -273,7 +273,8 @@
     "Piper PA-28-160": "2026-12-05T21:05:27.37083+00:00",
     "Cessna A185F Skywagon 185": "2026-12-05T21:32:58.3182579+00:00",
     "Cessna 170A": "2026-12-05T21:32:58.3182579+00:00",
-    "Gerber Clifford B VANS RV-10": "2026-12-05T22:05:23.3402418+00:00"
+    "Gerber Clifford B VANS RV-10": "2026-12-05T22:05:23.3402418+00:00",
+    "Cessna 172S Skyhawk SP": "2026-12-05T22:15:27.2218910+00:00"
   },
   "candidates": [
     {
@@ -16459,7 +16460,91 @@
       "date": "2012-06-28 21:24:57",
       "caption": "At Tobías Bolaños International",
       "found": "2026-12-05T21:32:58.3182579+00:00"
+    },
+    {
+      "model": "Cessna 172S Skyhawk SP",
+      "file": "File:Cessna 172S Skyhawk SP, Private JP6817606.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_172S_Skyhawk_SP,_Private_JP6817606.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Cessna_172S_Skyhawk_SP%2C_Private_JP6817606.jpg/960px-Cessna_172S_Skyhawk_SP%2C_Private_JP6817606.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Peter Bakema",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "2 April 2010",
+      "caption": "",
+      "found": "2026-12-05T22:15:27.2218910+00:00"
+    },
+    {
+      "model": "Cessna 172S Skyhawk SP",
+      "file": "File:Cessna 172S Skyhawk SP (N6065M, cn 172S10251) (8-23-2024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_172S_Skyhawk_SP_(N6065M,_cn_172S10251)_(8-23-2024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Cessna_172S_Skyhawk_SP_%28N6065M%2C_cn_172S10251%29_%288-23-2024%29.jpg/960px-Cessna_172S_Skyhawk_SP_%28N6065M%2C_cn_172S10251%29_%288-23-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-08-23",
+      "caption": "Cessna 172S Skyhawk SP N6065M at Daytona Beach International Airport.",
+      "found": "2026-12-05T22:15:27.2218910+00:00"
+    },
+    {
+      "model": "Cessna 172S Skyhawk SP",
+      "file": "File:N345B Cessna 172S Skyhawk Empennage at Lancaster Airport.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:N345B_Cessna_172S_Skyhawk_Empennage_at_Lancaster_Airport.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/N345B_Cessna_172S_Skyhawk_Empennage_at_Lancaster_Airport.jpg/960px-N345B_Cessna_172S_Skyhawk_Empennage_at_Lancaster_Airport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 768,
+      "author": "DYLspotter",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "2024-12-13 12:31:06",
+      "caption": "N345B 1998 Cessna 172S Skyhawk at Lancaster Airport (KLNS)",
+      "found": "2026-12-05T22:15:27.2218910+00:00"
+    },
+    {
+      "model": "Cessna 172S Skyhawk SP",
+      "file": "File:S2-AEP - Cessna 172S Skyhawk SP - Arirang Aviation - VGHS.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:S2-AEP_-_Cessna_172S_Skyhawk_SP_-_Arirang_Aviation_-_VGHS.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/S2-AEP_-_Cessna_172S_Skyhawk_SP_-_Arirang_Aviation_-_VGHS.jpg/960px-S2-AEP_-_Cessna_172S_Skyhawk_SP_-_Arirang_Aviation_-_VGHS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 541,
+      "author": "Md Shaifuzzaman Ayon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2022-04-04",
+      "caption": "S2-AEP - Cessna 172S Skyhawk SP - Arirang Aviation - VGHS.",
+      "found": "2026-12-05T22:15:27.2218910+00:00"
+    },
+    {
+      "model": "Cessna 172S Skyhawk SP",
+      "file": "File:S2-AEP - Cessna 172S Skyhawk SP - Youngone - HSIA.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:S2-AEP_-_Cessna_172S_Skyhawk_SP_-_Youngone_-_HSIA.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/S2-AEP_-_Cessna_172S_Skyhawk_SP_-_Youngone_-_HSIA.jpg/960px-S2-AEP_-_Cessna_172S_Skyhawk_SP_-_Youngone_-_HSIA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 541,
+      "author": "Md Shaifuzzaman Ayon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2021-10-07 22:06:31",
+      "caption": "S2-AEP - Cessna 172S Skyhawk SP - Youngone - HSIA.",
+      "found": "2026-12-05T22:15:27.2218910+00:00"
+    },
+    {
+      "model": "Cessna 172S Skyhawk SP",
+      "file": "File:Singapore Flying College Cessna 172S Skyhawk SP VH-YOP @ Jandakot Airport.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Singapore_Flying_College_Cessna_172S_Skyhawk_SP_VH-YOP_@_Jandakot_Airport.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Singapore_Flying_College_Cessna_172S_Skyhawk_SP_VH-YOP_%40_Jandakot_Airport.jpg/960px-Singapore_Flying_College_Cessna_172S_Skyhawk_SP_VH-YOP_%40_Jandakot_Airport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 540,
+      "author": "ZidaneHartono",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2022-05-21 13:26:26",
+      "caption": "A Cessna 172S Skyhawk SP registered as VH-YOP, seen at Jandakot Airport/YPJT.",
+      "found": "2026-12-05T22:15:27.2218910+00:00"
     }
   ],
-  "updated": "2026-12-05T22:05:23.3402418+00:00"
+  "updated": "2026-12-05T22:15:27.2218910+00:00"
 }
