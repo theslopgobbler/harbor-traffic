@@ -88,9 +88,9 @@
     "367774000": "2026-12-06T13:55:26.5918772+00:00",
     "368278830": "2026-12-06T13:55:26.5918772+00:00",
     "368347580": "2026-12-06T14:15:22.5970206+00:00",
-    "368410780": "2026-11-06T14:40:06.3935404+00:00",
-    "338232644": "2026-11-06T14:40:06.3935404+00:00",
-    "369990213": "2026-11-06T14:40:06.3935404+00:00",
+    "368410780": "2026-12-06T14:45:23.3837465+00:00",
+    "338232644": "2026-12-06T14:45:23.3837465+00:00",
+    "369990213": "2026-12-06T14:45:23.3837465+00:00",
     "369970121": "2026-11-06T15:25:28.6880509+00:00",
     "367516350": "2026-11-06T16:15:24.5489616+00:00",
     "368084380": "2026-11-06T16:15:24.5489616+00:00",
@@ -7763,7 +7763,52 @@
       "date": "1908-06-30",
       "caption": "This is a cyanotype postcard showing the U.S. Army Corp of Engineers Tug Essayons under construction. Note she has yet to have her funnel, railings, davits and other topside equipment installed.",
       "found": "2026-12-06T06:45:24.047322+00:00"
+    },
+    {
+      "mmsi": "368410780",
+      "ship": "GAMBLER",
+      "file": "File:Gambler ENI 02333392, on the Mosel river, photo 1.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Gambler_ENI_02333392,_on_the_Mosel_river,_photo_1.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Gambler_ENI_02333392%2C_on_the_Mosel_river%2C_photo_1.jpg/1280px-Gambler_ENI_02333392%2C_on_the_Mosel_river%2C_photo_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 960,
+      "author": "Alfvanbeem",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "2024-06-13 17:10:44",
+      "caption": "Gambler ENI 02333392, on the Mosel river, photo 1",
+      "found": "2026-12-06T14:45:23.3837465+00:00"
+    },
+    {
+      "mmsi": "368410780",
+      "ship": "GAMBLER",
+      "file": "File:Gambler ENI 02333392, on the Mosel river, photo 2.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Gambler_ENI_02333392,_on_the_Mosel_river,_photo_2.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Gambler_ENI_02333392%2C_on_the_Mosel_river%2C_photo_2.jpg/1280px-Gambler_ENI_02333392%2C_on_the_Mosel_river%2C_photo_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 960,
+      "author": "Alfvanbeem",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "2024-06-13 17:11:08",
+      "caption": "Gambler ENI 02333392, on the Mosel river, photo 2",
+      "found": "2026-12-06T14:45:23.3837465+00:00"
+    },
+    {
+      "mmsi": "368410780",
+      "ship": "GAMBLER",
+      "file": "File:Radium Yellowknife (7906843836).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Radium_Yellowknife_(7906843836).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Radium_Yellowknife_%287906843836%29.jpg/1280px-Radium_Yellowknife_%287906843836%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 960,
+      "author": "Geo Swan from Toronto, Canada",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "2012-08-23 18:00",
+      "caption": "Radium Yellowknife.jpg",
+      "found": "2026-12-06T14:45:23.3837465+00:00"
     }
   ],
-  "updated": "2026-12-06T14:35:22.9759114+00:00"
+  "updated": "2026-12-06T14:45:23.3837465+00:00"
 }
