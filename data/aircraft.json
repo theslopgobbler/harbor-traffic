@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T16:55:28.6209770+00:00",
+  "updated": "2026-12-06T17:05:25.1378588+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,13 +8,29 @@
       "reg": "N425JA",
       "type": "SR22",
       "cat": "A1",
-      "alt": 300,
-      "gs": 82.4,
-      "track": 213.11,
-      "rate": 300,
-      "lat": 47.50507,
-      "lon": -122.75081,
+      "alt": 5100,
+      "gs": 155.9,
+      "track": 186.26,
+      "rate": 0,
+      "lat": 47.10109,
+      "lon": -122.90138,
       "squawk": "4723",
+      "emergency": "none",
+      "mil": false
+    },
+    {
+      "hex": "a183d3",
+      "flight": "SKW3345",
+      "reg": "N197SY",
+      "type": "E75L",
+      "cat": "A3",
+      "alt": 8300,
+      "gs": 232.6,
+      "track": 332.33,
+      "rate": 2624,
+      "lat": 47.50145,
+      "lon": -122.7041,
+      "squawk": "3757",
       "emergency": "none",
       "mil": false
     }
