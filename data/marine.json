@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-06T20:15:22.7046389+00:00",
+  "updated": "2026-12-06T20:25:21.9096928+00:00",
   "buoy": {
     "station": "46211",
     "name": "Grays Harbor buoy",
-    "time": "2026-12-06T19:26:00.0000000+00:00",
-    "waveFt": 9.2,
+    "time": "2026-12-06T19:56:00.0000000+00:00",
+    "waveFt": 9.5,
     "periodS": 15.0,
-    "dirDeg": 277.0,
+    "dirDeg": 278.0,
     "waterF": 52.0
   },
   "bar": {
@@ -17,6 +17,12 @@
     "ebb": "afternoon ebb current will be strong"
   },
   "alerts": [
+    {
+      "event": "Small Craft Advisory",
+      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm",
+      "ends": "2026-12-08T12:00:00+00:00",
+      "headline": "Small Craft Advisory issued December 6 at 12:15PM PST until December 8 at 4:00AM PST by NWS Portland OR"
+    },
     {
       "event": "Small Craft Advisory",
       "area": "Coastal Waters From Cape Flattery To James Island Out 10 Nm; Coastal Waters From James Island To Point Grenville Out 10 Nm; Coastal Waters From Point Grenville To Cape Shoalwater Out 10 Nm",
@@ -34,18 +40,6 @@
       "area": "Coastal Waters From Cape Flattery To James Island 10 To 60 Nm; Waters From James Island To Point Grenville 10 To 60 Nm; Coastal Waters From Point Grenville To Cape Shoalwater 10 To 60 Nm",
       "ends": "2026-12-07T18:00:00+00:00",
       "headline": "Small Craft Advisory issued December 6 at 7:39AM PST until December 7 at 10:00AM PST by NWS Seattle WA"
-    },
-    {
-      "event": "Small Craft Advisory",
-      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm",
-      "ends": "2026-12-08T00:00:00+00:00",
-      "headline": "Small Craft Advisory issued December 6 at 12:33AM PST until December 7 at 4:00PM PST by NWS Portland OR"
-    },
-    {
-      "event": "Small Craft Advisory",
-      "area": "Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm; Waters from Cape Falcon to Cape Foulweather OR from 10 to 60 nm; Waters from Cape Foulweather to Florence OR from 10 to 60 nm",
-      "ends": "2026-12-08T00:00:00+00:00",
-      "headline": "Small Craft Advisory issued December 6 at 12:33AM PST until December 7 at 4:00PM PST by NWS Portland OR"
     }
   ]
 }

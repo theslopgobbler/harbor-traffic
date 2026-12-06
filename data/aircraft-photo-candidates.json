@@ -284,7 +284,8 @@
     "Michael Newcomb RV-10": "2026-12-06T00:25:18.1955906+00:00",
     "Diamond Aircraft Ind Inc DA 42 NG": "2026-12-06T01:15:20.0012199+00:00",
     "Cessna 310R": "2026-12-06T18:55:19.7137973+00:00",
-    "Piper PA-32 300 Cherokee Six": "2026-12-06T19:45:23.8797445+00:00"
+    "Piper PA-32 300 Cherokee Six": "2026-12-06T19:45:23.8797445+00:00",
+    "Piaggio P.180 Avanti II": "2026-12-06T20:25:21.9096928+00:00"
   },
   "candidates": [
     {
@@ -17226,7 +17227,91 @@
       "date": "2011-05-02 00:00:06",
       "caption": "VH-JNI Piper PA-32-300 Cherokee Six c/n 32-7940007. Year of manufacture: 1979. Aircraft first registered in Australia: 10 July 1989 - Location Redcliffe Aerodrome, QLD. File: VH-JNI_YRED_20110502_8220",
       "found": "2026-12-06T19:45:23.8797445+00:00"
+    },
+    {
+      "model": "Piaggio P.180 Avanti II",
+      "file": "File:Braunschweig Airport Piaggio P.180 Avanti II D-IKSI (DSC00442).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Braunschweig_Airport_Piaggio_P.180_Avanti_II_D-IKSI_(DSC00442).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Braunschweig_Airport_Piaggio_P.180_Avanti_II_D-IKSI_%28DSC00442%29.jpg/960px-Braunschweig_Airport_Piaggio_P.180_Avanti_II_D-IKSI_%28DSC00442%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 540,
+      "author": "MarcelX42",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-09-07 14:37:38",
+      "caption": "Die Piaggio P.180 Avanti II des Unternehmens Kroschke sign-international GmbH mit dem Kennzeichen D-IKSI rollt auf dem Flughafen Braunschweig-Wolfsburg zu Startbahn 08. Das Flugzeug führte einen Flug von Braunschweig ...",
+      "found": "2026-12-06T20:25:21.9096928+00:00"
+    },
+    {
+      "model": "Piaggio P.180 Avanti II",
+      "file": "File:Piaggio P-180 Avanti II AN1293470.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piaggio_P-180_Avanti_II_AN1293470.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Piaggio_P-180_Avanti_II_AN1293470.jpg/960px-Piaggio_P-180_Avanti_II_AN1293470.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Konstantin von Wedelstaedt",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "15 November 2007",
+      "caption": "Ramp overview of the Dubai Air Show 2007",
+      "found": "2026-12-06T20:25:21.9096928+00:00"
+    },
+    {
+      "model": "Piaggio P.180 Avanti II",
+      "file": "File:Piaggio P-180 Avanti II AN1749520.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piaggio_P-180_Avanti_II_AN1749520.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Piaggio_P-180_Avanti_II_AN1749520.jpg/960px-Piaggio_P-180_Avanti_II_AN1749520.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 654,
+      "author": "Alan Lebeda",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "19 June 2009",
+      "caption": "",
+      "found": "2026-12-06T20:25:21.9096928+00:00"
+    },
+    {
+      "model": "Piaggio P.180 Avanti II",
+      "file": "File:Piaggio P.180 Avanti II (N134JT, cn 1134) (1-25-2023).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piaggio_P.180_Avanti_II_(N134JT,_cn_1134)_(1-25-2023).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Piaggio_P.180_Avanti_II_%28N134JT%2C_cn_1134%29_%281-25-2023%29.jpg/960px-Piaggio_P.180_Avanti_II_%28N134JT%2C_cn_1134%29_%281-25-2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2023-01-25",
+      "caption": "A Piaggio P.180 Avanti II at Daytona Beach International Airport.",
+      "found": "2026-12-06T20:25:21.9096928+00:00"
+    },
+    {
+      "model": "Piaggio P.180 Avanti II",
+      "file": "File:Piaggio P.180 Avanti II (N184LW, cn 1187) (1-26-2023).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piaggio_P.180_Avanti_II_(N184LW,_cn_1187)_(1-26-2023).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Piaggio_P.180_Avanti_II_%28N184LW%2C_cn_1187%29_%281-26-2023%29.jpg/960px-Piaggio_P.180_Avanti_II_%28N184LW%2C_cn_1187%29_%281-26-2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2023-01-26",
+      "caption": "Piaggio P.180 Avanti II (N184LW, cn 1187) at Daytona Beach International Airport.",
+      "found": "2026-12-06T20:25:21.9096928+00:00"
+    },
+    {
+      "model": "Piaggio P.180 Avanti II",
+      "file": "File:Piaggio P.180 Avanti II (N811KV, cn 1171) (2-19-2023).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piaggio_P.180_Avanti_II_(N811KV,_cn_1171)_(2-19-2023).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Piaggio_P.180_Avanti_II_%28N811KV%2C_cn_1171%29_%282-19-2023%29.jpg/960px-Piaggio_P.180_Avanti_II_%28N811KV%2C_cn_1171%29_%282-19-2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2023-02-19",
+      "caption": "Piaggio P.180 Avanti II (N811KV, cn 1171) at Daytona Beach International Airport.",
+      "found": "2026-12-06T20:25:21.9096928+00:00"
     }
   ],
-  "updated": "2026-12-06T20:15:22.7046389+00:00"
+  "updated": "2026-12-06T20:25:21.9096928+00:00"
 }
