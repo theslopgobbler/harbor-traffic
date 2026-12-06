@@ -283,7 +283,8 @@
     "Beech B23": "2026-12-06T00:15:20.6199087+00:00",
     "Michael Newcomb RV-10": "2026-12-06T00:25:18.1955906+00:00",
     "Diamond Aircraft Ind Inc DA 42 NG": "2026-12-06T01:15:20.0012199+00:00",
-    "Cessna 310R": "2026-12-06T18:55:19.7137973+00:00"
+    "Cessna 310R": "2026-12-06T18:55:19.7137973+00:00",
+    "Piper PA-32 300 Cherokee Six": "2026-12-06T19:45:23.8797445+00:00"
   },
   "candidates": [
     {
@@ -17141,7 +17142,91 @@
       "date": "2013-04-30 19:55:48",
       "caption": "At Rantoul, KS",
       "found": "2026-12-06T18:55:19.7137973+00:00"
+    },
+    {
+      "model": "Piper PA-32 300 Cherokee Six",
+      "file": "File:New England Airlines Piper PA-32 300 2021.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:New_England_Airlines_Piper_PA-32_300_2021.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/New_England_Airlines_Piper_PA-32_300_2021.jpg/960px-New_England_Airlines_Piper_PA-32_300_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 576,
+      "author": "Doodybutch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2021-09-13 11:39:09",
+      "caption": "The Piper PA-32 300 (Cherokee 6) - One type of aircraft used for commercial flights to Block Island, RI in 2021",
+      "found": "2026-12-06T19:45:23.8797445+00:00"
+    },
+    {
+      "model": "Piper PA-32 300 Cherokee Six",
+      "file": "File:Piper PA-32-300 Cherokee Six (N2220J, cn 32-7940008) (4-13-2024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-32-300_Cherokee_Six_(N2220J,_cn_32-7940008)_(4-13-2024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Piper_PA-32-300_Cherokee_Six_%28N2220J%2C_cn_32-7940008%29_%284-13-2024%29.jpg/960px-Piper_PA-32-300_Cherokee_Six_%28N2220J%2C_cn_32-7940008%29_%284-13-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-04-13",
+      "caption": "Piper PA-32-300 Cherokee Six (N2220J, cn 32-7940008) at 2024 Sun 'n Fun, Lakeland Linder International Airport.",
+      "found": "2026-12-06T19:45:23.8797445+00:00"
+    },
+    {
+      "model": "Piper PA-32 300 Cherokee Six",
+      "file": "File:Piper PA-32-300 Cherokee Six (N36615, cn 32-7840166) (4-13-2024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-32-300_Cherokee_Six_(N36615,_cn_32-7840166)_(4-13-2024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Piper_PA-32-300_Cherokee_Six_%28N36615%2C_cn_32-7840166%29_%284-13-2024%29.jpg/960px-Piper_PA-32-300_Cherokee_Six_%28N36615%2C_cn_32-7840166%29_%284-13-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-04-13",
+      "caption": "Piper PA-32-300 Cherokee Six (N36615, cn 32-7840166) at 2024 Sun 'n Fun, Lakeland Linder International Airport.",
+      "found": "2026-12-06T19:45:23.8797445+00:00"
+    },
+    {
+      "model": "Piper PA-32 300 Cherokee Six",
+      "file": "File:Piper PA-32-300 Cherokee Six (N9695C, cn 32-7840112) (4-13-2024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-32-300_Cherokee_Six_(N9695C,_cn_32-7840112)_(4-13-2024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Piper_PA-32-300_Cherokee_Six_%28N9695C%2C_cn_32-7840112%29_%284-13-2024%29.jpg/960px-Piper_PA-32-300_Cherokee_Six_%28N9695C%2C_cn_32-7840112%29_%284-13-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-04-13",
+      "caption": "Piper PA-32-300 Cherokee Six (N9695C, cn 32-7840112) at 2024 Sun 'n Fun, Lakeland Linder International Airport.",
+      "found": "2026-12-06T19:45:23.8797445+00:00"
+    },
+    {
+      "model": "Piper PA-32 300 Cherokee Six",
+      "file": "File:Piper PA-32-300 Cherokee Six Private, LUX Luxembourg (Findel), Luxembourg PP1337967187.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-32-300_Cherokee_Six_Private,_LUX_Luxembourg_(Findel),_Luxembourg_PP1337967187.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Piper_PA-32-300_Cherokee_Six_Private%2C_LUX_Luxembourg_%28Findel%29%2C_Luxembourg_PP1337967187.jpg/960px-Piper_PA-32-300_Cherokee_Six_Private%2C_LUX_Luxembourg_%28Findel%29%2C_Luxembourg_PP1337967187.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Peter Bakema",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "25 May 2012",
+      "caption": "G-IFFR c/n 32-7340123. ex G-BWVO. Built in 1973.",
+      "found": "2026-12-06T19:45:23.8797445+00:00"
+    },
+    {
+      "model": "Piper PA-32 300 Cherokee Six",
+      "file": "File:VH-JNI Piper PA-32-300 Cherokee Six (7220199274).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:VH-JNI_Piper_PA-32-300_Cherokee_Six_(7220199274).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/VH-JNI_Piper_PA-32-300_Cherokee_Six_%287220199274%29.jpg/960px-VH-JNI_Piper_PA-32-300_Cherokee_Six_%287220199274%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 638,
+      "author": "Robert Frola",
+      "license": "GFDL",
+      "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+      "date": "2011-05-02 00:00:06",
+      "caption": "VH-JNI Piper PA-32-300 Cherokee Six c/n 32-7940007. Year of manufacture: 1979. Aircraft first registered in Australia: 10 July 1989 - Location Redcliffe Aerodrome, QLD. File: VH-JNI_YRED_20110502_8220",
+      "found": "2026-12-06T19:45:23.8797445+00:00"
     }
   ],
-  "updated": "2026-12-06T19:35:21.6051368+00:00"
+  "updated": "2026-12-06T19:45:23.8797445+00:00"
 }
