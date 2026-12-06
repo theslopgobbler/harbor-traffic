@@ -285,7 +285,8 @@
     "Diamond Aircraft Ind Inc DA 42 NG": "2026-12-06T01:15:20.0012199+00:00",
     "Cessna 310R": "2026-12-06T18:55:19.7137973+00:00",
     "Piper PA-32 300 Cherokee Six": "2026-12-06T19:45:23.8797445+00:00",
-    "Piaggio P.180 Avanti II": "2026-12-06T20:25:21.9096928+00:00"
+    "Piaggio P.180 Avanti II": "2026-12-06T20:25:21.9096928+00:00",
+    "Cessna 182P Skylane": "2026-12-06T21:15:24.9089304+00:00"
   },
   "candidates": [
     {
@@ -17311,7 +17312,91 @@
       "date": "2023-02-19",
       "caption": "Piaggio P.180 Avanti II (N811KV, cn 1171) at Daytona Beach International Airport.",
       "found": "2026-12-06T20:25:21.9096928+00:00"
+    },
+    {
+      "model": "Cessna 182P Skylane",
+      "file": "File:Cessna 182P Skylane (N1311S, cn 18264876) (4-13-2024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_182P_Skylane_(N1311S,_cn_18264876)_(4-13-2024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Cessna_182P_Skylane_%28N1311S%2C_cn_18264876%29_%284-13-2024%29.jpg/960px-Cessna_182P_Skylane_%28N1311S%2C_cn_18264876%29_%284-13-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-04-13",
+      "caption": "Cessna 182P Skylane N1311S at 2024 Sun 'n Fun, Lakeland Linder International Airport.",
+      "found": "2026-12-06T21:15:24.9089304+00:00"
+    },
+    {
+      "model": "Cessna 182P Skylane",
+      "file": "File:Cessna 182P Skylane (N54TV, cn 18264264) (4-11-2024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_182P_Skylane_(N54TV,_cn_18264264)_(4-11-2024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Cessna_182P_Skylane_%28N54TV%2C_cn_18264264%29_%284-11-2024%29.jpg/960px-Cessna_182P_Skylane_%28N54TV%2C_cn_18264264%29_%284-11-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-04-11",
+      "caption": "Cessna 182P Skylane N54TV at 2024 Sun 'n Fun, Lakeland Linder International Airport.",
+      "found": "2026-12-06T21:15:24.9089304+00:00"
+    },
+    {
+      "model": "Cessna 182P Skylane",
+      "file": "File:Cessna 182P Skylane (N7358S, cn 18265149) (4-13-2024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_182P_Skylane_(N7358S,_cn_18265149)_(4-13-2024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Cessna_182P_Skylane_%28N7358S%2C_cn_18265149%29_%284-13-2024%29.jpg/960px-Cessna_182P_Skylane_%28N7358S%2C_cn_18265149%29_%284-13-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-04-13",
+      "caption": "Cessna 182P Skylane N7358S at 2024 Sun 'n Fun, Lakeland Linder International Airport.",
+      "found": "2026-12-06T21:15:24.9089304+00:00"
+    },
+    {
+      "model": "Cessna 182P Skylane",
+      "file": "File:Cessna 182P Skylane (N7TV, cn 18264913) (4-9-2024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_182P_Skylane_(N7TV,_cn_18264913)_(4-9-2024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Cessna_182P_Skylane_%28N7TV%2C_cn_18264913%29_%284-9-2024%29.jpg/960px-Cessna_182P_Skylane_%28N7TV%2C_cn_18264913%29_%284-9-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-04-09",
+      "caption": "Cessna 182P Skylane N7TV at 2024 Sun 'n Fun, Lakeland Linder International Airport.",
+      "found": "2026-12-06T21:15:24.9089304+00:00"
+    },
+    {
+      "model": "Cessna 182P Skylane",
+      "file": "File:Cessna 182P Skylane (N8048M, cn 18264532) (4-13-2024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_182P_Skylane_(N8048M,_cn_18264532)_(4-13-2024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Cessna_182P_Skylane_%28N8048M%2C_cn_18264532%29_%284-13-2024%29.jpg/960px-Cessna_182P_Skylane_%28N8048M%2C_cn_18264532%29_%284-13-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-04-13",
+      "caption": "Cessna 182P Skylane N8048M at 2024 Sun 'n Fun, Lakeland Linder International Airport.",
+      "found": "2026-12-06T21:15:24.9089304+00:00"
+    },
+    {
+      "model": "Cessna 182P Skylane",
+      "file": "File:Cessna 182P Skylane AN0854556.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_182P_Skylane_AN0854556.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Cessna_182P_Skylane_AN0854556.jpg/960px-Cessna_182P_Skylane_AN0854556.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 734,
+      "author": "Renato Spilimbergo Carvalho",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "28 May 2005",
+      "caption": "8º Barretos Air Show! [Fuji FinePix S7000]",
+      "found": "2026-12-06T21:15:24.9089304+00:00"
     }
   ],
-  "updated": "2026-12-06T21:05:22.8994754+00:00"
+  "updated": "2026-12-06T21:15:24.9089304+00:00"
 }
