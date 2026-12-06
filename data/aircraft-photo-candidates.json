@@ -291,7 +291,8 @@
     "Engstad Kai RV-8A": "2026-12-06T22:15:20.7396748+00:00",
     "Eagle Backcountry LLC AL18": "2026-12-06T22:25:41.1608345+00:00",
     "Piper PA-22-135": "2026-12-06T22:25:41.1608345+00:00",
-    "Aviat Aircraft Inc A-1": "2026-12-06T22:45:45.8049622+00:00"
+    "Aviat Aircraft Inc A-1": "2026-12-06T22:45:45.8049622+00:00",
+    "Rockwell Commander 114": "2026-12-06T22:55:38.0225785+00:00"
   },
   "candidates": [
     {
@@ -17569,7 +17570,91 @@
       "date": "2025-04-30",
       "caption": "The entrance hall of the Steven F. Udvar-Hazy Center with 1946 Pitts S-1C Special N22E Little Stinker , Virginia, USA",
       "found": "2026-12-06T22:45:45.8049622+00:00"
+    },
+    {
+      "model": "Rockwell Commander 114",
+      "file": "File:G-JURG Rockwell Commander 114 (26357125222).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:G-JURG_Rockwell_Commander_114_(26357125222).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/G-JURG_Rockwell_Commander_114_%2826357125222%29.jpg/960px-G-JURG_Rockwell_Commander_114_%2826357125222%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "James from Cheltenham, Gloucestershire",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2016-04-09 13:35",
+      "caption": "At Gloucestershire Airport.",
+      "found": "2026-12-06T22:55:38.0225785+00:00"
+    },
+    {
+      "model": "Rockwell Commander 114",
+      "file": "File:G-TECH Rockwell Commander 114 (31022510130).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:G-TECH_Rockwell_Commander_114_(31022510130).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/G-TECH_Rockwell_Commander_114_%2831022510130%29.jpg/960px-G-TECH_Rockwell_Commander_114_%2831022510130%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "James from Cheltenham, Gloucestershire",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2016-11-25 14:45",
+      "caption": "At Gloucestershire Airport.",
+      "found": "2026-12-06T22:55:38.0225785+00:00"
+    },
+    {
+      "model": "Rockwell Commander 114",
+      "file": "File:N6081F Rockwell Commander 114 (26570335562).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:N6081F_Rockwell_Commander_114_(26570335562).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/N6081F_Rockwell_Commander_114_%2826570335562%29.jpg/960px-N6081F_Rockwell_Commander_114_%2826570335562%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "James from Cheltenham, Gloucestershire",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2016-04-26 14:38",
+      "caption": "At Gloucestershire Airport.",
+      "found": "2026-12-06T22:55:38.0225785+00:00"
+    },
+    {
+      "model": "Rockwell Commander 114",
+      "file": "File:Rockwell Commander 114 (5777248461).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Rockwell_Commander_114_(5777248461).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Rockwell_Commander_114_%285777248461%29.jpg/960px-Rockwell_Commander_114_%285777248461%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 639,
+      "author": "Robert Frola",
+      "license": "GFDL",
+      "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+      "date": "2009-02-22 22:37:42",
+      "caption": "This snapshot of the page as it appeared on 18 Mar 2011 14:34:44 GMT on Jetphotos.net, was viewed 318 unique times since added on April 30, 2009. (Photo number 1517)",
+      "found": "2026-12-06T22:55:38.0225785+00:00"
+    },
+    {
+      "model": "Rockwell Commander 114",
+      "file": "File:Rockwell Commander 114 (built 1976) Cotswold Airport arp.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Rockwell_Commander_114_(built_1976)_Cotswold_Airport_arp.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Rockwell_Commander_114_%28built_1976%29_Cotswold_Airport_arp.jpg/960px-Rockwell_Commander_114_%28built_1976%29_Cotswold_Airport_arp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 596,
+      "author": "Myself ( Adrian Pingstone ).",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "Taken June 2019.",
+      "caption": "Rockwell Commander 114 (G-OMUM), built 1976, seen at Cotswold Airport, Kemble, England, at a vintage flying weekend in June 2019.",
+      "found": "2026-12-06T22:55:38.0225785+00:00"
+    },
+    {
+      "model": "Rockwell Commander 114",
+      "file": "File:Rockwell Commander 114 FAS 007.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Rockwell_Commander_114_FAS_007.png",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/57/Rockwell_Commander_114_FAS_007.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 960,
+      "h": 606,
+      "author": "ArQeid",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "date": "2026-08-10",
+      "caption": "Rockwell Commander 114 FAS 007",
+      "found": "2026-12-06T22:55:38.0225785+00:00"
     }
   ],
-  "updated": "2026-12-06T22:45:45.8049622+00:00"
+  "updated": "2026-12-06T22:55:38.0225785+00:00"
 }
