@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T02:41:36.5294735+00:00",
+  "updated": "2026-12-06T02:45:23.7070005+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -9,11 +9,11 @@
       "type": "C172",
       "cat": "A1",
       "alt": 4000,
-      "gs": 104.1,
-      "track": 177.8,
+      "gs": 98.0,
+      "track": 181.75,
       "rate": 0,
-      "lat": 47.16641,
-      "lon": -122.9138,
+      "lat": 47.04569,
+      "lon": -122.9049,
       "squawk": "4752",
       "emergency": "none",
       "mil": false
@@ -25,11 +25,11 @@
       "type": "C182",
       "cat": "A1",
       "alt": 4650,
-      "gs": 130.6,
-      "track": 5.27,
+      "gs": 129.6,
+      "track": 5.31,
       "rate": 0,
-      "lat": 47.24214,
-      "lon": -122.86476,
+      "lat": 47.39693,
+      "lon": -122.84335,
       "squawk": "4637",
       "emergency": "none",
       "mil": false
