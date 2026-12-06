@@ -292,7 +292,8 @@
     "Eagle Backcountry LLC AL18": "2026-12-06T22:25:41.1608345+00:00",
     "Piper PA-22-135": "2026-12-06T22:25:41.1608345+00:00",
     "Aviat Aircraft Inc A-1": "2026-12-06T22:45:45.8049622+00:00",
-    "Rockwell Commander 114": "2026-12-06T22:55:38.0225785+00:00"
+    "Rockwell Commander 114": "2026-12-06T22:55:38.0225785+00:00",
+    "Piper PA-28 140 Cherokee F": "2026-12-06T23:05:42.4689999+00:00"
   },
   "candidates": [
     {
@@ -17654,7 +17655,91 @@
       "date": "2026-08-10",
       "caption": "Rockwell Commander 114 FAS 007",
       "found": "2026-12-06T22:55:38.0225785+00:00"
+    },
+    {
+      "model": "Piper PA-28 140 Cherokee F",
+      "file": "File:G-BBDC (36405297325).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:G-BBDC_(36405297325).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/G-BBDC_%2836405297325%29.jpg/960px-G-BBDC_%2836405297325%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Mike Burdett from CROMER, UK",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2017-08-06 16:14",
+      "caption": "G-BBDC Piper PA-28-140 Cherokee F @ Halfpenny Green 27/07/2017",
+      "found": "2026-12-06T23:05:42.4689999+00:00"
+    },
+    {
+      "model": "Piper PA-28 140 Cherokee F",
+      "file": "File:G-LFSC (27763092588).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:G-LFSC_(27763092588).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/G-LFSC_%2827763092588%29.jpg/960px-G-LFSC_%2827763092588%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Mike Burdett from CROMER, UK",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2018-04-22 22:04",
+      "caption": "G-LFSC Piper PA-28-140 Cherokee F @ Old Buckenham 22/04/2018",
+      "found": "2026-12-06T23:05:42.4689999+00:00"
+    },
+    {
+      "model": "Piper PA-28 140 Cherokee F",
+      "file": "File:PH-WSF.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:PH-WSF.JPG",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/PH-WSF.JPG/960px-PH-WSF.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "Alf van Beem",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "2004-06-08 15:16:52",
+      "caption": "Piper PA-28-140 Cherokee F, Lelystad (LEY / EHLE), PH-WSF (cn 28-7325019)",
+      "found": "2026-12-06T23:05:42.4689999+00:00"
+    },
+    {
+      "model": "Piper PA-28 140 Cherokee F",
+      "file": "File:Piper PA-28-140F Cherokee F (N16304, cn 28-7325237) (5-22-2023).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-28-140F_Cherokee_F_(N16304,_cn_28-7325237)_(5-22-2023).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Piper_PA-28-140F_Cherokee_F_%28N16304%2C_cn_28-7325237%29_%285-22-2023%29.jpg/960px-Piper_PA-28-140F_Cherokee_F_%28N16304%2C_cn_28-7325237%29_%285-22-2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2023-05-22",
+      "caption": "Piper PA-28-140 at Clermont County Airport.",
+      "found": "2026-12-06T23:05:42.4689999+00:00"
+    },
+    {
+      "model": "Piper PA-28 140 Cherokee F",
+      "file": "File:Piper PA-28-140 Cherokee Cruiser AN2008001.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-28-140_Cherokee_Cruiser_AN2008001.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Piper_PA-28-140_Cherokee_Cruiser_AN2008001.jpg/960px-Piper_PA-28-140_Cherokee_Cruiser_AN2008001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 679,
+      "author": "Renato Spilimbergo Carvalho",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "6 October 2011",
+      "caption": "Canon T2i + EF 70-300 IS USM",
+      "found": "2026-12-06T23:05:42.4689999+00:00"
+    },
+    {
+      "model": "Piper PA-28 140 Cherokee F",
+      "file": "File:Piper PA-28-140 Cherokee F AN1623182.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-28-140_Cherokee_F_AN1623182.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Piper_PA-28-140_Cherokee_F_AN1623182.jpg/960px-Piper_PA-28-140_Cherokee_F_AN1623182.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 641,
+      "author": "Alain Rioux",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "14 March 2009",
+      "caption": "Twisted metal is what is left of this Cherokee following a landing accident in Trois-Rivieres, Quebec on September 23, 2007",
+      "found": "2026-12-06T23:05:42.4689999+00:00"
     }
   ],
-  "updated": "2026-12-06T22:55:38.0225785+00:00"
+  "updated": "2026-12-06T23:05:42.4689999+00:00"
 }
