@@ -282,7 +282,8 @@
     "Piper PA-28 181 Archer II": "2026-12-05T23:55:22.0247243+00:00",
     "Beech B23": "2026-12-06T00:15:20.6199087+00:00",
     "Michael Newcomb RV-10": "2026-12-06T00:25:18.1955906+00:00",
-    "Diamond Aircraft Ind Inc DA 42 NG": "2026-12-06T01:15:20.0012199+00:00"
+    "Diamond Aircraft Ind Inc DA 42 NG": "2026-12-06T01:15:20.0012199+00:00",
+    "Cessna 310R": "2026-12-06T18:55:19.7137973+00:00"
   },
   "candidates": [
     {
@@ -17056,7 +17057,91 @@
       "date": "2022-05-20 10:43:02",
       "caption": "Musketeer de la Fuerza Aérea Mexicana en el Museo Militar de Aviación",
       "found": "2026-12-06T00:15:20.6199087+00:00"
+    },
+    {
+      "model": "Cessna 310R",
+      "file": "File:Air Link (VH-BWQ) Cessna 310R at Wagga Wagga Airport.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Air_Link_(VH-BWQ)_Cessna_310R_at_Wagga_Wagga_Airport.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Air_Link_%28VH-BWQ%29_Cessna_310R_at_Wagga_Wagga_Airport.jpg/960px-Air_Link_%28VH-BWQ%29_Cessna_310R_at_Wagga_Wagga_Airport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Bidgee",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2019-01-31 19:19:56",
+      "caption": "Air Link (VH-BWQ) Cessna 310R at Wagga Wagga Airport",
+      "found": "2026-12-06T18:55:19.7137973+00:00"
+    },
+    {
+      "model": "Cessna 310R",
+      "file": "File:Antwerp Cessna 310R OO-MSN.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Antwerp_Cessna_310R_OO-MSN.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Antwerp_Cessna_310R_OO-MSN.jpg/960px-Antwerp_Cessna_310R_OO-MSN.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 457,
+      "author": "Ad Meskens",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2011-09-24",
+      "caption": "Aerodata Surveys Cessna T310R OO-MSN (c/n 310R0562) at Antwerp International Airport .",
+      "found": "2026-12-06T18:55:19.7137973+00:00"
+    },
+    {
+      "model": "Cessna 310R",
+      "file": "File:Cessna 310R (N310VR, cn 310R0655) (2-12-2026).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_310R_(N310VR,_cn_310R0655)_(2-12-2026).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Cessna_310R_%28N310VR%2C_cn_310R0655%29_%282-12-2026%29.jpg/960px-Cessna_310R_%28N310VR%2C_cn_310R0655%29_%282-12-2026%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2026-02-12",
+      "caption": "Cessna 310R (N310VR, cn 310R0655) at Daytona Beach International Airport.",
+      "found": "2026-12-06T18:55:19.7137973+00:00"
+    },
+    {
+      "model": "Cessna 310R",
+      "file": "File:Cessna 310R (N6109X, cn 310R1278) (4-13-2024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_310R_(N6109X,_cn_310R1278)_(4-13-2024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Cessna_310R_%28N6109X%2C_cn_310R1278%29_%284-13-2024%29.jpg/960px-Cessna_310R_%28N6109X%2C_cn_310R1278%29_%284-13-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-04-13",
+      "caption": "Cessna 310R N6109X at 2024 Sun 'n Fun, Lakeland Linder International Airport.",
+      "found": "2026-12-06T18:55:19.7137973+00:00"
+    },
+    {
+      "model": "Cessna 310R",
+      "file": "File:Cessna 310R AN0988735.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_310R_AN0988735.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Cessna_310R_AN0988735.jpg/960px-Cessna_310R_AN0988735.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 683,
+      "author": "Renato Spilimbergo Carvalho",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "3 January 2006",
+      "caption": "[Fuji FinePix S7000]",
+      "found": "2026-12-06T18:55:19.7137973+00:00"
+    },
+    {
+      "model": "Cessna 310R",
+      "file": "File:G-BGTT Cessna 310R (9143314862).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:G-BGTT_Cessna_310R_(9143314862).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/G-BGTT_Cessna_310R_%289143314862%29.jpg/960px-G-BGTT_Cessna_310R_%289143314862%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Aeroprints.com",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2013-04-30 19:55:48",
+      "caption": "At Rantoul, KS",
+      "found": "2026-12-06T18:55:19.7137973+00:00"
     }
   ],
-  "updated": "2026-12-06T18:45:22.4216037+00:00"
+  "updated": "2026-12-06T18:55:19.7137973+00:00"
 }
