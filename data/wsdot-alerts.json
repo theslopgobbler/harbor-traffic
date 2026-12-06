@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T01:55:21.9701361+00:00",
+  "updated": "2026-12-06T02:05:22.6062507+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -631,27 +631,6 @@
       "start": "2026-04-03T13:36:00.0000000+00:00",
       "end": "2026-12-31T16:00:00.0000000+00:00",
       "updated": "2026-04-03T13:43:00.9300000+00:00"
-    },
-    {
-      "id": 728864,
-      "kind": "collision",
-      "category": "Collision",
-      "priority": "Highest",
-      "headline": "Collision on SR 105 southbound at milepost 30 near Schafer Rd beginning at 4:28 pm on December 5, 2026 until further notice. The southbound lane is blocked.",
-      "description": "",
-      "link": null,
-      "road": "105",
-      "roadLabel": "SR 105",
-      "direction": "S",
-      "milepost": 30.0,
-      "lat": 46.855063451,
-      "lon": -124.107838195,
-      "lat2": 0,
-      "lon2": 0,
-      "county": "Grays Harbor",
-      "start": "2026-12-06T00:28:00.0000000+00:00",
-      "end": null,
-      "updated": "2026-12-06T00:29:04.7830000+00:00"
     },
     {
       "id": 698910,
