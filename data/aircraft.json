@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-06T07:55:23.8494034+00:00",
+  "updated": "2026-12-06T08:05:19.7558617+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "899095",
-      "flight": "EVA023",
-      "reg": "B-17805",
-      "type": "B78X",
-      "cat": "A5",
-      "alt": 14875,
-      "gs": 347.9,
-      "track": 309.87,
-      "rate": 2175,
-      "lat": 47.60302,
-      "lon": -122.84166,
-      "squawk": "3573",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
