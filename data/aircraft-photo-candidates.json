@@ -290,7 +290,8 @@
     "Raytheon Aircraft Company King Air C90GT": "2026-12-06T22:05:18.4854249+00:00",
     "Engstad Kai RV-8A": "2026-12-06T22:15:20.7396748+00:00",
     "Eagle Backcountry LLC AL18": "2026-12-06T22:25:41.1608345+00:00",
-    "Piper PA-22-135": "2026-12-06T22:25:41.1608345+00:00"
+    "Piper PA-22-135": "2026-12-06T22:25:41.1608345+00:00",
+    "Aviat Aircraft Inc A-1": "2026-12-06T22:45:45.8049622+00:00"
   },
   "candidates": [
     {
@@ -17484,7 +17485,91 @@
       "date": "17 April 2013",
       "caption": "LX-SUD c/n 22-295. ex D-EFUV &lt; N983A.",
       "found": "2026-12-06T22:25:41.1608345+00:00"
+    },
+    {
+      "model": "Aviat Aircraft Inc A-1",
+      "file": "File:720th Special Tactics Group airmen jump 20071003.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:720th_Special_Tactics_Group_airmen_jump_20071003.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/720th_Special_Tactics_Group_airmen_jump_20071003.jpg/960px-720th_Special_Tactics_Group_airmen_jump_20071003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 638,
+      "author": "U.S. Air Force Airmen from the 720th Special Tactics Group out of Hurlburt Field, Fla., jump out of a C-130J Hercules aircraft during water rescue training above Choctawhatchee Bay.jpg : U.S. Air Force photo by Senior Airman Julianne Showalter derivative work: Sémhur ( talk )",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "2007-10-03",
+      "caption": "U.S. Air Force Airmen from the 720th Special Tactics Group out of Hurlburt Field, Fla., jump out of a C-130J Hercules aircraft during water rescue training above Choctawhatchee Bay , over the Destin coastline in Flori...",
+      "found": "2026-12-06T22:45:45.8049622+00:00"
+    },
+    {
+      "model": "Aviat Aircraft Inc A-1",
+      "file": "File:Keiheuvel Pitts S-2C Special N51PS and G-INDI 01.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Keiheuvel_Pitts_S-2C_Special_N51PS_and_G-INDI_01.JPG",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Keiheuvel_Pitts_S-2C_Special_N51PS_and_G-INDI_01.JPG/960px-Keiheuvel_Pitts_S-2C_Special_N51PS_and_G-INDI_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 523,
+      "author": "Ad Meskens",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2015-07-26 12:50:14",
+      "caption": "Pitts S-2C Special G-INDI (c/n 6084) en N51PS (c/n 6087) op de Keiheuvel Fly In 2015.",
+      "found": "2026-12-06T22:45:45.8049622+00:00"
+    },
+    {
+      "model": "Aviat Aircraft Inc A-1",
+      "file": "File:N141BJ - AVIAT AIRCRAFT INC A-1C-180 Husky (3024) (5121981389).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:N141BJ_-_AVIAT_AIRCRAFT_INC_A-1C-180_Husky_(3024)_(5121981389).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/N141BJ_-_AVIAT_AIRCRAFT_INC_A-1C-180_Husky_%283024%29_%285121981389%29.jpg/960px-N141BJ_-_AVIAT_AIRCRAFT_INC_A-1C-180_Husky_%283024%29_%285121981389%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 756,
+      "author": "Tomás Del Coro from Las Vegas, Nevada, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2010-10-27 14:02",
+      "caption": "Las Vegas - McCarran International (LAS / KLAS) USA - Nevada October 27, 2010 Photo: TDelCoro",
+      "found": "2026-12-06T22:45:45.8049622+00:00"
+    },
+    {
+      "model": "Aviat Aircraft Inc A-1",
+      "file": "File:Pitts-S1S-in-flight.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Pitts-S1S-in-flight.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Pitts-S1S-in-flight.jpg/960px-Pitts-S1S-in-flight.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 457,
+      "author": "",
+      "license": "Attribution",
+      "licenseUrl": "",
+      "date": "",
+      "caption": "",
+      "found": "2026-12-06T22:45:45.8049622+00:00"
+    },
+    {
+      "model": "Aviat Aircraft Inc A-1",
+      "file": "File:Pitts Special bei den Kehler Flugtagen 2025.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Pitts_Special_bei_den_Kehler_Flugtagen_2025.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Pitts_Special_bei_den_Kehler_Flugtagen_2025.jpg/960px-Pitts_Special_bei_den_Kehler_Flugtagen_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 681,
+      "author": "WillyConquer",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "2025-06-22",
+      "caption": "Pitts Special bei den Kehler Flugtagen 2025 im Stil des Goldenen Schnitts",
+      "found": "2026-12-06T22:45:45.8049622+00:00"
+    },
+    {
+      "model": "Aviat Aircraft Inc A-1",
+      "file": "File:Udvar-Hazy Center entrance hall Pitts S-1C N22E VA1.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Udvar-Hazy_Center_entrance_hall_Pitts_S-1C_N22E_VA1.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Udvar-Hazy_Center_entrance_hall_Pitts_S-1C_N22E_VA1.jpg/960px-Udvar-Hazy_Center_entrance_hall_Pitts_S-1C_N22E_VA1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 1200,
+      "author": "Acroterion",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2025-04-30",
+      "caption": "The entrance hall of the Steven F. Udvar-Hazy Center with 1946 Pitts S-1C Special N22E Little Stinker , Virginia, USA",
+      "found": "2026-12-06T22:45:45.8049622+00:00"
     }
   ],
-  "updated": "2026-12-06T22:35:39.6566906+00:00"
+  "updated": "2026-12-06T22:45:45.8049622+00:00"
 }
