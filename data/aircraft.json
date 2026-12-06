@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-06T06:35:23.4413186+00:00",
+  "updated": "2026-12-06T06:45:24.0473220+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "a5520f",
-      "flight": "N442AD",
-      "reg": "N442AD",
-      "type": "DA42",
-      "cat": "A1",
-      "alt": 4175,
-      "gs": 99.5,
-      "track": 185.77,
-      "rate": 0,
-      "lat": 46.54724,
-      "lon": -122.83619,
-      "squawk": "4630",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
