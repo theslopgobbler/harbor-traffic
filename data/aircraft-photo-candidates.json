@@ -279,7 +279,8 @@
     "Piper J-3 C-65 Cub": "2026-12-05T23:15:21.2846642+00:00",
     "Piper PA-32R 300 Lance": "2026-12-05T23:45:21.2622623+00:00",
     "Cessna 414A Chancellor": "2026-12-05T23:45:21.2622623+00:00",
-    "Piper PA-28 181 Archer II": "2026-12-05T23:55:22.0247243+00:00"
+    "Piper PA-28 181 Archer II": "2026-12-05T23:55:22.0247243+00:00",
+    "Beech B23": "2026-12-06T00:15:20.6199087+00:00"
   },
   "candidates": [
     {
@@ -16969,7 +16970,91 @@
       "date": "1976-06-18",
       "caption": "A 3-view line drawing of the Piper PA-28-181 Cherokee Archer II.",
       "found": "2026-12-05T23:55:22.0247243+00:00"
+    },
+    {
+      "model": "Beech B23",
+      "file": "File:Beech A23-19A Musketeer AN1092509.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beech_A23-19A_Musketeer_AN1092509.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Beech_A23-19A_Musketeer_AN1092509.jpg/960px-Beech_A23-19A_Musketeer_AN1092509.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "Andre Wadman",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "22 July 2006",
+      "caption": "Nice colours on this private owned plane",
+      "found": "2026-12-06T00:15:20.6199087+00:00"
+    },
+    {
+      "model": "Beech B23",
+      "file": "File:Beech A23-24 Musketeer EI-BFF (6935542098).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beech_A23-24_Musketeer_EI-BFF_(6935542098).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Beech_A23-24_Musketeer_EI-BFF_%286935542098%29.jpg/960px-Beech_A23-24_Musketeer_EI-BFF_%286935542098%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Alan Wilson",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2012-04-07 13:51",
+      "caption": "msn MA-352. A based aircraft, seen outside at the 2012 Spotters Day. Fenland Airfield. 7-4-2012",
+      "found": "2026-12-06T00:15:20.6199087+00:00"
+    },
+    {
+      "model": "Beech B23",
+      "file": "File:Beech A23 Musketeer 2 AN0972202.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beech_A23_Musketeer_2_AN0972202.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Beech_A23_Musketeer_2_AN0972202.jpg/960px-Beech_A23_Musketeer_2_AN0972202.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 714,
+      "author": "Renato Spilimbergo Carvalho",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "24 November 2005",
+      "caption": "Thanks to Mario Ettiopi [Fuji FinePix S7000]",
+      "found": "2026-12-06T00:15:20.6199087+00:00"
+    },
+    {
+      "model": "Beech B23",
+      "file": "File:Beech A23 Musketeer 2 AN0972575.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beech_A23_Musketeer_2_AN0972575.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Beech_A23_Musketeer_2_AN0972575.jpg/960px-Beech_A23_Musketeer_2_AN0972575.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "Renato Spilimbergo Carvalho",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "24 November 2005",
+      "caption": "Thanks to Mario Ettiopi [Fuji FinePix S7000]",
+      "found": "2026-12-06T00:15:20.6199087+00:00"
+    },
+    {
+      "model": "Beech B23",
+      "file": "File:Beechcraft A24R Musketeer Super R 3-view line drawing.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Beechcraft_A24R_Musketeer_Super_R_3-view_line_drawing.png",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Beechcraft_A24R_Musketeer_Super_R_3-view_line_drawing.png/960px-Beechcraft_A24R_Musketeer_Super_R_3-view_line_drawing.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 1519,
+      "author": "Beech Aircraft Corporation",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "27 March 1970",
+      "caption": "A 3-view line drawing of the Beechcraft A24R Musketeer Super R. Note that the length of the fillet on the vertical stabilizer differs between the profile and overhead views.",
+      "found": "2026-12-06T00:15:20.6199087+00:00"
+    },
+    {
+      "model": "Beech B23",
+      "file": "File:Beechcraft Musketeer Mex AirForce at NLU.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beechcraft_Musketeer_Mex_AirForce_at_NLU.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Beechcraft_Musketeer_Mex_AirForce_at_NLU.jpg/960px-Beechcraft_Musketeer_Mex_AirForce_at_NLU.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "NS777",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2022-05-20 10:43:02",
+      "caption": "Musketeer de la Fuerza Aérea Mexicana en el Museo Militar de Aviación",
+      "found": "2026-12-06T00:15:20.6199087+00:00"
     }
   ],
-  "updated": "2026-12-06T00:05:22.0763751+00:00"
+  "updated": "2026-12-06T00:15:20.6199087+00:00"
 }
