@@ -288,7 +288,9 @@
     "Piaggio P.180 Avanti II": "2026-12-06T20:25:21.9096928+00:00",
     "Cessna 182P Skylane": "2026-12-06T21:15:24.9089304+00:00",
     "Raytheon Aircraft Company King Air C90GT": "2026-12-06T22:05:18.4854249+00:00",
-    "Engstad Kai RV-8A": "2026-12-06T22:15:20.7396748+00:00"
+    "Engstad Kai RV-8A": "2026-12-06T22:15:20.7396748+00:00",
+    "Eagle Backcountry LLC AL18": "2026-12-06T22:25:41.1608345+00:00",
+    "Piper PA-22-135": "2026-12-06T22:25:41.1608345+00:00"
   },
   "candidates": [
     {
@@ -17398,7 +17400,91 @@
       "date": "28 May 2005",
       "caption": "8º Barretos Air Show! [Fuji FinePix S7000]",
       "found": "2026-12-06T21:15:24.9089304+00:00"
+    },
+    {
+      "model": "Piper PA-22-135",
+      "file": "File:G-TJAY Piper PA-22-135 Tri-Pacer (9693279110).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:G-TJAY_Piper_PA-22-135_Tri-Pacer_(9693279110).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/G-TJAY_Piper_PA-22-135_Tri-Pacer_%289693279110%29.jpg/960px-G-TJAY_Piper_PA-22-135_Tri-Pacer_%289693279110%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Aeroprints.com",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2013-08-31 13:15:51",
+      "caption": "At Sywell Airfield",
+      "found": "2026-12-06T22:25:41.1608345+00:00"
+    },
+    {
+      "model": "Piper PA-22-135",
+      "file": "File:N8205C, 1954 Piper PA-22-135 (3831855151).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:N8205C,_1954_Piper_PA-22-135_(3831855151).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/N8205C%2C_1954_Piper_PA-22-135_%283831855151%29.jpg/960px-N8205C%2C_1954_Piper_PA-22-135_%283831855151%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "Jerry Gunner from Lincoln, UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2009-08-15 23:27",
+      "caption": "N8205C, 1954 Piper PA-22-135",
+      "found": "2026-12-06T22:25:41.1608345+00:00"
+    },
+    {
+      "model": "Piper PA-22-135",
+      "file": "File:Piper PA-22-135 (N8248C).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-22-135_(N8248C).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Piper_PA-22-135_%28N8248C%29.jpg/960px-Piper_PA-22-135_%28N8248C%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 641,
+      "author": "Armchair Aviator's",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2011-07-31",
+      "caption": "Piper PA-22-135 (N8248C)",
+      "found": "2026-12-06T22:25:41.1608345+00:00"
+    },
+    {
+      "model": "Piper PA-22-135",
+      "file": "File:Piper PA-22-135 Tri-Pacer (N3328A, cn 22-1603) (7-28-2023).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-22-135_Tri-Pacer_(N3328A,_cn_22-1603)_(7-28-2023).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Piper_PA-22-135_Tri-Pacer_%28N3328A%2C_cn_22-1603%29_%287-28-2023%29.jpg/960px-Piper_PA-22-135_Tri-Pacer_%28N3328A%2C_cn_22-1603%29_%287-28-2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2023-07-28",
+      "caption": "Piper PA-22-135 at 2023 EAA AirVenture Oshkosh, Wittman Regional Airport.",
+      "found": "2026-12-06T22:25:41.1608345+00:00"
+    },
+    {
+      "model": "Piper PA-22-135",
+      "file": "File:Piper PA-22-135 Tri-Pacer N3328A FDK MD1.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-22-135_Tri-Pacer_N3328A_FDK_MD1.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Piper_PA-22-135_Tri-Pacer_N3328A_FDK_MD1.jpg/960px-Piper_PA-22-135_Tri-Pacer_N3328A_FDK_MD1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 612,
+      "author": "Acroterion",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-05-11",
+      "caption": "1953 Piper PA-22-135 Tri-Pacer N3328A at Frederick Municipal Airport, Maryland, USA",
+      "found": "2026-12-06T22:25:41.1608345+00:00"
+    },
+    {
+      "model": "Piper PA-22-135",
+      "file": "File:Piper PA-22-135 Tri Pacer Aero Frenn Letzeburg, LUX Luxembourg (Findel), Luxembourg PP1366350091.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-22-135_Tri_Pacer_Aero_Frenn_Letzeburg,_LUX_Luxembourg_(Findel),_Luxembourg_PP1366350091.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Piper_PA-22-135_Tri_Pacer_Aero_Frenn_Letzeburg%2C_LUX_Luxembourg_%28Findel%29%2C_Luxembourg_PP1366350091.jpg/960px-Piper_PA-22-135_Tri_Pacer_Aero_Frenn_Letzeburg%2C_LUX_Luxembourg_%28Findel%29%2C_Luxembourg_PP1366350091.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Peter Bakema",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "17 April 2013",
+      "caption": "LX-SUD c/n 22-295. ex D-EFUV &lt; N983A.",
+      "found": "2026-12-06T22:25:41.1608345+00:00"
     }
   ],
-  "updated": "2026-12-06T22:15:20.7396748+00:00"
+  "updated": "2026-12-06T22:25:41.1608345+00:00"
 }
