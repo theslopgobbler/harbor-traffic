@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-06T16:25:23.5587031+00:00",
+  "updated": "2026-12-06T16:35:22.8318393+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "a50efb",
+      "flight": "N425JA",
+      "reg": "N425JA",
+      "type": "SR22",
+      "cat": "A1",
+      "alt": 300,
+      "gs": 89.0,
+      "track": 212.62,
+      "rate": 303,
+      "lat": 47.50609,
+      "lon": -122.75003,
+      "squawk": "4723",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
