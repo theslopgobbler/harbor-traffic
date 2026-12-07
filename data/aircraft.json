@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-07T05:25:42.5204805+00:00",
+  "updated": "2026-12-07T05:35:40.1225218+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "a24755",
-      "flight": "N246LT",
-      "reg": "N246LT",
-      "type": "SLG2",
-      "cat": "A1",
-      "alt": 10175,
-      "gs": 95.9,
-      "track": 187.79,
-      "rate": 0,
-      "lat": 46.61285,
-      "lon": -122.84864,
-      "squawk": "4662",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
