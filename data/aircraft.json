@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T02:05:48.3858834+00:00",
+  "updated": "2026-12-07T02:15:39.3998631+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -9,28 +9,12 @@
       "type": "DA40",
       "cat": "A1",
       "alt": 5675,
-      "gs": 116.4,
-      "track": 216.97,
+      "gs": 129.3,
+      "track": 194.79,
       "rate": 0,
-      "lat": 46.97914,
-      "lon": -122.89355,
+      "lat": 46.64893,
+      "lon": -123.02731,
       "squawk": "4767",
-      "emergency": "none",
-      "mil": false
-    },
-    {
-      "hex": "a0595d",
-      "flight": "RFS702",
-      "reg": "N121W",
-      "type": "C172",
-      "cat": "A1",
-      "alt": 3675,
-      "gs": 120.3,
-      "track": 47.69,
-      "rate": 0,
-      "lat": 47.37241,
-      "lon": -122.87405,
-      "squawk": "4610",
       "emergency": "none",
       "mil": false
     }
