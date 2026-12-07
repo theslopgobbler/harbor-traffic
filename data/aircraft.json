@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-07T15:45:43.9157091+00:00",
+  "updated": "2026-12-07T15:55:46.7255917+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "aa41f0",
+      "flight": "N760ED",
+      "reg": "N760ED",
+      "type": "C56X",
+      "cat": "A2",
+      "alt": 6125,
+      "gs": 253.0,
+      "track": 5.21,
+      "rate": -1536,
+      "lat": 46.75699,
+      "lon": -122.93179,
+      "squawk": "4751",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
