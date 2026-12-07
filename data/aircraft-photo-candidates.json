@@ -296,7 +296,8 @@
     "Piper PA-28 140 Cherokee F": "2026-12-06T23:05:42.4689999+00:00",
     "Boeing 737-800": "2026-12-06T23:35:39.9445428+00:00",
     "Vans RV-9": "2026-12-07T00:25:38.6952134+00:00",
-    "Textron Aviation Inc T206H": "2026-12-07T03:45:45.1002237+00:00"
+    "Textron Aviation Inc T206H": "2026-12-07T03:45:45.1002237+00:00",
+    "Cessna 182J": "2026-12-07T18:35:40.5448675+00:00"
   },
   "candidates": [
     {
@@ -17910,7 +17911,91 @@
       "date": "2 June 2007 (24 December 2007 (original upload date))",
       "caption": "Van's RV-9 (N6179P). Southwest Regional Fly In, Hondo, Texas. 2 Jun 2007.",
       "found": "2026-12-07T00:25:38.6952134+00:00"
+    },
+    {
+      "model": "Cessna 182J",
+      "file": "File:Cessna 182J ZS-EJO (14036062053).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_182J_ZS-EJO_(14036062053).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Cessna_182J_ZS-EJO_%2814036062053%29.jpg/960px-Cessna_182J_ZS-EJO_%2814036062053%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 687,
+      "author": "Bob Adams from George, South Africa",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2014-04-25 13:50",
+      "caption": "Cessna 182J ZS-EJO",
+      "found": "2026-12-07T18:35:40.5448675+00:00"
+    },
+    {
+      "model": "Cessna 182J",
+      "file": "File:Cessna 182J ZS-ENA (11715295835).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_182J_ZS-ENA_(11715295835).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Cessna_182J_ZS-ENA_%2811715295835%29.jpg/960px-Cessna_182J_ZS-ENA_%2811715295835%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 655,
+      "author": "Bob Adams from George, South Africa",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2014-01-02 15:13",
+      "caption": "Cessna 182J ZS-ENA",
+      "found": "2026-12-07T18:35:40.5448675+00:00"
+    },
+    {
+      "model": "Cessna 182J",
+      "file": "File:G-ATPT Cessna 182J (5450232345).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:G-ATPT_Cessna_182J_(5450232345).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/G-ATPT_Cessna_182J_%285450232345%29.jpg/960px-G-ATPT_Cessna_182J_%285450232345%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 693,
+      "author": "Steven Byles from Singapore, Singapore",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2007-03-03 13:04",
+      "caption": "G-ATPT Cessna 182J at Elstree on March 3, 2007.",
+      "found": "2026-12-07T18:35:40.5448675+00:00"
+    },
+    {
+      "model": "Cessna 182J",
+      "file": "File:Sky Dive Mossel Bay Cessna 182J ZS-EJO (14953861138).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Sky_Dive_Mossel_Bay_Cessna_182J_ZS-EJO_(14953861138).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Sky_Dive_Mossel_Bay_Cessna_182J_ZS-EJO_%2814953861138%29.jpg/960px-Sky_Dive_Mossel_Bay_Cessna_182J_ZS-EJO_%2814953861138%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 642,
+      "author": "Bob Adams from George, South Africa",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2014-09-04 13:33",
+      "caption": "Sky Dive Mossel Bay Cessna 182J ZS-EJO",
+      "found": "2026-12-07T18:35:40.5448675+00:00"
+    },
+    {
+      "model": "Cessna 182J",
+      "file": "File:Sky Dive Mossel Bay Cessna 182J ZS-EJO (15471746232).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Sky_Dive_Mossel_Bay_Cessna_182J_ZS-EJO_(15471746232).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Sky_Dive_Mossel_Bay_Cessna_182J_ZS-EJO_%2815471746232%29.jpg/960px-Sky_Dive_Mossel_Bay_Cessna_182J_ZS-EJO_%2815471746232%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 614,
+      "author": "Bob Adams from George, South Africa",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2014-10-07 13:06",
+      "caption": "Sky Dive Mossel Bay Cessna 182J ZS-EJO",
+      "found": "2026-12-07T18:35:40.5448675+00:00"
+    },
+    {
+      "model": "Cessna 182J",
+      "file": "File:Sky Dive Mossel Bay Cessna 182J ZS-EJO (19394330149).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Sky_Dive_Mossel_Bay_Cessna_182J_ZS-EJO_(19394330149).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Sky_Dive_Mossel_Bay_Cessna_182J_ZS-EJO_%2819394330149%29.jpg/960px-Sky_Dive_Mossel_Bay_Cessna_182J_ZS-EJO_%2819394330149%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 581,
+      "author": "Bob Adams from Amanzimtoti, South Africa",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2015-07-10 15:15",
+      "caption": "Sky Dive Mossel Bay Cessna 182J ZS-EJO",
+      "found": "2026-12-07T18:35:40.5448675+00:00"
     }
   ],
-  "updated": "2026-12-07T18:25:41.4673211+00:00"
+  "updated": "2026-12-07T18:35:40.5448675+00:00"
 }
