@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-07T21:35:37.2754560+00:00",
+  "updated": "2026-12-07T21:45:40.1686737+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
-      "hex": "a22084",
-      "flight": "N236TS",
-      "reg": "N236TS",
-      "type": "DA42",
+      "hex": "ae04f3",
+      "flight": "PAT281",
+      "reg": "84-00164",
+      "type": "BE20",
       "cat": "A1",
-      "alt": 5600,
-      "gs": 163.1,
-      "track": 38.28,
-      "rate": 64,
-      "lat": 47.36815,
-      "lon": -122.81513,
-      "squawk": "4743",
+      "alt": 5900,
+      "gs": 269.2,
+      "track": 7.26,
+      "rate": -1600,
+      "lat": 47.07664,
+      "lon": -122.78767,
+      "squawk": "6347",
       "emergency": "none",
-      "mil": false
+      "mil": true
     }
   ]
 }
