@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T16:05:52.9569146+00:00",
+  "updated": "2026-12-07T16:15:41.7520437+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -227,6 +227,145 @@
       ]
     },
     {
+      "id": 728964,
+      "kind": "work",
+      "category": "Road work",
+      "priority": "High",
+      "headline": "Road work on US 12 both directions from milepost 26 near Malone East City Limits to milepost 27 near Porter West City Limits beginning at 8:09 am on December 7, 2026 until about 3:30 pm.",
+      "description": "",
+      "link": null,
+      "road": "012",
+      "roadLabel": "US 12",
+      "direction": "B",
+      "milepost": 26.0,
+      "lat": 46.954321047,
+      "lon": -123.324893591,
+      "lat2": 46.94162433,
+      "lon2": -123.315339627,
+      "county": "Grays Harbor",
+      "start": "2026-12-07T16:09:00.0000000+00:00",
+      "end": "2026-12-07T23:30:00.0000000+00:00",
+      "updated": "2026-12-07T16:11:41.8130000+00:00",
+      "path": [
+        [
+          -123.32488,
+          46.95431
+        ],
+        [
+          -123.32478,
+          46.95422
+        ],
+        [
+          -123.32457,
+          46.95405
+        ],
+        [
+          -123.32422,
+          46.95362
+        ],
+        [
+          -123.324,
+          46.95333
+        ],
+        [
+          -123.32365,
+          46.95266
+        ],
+        [
+          -123.32321,
+          46.95175
+        ],
+        [
+          -123.32273,
+          46.95075
+        ],
+        [
+          -123.32241,
+          46.95008
+        ],
+        [
+          -123.3218,
+          46.94881
+        ],
+        [
+          -123.32169,
+          46.94859
+        ],
+        [
+          -123.32163,
+          46.94847
+        ],
+        [
+          -123.32143,
+          46.94814
+        ],
+        [
+          -123.32132,
+          46.94796
+        ],
+        [
+          -123.32113,
+          46.94767
+        ],
+        [
+          -123.32076,
+          46.94719
+        ],
+        [
+          -123.32005,
+          46.94633
+        ],
+        [
+          -123.32,
+          46.94626
+        ],
+        [
+          -123.3197,
+          46.94588
+        ],
+        [
+          -123.31952,
+          46.94567
+        ],
+        [
+          -123.31935,
+          46.94548
+        ],
+        [
+          -123.31871,
+          46.94485
+        ],
+        [
+          -123.31756,
+          46.9438
+        ],
+        [
+          -123.31677,
+          46.94304
+        ],
+        [
+          -123.31675,
+          46.94302
+        ],
+        [
+          -123.31658,
+          46.94287
+        ],
+        [
+          -123.31606,
+          46.94233
+        ],
+        [
+          -123.3153,
+          46.9416
+        ],
+        [
+          -123.3153,
+          46.9416
+        ]
+      ]
+    },
+    {
       "id": 718841,
       "kind": "work",
       "category": "Construction",
@@ -410,6 +549,27 @@
       ]
     },
     {
+      "id": 692593,
+      "kind": "work",
+      "category": "Maintenance",
+      "priority": "High",
+      "headline": "Reduced speeds and one-way alternating traffic controlled by a signal is in place until further notice on US 101 near Cedar Creek at milepost 165.",
+      "description": "",
+      "link": null,
+      "road": "101",
+      "roadLabel": "US 101",
+      "direction": "B",
+      "milepost": 164.95,
+      "lat": 47.710427666,
+      "lon": -124.410772805,
+      "lat2": 0,
+      "lon2": 0,
+      "county": null,
+      "start": "2026-04-03T13:36:00.0000000+00:00",
+      "end": "2026-12-31T16:00:00.0000000+00:00",
+      "updated": "2026-04-03T13:43:00.9300000+00:00"
+    },
+    {
       "id": 705229,
       "kind": "work",
       "category": "Construction",
@@ -569,6 +729,27 @@
       ]
     },
     {
+      "id": 728959,
+      "kind": "work",
+      "category": "Construction",
+      "priority": "Medium",
+      "headline": "Construction on SR 6 both directions at milepost 30.77 near Jones Creek will be alternating traffic with flaggers, use caution beginning at 7:59 am on December 7, 2026 until further notice.",
+      "description": "",
+      "link": null,
+      "road": "006",
+      "roadLabel": "SR 6",
+      "direction": "B",
+      "milepost": 30.77,
+      "lat": 46.601094872,
+      "lon": -123.276031855,
+      "lat2": 0,
+      "lon2": 0,
+      "county": "Lewis",
+      "start": "2026-12-07T15:59:00.0000000+00:00",
+      "end": null,
+      "updated": "2026-12-07T16:00:15.6370000+00:00"
+    },
+    {
       "id": 693084,
       "kind": "work",
       "category": "Construction",
@@ -610,48 +791,6 @@
           47.29942
         ]
       ]
-    },
-    {
-      "id": 692593,
-      "kind": "work",
-      "category": "Maintenance",
-      "priority": "High",
-      "headline": "Reduced speeds and one-way alternating traffic controlled by a signal is in place until further notice on US 101 near Cedar Creek at milepost 165.",
-      "description": "",
-      "link": null,
-      "road": "101",
-      "roadLabel": "US 101",
-      "direction": "B",
-      "milepost": 164.95,
-      "lat": 47.710427666,
-      "lon": -124.410772805,
-      "lat2": 0,
-      "lon2": 0,
-      "county": null,
-      "start": "2026-04-03T13:36:00.0000000+00:00",
-      "end": "2026-12-31T16:00:00.0000000+00:00",
-      "updated": "2026-04-03T13:43:00.9300000+00:00"
-    },
-    {
-      "id": 728959,
-      "kind": "work",
-      "category": "Construction",
-      "priority": "Medium",
-      "headline": "Construction on SR 6 both directions at milepost 30.77 near Jones Creek will be alternating traffic with flaggers, use caution beginning at 7:59 am on December 7, 2026 until further notice.",
-      "description": "",
-      "link": null,
-      "road": "006",
-      "roadLabel": "SR 6",
-      "direction": "B",
-      "milepost": 30.77,
-      "lat": 46.601094872,
-      "lon": -123.276031855,
-      "lat2": 0,
-      "lon2": 0,
-      "county": "Lewis",
-      "start": "2026-12-07T15:59:00.0000000+00:00",
-      "end": null,
-      "updated": "2026-12-07T16:00:15.6370000+00:00"
     },
     {
       "id": 698910,
