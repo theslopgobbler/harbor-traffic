@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-07T14:15:35.7179507+00:00",
+  "updated": "2026-12-07T14:25:36.9776568+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "a69472",
+      "flight": "N523DV",
+      "reg": "N523DV",
+      "type": "C25B",
+      "cat": "A1",
+      "alt": 6750,
+      "gs": 261.4,
+      "track": 93.07,
+      "rate": 4567,
+      "lat": 46.63161,
+      "lon": -122.85897,
+      "squawk": "6610",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
