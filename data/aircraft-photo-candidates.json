@@ -294,7 +294,8 @@
     "Aviat Aircraft Inc A-1": "2026-12-06T22:45:45.8049622+00:00",
     "Rockwell Commander 114": "2026-12-06T22:55:38.0225785+00:00",
     "Piper PA-28 140 Cherokee F": "2026-12-06T23:05:42.4689999+00:00",
-    "Boeing 737-800": "2026-12-06T23:35:39.9445428+00:00"
+    "Boeing 737-800": "2026-12-06T23:35:39.9445428+00:00",
+    "Vans RV-9": "2026-12-07T00:25:38.6952134+00:00"
   },
   "candidates": [
     {
@@ -17824,7 +17825,91 @@
       "date": "2025-12-09",
       "caption": "2008 United Airlines Boeing 737-824 N78509 landing at Baltimore-Washington International Thurgood Marshall Airport, Maryland, USA",
       "found": "2026-12-06T23:35:39.9445428+00:00"
+    },
+    {
+      "model": "Vans RV-9",
+      "file": "File:CC-LYB Vans RV-9A (7322494012).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:CC-LYB_Vans_RV-9A_(7322494012).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/CC-LYB_Vans_RV-9A_%287322494012%29.jpg/960px-CC-LYB_Vans_RV-9A_%287322494012%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Aeroprints.com",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2008-03-16 16:08:57",
+      "caption": "At Tobalaba",
+      "found": "2026-12-07T00:25:38.6952134+00:00"
+    },
+    {
+      "model": "Vans RV-9",
+      "file": "File:PH-SCP Vans RV-9 (9670921313).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:PH-SCP_Vans_RV-9_(9670921313).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/PH-SCP_Vans_RV-9_%289670921313%29.jpg/960px-PH-SCP_Vans_RV-9_%289670921313%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 717,
+      "author": "Aeroprints.com",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2013-08-31 11:04:45",
+      "caption": "At Sywell Airfield",
+      "found": "2026-12-07T00:25:38.6952134+00:00"
+    },
+    {
+      "model": "Vans RV-9",
+      "file": "File:Van's RV-9 AN2265778.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Van%27s_RV-9_AN2265778.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Van%27s_RV-9_AN2265778.jpg/960px-Van%27s_RV-9_AN2265778.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 648,
+      "author": "Aldo Bidini",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "11 May 2013",
+      "caption": "",
+      "found": "2026-12-07T00:25:38.6952134+00:00"
+    },
+    {
+      "model": "Vans RV-9",
+      "file": "File:VansRV-9AC-FBVP10.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:VansRV-9AC-FBVP10.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/ac/VansRV-9AC-FBVP10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 960,
+      "h": 721,
+      "author": "Ahunt at English Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "21 May 2006 (original upload date)",
+      "caption": "Van's Aircraft RV-9 (C-FBVP). I took this photo",
+      "found": "2026-12-07T00:25:38.6952134+00:00"
+    },
+    {
+      "model": "Vans RV-9",
+      "file": "File:Vans RV-9, Private JP7611645.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Vans_RV-9,_Private_JP7611645.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Vans_RV-9%2C_Private_JP7611645.jpg/960px-Vans_RV-9%2C_Private_JP7611645.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 648,
+      "author": "Aldo Bidini",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "11 May 2013",
+      "caption": "",
+      "found": "2026-12-07T00:25:38.6952134+00:00"
+    },
+    {
+      "model": "Vans RV-9",
+      "file": "File:Vans RV-9 N6179P.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Vans_RV-9_N6179P.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Vans_RV-9_N6179P.jpg/960px-Vans_RV-9_N6179P.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 686,
+      "author": "TimothyMN at English Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "date": "2 June 2007 (24 December 2007 (original upload date))",
+      "caption": "Van's RV-9 (N6179P). Southwest Regional Fly In, Hondo, Texas. 2 Jun 2007.",
+      "found": "2026-12-07T00:25:38.6952134+00:00"
     }
   ],
-  "updated": "2026-12-07T00:15:46.1130712+00:00"
+  "updated": "2026-12-07T00:25:38.6952134+00:00"
 }
