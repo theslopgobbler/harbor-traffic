@@ -670,7 +670,8 @@
     "538006893": "2026-12-06T17:05:25.1378588+00:00",
     "338383157": "2026-12-06T17:55:22.0486291+00:00",
     "368000000": "2026-12-06T19:02:15.2461957+00:00",
-    "563324400": "2026-12-06T21:35:18.2555035+00:00"
+    "563324400": "2026-12-06T21:35:18.2555035+00:00",
+    "256715000": "2026-12-07T17:35:42.0379512+00:00"
   },
   "candidates": [
     {
@@ -7812,7 +7813,52 @@
       "date": "2012-08-23 18:00",
       "caption": "Radium Yellowknife.jpg",
       "found": "2026-12-06T14:45:23.3837465+00:00"
+    },
+    {
+      "mmsi": "256715000",
+      "ship": "KIMOLOS",
+      "file": "File:Kimolos (ship, 2009), IMO 9405540 Port of Antwerp.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Kimolos_(ship,_2009),_IMO_9405540_Port_of_Antwerp.JPG",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Kimolos_%28ship%2C_2009%29%2C_IMO_9405540_Port_of_Antwerp.JPG/1280px-Kimolos_%28ship%2C_2009%29%2C_IMO_9405540_Port_of_Antwerp.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 961,
+      "author": "Alf van Beem",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "2015-11-16 11:17:23",
+      "caption": "Photographed at Port of Antwerp, Belgium.",
+      "found": "2026-12-07T17:35:42.0379512+00:00"
+    },
+    {
+      "mmsi": "256715000",
+      "ship": "KIMOLOS",
+      "file": "File:Trieste Kimolos.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Trieste_Kimolos.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Trieste_Kimolos.jpg/1280px-Trieste_Kimolos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 853,
+      "author": "Andrzej Otrębski",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "Taken on 17 June 2019, 11:46:15",
+      "caption": "Trieste - Kimolos",
+      "found": "2026-12-07T17:35:42.0379512+00:00"
+    },
+    {
+      "mmsi": "256715000",
+      "ship": "KIMOLOS",
+      "file": "File:Trieste Kimolos Amore Mio.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Trieste_Kimolos_Amore_Mio.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Trieste_Kimolos_Amore_Mio.jpg/1280px-Trieste_Kimolos_Amore_Mio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 853,
+      "author": "Andrzej Otrębski",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "Taken on 17 June 2019, 15:50:53",
+      "caption": "Trieste - Kimolos and Amore Mio",
+      "found": "2026-12-07T17:35:42.0379512+00:00"
     }
   ],
-  "updated": "2026-12-07T17:25:36.6061713+00:00"
+  "updated": "2026-12-07T17:35:42.0379512+00:00"
 }
