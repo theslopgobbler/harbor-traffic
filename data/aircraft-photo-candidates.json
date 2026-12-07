@@ -298,7 +298,8 @@
     "Vans RV-9": "2026-12-07T00:25:38.6952134+00:00",
     "Textron Aviation Inc T206H": "2026-12-07T03:45:45.1002237+00:00",
     "Cessna 182J": "2026-12-07T18:35:40.5448675+00:00",
-    "Boeing 767-200": "2026-12-07T19:45:38.2791483+00:00"
+    "Boeing 767-200": "2026-12-07T19:45:38.2791483+00:00",
+    "Lockheed CP-140M Aurora": "2026-12-07T22:55:37.7949360+00:00"
   },
   "candidates": [
     {
@@ -18080,7 +18081,91 @@
       "date": "2025-07-10",
       "caption": "1999 United Airlines Boeing 767-224 N74007 approaching Washington Dulles International Airport, from Maryland",
       "found": "2026-12-07T19:45:38.2791483+00:00"
+    },
+    {
+      "model": "Lockheed CP-140M Aurora",
+      "file": "File:Lockheed L-285D CP-140M Aurora (RCAF sn 140108, cn 285D-5709) (2-9-2026).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Lockheed_L-285D_CP-140M_Aurora_(RCAF_sn_140108,_cn_285D-5709)_(2-9-2026).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Lockheed_L-285D_CP-140M_Aurora_%28RCAF_sn_140108%2C_cn_285D-5709%29_%282-9-2026%29.jpg/960px-Lockheed_L-285D_CP-140M_Aurora_%28RCAF_sn_140108%2C_cn_285D-5709%29_%282-9-2026%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2026-02-09",
+      "caption": "Lockheed L-285D CP-140M Aurora (RCAF sn 140108, cn 285D-5709) at Daytona Beach International Airport.",
+      "found": "2026-12-07T22:55:37.7949360+00:00"
+    },
+    {
+      "model": "Lockheed CP-140M Aurora",
+      "file": "File:Lockheed L-285D CP-140M Aurora (RCAF sn 140108, cn 285D-5709) (2-9-2026) (1).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Lockheed_L-285D_CP-140M_Aurora_(RCAF_sn_140108,_cn_285D-5709)_(2-9-2026)_(1).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Lockheed_L-285D_CP-140M_Aurora_%28RCAF_sn_140108%2C_cn_285D-5709%29_%282-9-2026%29_%281%29.jpg/960px-Lockheed_L-285D_CP-140M_Aurora_%28RCAF_sn_140108%2C_cn_285D-5709%29_%282-9-2026%29_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2026-02-09",
+      "caption": "Lockheed L-285D CP-140M Aurora (RCAF sn 140108, cn 285D-5709) at Daytona Beach International Airport.",
+      "found": "2026-12-07T22:55:37.7949360+00:00"
+    },
+    {
+      "model": "Lockheed CP-140M Aurora",
+      "file": "File:Lockheed L-285D CP-140M Aurora (RCAF sn 140108, cn 285D-5709) (2-9-2026) (3).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Lockheed_L-285D_CP-140M_Aurora_(RCAF_sn_140108,_cn_285D-5709)_(2-9-2026)_(3).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Lockheed_L-285D_CP-140M_Aurora_%28RCAF_sn_140108%2C_cn_285D-5709%29_%282-9-2026%29_%283%29.jpg/960px-Lockheed_L-285D_CP-140M_Aurora_%28RCAF_sn_140108%2C_cn_285D-5709%29_%282-9-2026%29_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2026-02-09",
+      "caption": "Lockheed L-285D CP-140M Aurora (RCAF sn 140108, cn 285D-5709) at Daytona Beach International Airport.",
+      "found": "2026-12-07T22:55:37.7949360+00:00"
+    },
+    {
+      "model": "Lockheed CP-140M Aurora",
+      "file": "File:Lockheed L-285D CP-140M Aurora (RCAF sn 140108, cn 285D-5709) (2-9-2026) (4).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Lockheed_L-285D_CP-140M_Aurora_(RCAF_sn_140108,_cn_285D-5709)_(2-9-2026)_(4).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Lockheed_L-285D_CP-140M_Aurora_%28RCAF_sn_140108%2C_cn_285D-5709%29_%282-9-2026%29_%284%29.jpg/960px-Lockheed_L-285D_CP-140M_Aurora_%28RCAF_sn_140108%2C_cn_285D-5709%29_%282-9-2026%29_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2026-02-09",
+      "caption": "Lockheed L-285D CP-140M Aurora (RCAF sn 140108, cn 285D-5709) at Daytona Beach International Airport.",
+      "found": "2026-12-07T22:55:37.7949360+00:00"
+    },
+    {
+      "model": "Lockheed CP-140M Aurora",
+      "file": "File:Lockheed L-285D CP-140M Aurora (RCAF sn 140108, cn 285D-5709) (2-9-2026) (5).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Lockheed_L-285D_CP-140M_Aurora_(RCAF_sn_140108,_cn_285D-5709)_(2-9-2026)_(5).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Lockheed_L-285D_CP-140M_Aurora_%28RCAF_sn_140108%2C_cn_285D-5709%29_%282-9-2026%29_%285%29.jpg/960px-Lockheed_L-285D_CP-140M_Aurora_%28RCAF_sn_140108%2C_cn_285D-5709%29_%282-9-2026%29_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2026-02-09",
+      "caption": "Lockheed L-285D CP-140M Aurora (RCAF sn 140108, cn 285D-5709) at Daytona Beach International Airport.",
+      "found": "2026-12-07T22:55:37.7949360+00:00"
+    },
+    {
+      "model": "Lockheed CP-140M Aurora",
+      "file": "File:Lockheed L-285D CP-140M Aurora (RCAF sn 140108, cn 285D-5709) (2-9-2026) (6).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Lockheed_L-285D_CP-140M_Aurora_(RCAF_sn_140108,_cn_285D-5709)_(2-9-2026)_(6).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Lockheed_L-285D_CP-140M_Aurora_%28RCAF_sn_140108%2C_cn_285D-5709%29_%282-9-2026%29_%286%29.jpg/960px-Lockheed_L-285D_CP-140M_Aurora_%28RCAF_sn_140108%2C_cn_285D-5709%29_%282-9-2026%29_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2026-02-09",
+      "caption": "Lockheed L-285D CP-140M Aurora (RCAF sn 140108, cn 285D-5709) at Daytona Beach International Airport.",
+      "found": "2026-12-07T22:55:37.7949360+00:00"
     }
   ],
-  "updated": "2026-12-07T22:45:41.9468395+00:00"
+  "updated": "2026-12-07T22:55:37.7949360+00:00"
 }

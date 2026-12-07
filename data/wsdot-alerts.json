@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T22:45:41.9468395+00:00",
+  "updated": "2026-12-07T22:55:37.7949360+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -646,6 +646,27 @@
       ]
     },
     {
+      "id": 728959,
+      "kind": "work",
+      "category": "Construction",
+      "priority": "Medium",
+      "headline": "Construction on SR 6 both directions at milepost 30.77 near Jones Creek will be alternating traffic with flaggers, use caution beginning at 7:59 am on December 7, 2026 until further notice.",
+      "description": "",
+      "link": null,
+      "road": "006",
+      "roadLabel": "SR 6",
+      "direction": "B",
+      "milepost": 30.77,
+      "lat": 46.601094872,
+      "lon": -123.276031855,
+      "lat2": 0,
+      "lon2": 0,
+      "county": "Lewis",
+      "start": "2026-12-07T15:59:00.0000000+00:00",
+      "end": null,
+      "updated": "2026-12-07T16:00:15.6370000+00:00"
+    },
+    {
       "id": 718841,
       "kind": "work",
       "category": "Construction",
@@ -1050,27 +1071,6 @@
           47.29942
         ]
       ]
-    },
-    {
-      "id": 728959,
-      "kind": "work",
-      "category": "Construction",
-      "priority": "Medium",
-      "headline": "Construction on SR 6 both directions at milepost 30.77 near Jones Creek will be alternating traffic with flaggers, use caution beginning at 7:59 am on December 7, 2026 until further notice.",
-      "description": "",
-      "link": null,
-      "road": "006",
-      "roadLabel": "SR 6",
-      "direction": "B",
-      "milepost": 30.77,
-      "lat": 46.601094872,
-      "lon": -123.276031855,
-      "lat2": 0,
-      "lon2": 0,
-      "county": "Lewis",
-      "start": "2026-12-07T15:59:00.0000000+00:00",
-      "end": null,
-      "updated": "2026-12-07T16:00:15.6370000+00:00"
     },
     {
       "id": 698910,
