@@ -297,7 +297,8 @@
     "Boeing 737-800": "2026-12-06T23:35:39.9445428+00:00",
     "Vans RV-9": "2026-12-07T00:25:38.6952134+00:00",
     "Textron Aviation Inc T206H": "2026-12-07T03:45:45.1002237+00:00",
-    "Cessna 182J": "2026-12-07T18:35:40.5448675+00:00"
+    "Cessna 182J": "2026-12-07T18:35:40.5448675+00:00",
+    "Boeing 767-200": "2026-12-07T19:45:38.2791483+00:00"
   },
   "candidates": [
     {
@@ -17995,7 +17996,91 @@
       "date": "2015-07-10 15:15",
       "caption": "Sky Dive Mossel Bay Cessna 182J ZS-EJO",
       "found": "2026-12-07T18:35:40.5448675+00:00"
+    },
+    {
+      "model": "Boeing 767-200",
+      "file": "File:ATI International Boeing 767-200 N763CX BWI MD1.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:ATI_International_Boeing_767-200_N763CX_BWI_MD1.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/ATI_International_Boeing_767-200_N763CX_BWI_MD1.jpg/960px-ATI_International_Boeing_767-200_N763CX_BWI_MD1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 426,
+      "author": "Acroterion",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2022-12-09",
+      "caption": "1983 ATI International Boeing 767-232 N763CX, landing at Baltimore-Washington International Thurgood Marshall Airport, Maryland, USA",
+      "found": "2026-12-07T19:45:38.2791483+00:00"
+    },
+    {
+      "model": "Boeing 767-200",
+      "file": "File:American Airlines 767-200 N324AA.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:American_Airlines_767-200_N324AA.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/American_Airlines_767-200_N324AA.jpg/960px-American_Airlines_767-200_N324AA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 600,
+      "author": "Brian from Toronto, Canada",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2007-01-22 19:51",
+      "caption": "departing LAX",
+      "found": "2026-12-07T19:45:38.2791483+00:00"
+    },
+    {
+      "model": "Boeing 767-200",
+      "file": "File:Google Boeing 767-200; N2767@ZRH;27.01.2007 449ge (4282652812).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Google_Boeing_767-200;_N2767@ZRH;27.01.2007_449ge_(4282652812).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Google_Boeing_767-200%3B_N2767%40ZRH%3B27.01.2007_449ge_%284282652812%29.jpg/960px-Google_Boeing_767-200%3B_N2767%40ZRH%3B27.01.2007_449ge_%284282652812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 643,
+      "author": "Aero Icarus from Zürich, Switzerland",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2007-01-28 14:36",
+      "caption": "Google's 767 arriving for the World Economic Forum (WEF)... This Boeing 767-238ER took its first flight on August 11, 1987... 27/08/1987 Qantas VH-EAQ sold 25/10/04 as N772WD 16/06/2005 Google N2767",
+      "found": "2026-12-07T19:45:38.2791483+00:00"
+    },
+    {
+      "model": "Boeing 767-200",
+      "file": "File:Kam Air Boeing 767-200 KvW-2.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Kam_Air_Boeing_767-200_KvW-2.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Kam_Air_Boeing_767-200_KvW-2.jpg/960px-Kam_Air_Boeing_767-200_KvW-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 639,
+      "author": "Konstantin von Wedelstaedt",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "2005-01-14",
+      "caption": "Kam Air Boeing 767-200ER",
+      "found": "2026-12-07T19:45:38.2791483+00:00"
+    },
+    {
+      "model": "Boeing 767-200",
+      "file": "File:Star Air (Maersk) - Boeing 767-200 - OY-SRL (aircraft) - Cologne Bonn Airport-5506.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Star_Air_(Maersk)_-_Boeing_767-200_-_OY-SRL_(aircraft)_-_Cologne_Bonn_Airport-5506.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Star_Air_%28Maersk%29_-_Boeing_767-200_-_OY-SRL_%28aircraft%29_-_Cologne_Bonn_Airport-5506.jpg/960px-Star_Air_%28Maersk%29_-_Boeing_767-200_-_OY-SRL_%28aircraft%29_-_Cologne_Bonn_Airport-5506.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 540,
+      "author": "Raimond Spekking",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2017-06-29",
+      "caption": "Star Air (Maersk) - Boeing 767-200 - OY-SRL (aircraft) - Cologne Bonn Airport",
+      "found": "2026-12-07T19:45:38.2791483+00:00"
+    },
+    {
+      "model": "Boeing 767-200",
+      "file": "File:United Boeing 767-200 N74007 MD1.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:United_Boeing_767-200_N74007_MD1.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/United_Boeing_767-200_N74007_MD1.jpg/960px-United_Boeing_767-200_N74007_MD1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 515,
+      "author": "Acroterion",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2025-07-10",
+      "caption": "1999 United Airlines Boeing 767-224 N74007 approaching Washington Dulles International Airport, from Maryland",
+      "found": "2026-12-07T19:45:38.2791483+00:00"
     }
   ],
-  "updated": "2026-12-07T19:35:39.3597949+00:00"
+  "updated": "2026-12-07T19:45:38.2791483+00:00"
 }
