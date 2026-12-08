@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-08T21:25:23.4885826+00:00",
+  "updated": "2026-12-08T21:35:27.1389022+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "a2e179",
+      "flight": "N285KK",
+      "reg": "N285KK",
+      "type": "F2TH",
+      "cat": "A2",
+      "alt": 14125,
+      "gs": 363.7,
+      "track": 40.87,
+      "rate": -2022,
+      "lat": 47.08447,
+      "lon": -122.75752,
+      "squawk": "4662",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
