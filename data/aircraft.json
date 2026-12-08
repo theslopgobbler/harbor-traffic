@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-08T03:45:50.9795738+00:00",
+  "updated": "2026-12-08T03:55:47.7632129+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "000001",
+      "flight": "PIGGY83",
+      "reg": null,
+      "type": null,
+      "cat": "A7",
+      "alt": 1150,
+      "gs": 159.1,
+      "track": 358.56,
+      "rate": 0,
+      "lat": 46.59856,
+      "lon": -122.8102,
+      "squawk": "0621",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
