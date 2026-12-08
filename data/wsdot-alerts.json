@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T17:25:25.2506470+00:00",
+  "updated": "2026-12-08T17:35:22.2382709+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -685,27 +685,6 @@
       "updated": "2026-04-03T13:43:00.9300000+00:00"
     },
     {
-      "id": 631745,
-      "kind": "work",
-      "category": "Maintenance",
-      "priority": "Medium",
-      "headline": "The climbing lane on northbound US 101 approaching Cosi Hill is closed.",
-      "description": "",
-      "link": null,
-      "road": "101",
-      "roadLabel": "US 101",
-      "direction": "N",
-      "milepost": 77.3,
-      "lat": 46.922830762,
-      "lon": -123.718605673,
-      "lat2": 0,
-      "lon2": 0,
-      "county": null,
-      "start": "2025-01-13T18:36:00.0000000+00:00",
-      "end": "2026-12-31T18:36:00.0000000+00:00",
-      "updated": "2025-01-13T18:39:15.4830000+00:00"
-    },
-    {
       "id": 698910,
       "kind": "work",
       "category": "Construction",
@@ -790,25 +769,25 @@
       "updated": "2026-12-08T16:23:26.5370000+00:00"
     },
     {
-      "id": 729113,
-      "kind": "closure",
-      "category": "Water over Roadway",
-      "priority": "Highest",
-      "headline": "Water over Roadway on I-5 southbound at milepost 103.42 near Deschutes Way Off-Ramp beginning at 8:39 am on December 8, 2026 until further notice. The left lane is blocked.",
+      "id": 631745,
+      "kind": "work",
+      "category": "Maintenance",
+      "priority": "Medium",
+      "headline": "The climbing lane on northbound US 101 approaching Cosi Hill is closed.",
       "description": "",
       "link": null,
-      "road": "005",
-      "roadLabel": "I-5",
-      "direction": "S",
-      "milepost": 103.42,
-      "lat": 47.008515439,
-      "lon": -122.907307403,
+      "road": "101",
+      "roadLabel": "US 101",
+      "direction": "N",
+      "milepost": 77.3,
+      "lat": 46.922830762,
+      "lon": -123.718605673,
       "lat2": 0,
       "lon2": 0,
-      "county": "Thurston",
-      "start": "2026-12-08T16:39:00.0000000+00:00",
-      "end": null,
-      "updated": "2026-12-08T17:07:22.0600000+00:00"
+      "county": null,
+      "start": "2025-01-13T18:36:00.0000000+00:00",
+      "end": "2026-12-31T18:36:00.0000000+00:00",
+      "updated": "2025-01-13T18:39:15.4830000+00:00"
     },
     {
       "id": 729098,
