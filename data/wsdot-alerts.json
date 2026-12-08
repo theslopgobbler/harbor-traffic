@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T22:15:26.2144530+00:00",
+  "updated": "2026-12-08T22:25:25.2875731+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -410,48 +410,6 @@
       ]
     },
     {
-      "id": 729090,
-      "kind": "work",
-      "category": "Construction",
-      "priority": "Medium",
-      "headline": "Construction on SR 6 both directions at milepost 30.77 near Jones Creek will be alternating traffic with flaggers, use caution beginning at 8:05 am on December 8, 2026 until further notice.",
-      "description": "",
-      "link": null,
-      "road": "006",
-      "roadLabel": "SR 6",
-      "direction": "B",
-      "milepost": 30.77,
-      "lat": 46.601094872,
-      "lon": -123.276031855,
-      "lat2": 0,
-      "lon2": 0,
-      "county": "Lewis",
-      "start": "2026-12-08T16:05:00.0000000+00:00",
-      "end": null,
-      "updated": "2026-12-08T16:06:21.2630000+00:00"
-    },
-    {
-      "id": 692593,
-      "kind": "work",
-      "category": "Maintenance",
-      "priority": "High",
-      "headline": "Reduced speeds and one-way alternating traffic controlled by a signal is in place until further notice on US 101 near Cedar Creek at milepost 165.",
-      "description": "",
-      "link": null,
-      "road": "101",
-      "roadLabel": "US 101",
-      "direction": "B",
-      "milepost": 164.95,
-      "lat": 47.710427666,
-      "lon": -124.410772805,
-      "lat2": 0,
-      "lon2": 0,
-      "county": null,
-      "start": "2026-04-03T13:36:00.0000000+00:00",
-      "end": "2026-12-31T16:00:00.0000000+00:00",
-      "updated": "2026-04-03T13:43:00.9300000+00:00"
-    },
-    {
       "id": 705229,
       "kind": "work",
       "category": "Construction",
@@ -611,6 +569,37 @@
       ]
     },
     {
+      "id": 729105,
+      "kind": "work",
+      "category": "Road work",
+      "priority": "High",
+      "headline": "Road work on US 101 northbound from milepost 352 near Ryan Rd to milepost 351 near Fredson Rd beginning at 8:46 am on December 8, 2026 until about 3:30 pm.",
+      "description": "",
+      "link": null,
+      "road": "101",
+      "roadLabel": "US 101",
+      "direction": "N",
+      "milepost": 352.0,
+      "lat": 47.15156935,
+      "lon": -123.095461882,
+      "lat2": 47.165878371,
+      "lon2": -123.096102513,
+      "county": "Mason",
+      "start": "2026-12-08T16:46:00.0000000+00:00",
+      "end": "2026-12-08T23:30:00.0000000+00:00",
+      "updated": "2026-12-08T18:20:20.0400000+00:00",
+      "path": [
+        [
+          -123.095461882,
+          47.15156935
+        ],
+        [
+          -123.096102513,
+          47.165878371
+        ]
+      ]
+    },
+    {
       "id": 693084,
       "kind": "work",
       "category": "Construction",
@@ -652,6 +641,48 @@
           47.29942
         ]
       ]
+    },
+    {
+      "id": 729090,
+      "kind": "work",
+      "category": "Construction",
+      "priority": "Medium",
+      "headline": "Construction on SR 6 both directions at milepost 30.77 near Jones Creek will be alternating traffic with flaggers, use caution beginning at 8:05 am on December 8, 2026 until further notice.",
+      "description": "",
+      "link": null,
+      "road": "006",
+      "roadLabel": "SR 6",
+      "direction": "B",
+      "milepost": 30.77,
+      "lat": 46.601094872,
+      "lon": -123.276031855,
+      "lat2": 0,
+      "lon2": 0,
+      "county": "Lewis",
+      "start": "2026-12-08T16:05:00.0000000+00:00",
+      "end": null,
+      "updated": "2026-12-08T16:06:21.2630000+00:00"
+    },
+    {
+      "id": 692593,
+      "kind": "work",
+      "category": "Maintenance",
+      "priority": "High",
+      "headline": "Reduced speeds and one-way alternating traffic controlled by a signal is in place until further notice on US 101 near Cedar Creek at milepost 165.",
+      "description": "",
+      "link": null,
+      "road": "101",
+      "roadLabel": "US 101",
+      "direction": "B",
+      "milepost": 164.95,
+      "lat": 47.710427666,
+      "lon": -124.410772805,
+      "lat2": 0,
+      "lon2": 0,
+      "county": null,
+      "start": "2026-04-03T13:36:00.0000000+00:00",
+      "end": "2026-12-31T16:00:00.0000000+00:00",
+      "updated": "2026-04-03T13:43:00.9300000+00:00"
     },
     {
       "id": 698910,
@@ -944,37 +975,6 @@
         [
           -124.35296,
           47.88238
-        ]
-      ]
-    },
-    {
-      "id": 729105,
-      "kind": "work",
-      "category": "Road work",
-      "priority": "High",
-      "headline": "Road work on US 101 northbound from milepost 352 near Ryan Rd to milepost 351 near Fredson Rd beginning at 8:46 am on December 8, 2026 until about 3:30 pm.",
-      "description": "",
-      "link": null,
-      "road": "101",
-      "roadLabel": "US 101",
-      "direction": "N",
-      "milepost": 352.0,
-      "lat": 47.15156935,
-      "lon": -123.095461882,
-      "lat2": 47.165878371,
-      "lon2": -123.096102513,
-      "county": "Mason",
-      "start": "2026-12-08T16:46:00.0000000+00:00",
-      "end": "2026-12-08T23:30:00.0000000+00:00",
-      "updated": "2026-12-08T18:20:20.0400000+00:00",
-      "path": [
-        [
-          -123.095461882,
-          47.15156935
-        ],
-        [
-          -123.096102513,
-          47.165878371
         ]
       ]
     }
