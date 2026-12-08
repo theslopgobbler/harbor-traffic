@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T20:45:22.9781626+00:00",
+  "updated": "2026-12-08T20:55:34.5504521+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,29 +8,13 @@
       "reg": "N510PA",
       "type": "H500",
       "cat": "A7",
-      "alt": 1850,
-      "gs": 111.5,
-      "track": 203.81,
-      "rate": -75,
-      "lat": 47.74791,
-      "lon": -122.87109,
+      "alt": 1700,
+      "gs": 88.8,
+      "track": 202.52,
+      "rate": 71,
+      "lat": 47.47388,
+      "lon": -123.02032,
       "squawk": "1200",
-      "emergency": "none",
-      "mil": false
-    },
-    {
-      "hex": "86eb14",
-      "flight": "JAL67",
-      "reg": "JA881J",
-      "type": "B789",
-      "cat": "A5",
-      "alt": 12225,
-      "gs": 316.4,
-      "track": 319.61,
-      "rate": 1877,
-      "lat": 47.48318,
-      "lon": -122.70664,
-      "squawk": "1663",
       "emergency": "none",
       "mil": false
     }
