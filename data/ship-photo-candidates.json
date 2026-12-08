@@ -672,7 +672,8 @@
     "368000000": "2026-12-06T19:02:15.2461957+00:00",
     "563324400": "2026-12-06T21:35:18.2555035+00:00",
     "256715000": "2026-12-07T17:35:42.0379512+00:00",
-    "367513140": "2026-12-07T21:35:37.275456+00:00"
+    "367513140": "2026-12-07T21:35:37.275456+00:00",
+    "440202000": "2026-12-08T02:25:48.9360654+00:00"
   },
   "candidates": [
     {
@@ -7859,7 +7860,127 @@
       "date": "Taken on 17 June 2019, 15:50:53",
       "caption": "Trieste - Kimolos and Amore Mio",
       "found": "2026-12-07T17:35:42.0379512+00:00"
+    },
+    {
+      "mmsi": "440202000",
+      "ship": "GLOVIS SUNRISE",
+      "file": "File:Car carrier GLOVIS SUNRISE au port.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Car_carrier_GLOVIS_SUNRISE_au_port.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Car_carrier_GLOVIS_SUNRISE_au_port.jpg/1280px-Car_carrier_GLOVIS_SUNRISE_au_port.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 720,
+      "author": "Farid mernissi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2020-02-05",
+      "caption": "Car carrier GLOVIS SUNRISE au port de Casablanca - Morocco - IMO: 9702405 Genre du navire: Cargo Pavillon: Marshall Is Année de Construction: 2014",
+      "found": "2026-12-08T02:25:48.9360654+00:00"
+    },
+    {
+      "mmsi": "440202000",
+      "ship": "GLOVIS SUNRISE",
+      "file": "File:Glovis Sunrise, Fremantle, 2015 (01).JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Glovis_Sunrise,_Fremantle,_2015_(01).JPG",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Glovis_Sunrise%2C_Fremantle%2C_2015_%2801%29.JPG/1280px-Glovis_Sunrise%2C_Fremantle%2C_2015_%2801%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 841,
+      "author": "Bahnfrend",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2015-09-19 16:59:12",
+      "caption": "Hyundai Glovis car carrier Glovis Sunrise entering the inner harbour of the Port of Fremantle , Western Australia, with a liner service from Europe - previous stop: Durban, South Africa; next stop: Melbourne, Australia.",
+      "found": "2026-12-08T02:25:48.9360654+00:00"
+    },
+    {
+      "mmsi": "440202000",
+      "ship": "GLOVIS SUNRISE",
+      "file": "File:Glovis Sunrise, Fremantle, 2015 (02).JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Glovis_Sunrise,_Fremantle,_2015_(02).JPG",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Glovis_Sunrise%2C_Fremantle%2C_2015_%2802%29.JPG/1280px-Glovis_Sunrise%2C_Fremantle%2C_2015_%2802%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 699,
+      "author": "Bahnfrend",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2015-09-19 16:59:03",
+      "caption": "Hyundai Glovis car carrier Glovis Sunrise entering the inner harbour of the Port of Fremantle , Western Australia, with a liner service from Europe - previous stop: Durban, South Africa; next stop: Melbourne, Australia.",
+      "found": "2026-12-08T02:25:48.9360654+00:00"
+    },
+    {
+      "mmsi": "440202000",
+      "ship": "GLOVIS SUNRISE",
+      "file": "File:Glovis Sunrise, Fremantle, 2015 (03).JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Glovis_Sunrise,_Fremantle,_2015_(03).JPG",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Glovis_Sunrise%2C_Fremantle%2C_2015_%2803%29.JPG/1280px-Glovis_Sunrise%2C_Fremantle%2C_2015_%2803%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 720,
+      "author": "Bahnfrend",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2015-09-19 16:59:32",
+      "caption": "Hyundai Glovis car carrier Glovis Sunrise entering the inner harbour of the Port of Fremantle , Western Australia, with a liner service from Europe - previous stop: Durban, South Africa; next stop: Melbourne, Australia.",
+      "found": "2026-12-08T02:25:48.9360654+00:00"
+    },
+    {
+      "mmsi": "440202000",
+      "ship": "GLOVIS SUNRISE",
+      "file": "File:Glovis Sunrise IMO 9702405 R Hamburg 20-04-2025 (1).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Glovis_Sunrise_IMO_9702405_R_Hamburg_20-04-2025_(1).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Glovis_Sunrise_IMO_9702405_R_Hamburg_20-04-2025_%281%29.jpg/1280px-Glovis_Sunrise_IMO_9702405_R_Hamburg_20-04-2025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 796,
+      "author": "Wolfgang Fricke",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "date": "2025-04-20",
+      "caption": "Glovis Sunrise 2025 in Hamburg",
+      "found": "2026-12-08T02:25:48.9360654+00:00"
+    },
+    {
+      "mmsi": "440202000",
+      "ship": "GLOVIS SUNRISE",
+      "file": "File:Glovis Sunrise IMO 9702405 R Hamburg 20-04-2025 (2).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Glovis_Sunrise_IMO_9702405_R_Hamburg_20-04-2025_(2).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Glovis_Sunrise_IMO_9702405_R_Hamburg_20-04-2025_%282%29.jpg/1280px-Glovis_Sunrise_IMO_9702405_R_Hamburg_20-04-2025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 683,
+      "author": "Wolfgang Fricke",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "date": "2025-04-20",
+      "caption": "Glovis Sunrise 2025 in Hamburg",
+      "found": "2026-12-08T02:25:48.9360654+00:00"
+    },
+    {
+      "mmsi": "440202000",
+      "ship": "GLOVIS SUNRISE",
+      "file": "File:Glovis Sunrise IMO 9702405 R Hamburg 20-04-2025 (3).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Glovis_Sunrise_IMO_9702405_R_Hamburg_20-04-2025_(3).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Glovis_Sunrise_IMO_9702405_R_Hamburg_20-04-2025_%283%29.jpg/1280px-Glovis_Sunrise_IMO_9702405_R_Hamburg_20-04-2025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 738,
+      "author": "Wolfgang Fricke",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "date": "2025-04-20",
+      "caption": "Glovis Sunrise 2025 in Hamburg",
+      "found": "2026-12-08T02:25:48.9360654+00:00"
+    },
+    {
+      "mmsi": "440202000",
+      "ship": "GLOVIS SUNRISE",
+      "file": "File:Glovis Sunrise IMO 9702405 R Hamburg 20-04-2025 (4).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Glovis_Sunrise_IMO_9702405_R_Hamburg_20-04-2025_(4).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Glovis_Sunrise_IMO_9702405_R_Hamburg_20-04-2025_%284%29.jpg/1280px-Glovis_Sunrise_IMO_9702405_R_Hamburg_20-04-2025_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 800,
+      "author": "Wolfgang Fricke",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "date": "2025-04-20",
+      "caption": "Glovis Sunrise 2025 in Hamburg",
+      "found": "2026-12-08T02:25:48.9360654+00:00"
     }
   ],
-  "updated": "2026-12-08T02:15:40.9528320+00:00"
+  "updated": "2026-12-08T02:25:48.9360654+00:00"
 }
