@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-08T09:15:49.1714310+00:00",
+  "updated": "2026-12-08T09:25:41.4594109+00:00",
   "buoy": {
     "station": "46211",
     "name": "Grays Harbor buoy",
-    "time": "2026-12-08T08:26:00.0000000+00:00",
-    "waveFt": 12.8,
+    "time": "2026-12-08T08:56:00.0000000+00:00",
+    "waveFt": 13.5,
     "periodS": 22.0,
     "dirDeg": 271.0,
     "waterF": 53.1
@@ -48,16 +48,16 @@
       "headline": "Small Craft Advisory issued December 8 at 12:44AM PST until December 8 at 4:00AM PST by NWS Seattle WA"
     },
     {
-      "event": "Small Craft Advisory",
-      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Coastal waters from Cape Falcon to Cape Foulweather OR out 10 nm; Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm; Waters from Cape Falcon to Cape Foulweather OR from 10 to 60 nm",
-      "ends": "2026-12-08T12:00:00+00:00",
-      "headline": "Small Craft Advisory issued December 8 at 12:18AM PST until December 8 at 4:00AM PST by NWS Portland OR"
-    },
-    {
       "event": "Hazardous Seas Warning",
       "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Coastal waters from Cape Falcon to Cape Foulweather OR out 10 nm; Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm; Waters from Cape Falcon to Cape Foulweather OR from 10 to 60 nm",
       "ends": "2026-12-10T00:00:00+00:00",
       "headline": "Hazardous Seas Warning issued December 8 at 12:18AM PST until December 9 at 4:00PM PST by NWS Portland OR"
+    },
+    {
+      "event": "Small Craft Advisory",
+      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Coastal waters from Cape Falcon to Cape Foulweather OR out 10 nm; Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm; Waters from Cape Falcon to Cape Foulweather OR from 10 to 60 nm",
+      "ends": "2026-12-08T12:00:00+00:00",
+      "headline": "Small Craft Advisory issued December 8 at 12:18AM PST until December 8 at 4:00AM PST by NWS Portland OR"
     }
   ]
 }
