@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-08T11:25:51.9577751+00:00",
+  "updated": "2026-12-08T11:35:41.0099694+00:00",
   "buoy": {
     "station": "46211",
     "name": "Grays Harbor buoy",
-    "time": "2026-12-08T10:26:00.0000000+00:00",
-    "waveFt": 13.1,
+    "time": "2026-12-08T10:56:00.0000000+00:00",
+    "waveFt": 13.5,
     "periodS": 22.0,
-    "dirDeg": 270.0,
-    "waterF": 53.1
+    "dirDeg": 271.0,
+    "waterF": 53.2
   },
   "bar": {
     "issued": "2026-12-08T08:43:00+00:00",
@@ -20,6 +20,12 @@
     {
       "event": "Gale Warning",
       "area": "Coastal Waters From Cape Flattery To James Island 10 To 60 Nm; Waters From James Island To Point Grenville 10 To 60 Nm; Coastal Waters From Point Grenville To Cape Shoalwater 10 To 60 Nm",
+      "ends": "2026-12-09T00:00:00+00:00",
+      "headline": "Gale Warning issued December 8 at 12:44AM PST until December 8 at 4:00PM PST by NWS Seattle WA"
+    },
+    {
+      "event": "Gale Warning",
+      "area": "Coastal Waters From Cape Flattery To James Island Out 10 Nm; Coastal Waters From James Island To Point Grenville Out 10 Nm; Coastal Waters From Point Grenville To Cape Shoalwater Out 10 Nm",
       "ends": "2026-12-09T00:00:00+00:00",
       "headline": "Gale Warning issued December 8 at 12:44AM PST until December 8 at 4:00PM PST by NWS Seattle WA"
     },
@@ -40,12 +46,6 @@
       "area": "Coastal Waters From Cape Flattery To James Island Out 10 Nm; Coastal Waters From James Island To Point Grenville Out 10 Nm; Coastal Waters From Point Grenville To Cape Shoalwater Out 10 Nm",
       "ends": "2026-12-08T12:00:00+00:00",
       "headline": "Small Craft Advisory issued December 8 at 12:44AM PST until December 8 at 4:00AM PST by NWS Seattle WA"
-    },
-    {
-      "event": "Gale Warning",
-      "area": "Coastal Waters From Cape Flattery To James Island Out 10 Nm; Coastal Waters From James Island To Point Grenville Out 10 Nm; Coastal Waters From Point Grenville To Cape Shoalwater Out 10 Nm",
-      "ends": "2026-12-09T00:00:00+00:00",
-      "headline": "Gale Warning issued December 8 at 12:44AM PST until December 8 at 4:00PM PST by NWS Seattle WA"
     },
     {
       "event": "Hazardous Seas Warning",
