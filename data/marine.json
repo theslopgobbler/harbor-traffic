@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-08T18:55:23.0481174+00:00",
+  "updated": "2026-12-08T19:05:25.5189680+00:00",
   "buoy": {
     "station": "46211",
     "name": "Grays Harbor buoy",
-    "time": "2026-12-08T17:56:00.0000000+00:00",
+    "time": "2026-12-08T18:26:00.0000000+00:00",
     "waveFt": 13.8,
     "periodS": 20.0,
-    "dirDeg": 272.0,
-    "waterF": 53.6
+    "dirDeg": 274.0,
+    "waterF": 53.4
   },
   "bar": {
     "issued": "2026-12-08T08:43:00+00:00",
@@ -17,12 +17,6 @@
     "ebb": "The afternoon ebbs will be strong"
   },
   "alerts": [
-    {
-      "event": "Gale Warning",
-      "area": "Coastal Waters From Cape Flattery To James Island Out 10 Nm; Coastal Waters From James Island To Point Grenville Out 10 Nm; Coastal Waters From Point Grenville To Cape Shoalwater Out 10 Nm",
-      "ends": "2026-12-09T00:00:00+00:00",
-      "headline": "Gale Warning issued December 8 at 6:47AM PST until December 8 at 4:00PM PST by NWS Seattle WA"
-    },
     {
       "event": "Gale Warning",
       "area": "Coastal Waters From Cape Flattery To James Island 10 To 60 Nm; Waters From James Island To Point Grenville 10 To 60 Nm; Coastal Waters From Point Grenville To Cape Shoalwater 10 To 60 Nm",
@@ -46,6 +40,12 @@
       "area": "Coastal Waters From Cape Flattery To James Island 10 To 60 Nm; Waters From James Island To Point Grenville 10 To 60 Nm; Coastal Waters From Point Grenville To Cape Shoalwater 10 To 60 Nm",
       "ends": "2026-12-09T12:00:00+00:00",
       "headline": "Small Craft Advisory issued December 8 at 6:47AM PST until December 9 at 4:00AM PST by NWS Seattle WA"
+    },
+    {
+      "event": "Gale Warning",
+      "area": "Coastal Waters From Cape Flattery To James Island Out 10 Nm; Coastal Waters From James Island To Point Grenville Out 10 Nm; Coastal Waters From Point Grenville To Cape Shoalwater Out 10 Nm",
+      "ends": "2026-12-09T00:00:00+00:00",
+      "headline": "Gale Warning issued December 8 at 6:47AM PST until December 8 at 4:00PM PST by NWS Seattle WA"
     },
     {
       "event": "Hazardous Seas Warning",
