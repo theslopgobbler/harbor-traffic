@@ -676,7 +676,8 @@
     "440202000": "2026-12-08T02:25:48.9360654+00:00",
     "636025760": "2026-12-08T02:55:44.7384404+00:00",
     "636023793": "2026-12-08T08:24:45.5153635+00:00",
-    "538011229": "2026-12-08T20:41:28.1058006+00:00"
+    "538011229": "2026-12-08T20:41:28.1058006+00:00",
+    "440254000": "2026-12-08T21:45:33.3077053+00:00"
   },
   "candidates": [
     {
@@ -7983,7 +7984,37 @@
       "date": "2025-04-20",
       "caption": "Glovis Sunrise 2025 in Hamburg",
       "found": "2026-12-08T02:25:48.9360654+00:00"
+    },
+    {
+      "mmsi": "440254000",
+      "ship": "GLOVIS SPLENDOR",
+      "file": "File:Car carrier GLOVIS SPLENDOR en manoeuvre.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Car_carrier_GLOVIS_SPLENDOR_en_manoeuvre.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Car_carrier_GLOVIS_SPLENDOR_en_manoeuvre.jpg/1280px-Car_carrier_GLOVIS_SPLENDOR_en_manoeuvre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 720,
+      "author": "Farid mernissi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2018-10-16",
+      "caption": "Car carrier GLOVIS SPLENDOR en manoeuvre au port de Casablanca - Morocco - IMO: 9702431 Pavillon: Marshall Is Genre du navire: Cargo Année de Construction: 2014",
+      "found": "2026-12-08T21:45:33.3077053+00:00"
+    },
+    {
+      "mmsi": "440254000",
+      "ship": "GLOVIS SPLENDOR",
+      "file": "File:Glovis Splendor IMO 9702431 R Hamburg 12-03-2022.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Glovis_Splendor_IMO_9702431_R_Hamburg_12-03-2022.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Glovis_Splendor_IMO_9702431_R_Hamburg_12-03-2022.jpg/1280px-Glovis_Splendor_IMO_9702431_R_Hamburg_12-03-2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 762,
+      "author": "Wolfgang Fricke",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "date": "2022-03-12",
+      "caption": "Glovis Splendor 2022 in Hamburg",
+      "found": "2026-12-08T21:45:33.3077053+00:00"
     }
   ],
-  "updated": "2026-12-08T21:35:27.1389022+00:00"
+  "updated": "2026-12-08T21:45:33.3077053+00:00"
 }
