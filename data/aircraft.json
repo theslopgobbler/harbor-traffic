@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T01:05:39.0705425+00:00",
+  "updated": "2026-12-08T01:15:40.5157848+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,31 +8,15 @@
       "reg": "25-21309",
       "type": "H60",
       "cat": "A7",
-      "alt": -100,
-      "gs": 14.2,
-      "track": 188.13,
-      "rate": -640,
-      "lat": 46.83211,
-      "lon": -123.09185,
-      "squawk": null,
-      "emergency": null,
+      "alt": 600,
+      "gs": 71.1,
+      "track": 182.42,
+      "rate": 0,
+      "lat": 46.81442,
+      "lon": -123.09247,
+      "squawk": "1200",
+      "emergency": "none",
       "mil": true
-    },
-    {
-      "hex": "a6aabc",
-      "flight": "N529DV",
-      "reg": "N529DV",
-      "type": "C25B",
-      "cat": "A1",
-      "alt": 550,
-      "gs": 89.1,
-      "track": 178.07,
-      "rate": null,
-      "lat": 46.72174,
-      "lon": -122.98531,
-      "squawk": null,
-      "emergency": null,
-      "mil": false
     }
   ]
 }
