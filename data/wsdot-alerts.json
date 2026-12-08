@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T02:05:46.1977032+00:00",
+  "updated": "2026-12-08T02:15:40.9528320+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -633,27 +633,6 @@
       ]
     },
     {
-      "id": 729050,
-      "kind": "collision",
-      "category": "Collision",
-      "priority": "Highest",
-      "headline": "Collision reported on US 12 westbound at milepost 27.46 near Butler Mill Rd beginning at 5:40 pm on December 7, 2026 until further notice.",
-      "description": "",
-      "link": null,
-      "road": "012",
-      "roadLabel": "US 12",
-      "direction": "W",
-      "milepost": 27.46,
-      "lat": 46.936146201,
-      "lon": -123.310109647,
-      "lat2": 0,
-      "lon2": 0,
-      "county": "Grays Harbor",
-      "start": "2026-12-08T01:40:00.0000000+00:00",
-      "end": null,
-      "updated": "2026-12-08T01:42:08.9070000+00:00"
-    },
-    {
       "id": 698910,
       "kind": "work",
       "category": "Construction",
@@ -673,6 +652,27 @@
       "start": "2026-05-20T20:40:00.0000000+00:00",
       "end": "2026-12-31T21:40:00.0000000+00:00",
       "updated": "2026-10-27T17:29:08.9430000+00:00"
+    },
+    {
+      "id": 729050,
+      "kind": "collision",
+      "category": "Collision",
+      "priority": "Highest",
+      "headline": "Collision on US 12 westbound at milepost 27.46 near Butler Mill Rd beginning at 5:40 pm on December 7, 2026 until further notice. The westbound lane is blocked.",
+      "description": "",
+      "link": null,
+      "road": "012",
+      "roadLabel": "US 12",
+      "direction": "W",
+      "milepost": 27.46,
+      "lat": 46.936146201,
+      "lon": -123.310109647,
+      "lat2": 0,
+      "lon2": 0,
+      "county": "Grays Harbor",
+      "start": "2026-12-08T01:40:00.0000000+00:00",
+      "end": null,
+      "updated": "2026-12-08T02:06:05.8200000+00:00"
     },
     {
       "id": 698912,
