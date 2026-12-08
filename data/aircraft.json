@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-08T15:45:44.6039369+00:00",
+  "updated": "2026-12-08T15:55:48.3579079+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "a0519f",
+      "flight": "N12CV",
+      "reg": "N12CV",
+      "type": "C501",
+      "cat": "A2",
+      "alt": 14450,
+      "gs": 181.1,
+      "track": 207.27,
+      "rate": 1984,
+      "lat": 47.03703,
+      "lon": -122.84391,
+      "squawk": "6612",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
