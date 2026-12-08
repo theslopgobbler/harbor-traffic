@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T17:05:25.6945588+00:00",
+  "updated": "2026-12-08T17:15:26.9061785+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -767,6 +767,27 @@
       "start": "2026-12-08T16:22:00.0000000+00:00",
       "end": "2026-12-08T23:30:00.0000000+00:00",
       "updated": "2026-12-08T16:23:26.5370000+00:00"
+    },
+    {
+      "id": 729113,
+      "kind": "closure",
+      "category": "Water over Roadway",
+      "priority": "Highest",
+      "headline": "Water over Roadway on I-5 southbound at milepost 103.42 near Deschutes Way Off-Ramp beginning at 8:39 am on December 8, 2026 until further notice. The left lane is blocked.",
+      "description": "",
+      "link": null,
+      "road": "005",
+      "roadLabel": "I-5",
+      "direction": "S",
+      "milepost": 103.42,
+      "lat": 47.008515439,
+      "lon": -122.907307403,
+      "lat2": 0,
+      "lon2": 0,
+      "county": "Thurston",
+      "start": "2026-12-08T16:39:00.0000000+00:00",
+      "end": null,
+      "updated": "2026-12-08T17:07:22.0600000+00:00"
     },
     {
       "id": 631745,
