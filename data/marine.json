@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T14:35:37.4475211+00:00",
+  "updated": "2026-12-08T14:45:47.6405590+00:00",
   "buoy": {
     "station": "46211",
     "name": "Grays Harbor buoy",
@@ -30,16 +30,16 @@
       "headline": "Gale Warning issued December 8 at 12:44AM PST until December 8 at 4:00PM PST by NWS Seattle WA"
     },
     {
-      "event": "Gale Warning",
-      "area": "Coastal Waters From Cape Flattery To James Island Out 10 Nm; Coastal Waters From James Island To Point Grenville Out 10 Nm; Coastal Waters From Point Grenville To Cape Shoalwater Out 10 Nm",
-      "ends": "2026-12-09T00:00:00+00:00",
-      "headline": "Gale Warning issued December 8 at 12:44AM PST until December 8 at 4:00PM PST by NWS Seattle WA"
-    },
-    {
       "event": "Small Craft Advisory",
       "area": "Grays Harbor Bar",
       "ends": "2026-12-09T00:00:00+00:00",
       "headline": "Small Craft Advisory issued December 8 at 12:44AM PST until December 8 at 4:00PM PST by NWS Seattle WA"
+    },
+    {
+      "event": "Gale Warning",
+      "area": "Coastal Waters From Cape Flattery To James Island Out 10 Nm; Coastal Waters From James Island To Point Grenville Out 10 Nm; Coastal Waters From Point Grenville To Cape Shoalwater Out 10 Nm",
+      "ends": "2026-12-09T00:00:00+00:00",
+      "headline": "Gale Warning issued December 8 at 12:44AM PST until December 8 at 4:00PM PST by NWS Seattle WA"
     }
   ]
 }
