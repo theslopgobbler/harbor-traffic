@@ -299,7 +299,8 @@
     "Textron Aviation Inc T206H": "2026-12-07T03:45:45.1002237+00:00",
     "Cessna 182J": "2026-12-07T18:35:40.5448675+00:00",
     "Boeing 767-200": "2026-12-07T19:45:38.2791483+00:00",
-    "Lockheed CP-140M Aurora": "2026-12-07T22:55:37.794936+00:00"
+    "Lockheed CP-140M Aurora": "2026-12-07T22:55:37.794936+00:00",
+    "Beech 99": "2026-12-08T16:35:25.4846399+00:00"
   },
   "candidates": [
     {
@@ -18165,7 +18166,91 @@
       "date": "2026-02-09",
       "caption": "Lockheed L-285D CP-140M Aurora (RCAF sn 140108, cn 285D-5709) at Daytona Beach International Airport.",
       "found": "2026-12-07T22:55:37.794936+00:00"
+    },
+    {
+      "model": "Beech 99",
+      "file": "File:Beech 99 (287390412).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beech_99_(287390412).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Beech_99_%28287390412%29.jpg/960px-Beech_99_%28287390412%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "Cory W. Watts from Madison, Wisconsin, United States of America",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2006-07-31 18:31",
+      "caption": "ahh without this, we wouldnt get our next day deliveries...THE Beech 99 operated by Bemidji airlines, for UPS.",
+      "found": "2026-12-08T16:35:25.4846399+00:00"
+    },
+    {
+      "model": "Beech 99",
+      "file": "File:Beech Model 99 Skystream.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beech_Model_99_Skystream.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/70/Beech_Model_99_Skystream.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 960,
+      "h": 639,
+      "author": "SDASM",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "1975-06-09",
+      "caption": "Manufacturer: Beech Designation: Model 99 Airline: Skystream Airlines Serial Number: N433SA",
+      "found": "2026-12-08T16:35:25.4846399+00:00"
+    },
+    {
+      "model": "Beech 99",
+      "file": "File:Beechcraft - 99 - Airliner.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beechcraft_-_99_-_Airliner.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Beechcraft_-_99_-_Airliner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 960,
+      "h": 740,
+      "author": "SDASM Archives",
+      "license": "No restrictions",
+      "licenseUrl": "https://www.flickr.com/commons/usage/",
+      "date": "2008-08-04 04:03:10",
+      "caption": "Catalog #: 00060491 Manufacturer: Beechcraft Designation: 99 Official Nickname: Airliner Notes: Repository: San Diego Air and Space Museum Archive",
+      "found": "2026-12-08T16:35:25.4846399+00:00"
+    },
+    {
+      "model": "Beech 99",
+      "file": "File:Bemidji Airlines Beech 99 (496921449).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Bemidji_Airlines_Beech_99_(496921449).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Bemidji_Airlines_Beech_99_%28496921449%29.jpg/960px-Bemidji_Airlines_Beech_99_%28496921449%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "Cory W. Watts from Madison, Wisconsin, United States of America",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2007-05-12 08:47",
+      "caption": "the cargo hopper for LSE... a reliable Beech 99",
+      "found": "2026-12-08T16:35:25.4846399+00:00"
+    },
+    {
+      "model": "Beech 99",
+      "file": "File:Chaparral Airlines Beech 99.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Chaparral_Airlines_Beech_99.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Chaparral_Airlines_Beech_99.jpg/960px-Chaparral_Airlines_Beech_99.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 917,
+      "author": "Astrojet",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2014-02-15 00:25:33",
+      "caption": "Chaparral Airlines Beech 99",
+      "found": "2026-12-08T16:35:25.4846399+00:00"
+    },
+    {
+      "model": "Beech 99",
+      "file": "File:Midwest Commuter Airlines Beech 99 N7530N.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Midwest_Commuter_Airlines_Beech_99_N7530N.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Midwest_Commuter_Airlines_Beech_99_N7530N.jpg/960px-Midwest_Commuter_Airlines_Beech_99_N7530N.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 587,
+      "author": "Piergiuliano Chesi",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "1973-08-03",
+      "caption": "United States , Chicago , Meigs Field . Midwest Commuter Airlines Beechcraft 99 Airliner N7530N, c/n U-37, built 1968, delivered to Time Air in October 1968. Bought by Midwest Commuter Airlines in September 1971. Boug...",
+      "found": "2026-12-08T16:35:25.4846399+00:00"
     }
   ],
-  "updated": "2026-12-08T16:25:30.9390892+00:00"
+  "updated": "2026-12-08T16:35:25.4846399+00:00"
 }

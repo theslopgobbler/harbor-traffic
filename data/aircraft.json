@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-08T16:25:30.9390892+00:00",
+  "updated": "2026-12-08T16:35:25.4846399+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "aae965",
+      "flight": "AMF7188",
+      "reg": "N802BA",
+      "type": "BE99",
+      "cat": "A1",
+      "alt": 9600,
+      "gs": 201.4,
+      "track": 353.16,
+      "rate": 0,
+      "lat": 46.69543,
+      "lon": -122.84864,
+      "squawk": "4653",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
