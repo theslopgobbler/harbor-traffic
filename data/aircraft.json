@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-08T04:05:46.1223888+00:00",
+  "updated": "2026-12-08T04:15:43.0127061+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
-      "hex": "000001",
-      "flight": "PIGGY83",
-      "reg": null,
-      "type": null,
+      "hex": "af3bcd",
+      "flight": "R21309",
+      "reg": "25-21309",
+      "type": "H60",
       "cat": "A7",
-      "alt": 1100,
-      "gs": 148.6,
-      "track": 28.98,
-      "rate": -64,
-      "lat": 47.02479,
-      "lon": -122.73052,
+      "alt": 825,
+      "gs": 116.2,
+      "track": 322.34,
+      "rate": 64,
+      "lat": 46.712,
+      "lon": -123.05031,
       "squawk": "1200",
       "emergency": "none",
-      "mil": false
+      "mil": true
     }
   ]
 }
