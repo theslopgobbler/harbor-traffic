@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-08T20:35:26.7125087+00:00",
+  "updated": "2026-12-08T20:41:28.1058006+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "a662b5",
+      "flight": "N510PA",
+      "reg": "N510PA",
+      "type": "H500",
+      "cat": "A7",
+      "alt": 2050,
+      "gs": 119.6,
+      "track": 203.14,
+      "rate": 228,
+      "lat": 47.85277,
+      "lon": -122.80574,
+      "squawk": "1200",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
