@@ -300,7 +300,8 @@
     "Cessna 182J": "2026-12-07T18:35:40.5448675+00:00",
     "Boeing 767-200": "2026-12-07T19:45:38.2791483+00:00",
     "Lockheed CP-140M Aurora": "2026-12-07T22:55:37.794936+00:00",
-    "Beech 99": "2026-12-08T16:35:25.4846399+00:00"
+    "Beech 99": "2026-12-08T16:35:25.4846399+00:00",
+    "Embraer Phenom 300 E": "2026-12-08T18:35:26.9311260+00:00"
   },
   "candidates": [
     {
@@ -18250,7 +18251,91 @@
       "date": "1973-08-03",
       "caption": "United States , Chicago , Meigs Field . Midwest Commuter Airlines Beechcraft 99 Airliner N7530N, c/n U-37, built 1968, delivered to Time Air in October 1968. Bought by Midwest Commuter Airlines in September 1971. Boug...",
       "found": "2026-12-08T16:35:25.4846399+00:00"
+    },
+    {
+      "model": "Embraer Phenom 300 E",
+      "file": "File:Embraer Phenom 300 E - Atmospherica Aviation.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Embraer_Phenom_300_E_-_Atmospherica_Aviation.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Embraer_Phenom_300_E_-_Atmospherica_Aviation.jpg/960px-Embraer_Phenom_300_E_-_Atmospherica_Aviation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 750,
+      "author": "Filis~cswiki",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2022-07-18",
+      "caption": "Embraer Phenom 300E společnosti CTR Atmospherica Aviation a.s.",
+      "found": "2026-12-08T18:35:26.9311260+00:00"
+    },
+    {
+      "model": "Embraer Phenom 300 E",
+      "file": "File:Embraer Phenom 300 VH-NJC (1).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Embraer_Phenom_300_VH-NJC_(1).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Embraer_Phenom_300_VH-NJC_%281%29.jpg/960px-Embraer_Phenom_300_VH-NJC_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 730,
+      "author": "DaHuzyBru",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2019-10-01 11:17:01",
+      "caption": "Embraer Phenom 300 VH-NJC at Busselton Margaret River Airport",
+      "found": "2026-12-08T18:35:26.9311260+00:00"
+    },
+    {
+      "model": "Embraer Phenom 300 E",
+      "file": "File:Embraer Phenom 300 VH-NJC (2).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Embraer_Phenom_300_VH-NJC_(2).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Embraer_Phenom_300_VH-NJC_%282%29.jpg/960px-Embraer_Phenom_300_VH-NJC_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 675,
+      "author": "DaHuzyBru",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2019-10-01 11:16:42",
+      "caption": "Embraer Phenom 300 VH-NJC at Busselton Margaret River Airport",
+      "found": "2026-12-08T18:35:26.9311260+00:00"
+    },
+    {
+      "model": "Embraer Phenom 300 E",
+      "file": "File:Embraer Phenom 300 cabin, EBACE 2019 (EB190435, cropped).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Embraer_Phenom_300_cabin,_EBACE_2019_(EB190435,_cropped).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Embraer_Phenom_300_cabin%2C_EBACE_2019_%28EB190435%2C_cropped%29.jpg/960px-Embraer_Phenom_300_cabin%2C_EBACE_2019_%28EB190435%2C_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 639,
+      "author": "Matti Blume",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2019-05-20",
+      "caption": "Cabin of an Embraer Phenom 300 at EBACE 2019, Palexpo , Switzerland",
+      "found": "2026-12-08T18:35:26.9311260+00:00"
+    },
+    {
+      "model": "Embraer Phenom 300 E",
+      "file": "File:G-DCMT Embraer EMB-505 Phenom 300 E55P c n 505--133 (33251506868).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:G-DCMT_Embraer_EMB-505_Phenom_300_E55P_c_n_505--133_(33251506868).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/G-DCMT_Embraer_EMB-505_Phenom_300_E55P_c_n_505--133_%2833251506868%29.jpg/960px-G-DCMT_Embraer_EMB-505_Phenom_300_E55P_c_n_505--133_%2833251506868%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Markus Eigenheer from Genève, Schweiz",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2019-02-16 11:35",
+      "caption": "Embraer Phenom 300",
+      "found": "2026-12-08T18:35:26.9311260+00:00"
+    },
+    {
+      "model": "Embraer Phenom 300 E",
+      "file": "File:G-DCMT Embraer EMB-505 Phenom 300 E55P c n 505--133 (33251507328).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:G-DCMT_Embraer_EMB-505_Phenom_300_E55P_c_n_505--133_(33251507328).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/G-DCMT_Embraer_EMB-505_Phenom_300_E55P_c_n_505--133_%2833251507328%29.jpg/960px-G-DCMT_Embraer_EMB-505_Phenom_300_E55P_c_n_505--133_%2833251507328%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Markus Eigenheer from Genève, Schweiz",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2019-02-16 11:35",
+      "caption": "Embraer Phenom 300 aircraft",
+      "found": "2026-12-08T18:35:26.9311260+00:00"
     }
   ],
-  "updated": "2026-12-08T18:25:26.5564184+00:00"
+  "updated": "2026-12-08T18:35:26.9311260+00:00"
 }
