@@ -301,7 +301,8 @@
     "Boeing 767-200": "2026-12-07T19:45:38.2791483+00:00",
     "Lockheed CP-140M Aurora": "2026-12-07T22:55:37.794936+00:00",
     "Beech 99": "2026-12-08T16:35:25.4846399+00:00",
-    "Embraer Phenom 300 E": "2026-12-08T18:35:26.931126+00:00"
+    "Embraer Phenom 300 E": "2026-12-08T18:35:26.931126+00:00",
+    "Cessna 172R Skyhawk": "2026-12-08T22:15:26.2144530+00:00"
   },
   "candidates": [
     {
@@ -18335,7 +18336,91 @@
       "date": "2019-02-16 11:35",
       "caption": "Embraer Phenom 300 aircraft",
       "found": "2026-12-08T18:35:26.931126+00:00"
+    },
+    {
+      "model": "Cessna 172R Skyhawk",
+      "file": "File:Cessna 172R Skyhawk, Private JP7720635.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_172R_Skyhawk,_Private_JP7720635.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Cessna_172R_Skyhawk%2C_Private_JP7720635.jpg/960px-Cessna_172R_Skyhawk%2C_Private_JP7720635.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 680,
+      "author": "André Du-pont (Mexico Air Spotters)",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "23 July 2011",
+      "caption": "",
+      "found": "2026-12-08T22:15:26.2144530+00:00"
+    },
+    {
+      "model": "Cessna 172R Skyhawk",
+      "file": "File:Cessna 172R Skyhawk -F-HLEH - over Saint-Jouin-Bruneval-8150.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_172R_Skyhawk_-F-HLEH_-_over_Saint-Jouin-Bruneval-8150.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Cessna_172R_Skyhawk_-F-HLEH_-_over_Saint-Jouin-Bruneval-8150.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 960,
+      "h": 769,
+      "author": "Raimond Spekking",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2021-12-31",
+      "caption": "Cessna 172R Skyhawk -F-HLEH - over Saint-Jouin-Bruneval",
+      "found": "2026-12-08T22:15:26.2144530+00:00"
+    },
+    {
+      "model": "Cessna 172R Skyhawk",
+      "file": "File:Cessna 172R Skyhawk R (N676DW, cn 17280774) (4-12-2024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_172R_Skyhawk_R_(N676DW,_cn_17280774)_(4-12-2024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Cessna_172R_Skyhawk_R_%28N676DW%2C_cn_17280774%29_%284-12-2024%29.jpg/960px-Cessna_172R_Skyhawk_R_%28N676DW%2C_cn_17280774%29_%284-12-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-04-12",
+      "caption": "Cessna 172R Skyhawk R N676DW at 2024 Sun 'n Fun, Lakeland Linder International Airport.",
+      "found": "2026-12-08T22:15:26.2144530+00:00"
+    },
+    {
+      "model": "Cessna 172R Skyhawk",
+      "file": "File:Cessna 172R Skyhawk R (N702GR, cn 17280558) (4-13-2024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_172R_Skyhawk_R_(N702GR,_cn_17280558)_(4-13-2024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Cessna_172R_Skyhawk_R_%28N702GR%2C_cn_17280558%29_%284-13-2024%29.jpg/960px-Cessna_172R_Skyhawk_R_%28N702GR%2C_cn_17280558%29_%284-13-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-04-13",
+      "caption": "Cessna 172R Skyhawk R N702GR at 2024 Sun 'n Fun, Lakeland Linder International Airport.",
+      "found": "2026-12-08T22:15:26.2144530+00:00"
+    },
+    {
+      "model": "Cessna 172R Skyhawk",
+      "file": "File:N448ER 1998 Cessna 172R Skyhawk C-N 17280610 (6893928816).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:N448ER_1998_Cessna_172R_Skyhawk_C-N_17280610_(6893928816).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/N448ER_1998_Cessna_172R_Skyhawk_C-N_17280610_%286893928816%29.jpg/960px-N448ER_1998_Cessna_172R_Skyhawk_C-N_17280610_%286893928816%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 737,
+      "author": "Tomás Del Coro from Las Vegas, Nevada, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2012-03-29 13:31",
+      "caption": "North Las Vegas Airport (IATA: VGT, ICAO: KVGT, FAA LID: VGT) TDelCoro March 29, 2012",
+      "found": "2026-12-08T22:15:26.2144530+00:00"
+    },
+    {
+      "model": "Cessna 172R Skyhawk",
+      "file": "File:N500GP 1998 Cessna 172R Skyhawk at Doylestown Airport, PA (KDYL).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:N500GP_1998_Cessna_172R_Skyhawk_at_Doylestown_Airport,_PA_(KDYL).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/N500GP_1998_Cessna_172R_Skyhawk_at_Doylestown_Airport%2C_PA_%28KDYL%29.jpg/960px-N500GP_1998_Cessna_172R_Skyhawk_at_Doylestown_Airport%2C_PA_%28KDYL%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 540,
+      "author": "DYLspotter",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "2024-11-18 07:33:20",
+      "caption": "Cessna 172R at Doylestown Airport part of Leading Edge Aviation rental fleet",
+      "found": "2026-12-08T22:15:26.2144530+00:00"
     }
   ],
-  "updated": "2026-12-08T22:05:23.0510870+00:00"
+  "updated": "2026-12-08T22:15:26.2144530+00:00"
 }
