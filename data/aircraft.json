@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T19:55:27.7300453+00:00",
+  "updated": "2026-12-09T20:05:25.2861004+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,12 +8,12 @@
       "reg": "N3041B",
       "type": "P32R",
       "cat": "A1",
-      "alt": 3750,
-      "gs": 122.0,
-      "track": 337.85,
-      "rate": 128,
-      "lat": 47.22608,
-      "lon": -123.04427,
+      "alt": 1775,
+      "gs": 155.6,
+      "track": 45.0,
+      "rate": 192,
+      "lat": 47.38481,
+      "lon": -122.79755,
       "squawk": "4673",
       "emergency": "none",
       "mil": false
