@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-09T20:05:25.2861004+00:00",
+  "updated": "2026-12-09T20:15:28.9208725+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "a330ab",
-      "flight": "N3041B",
-      "reg": "N3041B",
-      "type": "P32R",
-      "cat": "A1",
-      "alt": 1775,
-      "gs": 155.6,
-      "track": 45.0,
-      "rate": 192,
-      "lat": 47.38481,
-      "lon": -122.79755,
-      "squawk": "4673",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
