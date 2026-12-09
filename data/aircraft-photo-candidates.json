@@ -305,7 +305,8 @@
     "Cessna 172R Skyhawk": "2026-12-08T22:15:26.214453+00:00",
     "Boeing-Vertol BOEING-VERTOL CH-47 Chinook": "2026-12-09T00:15:29.5108119+00:00",
     "Boeing 787-9 Dreamliner": "2026-12-09T17:15:26.7705328+00:00",
-    "Boeing 737 MAX 8": "2026-12-09T17:15:26.7705328+00:00"
+    "Boeing 737 MAX 8": "2026-12-09T17:15:26.7705328+00:00",
+    "Sikorsky UH-60 Black Hawk": "2026-12-09T18:52:51.4036406+00:00"
   },
   "candidates": [
     {
@@ -18675,7 +18676,91 @@
       "date": "2026-08-06",
       "caption": "2025 Southwest Airlines Boeing 737-8 MAX N9007K on final approach at Baltimore-Washington International Thurgood Marshall Airport, Maryland, USA",
       "found": "2026-12-09T17:15:26.7705328+00:00"
+    },
+    {
+      "model": "Sikorsky UH-60 Black Hawk",
+      "file": "File:Colombian Air Force Sikorsky UH-60L Arpía III (S-70A-41) Ramírez-1.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Colombian_Air_Force_Sikorsky_UH-60L_Arp%C3%ADa_III_(S-70A-41)_Ram%C3%ADrez-1.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Colombian_Air_Force_Sikorsky_UH-60L_Arp%C3%ADa_III_%28S-70A-41%29_Ram%C3%ADrez-1.jpg/960px-Colombian_Air_Force_Sikorsky_UH-60L_Arp%C3%ADa_III_%28S-70A-41%29_Ram%C3%ADrez-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Andrés Ramírez",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "2011-07-09",
+      "caption": "Colombian Air Force Sikorsky UH-60L Arpía III (S-70A-41) just after having launched several flares .",
+      "found": "2026-12-09T18:52:51.4036406+00:00"
+    },
+    {
+      "model": "Sikorsky UH-60 Black Hawk",
+      "file": "File:Sikorsky UH-60 Black Hawk - 01.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Sikorsky_UH-60_Black_Hawk_-_01.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Sikorsky_UH-60_Black_Hawk_-_01.jpg/960px-Sikorsky_UH-60_Black_Hawk_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Oleg Yunakov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2019-11-20 20:02:46",
+      "caption": "Sikorsky UH-60 Black Hawk",
+      "found": "2026-12-09T18:52:51.4036406+00:00"
+    },
+    {
+      "model": "Sikorsky UH-60 Black Hawk",
+      "file": "File:Sikorsky UH-60 Black Hawk - 02.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Sikorsky_UH-60_Black_Hawk_-_02.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Sikorsky_UH-60_Black_Hawk_-_02.jpg/960px-Sikorsky_UH-60_Black_Hawk_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Oleg Yunakov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2019-11-20 20:01:19",
+      "caption": "Sikorsky UH-60 Black Hawk",
+      "found": "2026-12-09T18:52:51.4036406+00:00"
+    },
+    {
+      "model": "Sikorsky UH-60 Black Hawk",
+      "file": "File:Sikorsky UH-60 Black Hawk - 03.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Sikorsky_UH-60_Black_Hawk_-_03.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Sikorsky_UH-60_Black_Hawk_-_03.jpg/960px-Sikorsky_UH-60_Black_Hawk_-_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Oleg Yunakov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2019-11-20 20:00:13",
+      "caption": "Sikorsky UH-60 Black Hawk",
+      "found": "2026-12-09T18:52:51.4036406+00:00"
+    },
+    {
+      "model": "Sikorsky UH-60 Black Hawk",
+      "file": "File:Sikorsky UH-60 Black Hawk - 04.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Sikorsky_UH-60_Black_Hawk_-_04.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Sikorsky_UH-60_Black_Hawk_-_04.jpg/960px-Sikorsky_UH-60_Black_Hawk_-_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Oleg Yunakov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2019-11-20 20:00:15",
+      "caption": "Sikorsky UH-60 Black Hawk",
+      "found": "2026-12-09T18:52:51.4036406+00:00"
+    },
+    {
+      "model": "Sikorsky UH-60 Black Hawk",
+      "file": "File:Sikorsky UH-60 Black Hawk - 05.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Sikorsky_UH-60_Black_Hawk_-_05.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Sikorsky_UH-60_Black_Hawk_-_05.jpg/960px-Sikorsky_UH-60_Black_Hawk_-_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Oleg Yunakov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2019-11-20 20:02:23",
+      "caption": "Sikorsky UH-60 Black Hawk",
+      "found": "2026-12-09T18:52:51.4036406+00:00"
     }
   ],
-  "updated": "2026-12-09T18:45:29.6399758+00:00"
+  "updated": "2026-12-09T18:52:51.4036406+00:00"
 }
