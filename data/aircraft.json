@@ -1,38 +1,22 @@
 {
-  "updated": "2026-12-09T04:15:25.1178454+00:00",
+  "updated": "2026-12-09T04:25:21.7612780+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
-      "hex": "a2cfa2",
-      "flight": "SKW3887",
-      "reg": "N280SY",
-      "type": "E75L",
-      "cat": "A3",
-      "alt": 9100,
-      "gs": 298.2,
-      "track": 182.31,
-      "rate": -1728,
-      "lat": 47.86068,
-      "lon": -122.7125,
-      "squawk": "7012",
+      "hex": "afa152",
+      "flight": "R21319",
+      "reg": "25-21319",
+      "type": "H60",
+      "cat": "A7",
+      "alt": 200,
+      "gs": 50.0,
+      "track": 191.53,
+      "rate": 0,
+      "lat": 46.93276,
+      "lon": -122.73151,
+      "squawk": "0003",
       "emergency": "none",
-      "mil": false
-    },
-    {
-      "hex": "a9b70e",
-      "flight": "TDY925",
-      "reg": "N725KP",
-      "type": "PC12",
-      "cat": "A1",
-      "alt": 6000,
-      "gs": 194.7,
-      "track": 355.29,
-      "rate": -1280,
-      "lat": 47.39288,
-      "lon": -122.70883,
-      "squawk": "4751",
-      "emergency": "none",
-      "mil": false
+      "mil": true
     }
   ]
 }
