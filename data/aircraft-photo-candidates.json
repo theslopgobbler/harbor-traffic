@@ -302,7 +302,8 @@
     "Lockheed CP-140M Aurora": "2026-12-07T22:55:37.794936+00:00",
     "Beech 99": "2026-12-08T16:35:25.4846399+00:00",
     "Embraer Phenom 300 E": "2026-12-08T18:35:26.931126+00:00",
-    "Cessna 172R Skyhawk": "2026-12-08T22:15:26.214453+00:00"
+    "Cessna 172R Skyhawk": "2026-12-08T22:15:26.214453+00:00",
+    "Boeing-Vertol BOEING-VERTOL CH-47 Chinook": "2026-12-09T00:15:29.5108119+00:00"
   },
   "candidates": [
     {
@@ -18420,7 +18421,91 @@
       "date": "2024-11-18 07:33:20",
       "caption": "Cessna 172R at Doylestown Airport part of Leading Edge Aviation rental fleet",
       "found": "2026-12-08T22:15:26.214453+00:00"
+    },
+    {
+      "model": "Boeing-Vertol BOEING-VERTOL CH-47 Chinook",
+      "file": "File:A Chinook helicopter and a Royal Marine rigid-inflatable boat (RIB), off Studland Bay, Dorset, UK. MOD 45155975.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:A_Chinook_helicopter_and_a_Royal_Marine_rigid-inflatable_boat_(RIB),_off_Studland_Bay,_Dorset,_UK._MOD_45155975.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/A_Chinook_helicopter_and_a_Royal_Marine_rigid-inflatable_boat_%28RIB%29%2C_off_Studland_Bay%2C_Dorset%2C_UK._MOD_45155975.jpg/960px-A_Chinook_helicopter_and_a_Royal_Marine_rigid-inflatable_boat_%28RIB%29%2C_off_Studland_Bay%2C_Dorset%2C_UK._MOD_45155975.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 1166,
+      "author": "LA Phot Hamish Burke",
+      "license": "OGL v1.0",
+      "licenseUrl": "http://NationalArchives.gov.uk/doc/open-government-licence/version/1/",
+      "date": "Taken on 16 June 2009",
+      "caption": "A Royal Air Force (RAF) Chinook helicopter and a Royal Marines (RM) rigid-inflatable boat (RIB), off Studland Bay , Dorset, UK. A Royal Marine rigid inflatable boat dangles from an RAF Chinook helicopter during a haza...",
+      "found": "2026-12-09T00:15:29.5108119+00:00"
+    },
+    {
+      "model": "Boeing-Vertol BOEING-VERTOL CH-47 Chinook",
+      "file": "File:An Army CH-47 Chinook helicopter during a training exercise (210120-A-II094-096M).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:An_Army_CH-47_Chinook_helicopter_during_a_training_exercise_(210120-A-II094-096M).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/An_Army_CH-47_Chinook_helicopter_during_a_training_exercise_%28210120-A-II094-096M%29.jpg/960px-An_Army_CH-47_Chinook_helicopter_during_a_training_exercise_%28210120-A-II094-096M%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 639,
+      "author": "Elena Baladelli (according to Exif data)",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "Taken on 19 January 2021",
+      "caption": "U.S. Army paratroopers assigned to Attack Company, 1st Battalion, 503rd Infantry Regiment, 173rd Airborne Brigade, conduct sling load operations with a CH-47 Chinook helicopter, from 6-101 GSAB, 101 CAB, Illesheim, Ge...",
+      "found": "2026-12-09T00:15:29.5108119+00:00"
+    },
+    {
+      "model": "Boeing-Vertol BOEING-VERTOL CH-47 Chinook",
+      "file": "File:Boeing-Vertol CH-47D Chinook D-106 (6831943107).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Boeing-Vertol_CH-47D_Chinook_D-106_(6831943107).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Boeing-Vertol_CH-47D_Chinook_D-106_%286831943107%29.jpg/960px-Boeing-Vertol_CH-47D_Chinook_D-106_%286831943107%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Alan Wilson",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2011-07-18 10:59",
+      "caption": "From RNthAF 298sqn. msn M.4106 / ML013. Departing RIAT Fairford. 18-7-2011",
+      "found": "2026-12-09T00:15:29.5108119+00:00"
+    },
+    {
+      "model": "Boeing-Vertol BOEING-VERTOL CH-47 Chinook",
+      "file": "File:Boeing Vertol CH-47 Chinook (28538731685).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Boeing_Vertol_CH-47_Chinook_(28538731685).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Boeing_Vertol_CH-47_Chinook_%2828538731685%29.jpg/960px-Boeing_Vertol_CH-47_Chinook_%2828538731685%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "FaceMePLS from The Hague, The Netherlands",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2016-06-10 11:22",
+      "caption": "Transporthelikopter",
+      "found": "2026-12-09T00:15:29.5108119+00:00"
+    },
+    {
+      "model": "Boeing-Vertol BOEING-VERTOL CH-47 Chinook",
+      "file": "File:Boeing Vertol CH-47 Chinook 3-view line drawing.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Boeing_Vertol_CH-47_Chinook_3-view_line_drawing.png",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/07/Boeing_Vertol_CH-47_Chinook_3-view_line_drawing.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 960,
+      "h": 644,
+      "author": "",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "",
+      "caption": "A 3-view line drawing of the Boeing Vertol CH-47 Chinook.",
+      "found": "2026-12-09T00:15:29.5108119+00:00"
+    },
+    {
+      "model": "Boeing-Vertol BOEING-VERTOL CH-47 Chinook",
+      "file": "File:Royal Air Force Chinook helicopter firing flares over Afghanistan MOD 45158742.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Royal_Air_Force_Chinook_helicopter_firing_flares_over_Afghanistan_MOD_45158742.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Royal_Air_Force_Chinook_helicopter_firing_flares_over_Afghanistan_MOD_45158742.jpg/960px-Royal_Air_Force_Chinook_helicopter_firing_flares_over_Afghanistan_MOD_45158742.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Cpl Lee Goddard",
+      "license": "OGL 2",
+      "licenseUrl": "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/2",
+      "date": "Taken on 25 March 2015, 16:15:02",
+      "caption": "A Royal Air Force (RAF) Chinook helicopter firing flares over Afghanistan . After thirteen years supporting operations in Afghanistan, all Royal Air Force Chinooks have left Afghanistan and returned to the United King...",
+      "found": "2026-12-09T00:15:29.5108119+00:00"
     }
   ],
-  "updated": "2026-12-09T00:05:25.2215012+00:00"
+  "updated": "2026-12-09T00:15:29.5108119+00:00"
 }
