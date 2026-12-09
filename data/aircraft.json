@@ -1,54 +1,5 @@
 {
-  "updated": "2026-12-09T01:35:23.4513791+00:00",
+  "updated": "2026-12-09T01:45:25.8856146+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "ae51c7",
-      "flight": "R20401",
-      "reg": "11-20401",
-      "type": "H60",
-      "cat": "A7",
-      "alt": -125,
-      "gs": null,
-      "track": null,
-      "rate": null,
-      "lat": 46.97557,
-      "lon": -122.90261,
-      "squawk": null,
-      "emergency": null,
-      "mil": true
-    },
-    {
-      "hex": "ae6013",
-      "flight": "COUGR32",
-      "reg": "17-20932",
-      "type": "H60",
-      "cat": "A7",
-      "alt": 825,
-      "gs": 88.0,
-      "track": 216.22,
-      "rate": 64,
-      "lat": 46.78272,
-      "lon": -122.87739,
-      "squawk": null,
-      "emergency": null,
-      "mil": true
-    },
-    {
-      "hex": "a21e83",
-      "flight": "N2358",
-      "reg": "N2358",
-      "type": "DA62",
-      "cat": "A1",
-      "alt": 5700,
-      "gs": 146.4,
-      "track": 336.24,
-      "rate": -64,
-      "lat": 47.81323,
-      "lon": -122.72841,
-      "squawk": "4775",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
