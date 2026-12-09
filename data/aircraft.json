@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T03:25:22.5261342+00:00",
+  "updated": "2026-12-09T03:35:33.0596170+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,13 +8,29 @@
       "reg": "N759MA",
       "type": "C182",
       "cat": "A1",
-      "alt": 2350,
-      "gs": 115.7,
-      "track": 189.95,
-      "rate": -320,
-      "lat": 47.15707,
-      "lon": -122.85091,
+      "alt": 1875,
+      "gs": 86.7,
+      "track": 196.76,
+      "rate": 768,
+      "lat": 46.91167,
+      "lon": -122.91652,
       "squawk": "4676",
+      "emergency": "none",
+      "mil": false
+    },
+    {
+      "hex": "000001",
+      "flight": "PIGGY51",
+      "reg": null,
+      "type": null,
+      "cat": "A7",
+      "alt": 125,
+      "gs": 111.8,
+      "track": 117.71,
+      "rate": 384,
+      "lat": 47.15451,
+      "lon": -122.91579,
+      "squawk": "6114",
       "emergency": "none",
       "mil": false
     }
