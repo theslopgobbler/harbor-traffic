@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-09T20:35:28.9320553+00:00",
+  "updated": "2026-12-09T20:45:30.2898595+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "adfe94",
-      "flight": "LOST99",
-      "reg": "95-00095",
-      "type": "BE20",
-      "cat": "A1",
-      "alt": 3975,
-      "gs": 193.7,
-      "track": 5.03,
-      "rate": -993,
-      "lat": 47.1118,
-      "lon": -122.81706,
-      "squawk": "3372",
-      "emergency": "none",
-      "mil": true
-    }
-  ]
+  "aircraft": []
 }
