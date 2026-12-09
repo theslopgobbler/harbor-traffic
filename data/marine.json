@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T10:25:31.3277767+00:00",
+  "updated": "2026-12-09T10:35:26.4936636+00:00",
   "buoy": {
     "station": "46211",
     "name": "Grays Harbor buoy",
@@ -18,32 +18,20 @@
   },
   "alerts": [
     {
-      "event": "Hazardous Seas Warning",
-      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Coastal waters from Cape Falcon to Cape Foulweather OR out 10 nm; Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm; Waters from Cape Falcon to Cape Foulweather OR from 10 to 60 nm",
-      "ends": "2026-12-10T06:00:00+00:00",
-      "headline": "Hazardous Seas Warning issued December 9 at 12:32AM PST until December 9 at 10:00PM PST by NWS Portland OR"
-    },
-    {
       "event": "Gale Warning",
       "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Coastal waters from Cape Falcon to Cape Foulweather OR out 10 nm; Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm; Waters from Cape Falcon to Cape Foulweather OR from 10 to 60 nm",
       "ends": "2026-12-10T21:00:00+00:00",
       "headline": "Gale Warning issued December 9 at 12:32AM PST until December 10 at 1:00PM PST by NWS Portland OR"
     },
     {
-      "event": "Gale Watch",
-      "area": "Coastal Waters From Cape Flattery To James Island Out 10 Nm; Coastal Waters From James Island To Point Grenville Out 10 Nm; Coastal Waters From Point Grenville To Cape Shoalwater Out 10 Nm",
-      "ends": "2026-12-10T18:00:00+00:00",
-      "headline": "Gale Watch issued December 8 at 8:47PM PST until December 10 at 10:00AM PST by NWS Seattle WA"
-    },
-    {
-      "event": "Gale Watch",
-      "area": "Coastal Waters From Cape Flattery To James Island 10 To 60 Nm; Waters From James Island To Point Grenville 10 To 60 Nm; Coastal Waters From Point Grenville To Cape Shoalwater 10 To 60 Nm",
-      "ends": "2026-12-10T18:00:00+00:00",
-      "headline": "Gale Watch issued December 8 at 8:47PM PST until December 10 at 10:00AM PST by NWS Seattle WA"
+      "event": "Hazardous Seas Warning",
+      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Coastal waters from Cape Falcon to Cape Foulweather OR out 10 nm; Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm; Waters from Cape Falcon to Cape Foulweather OR from 10 to 60 nm",
+      "ends": "2026-12-10T06:00:00+00:00",
+      "headline": "Hazardous Seas Warning issued December 9 at 12:32AM PST until December 9 at 10:00PM PST by NWS Portland OR"
     },
     {
       "event": "Small Craft Advisory",
-      "area": "Coastal Waters From Cape Flattery To James Island Out 10 Nm; Coastal Waters From James Island To Point Grenville Out 10 Nm; Coastal Waters From Point Grenville To Cape Shoalwater Out 10 Nm",
+      "area": "Coastal Waters From Cape Flattery To James Island 10 To 60 Nm; Waters From James Island To Point Grenville 10 To 60 Nm; Coastal Waters From Point Grenville To Cape Shoalwater 10 To 60 Nm",
       "ends": "2026-12-10T06:00:00+00:00",
       "headline": "Small Craft Advisory issued December 8 at 8:47PM PST until December 9 at 10:00PM PST by NWS Seattle WA"
     },
@@ -55,9 +43,21 @@
     },
     {
       "event": "Small Craft Advisory",
-      "area": "Coastal Waters From Cape Flattery To James Island 10 To 60 Nm; Waters From James Island To Point Grenville 10 To 60 Nm; Coastal Waters From Point Grenville To Cape Shoalwater 10 To 60 Nm",
+      "area": "Coastal Waters From Cape Flattery To James Island Out 10 Nm; Coastal Waters From James Island To Point Grenville Out 10 Nm; Coastal Waters From Point Grenville To Cape Shoalwater Out 10 Nm",
       "ends": "2026-12-10T06:00:00+00:00",
       "headline": "Small Craft Advisory issued December 8 at 8:47PM PST until December 9 at 10:00PM PST by NWS Seattle WA"
+    },
+    {
+      "event": "Gale Watch",
+      "area": "Coastal Waters From Cape Flattery To James Island Out 10 Nm; Coastal Waters From James Island To Point Grenville Out 10 Nm; Coastal Waters From Point Grenville To Cape Shoalwater Out 10 Nm",
+      "ends": "2026-12-10T18:00:00+00:00",
+      "headline": "Gale Watch issued December 8 at 8:47PM PST until December 10 at 10:00AM PST by NWS Seattle WA"
+    },
+    {
+      "event": "Gale Watch",
+      "area": "Coastal Waters From Cape Flattery To James Island 10 To 60 Nm; Waters From James Island To Point Grenville 10 To 60 Nm; Coastal Waters From Point Grenville To Cape Shoalwater 10 To 60 Nm",
+      "ends": "2026-12-10T18:00:00+00:00",
+      "headline": "Gale Watch issued December 8 at 8:47PM PST until December 10 at 10:00AM PST by NWS Seattle WA"
     }
   ]
 }
