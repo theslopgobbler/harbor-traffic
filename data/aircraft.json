@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-09T21:05:28.9667252+00:00",
+  "updated": "2026-12-09T21:15:30.0457004+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "a744b3",
-      "flight": "ASA626",
-      "reg": "N568AS",
-      "type": "B738",
-      "cat": "A3",
-      "alt": 14250,
-      "gs": 352.8,
-      "track": 248.38,
-      "rate": 1984,
-      "lat": 47.24093,
-      "lon": -123.04969,
-      "squawk": "3574",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
