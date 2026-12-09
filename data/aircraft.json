@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-09T01:45:25.8856146+00:00",
+  "updated": "2026-12-09T01:55:27.4370614+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "ae6013",
+      "flight": "COUGR32",
+      "reg": "17-20932",
+      "type": "H60",
+      "cat": "A7",
+      "alt": 1100,
+      "gs": 120.9,
+      "track": 34.22,
+      "rate": -1216,
+      "lat": 46.84463,
+      "lon": -122.81094,
+      "squawk": "1200",
+      "emergency": "none",
+      "mil": true
+    }
+  ]
 }
