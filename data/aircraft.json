@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-09T16:05:28.7146350+00:00",
+  "updated": "2026-12-09T16:15:28.3178188+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "a240ae",
+      "flight": "N244US",
+      "reg": "N244US",
+      "type": "TWEN",
+      "cat": "A1",
+      "alt": 6725,
+      "gs": 131.5,
+      "track": 184.8,
+      "rate": 64,
+      "lat": 47.89462,
+      "lon": -122.77433,
+      "squawk": "4775",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
