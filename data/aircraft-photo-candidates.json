@@ -306,7 +306,8 @@
     "Boeing-Vertol BOEING-VERTOL CH-47 Chinook": "2026-12-09T00:15:29.5108119+00:00",
     "Boeing 787-9 Dreamliner": "2026-12-09T17:15:26.7705328+00:00",
     "Boeing 737 MAX 8": "2026-12-09T17:15:26.7705328+00:00",
-    "Sikorsky UH-60 Black Hawk": "2026-12-09T18:52:51.4036406+00:00"
+    "Sikorsky UH-60 Black Hawk": "2026-12-09T18:52:51.4036406+00:00",
+    "Airbus A300 F4-622R": "2026-12-09T22:45:27.2972468+00:00"
   },
   "candidates": [
     {
@@ -18760,7 +18761,49 @@
       "date": "2019-11-20 20:02:23",
       "caption": "Sikorsky UH-60 Black Hawk",
       "found": "2026-12-09T18:52:51.4036406+00:00"
+    },
+    {
+      "model": "Airbus A300 F4-622R",
+      "file": "File:N146UP UPS 2003 AIRBUS A300 F4-622R s-n 829 (18031894389).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:N146UP_UPS_2003_AIRBUS_A300_F4-622R_s-n_829_(18031894389).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/N146UP_UPS_2003_AIRBUS_A300_F4-622R_s-n_829_%2818031894389%29.jpg/960px-N146UP_UPS_2003_AIRBUS_A300_F4-622R_s-n_829_%2818031894389%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 554,
+      "author": "Tomás Del Coro from Las Vegas, Nevada, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2015-05-28 16:50",
+      "caption": "Las Vegas - McCarran International Airport (LAS / KLAS) USA - Nevada May 28, 2015 Photo: Tomás Del Coro",
+      "found": "2026-12-09T22:45:27.2972468+00:00"
+    },
+    {
+      "model": "Airbus A300 F4-622R",
+      "file": "File:N170UP UPS 2006 Airbus A300 F4-622R C-N 0865 (17643717048).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:N170UP_UPS_2006_Airbus_A300_F4-622R_C-N_0865_(17643717048).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/N170UP_UPS_2006_Airbus_A300_F4-622R_C-N_0865_%2817643717048%29.jpg/960px-N170UP_UPS_2006_Airbus_A300_F4-622R_C-N_0865_%2817643717048%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 574,
+      "author": "Tomás Del Coro from Las Vegas, Nevada, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2015-01-28 13:54",
+      "caption": "Las Vegas - McCarran International Airport (LAS / KLAS) USA - Nevada January 28, 2015 Photo: Tomás Del Coro",
+      "found": "2026-12-09T22:45:27.2972468+00:00"
+    },
+    {
+      "model": "Airbus A300 F4-622R",
+      "file": "File:SJU 5-21-08 N126UP (2527732329).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:SJU_5-21-08_N126UP_(2527732329).jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/42/SJU_5-21-08_N126UP_%282527732329%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 960,
+      "h": 680,
+      "author": "James Willamor from Raleigh, NC, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2008-05-21 14:18",
+      "caption": "UPS Airbus A300 F4-622R at San Juan International.",
+      "found": "2026-12-09T22:45:27.2972468+00:00"
     }
   ],
-  "updated": "2026-12-09T22:35:25.9601948+00:00"
+  "updated": "2026-12-09T22:45:27.2972468+00:00"
 }
