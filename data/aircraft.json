@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T03:05:37.4395088+00:00",
+  "updated": "2026-12-09T03:15:27.9322729+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,15 +8,47 @@
       "reg": "25-21319",
       "type": "H60",
       "cat": "A7",
-      "alt": 175,
-      "gs": 25.2,
-      "track": 173.16,
-      "rate": -128,
-      "lat": 46.92911,
-      "lon": -122.73438,
-      "squawk": "0003",
-      "emergency": "none",
+      "alt": 275,
+      "gs": 62.5,
+      "track": 7.35,
+      "rate": 0,
+      "lat": 46.93071,
+      "lon": -122.73919,
+      "squawk": null,
+      "emergency": null,
       "mil": true
+    },
+    {
+      "hex": "000001",
+      "flight": "PIGGY52",
+      "reg": null,
+      "type": null,
+      "cat": "A7",
+      "alt": 925,
+      "gs": 244.0,
+      "track": 302.0,
+      "rate": -52,
+      "lat": 47.10349,
+      "lon": -122.72793,
+      "squawk": "6453",
+      "emergency": null,
+      "mil": false
+    },
+    {
+      "hex": "~2bac06",
+      "flight": "",
+      "reg": null,
+      "type": null,
+      "cat": null,
+      "alt": 700,
+      "gs": 40.0,
+      "track": 216.87,
+      "rate": null,
+      "lat": 47.60289,
+      "lon": -122.71571,
+      "squawk": null,
+      "emergency": null,
+      "mil": false
     }
   ]
 }
