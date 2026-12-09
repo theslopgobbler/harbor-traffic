@@ -678,7 +678,8 @@
     "636023793": "2026-12-08T08:24:45.5153635+00:00",
     "538011229": "2026-12-08T20:41:28.1058006+00:00",
     "440254000": "2026-12-08T21:45:33.3077053+00:00",
-    "538005036": "2026-12-09T04:35:26.6098805+00:00"
+    "538005036": "2026-12-09T04:35:26.6098805+00:00",
+    "311001246": "2026-12-09T07:45:27.6275510+00:00"
   },
   "candidates": [
     {
@@ -8015,7 +8016,22 @@
       "date": "2022-03-12",
       "caption": "Glovis Splendor 2022 in Hamburg",
       "found": "2026-12-08T21:45:33.3077053+00:00"
+    },
+    {
+      "mmsi": "311001246",
+      "ship": "AFRICAN BARI BIRD",
+      "file": "File:Bulk carrier ship 'African Bari Bird' (IMO 9782948) near Gibraltar.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Bulk_carrier_ship_%27African_Bari_Bird%27_(IMO_9782948)_near_Gibraltar.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Bulk_carrier_ship_%27African_Bari_Bird%27_%28IMO_9782948%29_near_Gibraltar.jpg/1280px-Bulk_carrier_ship_%27African_Bari_Bird%27_%28IMO_9782948%29_near_Gibraltar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 646,
+      "author": "Cbuske46",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "2018-04-26 09:17:57",
+      "caption": "Sailing by Gibraltar",
+      "found": "2026-12-09T07:45:27.6275510+00:00"
     }
   ],
-  "updated": "2026-12-09T07:35:22.8826386+00:00"
+  "updated": "2026-12-09T07:45:27.6275510+00:00"
 }
