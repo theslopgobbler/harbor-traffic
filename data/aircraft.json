@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-09T23:15:28.9922109+00:00",
+  "updated": "2026-12-09T23:25:27.4878963+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
-      "hex": "af8603",
-      "flight": "1820987",
-      "reg": "18-20987",
-      "type": "H60",
-      "cat": "A7",
-      "alt": 3750,
-      "gs": 156.6,
-      "track": 20.17,
-      "rate": -256,
-      "lat": 47.04676,
-      "lon": -122.83137,
-      "squawk": "4701",
+      "hex": "a25925",
+      "flight": "SKW3707",
+      "reg": "N250SY",
+      "type": "E75L",
+      "cat": "A3",
+      "alt": 12500,
+      "gs": 251.1,
+      "track": 271.6,
+      "rate": 2240,
+      "lat": 47.31481,
+      "lon": -122.72912,
+      "squawk": "1527",
       "emergency": "none",
-      "mil": true
+      "mil": false
     }
   ]
 }
