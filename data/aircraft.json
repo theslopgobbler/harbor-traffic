@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-10T15:56:16.9290177+00:00",
+  "updated": "2026-12-10T16:06:09.9162755+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "a40b26",
-      "flight": "N36NG",
-      "reg": "N36NG",
-      "type": "PC12",
-      "cat": "A1",
-      "alt": 1475,
-      "gs": 82.6,
-      "track": 191.17,
-      "rate": -576,
-      "lat": 47.03289,
-      "lon": -122.88595,
-      "squawk": "4663",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
