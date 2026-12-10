@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T18:46:17.3147931+00:00",
+  "updated": "2026-12-10T18:56:09.0851170+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -673,27 +673,6 @@
       "start": "2026-12-10T16:55:00.0000000+00:00",
       "end": "2026-12-11T00:00:00.0000000+00:00",
       "updated": "2026-12-10T16:56:25.2700000+00:00"
-    },
-    {
-      "id": 729367,
-      "kind": "other",
-      "category": "Trees down",
-      "priority": "Highest",
-      "headline": "Reported trees down on SR 108 eastbound at milepost 11.9 near Kamilche Ln beginning at 10:11 am on December 10, 2026 until further notice.",
-      "description": "",
-      "link": null,
-      "road": "108",
-      "roadLabel": "SR 108",
-      "direction": "E",
-      "milepost": 11.9,
-      "lat": 47.130596637,
-      "lon": -123.099978546,
-      "lat2": 0,
-      "lon2": 0,
-      "county": "Mason",
-      "start": "2026-12-10T18:11:00.0000000+00:00",
-      "end": null,
-      "updated": "2026-12-10T18:16:36.1300000+00:00"
     },
     {
       "id": 698912,
