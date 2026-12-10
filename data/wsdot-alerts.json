@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T16:56:04.7774779+00:00",
+  "updated": "2026-12-10T17:15:23.9741057+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -654,25 +654,25 @@
       "updated": "2026-10-27T17:29:08.9430000+00:00"
     },
     {
-      "id": 729345,
-      "kind": "other",
-      "category": "Trees down",
-      "priority": "Highest",
-      "headline": "Trees reported down on SR 109 southbound at milepost 7.54 near Gray Gables Ln beginning at 8:11 am on December 10, 2026 until further notice.",
+      "id": 729353,
+      "kind": "work",
+      "category": "Road work",
+      "priority": "High",
+      "headline": "Road work on US 101 both directions at milepost 189.37 near Mansfield Rd beginning at 8:55 am on December 10, 2026 until about 4:00 pm.",
       "description": "",
       "link": null,
-      "road": "109",
-      "roadLabel": "SR 109",
-      "direction": "S",
-      "milepost": 7.54,
-      "lat": 47.017364471,
-      "lon": -124.012965558,
+      "road": "101",
+      "roadLabel": "US 101",
+      "direction": "B",
+      "milepost": 189.37,
+      "lat": 47.927885608,
+      "lon": -124.409487237,
       "lat2": 0,
       "lon2": 0,
-      "county": "Grays Harbor",
-      "start": "2026-12-10T16:11:00.0000000+00:00",
-      "end": null,
-      "updated": "2026-12-10T16:13:53.1470000+00:00"
+      "county": "Clallam",
+      "start": "2026-12-10T16:55:00.0000000+00:00",
+      "end": "2026-12-11T00:00:00.0000000+00:00",
+      "updated": "2026-12-10T16:56:25.2700000+00:00"
     },
     {
       "id": 698912,
