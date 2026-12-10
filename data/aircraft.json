@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T15:46:07.6340708+00:00",
+  "updated": "2026-12-10T15:56:16.9290177+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,30 +8,14 @@
       "reg": "N36NG",
       "type": "PC12",
       "cat": "A1",
-      "alt": 3825,
-      "gs": 243.0,
-      "track": 9.0,
-      "rate": -640,
-      "lat": 47.02032,
-      "lon": -122.9899,
+      "alt": 1475,
+      "gs": 82.6,
+      "track": 191.17,
+      "rate": -576,
+      "lat": 47.03289,
+      "lon": -122.88595,
       "squawk": "4663",
       "emergency": "none",
-      "mil": false
-    },
-    {
-      "hex": "a2f424",
-      "flight": "N29LJ",
-      "reg": "N29LJ",
-      "type": "LJ60",
-      "cat": "A2",
-      "alt": 0,
-      "gs": 17.5,
-      "track": null,
-      "rate": null,
-      "lat": 46.96762,
-      "lon": -122.90096,
-      "squawk": null,
-      "emergency": null,
       "mil": false
     }
   ]
