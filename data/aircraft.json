@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-10T16:06:09.9162755+00:00",
+  "updated": "2026-12-10T16:16:08.1068965+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "a98121",
+      "flight": "N711PZ",
+      "reg": "N711PZ",
+      "type": null,
+      "cat": "A1",
+      "alt": 7075,
+      "gs": 118.9,
+      "track": 239.12,
+      "rate": 64,
+      "lat": 46.99965,
+      "lon": -122.83482,
+      "squawk": "4755",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
