@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-10T04:25:23.4015806+00:00",
+  "updated": "2026-12-10T04:35:24.7611213+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
-      "hex": "a40abe",
-      "flight": "N36JC",
-      "reg": "N36JC",
-      "type": "C172",
-      "cat": "A1",
-      "alt": 1500,
-      "gs": 61.7,
-      "track": 196.97,
-      "rate": 600,
-      "lat": 47.04762,
-      "lon": -122.8816,
-      "squawk": "1200",
+      "hex": "a57b8b",
+      "flight": "SWA855",
+      "reg": "N452WN",
+      "type": "B737",
+      "cat": "A3",
+      "alt": 13325,
+      "gs": 247.3,
+      "track": 248.41,
+      "rate": 3712,
+      "lat": 47.29223,
+      "lon": -122.85806,
+      "squawk": "3535",
       "emergency": "none",
       "mil": false
     }
