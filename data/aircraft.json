@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T03:15:23.2870671+00:00",
+  "updated": "2026-12-10T03:25:25.6901918+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,15 +8,47 @@
       "reg": "N760ED",
       "type": "C56X",
       "cat": "A2",
-      "alt": 0,
-      "gs": 71.0,
-      "track": 191.25,
-      "rate": null,
-      "lat": 46.97403,
-      "lon": -122.90309,
-      "squawk": null,
-      "emergency": null,
+      "alt": 13700,
+      "gs": 329.0,
+      "track": 180.7,
+      "rate": 64,
+      "lat": 46.51108,
+      "lon": -123.04775,
+      "squawk": "4774",
+      "emergency": "none",
       "mil": false
+    },
+    {
+      "hex": "a73252",
+      "flight": "JTL563",
+      "reg": "N563CS",
+      "type": "C56X",
+      "cat": "A2",
+      "alt": 9950,
+      "gs": 349.4,
+      "track": 349.94,
+      "rate": -1408,
+      "lat": 46.71629,
+      "lon": -122.83599,
+      "squawk": "6742",
+      "emergency": "none",
+      "mil": false
+    },
+    {
+      "hex": "ae531a",
+      "flight": "R08881",
+      "reg": "12-08881",
+      "type": "H47",
+      "cat": "A7",
+      "alt": 425,
+      "gs": 30.3,
+      "track": 97.59,
+      "rate": null,
+      "lat": 46.91336,
+      "lon": -122.70637,
+      "squawk": "0001",
+      "emergency": "none",
+      "mil": true
     }
   ]
 }
