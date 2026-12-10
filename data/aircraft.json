@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-10T04:45:31.4278363+00:00",
+  "updated": "2026-12-10T04:55:25.5285319+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "af3b62",
-      "flight": "R21315",
-      "reg": "25-21315",
-      "type": "H60",
-      "cat": "A7",
-      "alt": 875,
-      "gs": 104.8,
-      "track": 299.74,
-      "rate": 0,
-      "lat": 46.89007,
-      "lon": -122.73954,
-      "squawk": "0005",
-      "emergency": "none",
-      "mil": true
-    }
-  ]
+  "aircraft": []
 }
