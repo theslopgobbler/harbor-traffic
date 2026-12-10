@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T18:16:07.6942500+00:00",
+  "updated": "2026-12-10T18:26:09.8578465+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,12 +8,12 @@
       "reg": "N895FE",
       "type": "C208",
       "cat": "A1",
-      "alt": 6200,
-      "gs": 177.1,
-      "track": 358.38,
-      "rate": 0,
-      "lat": 47.31166,
-      "lon": -122.76858,
+      "alt": 6225,
+      "gs": 144.3,
+      "track": 356.03,
+      "rate": 192,
+      "lat": 47.76315,
+      "lon": -122.81678,
       "squawk": "4606",
       "emergency": "none",
       "mil": false
