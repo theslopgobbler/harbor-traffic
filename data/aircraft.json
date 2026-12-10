@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-10T18:26:09.8578465+00:00",
+  "updated": "2026-12-10T18:36:12.8566421+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "ac5869",
-      "flight": "CFS201",
-      "reg": "N895FE",
-      "type": "C208",
-      "cat": "A1",
-      "alt": 6225,
-      "gs": 144.3,
-      "track": 356.03,
-      "rate": 192,
-      "lat": 47.76315,
-      "lon": -122.81678,
-      "squawk": "4606",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
