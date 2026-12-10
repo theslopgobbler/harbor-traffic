@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T01:15:26.8970805+00:00",
+  "updated": "2026-12-10T01:25:26.9191225+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,14 +8,14 @@
       "reg": "N523DV",
       "type": "C25B",
       "cat": "A1",
-      "alt": 3700,
-      "gs": 188.8,
-      "track": 262.08,
-      "rate": 75,
-      "lat": 46.90585,
-      "lon": -122.8937,
-      "squawk": "4674",
-      "emergency": "none",
+      "alt": 0,
+      "gs": 6.2,
+      "track": null,
+      "rate": null,
+      "lat": 46.67342,
+      "lon": -122.98494,
+      "squawk": null,
+      "emergency": null,
       "mil": false
     },
     {
@@ -24,12 +24,12 @@
       "reg": "N222CY",
       "type": "BE20",
       "cat": "A1",
-      "alt": 9550,
-      "gs": 272.7,
-      "track": 4.21,
-      "rate": -1024,
-      "lat": 46.80858,
-      "lon": -122.88476,
+      "alt": 2725,
+      "gs": 182.6,
+      "track": 191.37,
+      "rate": -64,
+      "lat": 47.20949,
+      "lon": -122.83388,
       "squawk": "4663",
       "emergency": "none",
       "mil": false
