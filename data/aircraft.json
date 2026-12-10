@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-10T19:06:10.3202185+00:00",
+  "updated": "2026-12-10T19:16:14.7974383+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "adfebe",
+      "flight": "PAT726",
+      "reg": "96-00108",
+      "type": "C560",
+      "cat": "A2",
+      "alt": 9500,
+      "gs": 314.0,
+      "track": 25.26,
+      "rate": -1026,
+      "lat": 46.8107,
+      "lon": -122.85228,
+      "squawk": "3265",
+      "emergency": "none",
+      "mil": true
+    }
+  ]
 }
