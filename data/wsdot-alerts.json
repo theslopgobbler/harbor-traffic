@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T17:26:21.8853012+00:00",
+  "updated": "2026-12-10T17:36:05.3285174+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -715,6 +715,27 @@
       "start": "2026-12-10T15:28:00.0000000+00:00",
       "end": "2026-12-10T23:00:00.0000000+00:00",
       "updated": "2026-12-10T15:29:35.4630000+00:00"
+    },
+    {
+      "id": 729360,
+      "kind": "work",
+      "category": "Road work",
+      "priority": "High",
+      "headline": "Road work on SR 109 both directions at milepost 20.69 near Copalis Beach South City Limits beginning at 9:31 am on December 10, 2026 until about 12:00 pm.",
+      "description": "",
+      "link": null,
+      "road": "109",
+      "roadLabel": "SR 109",
+      "direction": "B",
+      "milepost": 20.69,
+      "lat": 47.108533223,
+      "lon": -124.173860362,
+      "lat2": 0,
+      "lon2": 0,
+      "county": "Grays Harbor",
+      "start": "2026-12-10T17:31:00.0000000+00:00",
+      "end": "2026-12-10T20:00:00.0000000+00:00",
+      "updated": "2026-12-10T17:33:30.4570000+00:00"
     },
     {
       "id": 631745,
