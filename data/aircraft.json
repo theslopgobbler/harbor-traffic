@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-10T00:55:34.3585691+00:00",
+  "updated": "2026-12-10T01:05:22.7931416+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "a34154",
-      "flight": "LXJ309",
-      "reg": "N309FX",
-      "type": "E55P",
-      "cat": "A1",
-      "alt": 1350,
-      "gs": 82.1,
-      "track": 214.08,
-      "rate": -384,
-      "lat": 47.54398,
-      "lon": -122.71385,
-      "squawk": "1114",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
