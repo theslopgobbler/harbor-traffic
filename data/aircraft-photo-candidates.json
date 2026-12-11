@@ -312,7 +312,8 @@
     "Hawker Beechcraft Corp King Air 350CER": "2026-12-10T21:26:01.7798891+00:00",
     "Cessna A185F": "2026-12-11T17:56:04.4099839+00:00",
     "Cessna 210-5(205)": "2026-12-11T20:26:09.6288738+00:00",
-    "Cessna 180K Skywagon 180": "2026-12-11T20:26:09.6288738+00:00"
+    "Cessna 180K Skywagon 180": "2026-12-11T20:26:09.6288738+00:00",
+    "Beech Debonair B33": "2026-12-11T20:36:04.7311692+00:00"
   },
   "candidates": [
     {
@@ -19144,7 +19145,35 @@
       "date": "2013-09-08 11:51:41",
       "caption": "At Popham Airfield",
       "found": "2026-12-11T20:26:09.6288738+00:00"
+    },
+    {
+      "model": "Beech Debonair B33",
+      "file": "File:Aircraft line-up at the 2007 Avalon Airshow.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Aircraft_line-up_at_the_2007_Avalon_Airshow.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Aircraft_line-up_at_the_2007_Avalon_Airshow.jpg/960px-Aircraft_line-up_at_the_2007_Avalon_Airshow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 602,
+      "author": "Simon Whitehead from Australia",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2007-03-24 16:16",
+      "caption": "A line-up of aircraft at the 2007 Australian International Airshow and Aerospace &amp; Defence Exposition. In order, C-27 Spartan, Gulfstream G200 &amp; G150, Skyblazers Beech B33 Debonair, Bell 407 helicopter.",
+      "found": "2026-12-11T20:36:04.7311692+00:00"
+    },
+    {
+      "model": "Beech Debonair B33",
+      "file": "File:Beech B33 Debonair, Sky Blazers AN2311235.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beech_B33_Debonair,_Sky_Blazers_AN2311235.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Beech_B33_Debonair%2C_Sky_Blazers_AN2311235.jpg/960px-Beech_B33_Debonair%2C_Sky_Blazers_AN2311235.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 604,
+      "author": "Chris Finney Contrabandit Photos",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "14 October 2012",
+      "caption": "One half of the Sky Blazers team; Warren Stewart taxies back at the 2012 Jamestown Air Spectacular. The other Skyblazer? Chris Sperou in his Pitts Super Stinker.",
+      "found": "2026-12-11T20:36:04.7311692+00:00"
     }
   ],
-  "updated": "2026-12-11T20:26:09.6288738+00:00"
+  "updated": "2026-12-11T20:36:04.7311692+00:00"
 }
