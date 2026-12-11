@@ -316,7 +316,8 @@
     "Beech Debonair B33": "2026-12-11T20:36:04.7311692+00:00",
     "Cessna 177B": "2026-12-11T20:46:07.5140919+00:00",
     "de Havilland Canada DHC-2 Beaver (Turbo)": "2026-12-11T20:56:07.4520566+00:00",
-    "Burgess Daniel J SPORTSMAN GS-2": "2026-12-11T22:26:08.6753968+00:00"
+    "Burgess Daniel J SPORTSMAN GS-2": "2026-12-11T22:26:08.6753968+00:00",
+    "Cessna P206E": "2026-12-11T22:46:06.7068934+00:00"
   },
   "candidates": [
     {
@@ -19344,7 +19345,21 @@
       "date": "2005-03-08",
       "caption": "Turbo Beaver (DHC-2 Mk.III first produced in the 1960s).",
       "found": "2026-12-11T20:56:07.4520566+00:00"
+    },
+    {
+      "model": "Cessna P206E",
+      "file": "File:Cessna P206E Super Skylane, Air Safaris JP5735892.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_P206E_Super_Skylane,_Air_Safaris_JP5735892.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Cessna_P206E_Super_Skylane%2C_Air_Safaris_JP5735892.jpg/960px-Cessna_P206E_Super_Skylane%2C_Air_Safaris_JP5735892.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Jeff Gilbert - JGPhotographics.com",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "16 April 2006",
+      "caption": "",
+      "found": "2026-12-11T22:46:06.7068934+00:00"
     }
   ],
-  "updated": "2026-12-11T22:36:02.4945141+00:00"
+  "updated": "2026-12-11T22:46:06.7068934+00:00"
 }
