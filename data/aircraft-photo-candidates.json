@@ -309,7 +309,8 @@
     "Sikorsky UH-60 Black Hawk": "2026-12-09T18:52:51.4036406+00:00",
     "Airbus A300 F4-622R": "2026-12-09T22:45:27.2972468+00:00",
     "Bombardier Learjet 60": "2026-12-10T15:36:06.182584+00:00",
-    "Hawker Beechcraft Corp King Air 350CER": "2026-12-10T21:26:01.7798891+00:00"
+    "Hawker Beechcraft Corp King Air 350CER": "2026-12-10T21:26:01.7798891+00:00",
+    "Cessna A185F": "2026-12-11T17:56:04.4099839+00:00"
   },
   "candidates": [
     {
@@ -18889,7 +18890,91 @@
       "date": "2014-02-19 15:29",
       "caption": "Las Vegas - McCarran International (LAS / KLAS) USA - Nevada, February 19, 2014 Photo: Tomás Del Coro",
       "found": "2026-12-10T15:36:06.182584+00:00"
+    },
+    {
+      "model": "Cessna A185F",
+      "file": "File:Cessna A185F N185JE.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_A185F_N185JE.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Cessna_A185F_N185JE.jpg/960px-Cessna_A185F_N185JE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "CambridgeBayWeather",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2011-08-01",
+      "caption": "Cessna A185F N185JE at Cambridge Bay Airport",
+      "found": "2026-12-11T17:56:04.4099839+00:00"
+    },
+    {
+      "model": "Cessna A185F",
+      "file": "File:Cessna A185F Skywagon (N185LT, cn 18502581) (4-12-2024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_A185F_Skywagon_(N185LT,_cn_18502581)_(4-12-2024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Cessna_A185F_Skywagon_%28N185LT%2C_cn_18502581%29_%284-12-2024%29.jpg/960px-Cessna_A185F_Skywagon_%28N185LT%2C_cn_18502581%29_%284-12-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-04-12",
+      "caption": "Cessna A185F Skywagon N185LT at 2024 Sun 'n Fun, Lakeland Linder International Airport.",
+      "found": "2026-12-11T17:56:04.4099839+00:00"
+    },
+    {
+      "model": "Cessna A185F",
+      "file": "File:Cessna A185F Skywagon (N185PR, cn 18502889) (7-29-2023).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_A185F_Skywagon_(N185PR,_cn_18502889)_(7-29-2023).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Cessna_A185F_Skywagon_%28N185PR%2C_cn_18502889%29_%287-29-2023%29.jpg/960px-Cessna_A185F_Skywagon_%28N185PR%2C_cn_18502889%29_%287-29-2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2023-07-29",
+      "caption": "Cessna A185F at 2023 EAA AirVenture Oshkosh, Wittman Regional Airport.",
+      "found": "2026-12-11T17:56:04.4099839+00:00"
+    },
+    {
+      "model": "Cessna A185F",
+      "file": "File:Cessna A185F Skywagon (N4924E, cn 18503909) (4-12-2024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_A185F_Skywagon_(N4924E,_cn_18503909)_(4-12-2024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Cessna_A185F_Skywagon_%28N4924E%2C_cn_18503909%29_%284-12-2024%29.jpg/960px-Cessna_A185F_Skywagon_%28N4924E%2C_cn_18503909%29_%284-12-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-04-12",
+      "caption": "Cessna A185F Skywagon N4924E at 2024 Sun 'n Fun, Lakeland Linder International Airport.",
+      "found": "2026-12-11T17:56:04.4099839+00:00"
+    },
+    {
+      "model": "Cessna A185F",
+      "file": "File:Cessna A185F Skywagon (N4934E) (3864970861).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_A185F_Skywagon_(N4934E)_(3864970861).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Cessna_A185F_Skywagon_%28N4934E%29_%283864970861%29.jpg/960px-Cessna_A185F_Skywagon_%28N4934E%29_%283864970861%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 641,
+      "author": "D. Miller from MI. USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2009-08-23 12:19",
+      "caption": "(Rochelle Municipal Airport Fly-in 2009, IMG_1969)",
+      "found": "2026-12-11T17:56:04.4099839+00:00"
+    },
+    {
+      "model": "Cessna A185F",
+      "file": "File:Cessna A185F Skywagon (N6166N, cn 18504302) (4-13-2024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_A185F_Skywagon_(N6166N,_cn_18504302)_(4-13-2024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Cessna_A185F_Skywagon_%28N6166N%2C_cn_18504302%29_%284-13-2024%29.jpg/960px-Cessna_A185F_Skywagon_%28N6166N%2C_cn_18504302%29_%284-13-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-04-13",
+      "caption": "Cessna A185F Skywagon N6166N at 2024 Sun 'n Fun, Lakeland Linder International Airport.",
+      "found": "2026-12-11T17:56:04.4099839+00:00"
     }
   ],
-  "updated": "2026-12-11T17:46:07.2767969+00:00"
+  "updated": "2026-12-11T17:56:04.4099839+00:00"
 }
