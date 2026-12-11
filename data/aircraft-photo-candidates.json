@@ -317,7 +317,8 @@
     "Cessna 177B": "2026-12-11T20:46:07.5140919+00:00",
     "de Havilland Canada DHC-2 Beaver (Turbo)": "2026-12-11T20:56:07.4520566+00:00",
     "Burgess Daniel J SPORTSMAN GS-2": "2026-12-11T22:26:08.6753968+00:00",
-    "Cessna P206E": "2026-12-11T22:46:06.7068934+00:00"
+    "Cessna P206E": "2026-12-11T22:46:06.7068934+00:00",
+    "Embraer Praetor 600": "2026-12-11T23:16:06.4188939+00:00"
   },
   "candidates": [
     {
@@ -19359,7 +19360,91 @@
       "date": "16 April 2006",
       "caption": "",
       "found": "2026-12-11T22:46:06.7068934+00:00"
+    },
+    {
+      "model": "Embraer Praetor 600",
+      "file": "File:EBACE 2019, Le Grand-Saconnex (EB190242).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:EBACE_2019,_Le_Grand-Saconnex_(EB190242).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/EBACE_2019%2C_Le_Grand-Saconnex_%28EB190242%29.jpg/960px-EBACE_2019%2C_Le_Grand-Saconnex_%28EB190242%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Matti Blume",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2019-05-20",
+      "caption": "Embraer Praetor at EBACE 2019, Palexpo , Switzerland",
+      "found": "2026-12-11T23:16:06.4188939+00:00"
+    },
+    {
+      "model": "Embraer Praetor 600",
+      "file": "File:Embraer Praetor, Paris Air Show 2019, Le Bourget (SIAE0687).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Embraer_Praetor,_Paris_Air_Show_2019,_Le_Bourget_(SIAE0687).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Embraer_Praetor%2C_Paris_Air_Show_2019%2C_Le_Bourget_%28SIAE0687%29.jpg/960px-Embraer_Praetor%2C_Paris_Air_Show_2019%2C_Le_Bourget_%28SIAE0687%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Matti Blume",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+      "date": "2019-06-17",
+      "caption": "Embraer Praetor 600 on flying display at Paris Air Show 2019",
+      "found": "2026-12-11T23:16:06.4188939+00:00"
+    },
+    {
+      "model": "Embraer Praetor 600",
+      "file": "File:Embraer Praetor 600, Paris Air Show 2019, Le Bourget (SIAE0698).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Embraer_Praetor_600,_Paris_Air_Show_2019,_Le_Bourget_(SIAE0698).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Embraer_Praetor_600%2C_Paris_Air_Show_2019%2C_Le_Bourget_%28SIAE0698%29.jpg/960px-Embraer_Praetor_600%2C_Paris_Air_Show_2019%2C_Le_Bourget_%28SIAE0698%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Matti Blume",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2019-06-17",
+      "caption": "Embraer Praetor 600 at Paris Air Show 2019",
+      "found": "2026-12-11T23:16:06.4188939+00:00"
+    },
+    {
+      "model": "Embraer Praetor 600",
+      "file": "File:Embraer Praetor 600, SIAE 2019, Le Bourget (SIAE0693).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Embraer_Praetor_600,_SIAE_2019,_Le_Bourget_(SIAE0693).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Embraer_Praetor_600%2C_SIAE_2019%2C_Le_Bourget_%28SIAE0693%29.jpg/960px-Embraer_Praetor_600%2C_SIAE_2019%2C_Le_Bourget_%28SIAE0693%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Matti Blume",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+      "date": "2020-09-18",
+      "caption": "SIAE 2019, Le Bourget",
+      "found": "2026-12-11T23:16:06.4188939+00:00"
+    },
+    {
+      "model": "Embraer Praetor 600",
+      "file": "File:Paris Air Show 2019, Le Bourget (SIAE0689).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Paris_Air_Show_2019,_Le_Bourget_(SIAE0689).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Paris_Air_Show_2019%2C_Le_Bourget_%28SIAE0689%29.jpg/960px-Paris_Air_Show_2019%2C_Le_Bourget_%28SIAE0689%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Matti Blume",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+      "date": "2019-06-17",
+      "caption": "Paris Air Show 2019",
+      "found": "2026-12-11T23:16:06.4188939+00:00"
+    },
+    {
+      "model": "Embraer Praetor 600",
+      "file": "File:Paris Air Show 2019, Le Bourget (SIAE0700).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Paris_Air_Show_2019,_Le_Bourget_(SIAE0700).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Paris_Air_Show_2019%2C_Le_Bourget_%28SIAE0700%29.jpg/960px-Paris_Air_Show_2019%2C_Le_Bourget_%28SIAE0700%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Matti Blume",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+      "date": "2019-06-17",
+      "caption": "Paris Air Show 2019",
+      "found": "2026-12-11T23:16:06.4188939+00:00"
     }
   ],
-  "updated": "2026-12-11T23:06:08.7426197+00:00"
+  "updated": "2026-12-11T23:16:06.4188939+00:00"
 }
