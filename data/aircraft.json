@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-11T01:56:04.4186331+00:00",
+  "updated": "2026-12-11T02:06:04.8147729+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
-      "hex": "a3323a",
-      "flight": "N305DK",
-      "reg": "N305DK",
-      "type": "C206",
-      "cat": "A1",
-      "alt": 2500,
-      "gs": 66.3,
-      "track": 258.69,
-      "rate": 0,
-      "lat": 47.05833,
-      "lon": -122.82722,
-      "squawk": "5524",
+      "hex": "ae6033",
+      "flight": "COUGR64",
+      "reg": "17-20964",
+      "type": "H60",
+      "cat": "A7",
+      "alt": 500,
+      "gs": 32.1,
+      "track": 174.64,
+      "rate": -960,
+      "lat": 46.93802,
+      "lon": -122.77222,
+      "squawk": "0002",
       "emergency": "none",
-      "mil": false
+      "mil": true
     }
   ]
 }
