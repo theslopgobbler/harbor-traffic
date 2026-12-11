@@ -314,7 +314,8 @@
     "Cessna 210-5(205)": "2026-12-11T20:26:09.6288738+00:00",
     "Cessna 180K Skywagon 180": "2026-12-11T20:26:09.6288738+00:00",
     "Beech Debonair B33": "2026-12-11T20:36:04.7311692+00:00",
-    "Cessna 177B": "2026-12-11T20:46:07.5140919+00:00"
+    "Cessna 177B": "2026-12-11T20:46:07.5140919+00:00",
+    "de Havilland Canada DHC-2 Beaver (Turbo)": "2026-12-11T20:56:07.4520566+00:00"
   },
   "candidates": [
     {
@@ -19258,7 +19259,91 @@
       "date": "2015-06-11 16:30",
       "caption": "Cessna 337 ZS-EEM &amp; Cessna 177B ZS-IUE",
       "found": "2026-12-11T20:46:07.5140919+00:00"
+    },
+    {
+      "model": "de Havilland Canada DHC-2 Beaver (Turbo)",
+      "file": "File:De Havilland Canada DHC-2T Turbo Beaver SE-KKD at Kristianstad Airport.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:De_Havilland_Canada_DHC-2T_Turbo_Beaver_SE-KKD_at_Kristianstad_Airport.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/De_Havilland_Canada_DHC-2T_Turbo_Beaver_SE-KKD_at_Kristianstad_Airport.jpg/960px-De_Havilland_Canada_DHC-2T_Turbo_Beaver_SE-KKD_at_Kristianstad_Airport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Alex Lutz from Mammendorf, Germany",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "2014-06-08 15:23:26",
+      "caption": "Turbo Beaver SE-KKD at Kristianstad Airport",
+      "found": "2026-12-11T20:56:07.4520566+00:00"
+    },
+    {
+      "model": "de Havilland Canada DHC-2 Beaver (Turbo)",
+      "file": "File:De Havilland Canada DHC-2 Turbine Beaver Mk3, De Havilland Canada AN1461138.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:De_Havilland_Canada_DHC-2_Turbine_Beaver_Mk3,_De_Havilland_Canada_AN1461138.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/De_Havilland_Canada_DHC-2_Turbine_Beaver_Mk3%2C_De_Havilland_Canada_AN1461138.jpg/960px-De_Havilland_Canada_DHC-2_Turbine_Beaver_Mk3%2C_De_Havilland_Canada_AN1461138.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Alain Rioux",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "25 May 1985 ",
+      "caption": "This is the original Turbo Beaver prototype. It would unfortunately crash in Ontario in 1988. It has since been recovered and restored and it is now exhibited at the Canadian Bushplane Heritage Centre in Sault Ste. Ma...",
+      "found": "2026-12-11T20:56:07.4520566+00:00"
+    },
+    {
+      "model": "de Havilland Canada DHC-2 Beaver (Turbo)",
+      "file": "File:De Havilland DHC-2 Mk3 Turbo Beaver N388N HeadOn SNFSI FOF 15April2010 (14443941567).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:De_Havilland_DHC-2_Mk3_Turbo_Beaver_N388N_HeadOn_SNFSI_FOF_15April2010_(14443941567).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/De_Havilland_DHC-2_Mk3_Turbo_Beaver_N388N_HeadOn_SNFSI_FOF_15April2010_%2814443941567%29.jpg/960px-De_Havilland_DHC-2_Mk3_Turbo_Beaver_N388N_HeadOn_SNFSI_FOF_15April2010_%2814443941567%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 642,
+      "author": "Valder137",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2010-04-15 11:20",
+      "caption": "SONY DSC",
+      "found": "2026-12-11T20:56:07.4520566+00:00"
+    },
+    {
+      "model": "de Havilland Canada DHC-2 Beaver (Turbo)",
+      "file": "File:De Havilland DHC-2 Mk3 Turbo Beaver N388N Nose SNFSI FOF 15April2010 (14629889942).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:De_Havilland_DHC-2_Mk3_Turbo_Beaver_N388N_Nose_SNFSI_FOF_15April2010_(14629889942).jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/97/De_Havilland_DHC-2_Mk3_Turbo_Beaver_N388N_Nose_SNFSI_FOF_15April2010_%2814629889942%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 960,
+      "h": 1435,
+      "author": "Valder137",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2010-04-15 11:20",
+      "caption": "SONY DSC",
+      "found": "2026-12-11T20:56:07.4520566+00:00"
+    },
+    {
+      "model": "de Havilland Canada DHC-2 Beaver (Turbo)",
+      "file": "File:De Havilland DHC-2 Mk3 Turbo Beaver N388N RSide SNFSI FOF 15April2010 (14443941397).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:De_Havilland_DHC-2_Mk3_Turbo_Beaver_N388N_RSide_SNFSI_FOF_15April2010_(14443941397).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/De_Havilland_DHC-2_Mk3_Turbo_Beaver_N388N_RSide_SNFSI_FOF_15April2010_%2814443941397%29.jpg/960px-De_Havilland_DHC-2_Mk3_Turbo_Beaver_N388N_RSide_SNFSI_FOF_15April2010_%2814443941397%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 642,
+      "author": "Valder137",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2010-04-15 11:18",
+      "caption": "SONY DSC",
+      "found": "2026-12-11T20:56:07.4520566+00:00"
+    },
+    {
+      "model": "de Havilland Canada DHC-2 Beaver (Turbo)",
+      "file": "File:De Havilland DHC-2 Turbo Beaver.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:De_Havilland_DHC-2_Turbo_Beaver.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/33/De_Havilland_DHC-2_Turbo_Beaver.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 960,
+      "h": 670,
+      "author": "w:en:User:Rsduhamel",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "2005-03-08",
+      "caption": "Turbo Beaver (DHC-2 Mk.III first produced in the 1960s).",
+      "found": "2026-12-11T20:56:07.4520566+00:00"
     }
   ],
-  "updated": "2026-12-11T20:46:07.5140919+00:00"
+  "updated": "2026-12-11T20:56:07.4520566+00:00"
 }
