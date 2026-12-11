@@ -318,7 +318,8 @@
     "de Havilland Canada DHC-2 Beaver (Turbo)": "2026-12-11T20:56:07.4520566+00:00",
     "Burgess Daniel J SPORTSMAN GS-2": "2026-12-11T22:26:08.6753968+00:00",
     "Cessna P206E": "2026-12-11T22:46:06.7068934+00:00",
-    "Embraer Praetor 600": "2026-12-11T23:16:06.4188939+00:00"
+    "Embraer Praetor 600": "2026-12-11T23:16:06.4188939+00:00",
+    "Mooney M.20R Ovation": "2026-12-11T23:46:06.9067888+00:00"
   },
   "candidates": [
     {
@@ -19444,7 +19445,63 @@
       "date": "2019-06-17",
       "caption": "Paris Air Show 2019",
       "found": "2026-12-11T23:16:06.4188939+00:00"
+    },
+    {
+      "model": "Mooney M.20R Ovation",
+      "file": "File:Mooney M-20R Ovation AN0762533.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Mooney_M-20R_Ovation_AN0762533.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Mooney_M-20R_Ovation_AN0762533.jpg/960px-Mooney_M-20R_Ovation_AN0762533.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 712,
+      "author": "Felix Goetting",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "19 January 2005",
+      "caption": "",
+      "found": "2026-12-11T23:46:06.9067888+00:00"
+    },
+    {
+      "model": "Mooney M.20R Ovation",
+      "file": "File:Mooney M-20R Ovation AN1498502.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Mooney_M-20R_Ovation_AN1498502.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Mooney_M-20R_Ovation_AN1498502.jpg/960px-Mooney_M-20R_Ovation_AN1498502.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 648,
+      "author": "Andre Wadman",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "27 July 2008",
+      "caption": "",
+      "found": "2026-12-11T23:46:06.9067888+00:00"
+    },
+    {
+      "model": "Mooney M.20R Ovation",
+      "file": "File:Mooney M-20R Ovation AN1607115.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Mooney_M-20R_Ovation_AN1607115.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Mooney_M-20R_Ovation_AN1607115.jpg/960px-Mooney_M-20R_Ovation_AN1607115.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 649,
+      "author": "Alan Lebeda",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "22 May 2009",
+      "caption": "",
+      "found": "2026-12-11T23:46:06.9067888+00:00"
+    },
+    {
+      "model": "Mooney M.20R Ovation",
+      "file": "File:N278DB (31214540453).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:N278DB_(31214540453).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/N278DB_%2831214540453%29.jpg/960px-N278DB_%2831214540453%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Mike Burdett from CROMER, UK",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2017-01-01 12:28",
+      "caption": "N278DB Mooney M.20R Ovation @ Biggin Hill 28/12/2016",
+      "found": "2026-12-11T23:46:06.9067888+00:00"
     }
   ],
-  "updated": "2026-12-11T23:36:06.1545753+00:00"
+  "updated": "2026-12-11T23:46:06.9067888+00:00"
 }
