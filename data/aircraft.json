@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T16:36:10.2750409+00:00",
+  "updated": "2026-12-11T16:46:03.3229364+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -9,11 +9,11 @@
       "type": "GLST",
       "cat": "A1",
       "alt": 850,
-      "gs": 63.8,
-      "track": 170.98,
+      "gs": 69.3,
+      "track": 175.03,
       "rate": null,
-      "lat": 46.66787,
-      "lon": -122.98185,
+      "lat": 46.66866,
+      "lon": -122.98274,
       "squawk": "1200",
       "emergency": "none",
       "mil": false
@@ -24,12 +24,12 @@
       "reg": "N36JC",
       "type": "C172",
       "cat": "A1",
-      "alt": 3400,
-      "gs": 82.4,
-      "track": 354.43,
-      "rate": 0,
-      "lat": 47.05845,
-      "lon": -122.87229,
+      "alt": 3600,
+      "gs": 59.4,
+      "track": 347.37,
+      "rate": -300,
+      "lat": 47.13098,
+      "lon": -122.94003,
       "squawk": "1200",
       "emergency": "none",
       "mil": false
