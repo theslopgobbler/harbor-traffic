@@ -687,7 +687,8 @@
     "414148000": "2026-12-10T05:05:34.9164989+00:00",
     "564576000": "2026-12-10T05:15:26.2750454+00:00",
     "563305100": "2026-12-10T19:46:15.5324246+00:00",
-    "367515670": "2026-12-11T06:36:03.1020984+00:00"
+    "367515670": "2026-12-11T06:36:03.1020984+00:00",
+    "352978234": "2026-12-11T08:16:03.6777111+00:00"
   },
   "candidates": [
     {
@@ -8249,7 +8250,22 @@
       "date": "2015-09-09",
       "caption": "Sause Bros. tug, Black Hawk",
       "found": "2026-12-11T06:36:03.1020984+00:00"
+    },
+    {
+      "mmsi": "352978234",
+      "ship": "TAC IMOLA",
+      "file": "File:MV TAC Imola.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:MV_TAC_Imola.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/MV_TAC_Imola.jpg/1280px-MV_TAC_Imola.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 576,
+      "author": "Fritzmann2002",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "1 July 2022 (according to Exif data)",
+      "caption": "MV TAC Imola at anchor in the Chesapeake Bay on 1 JUL 2022",
+      "found": "2026-12-11T08:16:03.6777111+00:00"
     }
   ],
-  "updated": "2026-12-11T08:06:08.1219996+00:00"
+  "updated": "2026-12-11T08:16:03.6777111+00:00"
 }
