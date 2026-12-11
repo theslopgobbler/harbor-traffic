@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-11T02:26:02.8244809+00:00",
+  "updated": "2026-12-11T02:36:03.7860138+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "a324d9",
-      "flight": "UPS2980",
-      "reg": "N301UP",
-      "type": "B763",
-      "cat": "A5",
-      "alt": 13100,
-      "gs": 375.8,
-      "track": 356.19,
-      "rate": 0,
-      "lat": 46.86581,
-      "lon": -122.89142,
-      "squawk": "4704",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
