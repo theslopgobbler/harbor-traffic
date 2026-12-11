@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-11T01:46:12.1094876+00:00",
+  "updated": "2026-12-11T01:56:04.4186331+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "a3323a",
+      "flight": "N305DK",
+      "reg": "N305DK",
+      "type": "C206",
+      "cat": "A1",
+      "alt": 2500,
+      "gs": 66.3,
+      "track": 258.69,
+      "rate": 0,
+      "lat": 47.05833,
+      "lon": -122.82722,
+      "squawk": "5524",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
