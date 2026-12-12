@@ -328,7 +328,8 @@
     "Mooney M.20E Super 21": "2026-12-12T18:46:03.9645953+00:00",
     "Gerald V Mullen MULLEN RV-8": "2026-12-12T19:16:05.5695596+00:00",
     "Bell 206 JetRanger": "2026-12-12T19:55:59.3184589+00:00",
-    "Cessna 172N Skyhawk": "2026-12-12T19:55:59.3184589+00:00"
+    "Cessna 172N Skyhawk": "2026-12-12T19:55:59.3184589+00:00",
+    "Beech Bonanza A36TC": "2026-12-12T20:15:59.1067877+00:00"
   },
   "candidates": [
     {
@@ -19902,7 +19903,49 @@
       "date": "2006-09-26 10:49:30",
       "caption": "At Wonderboom Airport",
       "found": "2026-12-12T19:55:59.3184589+00:00"
+    },
+    {
+      "model": "Beech Bonanza A36TC",
+      "file": "File:Beech A36TC Bonanza ZS-KLX (26682376582).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beech_A36TC_Bonanza_ZS-KLX_(26682376582).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Beech_A36TC_Bonanza_ZS-KLX_%2826682376582%29.jpg/960px-Beech_A36TC_Bonanza_ZS-KLX_%2826682376582%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 623,
+      "author": "Bob Adams from Amanzimtoti, South Africa",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2016-05-01 11:52",
+      "caption": "Beech A36TC Bonanza ZS-KLX",
+      "found": "2026-12-12T20:15:59.1067877+00:00"
+    },
+    {
+      "model": "Beech Bonanza A36TC",
+      "file": "File:N930DB (1).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:N930DB_(1).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/N930DB_%281%29.jpg/960px-N930DB_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "Cjp24",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2023-08-06 11:57:24",
+      "caption": "Beechcraft A36TC Bonanza, n° EA-184, N930DB.",
+      "found": "2026-12-12T20:15:59.1067877+00:00"
+    },
+    {
+      "model": "Beech Bonanza A36TC",
+      "file": "File:VH-FMY Beechcraft A36 Bonanza DND Aviation (8301484794).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:VH-FMY_Beechcraft_A36_Bonanza_DND_Aviation_(8301484794).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/VH-FMY_Beechcraft_A36_Bonanza_DND_Aviation_%288301484794%29.jpg/960px-VH-FMY_Beechcraft_A36_Bonanza_DND_Aviation_%288301484794%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 638,
+      "author": "Robert Frola",
+      "license": "GFDL",
+      "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+      "date": "2010-08-21 00:00:32",
+      "caption": "DND Aviation VH-FMY Beechcraft A36TC Bonanza c/n E-256 - Dalby Wings And Wheels 2010. Location: Dalby Airport. File: VH-FMY_YDAY_20100821_2412",
+      "found": "2026-12-12T20:15:59.1067877+00:00"
     }
   ],
-  "updated": "2026-12-12T20:06:01.5801166+00:00"
+  "updated": "2026-12-12T20:15:59.1067877+00:00"
 }
