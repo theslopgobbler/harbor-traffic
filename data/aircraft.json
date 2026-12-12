@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T16:36:03.1119718+00:00",
+  "updated": "2026-12-12T16:46:05.3469558+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,12 +8,12 @@
       "reg": "N89KG",
       "type": "RV14",
       "cat": "A1",
-      "alt": 6625,
-      "gs": 158.3,
-      "track": 189.82,
-      "rate": 256,
-      "lat": 47.60474,
-      "lon": -122.80891,
+      "alt": 6600,
+      "gs": 161.8,
+      "track": 188.53,
+      "rate": -64,
+      "lat": 47.15868,
+      "lon": -122.87206,
       "squawk": "1543",
       "emergency": "none",
       "mil": false
