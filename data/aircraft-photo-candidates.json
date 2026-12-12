@@ -322,7 +322,8 @@
     "Mooney M.20R Ovation": "2026-12-11T23:46:06.9067888+00:00",
     "Cessna 210A": "2026-12-11T23:56:02.0411036+00:00",
     "J Angus Lennie LENNIE 185": "2026-12-11T23:56:02.0411036+00:00",
-    "CC Fliers LLC RV-14": "2026-12-12T16:36:03.1119718+00:00"
+    "CC Fliers LLC RV-14": "2026-12-12T16:36:03.1119718+00:00",
+    "DAHER TBM 910": "2026-12-12T17:26:05.3054178+00:00"
   },
   "candidates": [
     {
@@ -19588,7 +19589,91 @@
       "date": "2015-04-23 17:10:13",
       "caption": "Avión Mexicano Pegasus PE-210A, en la Feria Aeroespacial 2015, en la base de Santa Lucía, Estado de México, México.",
       "found": "2026-12-11T23:56:02.0411036+00:00"
+    },
+    {
+      "model": "DAHER TBM 910",
+      "file": "File:2-TBMI Daher TBM 910 (36115079980).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:2-TBMI_Daher_TBM_910_(36115079980).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/2-TBMI_Daher_TBM_910_%2836115079980%29.jpg/960px-2-TBMI_Daher_TBM_910_%2836115079980%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "James from Cheltenham, Gloucestershire",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2017-07-07 16:00",
+      "caption": "At Gloucestershire Airport.",
+      "found": "2026-12-12T17:26:05.3054178+00:00"
+    },
+    {
+      "model": "DAHER TBM 910",
+      "file": "File:Daher-Socata TBM 900 Air to Air.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Daher-Socata_TBM_900_Air_to_Air.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Daher-Socata_TBM_900_Air_to_Air.jpg/960px-Daher-Socata_TBM_900_Air_to_Air.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 686,
+      "author": "Michael Mainiero",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2015-07-26",
+      "caption": "A Socata TBM 900 photographed in flight. The photo was taken in 2015 during the EAA AirVenture Oshkosh event. It was shot mid-air from a Beechcraft A36 Bonanza.",
+      "found": "2026-12-12T17:26:05.3054178+00:00"
+    },
+    {
+      "model": "DAHER TBM 910",
+      "file": "File:Daher TBM-910, EBACE 2019, Le Grand-Saconnex (EB190166).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Daher_TBM-910,_EBACE_2019,_Le_Grand-Saconnex_(EB190166).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Daher_TBM-910%2C_EBACE_2019%2C_Le_Grand-Saconnex_%28EB190166%29.jpg/960px-Daher_TBM-910%2C_EBACE_2019%2C_Le_Grand-Saconnex_%28EB190166%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Matti Blume",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2019-05-20",
+      "caption": "EBACE 2019, Palexpo , Switzerland",
+      "found": "2026-12-12T17:26:05.3054178+00:00"
+    },
+    {
+      "model": "DAHER TBM 910",
+      "file": "File:Daher TBM 910, EBACE 2018, Le Grand-Saconnex (BL7C0506).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Daher_TBM_910,_EBACE_2018,_Le_Grand-Saconnex_(BL7C0506).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Daher_TBM_910%2C_EBACE_2018%2C_Le_Grand-Saconnex_%28BL7C0506%29.jpg/960px-Daher_TBM_910%2C_EBACE_2018%2C_Le_Grand-Saconnex_%28BL7C0506%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Matti Blume",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2018-05-28",
+      "caption": "Static display preview, EBACE 2018",
+      "found": "2026-12-12T17:26:05.3054178+00:00"
+    },
+    {
+      "model": "DAHER TBM 910",
+      "file": "File:N2PD Socata TBM 910 Highfield Aviation Inc Trustee (38262738531).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:N2PD_Socata_TBM_910_Highfield_Aviation_Inc_Trustee_(38262738531).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/N2PD_Socata_TBM_910_Highfield_Aviation_Inc_Trustee_%2838262738531%29.jpg/960px-N2PD_Socata_TBM_910_Highfield_Aviation_Inc_Trustee_%2838262738531%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "James from Cheltenham, Gloucestershire",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2017-10-16 12:35",
+      "caption": "At Gloucestershire Airport.",
+      "found": "2026-12-12T17:26:05.3054178+00:00"
+    },
+    {
+      "model": "DAHER TBM 910",
+      "file": "File:N910PK 2018 Daher Socata TBM-910 C N 1245 (53403205178).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:N910PK_2018_Daher_Socata_TBM-910_C_N_1245_(53403205178).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/N910PK_2018_Daher_Socata_TBM-910_C_N_1245_%2853403205178%29.jpg/960px-N910PK_2018_Daher_Socata_TBM-910_C_N_1245_%2853403205178%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 496,
+      "author": "Tomás Del Coro from Fabulous Las Vegas, Nevada, USA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2023-12-15 15:07",
+      "caption": "North Las Vegas Airport KVGT Photo: TDelCoro December 15, 2023",
+      "found": "2026-12-12T17:26:05.3054178+00:00"
     }
   ],
-  "updated": "2026-12-12T17:16:05.6122338+00:00"
+  "updated": "2026-12-12T17:26:05.3054178+00:00"
 }
