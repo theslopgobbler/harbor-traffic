@@ -330,7 +330,8 @@
     "Bell 206 JetRanger": "2026-12-12T19:55:59.3184589+00:00",
     "Cessna 172N Skyhawk": "2026-12-12T19:55:59.3184589+00:00",
     "Beech Bonanza A36TC": "2026-12-12T20:15:59.1067877+00:00",
-    "Piper PA-44 180 Seminole": "2026-12-12T21:16:12.9971333+00:00"
+    "Piper PA-44 180 Seminole": "2026-12-12T21:16:12.9971333+00:00",
+    "Piper PA-34 220T Seneca IV": "2026-12-12T21:46:05.4002744+00:00"
   },
   "candidates": [
     {
@@ -20030,7 +20031,91 @@
       "date": "2024-04-09",
       "caption": "Piper PA-44-180 Seminole (N828AT, cn 4496550) at 2024 Sun 'n Fun, Lakeland Linder International Airport.",
       "found": "2026-12-12T21:16:12.9971333+00:00"
+    },
+    {
+      "model": "Piper PA-34 220T Seneca IV",
+      "file": "File:Piper PA-34-220T Seneca IV (D-GNNN) 01.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-34-220T_Seneca_IV_(D-GNNN)_01.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Piper_PA-34-220T_Seneca_IV_%28D-GNNN%29_01.jpg/960px-Piper_PA-34-220T_Seneca_IV_%28D-GNNN%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 535,
+      "author": "Huhu Uet",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "date": "2012-04-14",
+      "caption": "Piper PA-34-220T Seneca IV (D-GNNN) auf dem Flugplatz Uetersen",
+      "found": "2026-12-12T21:46:05.4002744+00:00"
+    },
+    {
+      "model": "Piper PA-34 220T Seneca IV",
+      "file": "File:Piper PA-34-220T Seneca IV (D-GNNN) 03.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-34-220T_Seneca_IV_(D-GNNN)_03.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Piper_PA-34-220T_Seneca_IV_%28D-GNNN%29_03.jpg/960px-Piper_PA-34-220T_Seneca_IV_%28D-GNNN%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 510,
+      "author": "Huhu Uet",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "date": "2012-04-14",
+      "caption": "Piper PA-34-220T Seneca IV (D-GNNN) auf dem Flugplatz Uetersen",
+      "found": "2026-12-12T21:46:05.4002744+00:00"
+    },
+    {
+      "model": "Piper PA-34 220T Seneca IV",
+      "file": "File:Piper PA-34-220T Seneca IV AN0818670.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-34-220T_Seneca_IV_AN0818670.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Piper_PA-34-220T_Seneca_IV_AN0818670.jpg/960px-Piper_PA-34-220T_Seneca_IV_AN0818670.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 701,
+      "author": "Renato Spilimbergo Carvalho",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "1 April 2005",
+      "caption": "[Fuji FinePix S7000]",
+      "found": "2026-12-12T21:46:05.4002744+00:00"
+    },
+    {
+      "model": "Piper PA-34 220T Seneca IV",
+      "file": "File:Piper PA-34-220T Seneca IV AN0972623.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-34-220T_Seneca_IV_AN0972623.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Piper_PA-34-220T_Seneca_IV_AN0972623.jpg/960px-Piper_PA-34-220T_Seneca_IV_AN0972623.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 684,
+      "author": "Renato Spilimbergo Carvalho",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "24 November 2005",
+      "caption": "[Fuji FinePix S7000]",
+      "found": "2026-12-12T21:46:05.4002744+00:00"
+    },
+    {
+      "model": "Piper PA-34 220T Seneca IV",
+      "file": "File:Piper PA-34-220T Seneca IV AN1259291.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-34-220T_Seneca_IV_AN1259291.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Piper_PA-34-220T_Seneca_IV_AN1259291.jpg/960px-Piper_PA-34-220T_Seneca_IV_AN1259291.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 644,
+      "author": "Renato Spilimbergo Carvalho",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "26 August 2007",
+      "caption": "[Canon 300D]",
+      "found": "2026-12-12T21:46:05.4002744+00:00"
+    },
+    {
+      "model": "Piper PA-34 220T Seneca IV",
+      "file": "File:Piper PA-34-220T Seneca IV AN1318385.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-34-220T_Seneca_IV_AN1318385.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Piper_PA-34-220T_Seneca_IV_AN1318385.jpg/960px-Piper_PA-34-220T_Seneca_IV_AN1318385.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 686,
+      "author": "Renato Spilimbergo Carvalho",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "7 January 2008",
+      "caption": "[Canon 300D]",
+      "found": "2026-12-12T21:46:05.4002744+00:00"
     }
   ],
-  "updated": "2026-12-12T21:36:05.8647312+00:00"
+  "updated": "2026-12-12T21:46:05.4002744+00:00"
 }
