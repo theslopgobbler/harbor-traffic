@@ -1,7 +1,23 @@
 {
-  "updated": "2026-12-12T17:06:04.9727415+00:00",
+  "updated": "2026-12-12T17:16:05.6122338+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
+    {
+      "hex": "a8cd14",
+      "flight": "N6661X",
+      "reg": "N6661X",
+      "type": "C210",
+      "cat": "A1",
+      "alt": 8200,
+      "gs": 135.2,
+      "track": 216.28,
+      "rate": 0,
+      "lat": 47.83699,
+      "lon": -123.09954,
+      "squawk": "1200",
+      "emergency": "none",
+      "mil": false
+    },
     {
       "hex": "a18558",
       "flight": "N1976B",
@@ -9,28 +25,12 @@
       "type": "R44",
       "cat": "A7",
       "alt": 600,
-      "gs": 67.4,
-      "track": 290.85,
-      "rate": -1552,
-      "lat": 47.48519,
-      "lon": -122.75433,
+      "gs": 70.2,
+      "track": 32.78,
+      "rate": 604,
+      "lat": 47.49294,
+      "lon": -122.73699,
       "squawk": "1200",
-      "emergency": "none",
-      "mil": false
-    },
-    {
-      "hex": "ac929c",
-      "flight": "SWA2601",
-      "reg": "N909WN",
-      "type": "B737",
-      "cat": "A3",
-      "alt": 14475,
-      "gs": 337.4,
-      "track": 252.05,
-      "rate": 3584,
-      "lat": 47.3112,
-      "lon": -122.75361,
-      "squawk": "1652",
       "emergency": "none",
       "mil": false
     }
