@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-12T08:06:04.3624768+00:00",
+  "updated": "2026-12-12T08:16:09.8918750+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "a12bc1",
-      "flight": "N175AA",
-      "reg": "N175AA",
-      "type": null,
-      "cat": "A1",
-      "alt": 12050,
-      "gs": 267.5,
-      "track": 3.64,
-      "rate": -1354,
-      "lat": 46.59865,
-      "lon": -122.93598,
-      "squawk": "4674",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
