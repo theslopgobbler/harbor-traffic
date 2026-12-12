@@ -329,7 +329,8 @@
     "Gerald V Mullen MULLEN RV-8": "2026-12-12T19:16:05.5695596+00:00",
     "Bell 206 JetRanger": "2026-12-12T19:55:59.3184589+00:00",
     "Cessna 172N Skyhawk": "2026-12-12T19:55:59.3184589+00:00",
-    "Beech Bonanza A36TC": "2026-12-12T20:15:59.1067877+00:00"
+    "Beech Bonanza A36TC": "2026-12-12T20:15:59.1067877+00:00",
+    "Piper PA-44 180 Seminole": "2026-12-12T21:16:12.9971333+00:00"
   },
   "candidates": [
     {
@@ -19945,7 +19946,91 @@
       "date": "2010-08-21 00:00:32",
       "caption": "DND Aviation VH-FMY Beechcraft A36TC Bonanza c/n E-256 - Dalby Wings And Wheels 2010. Location: Dalby Airport. File: VH-FMY_YDAY_20100821_2412",
       "found": "2026-12-12T20:15:59.1067877+00:00"
+    },
+    {
+      "model": "Piper PA-44 180 Seminole",
+      "file": "File:Piper PA-44-180 Seminole (N2088K, cn 44-7995175) (2-12-2026).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-44-180_Seminole_(N2088K,_cn_44-7995175)_(2-12-2026).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Piper_PA-44-180_Seminole_%28N2088K%2C_cn_44-7995175%29_%282-12-2026%29.jpg/960px-Piper_PA-44-180_Seminole_%28N2088K%2C_cn_44-7995175%29_%282-12-2026%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2026-02-12",
+      "caption": "Piper PA-44-180 Seminole (N2088K, cn 44-7995175) at Daytona Beach International Airport.",
+      "found": "2026-12-12T21:16:12.9971333+00:00"
+    },
+    {
+      "model": "Piper PA-44 180 Seminole",
+      "file": "File:Piper PA-44-180 Seminole (N3104C, cn 4496190) (1-26-2026).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-44-180_Seminole_(N3104C,_cn_4496190)_(1-26-2026).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Piper_PA-44-180_Seminole_%28N3104C%2C_cn_4496190%29_%281-26-2026%29.jpg/960px-Piper_PA-44-180_Seminole_%28N3104C%2C_cn_4496190%29_%281-26-2026%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2026-01-26",
+      "caption": "Piper PA-44-180 Seminole (N3104C, cn 4496190) at Daytona Beach International Airport.",
+      "found": "2026-12-12T21:16:12.9971333+00:00"
+    },
+    {
+      "model": "Piper PA-44 180 Seminole",
+      "file": "File:Piper PA-44-180 Seminole (N3104C, cn 4496190) (10-15-2025).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-44-180_Seminole_(N3104C,_cn_4496190)_(10-15-2025).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Piper_PA-44-180_Seminole_%28N3104C%2C_cn_4496190%29_%2810-15-2025%29.jpg/960px-Piper_PA-44-180_Seminole_%28N3104C%2C_cn_4496190%29_%2810-15-2025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2025-10-15",
+      "caption": "Piper PA-44-180 Seminole (N3104C, cn 4496190) at Daytona Beach International Airport.",
+      "found": "2026-12-12T21:16:12.9971333+00:00"
+    },
+    {
+      "model": "Piper PA-44 180 Seminole",
+      "file": "File:Piper PA-44-180 Seminole (N345FA, cn 44-7995326) (8-25-2025).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-44-180_Seminole_(N345FA,_cn_44-7995326)_(8-25-2025).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Piper_PA-44-180_Seminole_%28N345FA%2C_cn_44-7995326%29_%288-25-2025%29.jpg/960px-Piper_PA-44-180_Seminole_%28N345FA%2C_cn_44-7995326%29_%288-25-2025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2025-08-25",
+      "caption": "Piper PA-44-180 Seminole (N345FA, cn 44-7995326) at Daytona Beach International Airport.",
+      "found": "2026-12-12T21:16:12.9971333+00:00"
+    },
+    {
+      "model": "Piper PA-44 180 Seminole",
+      "file": "File:Piper PA-44-180 Seminole (N6818A, cn 4496263) (2-6-2025).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-44-180_Seminole_(N6818A,_cn_4496263)_(2-6-2025).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Piper_PA-44-180_Seminole_%28N6818A%2C_cn_4496263%29_%282-6-2025%29.jpg/960px-Piper_PA-44-180_Seminole_%28N6818A%2C_cn_4496263%29_%282-6-2025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2025-02-06",
+      "caption": "Piper PA-44-180 Seminole (N6818A, cn 4496263) at Daytona Beach International Airport.",
+      "found": "2026-12-12T21:16:12.9971333+00:00"
+    },
+    {
+      "model": "Piper PA-44 180 Seminole",
+      "file": "File:Piper PA-44-180 Seminole (N828AT, cn 4496550) (4-9-2024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-44-180_Seminole_(N828AT,_cn_4496550)_(4-9-2024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Piper_PA-44-180_Seminole_%28N828AT%2C_cn_4496550%29_%284-9-2024%29.jpg/960px-Piper_PA-44-180_Seminole_%28N828AT%2C_cn_4496550%29_%284-9-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-04-09",
+      "caption": "Piper PA-44-180 Seminole (N828AT, cn 4496550) at 2024 Sun 'n Fun, Lakeland Linder International Airport.",
+      "found": "2026-12-12T21:16:12.9971333+00:00"
     }
   ],
-  "updated": "2026-12-12T21:06:03.5905309+00:00"
+  "updated": "2026-12-12T21:16:12.9971333+00:00"
 }
