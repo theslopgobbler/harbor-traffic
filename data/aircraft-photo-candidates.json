@@ -323,7 +323,9 @@
     "Cessna 210A": "2026-12-11T23:56:02.0411036+00:00",
     "J Angus Lennie LENNIE 185": "2026-12-11T23:56:02.0411036+00:00",
     "CC Fliers LLC RV-14": "2026-12-12T16:36:03.1119718+00:00",
-    "DAHER TBM 910": "2026-12-12T17:26:05.3054178+00:00"
+    "DAHER TBM 910": "2026-12-12T17:26:05.3054178+00:00",
+    "American Legend Aircraft Co AL18": "2026-12-12T18:46:03.9645953+00:00",
+    "Mooney M.20E Super 21": "2026-12-12T18:46:03.9645953+00:00"
   },
   "candidates": [
     {
@@ -19673,7 +19675,63 @@
       "date": "2023-12-15 15:07",
       "caption": "North Las Vegas Airport KVGT Photo: TDelCoro December 15, 2023",
       "found": "2026-12-12T17:26:05.3054178+00:00"
+    },
+    {
+      "model": "Mooney M.20E Super 21",
+      "file": "File:F-BVFZ Mooney M 20E Super 21 (7344621540).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:F-BVFZ_Mooney_M_20E_Super_21_(7344621540).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/F-BVFZ_Mooney_M_20E_Super_21_%287344621540%29.jpg/960px-F-BVFZ_Mooney_M_20E_Super_21_%287344621540%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 632,
+      "author": "happy days photos and art",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2012-06-06 03:58",
+      "caption": "F-BVFZ Mooney M 20E Super 21",
+      "found": "2026-12-12T18:46:03.9645953+00:00"
+    },
+    {
+      "model": "Mooney M.20E Super 21",
+      "file": "File:G-CKXI (41525969461).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:G-CKXI_(41525969461).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/G-CKXI_%2841525969461%29.jpg/960px-G-CKXI_%2841525969461%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Mike Burdett from CROMER, UK",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2018-04-17 21:44",
+      "caption": "G-CKXI Mooney M.20E Super 21 @ North Weald 15/04/2018",
+      "found": "2026-12-12T18:46:03.9645953+00:00"
+    },
+    {
+      "model": "Mooney M.20E Super 21",
+      "file": "File:Mooney M.20E Super 21 (D-EHNJ).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Mooney_M.20E_Super_21_(D-EHNJ).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Mooney_M.20E_Super_21_%28D-EHNJ%29.jpg/960px-Mooney_M.20E_Super_21_%28D-EHNJ%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "Fiver, der Hellseher",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2016-08-14 14:30:04",
+      "caption": "eine Mooney M.20E Super 21 (D-EHNJ) (Baujahr 1966) bei den Bautzener Flugtagen 2016",
+      "found": "2026-12-12T18:46:03.9645953+00:00"
+    },
+    {
+      "model": "Mooney M.20E Super 21",
+      "file": "File:Mooney M.20E Super 21 (D-EHNJ) (1).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Mooney_M.20E_Super_21_(D-EHNJ)_(1).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Mooney_M.20E_Super_21_%28D-EHNJ%29_%281%29.jpg/960px-Mooney_M.20E_Super_21_%28D-EHNJ%29_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "Fiver, der Hellseher",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2017-08-12 16:02:00",
+      "caption": "eine Mooney M.20E Super 21 (D-EHNJ) (Baujahr 1966) bei den Bautzener Flugtagen 2017",
+      "found": "2026-12-12T18:46:03.9645953+00:00"
     }
   ],
-  "updated": "2026-12-12T18:36:03.6110303+00:00"
+  "updated": "2026-12-12T18:46:03.9645953+00:00"
 }
