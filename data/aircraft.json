@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-13T17:26:07.4765536+00:00",
+  "updated": "2026-12-13T17:36:12.7140388+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
-      "hex": "a9a518",
-      "flight": "N720RW",
-      "reg": "N720RW",
-      "type": "C56X",
-      "cat": "A2",
-      "alt": 1250,
-      "gs": 115.4,
-      "track": 211.9,
-      "rate": -599,
-      "lat": 47.53826,
-      "lon": -122.71961,
-      "squawk": "6757",
+      "hex": "a6fe31",
+      "flight": "N55MM",
+      "reg": "N55MM",
+      "type": "S22T",
+      "cat": "A1",
+      "alt": 3125,
+      "gs": 107.4,
+      "track": 208.95,
+      "rate": 1792,
+      "lat": 47.44553,
+      "lon": -122.80229,
+      "squawk": "4712",
       "emergency": "none",
       "mil": false
     }
