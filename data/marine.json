@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T22:26:00.4550170+00:00",
+  "updated": "2026-12-13T22:36:06.4022423+00:00",
   "buoy": {
     "station": "46211",
     "name": "Grays Harbor buoy",
@@ -10,10 +10,10 @@
     "waterF": 52.9
   },
   "bar": {
-    "issued": "2026-12-13T14:26:00+00:00",
-    "text": "Combined seas 8 to 10 feet decreasing to 6 to 8 feet tonight. Bar conditions moderate. Maximum ebb currents will occur 700 AM and 645 PM Sunday, and 745 AM Monday.",
-    "conditions": "moderate",
-    "seas": "8 to 10 feet decreasing to 6 to 8 feet tonight",
+    "issued": "2026-12-13T22:30:00+00:00",
+    "text": "...SMALL CRAFT ADVISORY IN EFFECT FROM 6 PM PST THIS EVENING THROUGH LATE TONIGHT... Combined seas 6 to 8 feet, building to 8 to 10 feet this evening. Bar conditions moderate, becoming rough. Maximum ebb currents will occur around 645 PM Sunday, 745 AM Monday, and 730 PM Monday.",
+    "conditions": "moderate, becoming rough",
+    "seas": "6 to 8 feet, building to 8 to 10 feet this evening",
     "ebb": null
   },
   "alerts": [
