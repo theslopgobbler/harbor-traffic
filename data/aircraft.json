@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-13T01:36:11.8693966+00:00",
+  "updated": "2026-12-13T01:46:09.3870210+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "aae82f",
-      "flight": "N80117",
-      "reg": "N80117",
-      "type": "C172",
-      "cat": "A1",
-      "alt": 1350,
-      "gs": 68.7,
-      "track": 222.05,
-      "rate": 896,
-      "lat": 47.46759,
-      "lon": -122.79236,
-      "squawk": "4634",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
