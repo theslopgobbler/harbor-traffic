@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-13T12:56:00.5021106+00:00",
+  "updated": "2026-12-13T13:06:05.6983246+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "a348a1",
+      "flight": "UPS5987",
+      "reg": "N310UP",
+      "type": "B763",
+      "cat": "A5",
+      "alt": 12775,
+      "gs": 323.9,
+      "track": 350.04,
+      "rate": 64,
+      "lat": 46.64469,
+      "lon": -122.81733,
+      "squawk": "4755",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
