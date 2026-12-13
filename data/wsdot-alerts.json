@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T15:46:01.0005926+00:00",
+  "updated": "2026-12-13T15:56:10.3375344+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -631,6 +631,27 @@
       "start": "2026-04-03T13:36:00.0000000+00:00",
       "end": "2026-12-31T16:00:00.0000000+00:00",
       "updated": "2026-04-03T13:43:00.9300000+00:00"
+    },
+    {
+      "id": 730661,
+      "kind": "collision",
+      "category": "Collision",
+      "priority": "Highest",
+      "headline": "Collision on US 101 southbound at milepost 76.1 near Artic North City Limits beginning at 7:46 am on December 13, 2026 until further notice. The roadway is partially blocked.",
+      "description": "",
+      "link": null,
+      "road": "101",
+      "roadLabel": "US 101",
+      "direction": "S",
+      "milepost": 76.1,
+      "lat": 46.906211751,
+      "lon": -123.717575804,
+      "lat2": 0,
+      "lon2": 0,
+      "county": "Grays Harbor",
+      "start": "2026-12-13T15:46:00.0000000+00:00",
+      "end": null,
+      "updated": "2026-12-13T15:51:50.3470000+00:00"
     },
     {
       "id": 698910,
