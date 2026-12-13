@@ -331,7 +331,8 @@
     "Cessna 172N Skyhawk": "2026-12-12T19:55:59.3184589+00:00",
     "Beech Bonanza A36TC": "2026-12-12T20:15:59.1067877+00:00",
     "Piper PA-44 180 Seminole": "2026-12-12T21:16:12.9971333+00:00",
-    "Piper PA-34 220T Seneca IV": "2026-12-12T21:46:05.4002744+00:00"
+    "Piper PA-34 220T Seneca IV": "2026-12-12T21:46:05.4002744+00:00",
+    "Lockheed KC-130J Hercules": "2026-12-13T02:56:08.9787252+00:00"
   },
   "candidates": [
     {
@@ -20115,7 +20116,91 @@
       "date": "7 January 2008",
       "caption": "[Canon 300D]",
       "found": "2026-12-12T21:46:05.4002744+00:00"
+    },
+    {
+      "model": "Lockheed KC-130J Hercules",
+      "file": "File:20190327 KC-130J Tail 167111 Kadena AB-11.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:20190327_KC-130J_Tail_167111_Kadena_AB-11.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/20190327_KC-130J_Tail_167111_Kadena_AB-11.jpg/960px-20190327_KC-130J_Tail_167111_Kadena_AB-11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Balon Greyjoy",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "2019-03-27 16:56:56",
+      "caption": "A United States Marine Corps Lockheed Martin KC-130J, tail 16-7111, on final approach at Kadena Air Base in Okinawa, Japan.",
+      "found": "2026-12-13T02:56:08.9787252+00:00"
+    },
+    {
+      "model": "Lockheed KC-130J Hercules",
+      "file": "File:20190327 KC-130J Tail 167111 Kadena AB-17.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:20190327_KC-130J_Tail_167111_Kadena_AB-17.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/20190327_KC-130J_Tail_167111_Kadena_AB-17.jpg/960px-20190327_KC-130J_Tail_167111_Kadena_AB-17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Balon Greyjoy",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "2019-03-27 16:56:58",
+      "caption": "A United States Marine Corps Lockheed Martin KC-130J, tail 16-7111, on final approach at Kadena Air Base in Okinawa, Japan.",
+      "found": "2026-12-13T02:56:08.9787252+00:00"
+    },
+    {
+      "model": "Lockheed KC-130J Hercules",
+      "file": "File:20190327 KC-130J Tail 167111 Kadena AB-21.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:20190327_KC-130J_Tail_167111_Kadena_AB-21.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/20190327_KC-130J_Tail_167111_Kadena_AB-21.jpg/960px-20190327_KC-130J_Tail_167111_Kadena_AB-21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Balon Greyjoy",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "2019-03-27 16:56:59",
+      "caption": "A United States Marine Corps Lockheed Martin KC-130J, tail 16-7111, on final approach at Kadena Air Base in Okinawa, Japan.",
+      "found": "2026-12-13T02:56:08.9787252+00:00"
+    },
+    {
+      "model": "Lockheed KC-130J Hercules",
+      "file": "File:20190327 KC-130J Tail 167111 Kadena AB-31.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:20190327_KC-130J_Tail_167111_Kadena_AB-31.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/20190327_KC-130J_Tail_167111_Kadena_AB-31.jpg/960px-20190327_KC-130J_Tail_167111_Kadena_AB-31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Balon Greyjoy",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "2019-03-27 16:57:02",
+      "caption": "A United States Marine Corps Lockheed Martin KC-130J, tail 16-7111, on final approach at Kadena Air Base in Okinawa, Japan.",
+      "found": "2026-12-13T02:56:08.9787252+00:00"
+    },
+    {
+      "model": "Lockheed KC-130J Hercules",
+      "file": "File:20190327 KC-130J Tail 167111 Kadena AB-37.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:20190327_KC-130J_Tail_167111_Kadena_AB-37.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/20190327_KC-130J_Tail_167111_Kadena_AB-37.jpg/960px-20190327_KC-130J_Tail_167111_Kadena_AB-37.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Balon Greyjoy",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "2019-03-27 16:57:06",
+      "caption": "A United States Marine Corps Lockheed Martin KC-130J, tail 16-7111, on final approach at Kadena Air Base in Okinawa, Japan.",
+      "found": "2026-12-13T02:56:08.9787252+00:00"
+    },
+    {
+      "model": "Lockheed KC-130J Hercules",
+      "file": "File:20190327 KC-130J Tail 167111 Kadena AB-7.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:20190327_KC-130J_Tail_167111_Kadena_AB-7.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/20190327_KC-130J_Tail_167111_Kadena_AB-7.jpg/960px-20190327_KC-130J_Tail_167111_Kadena_AB-7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Balon Greyjoy",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "2019-03-27 16:56:56",
+      "caption": "A United States Marine Corps Lockheed Martin KC-130J, tail 16-7111, on final approach at Kadena Air Base in Okinawa, Japan.",
+      "found": "2026-12-13T02:56:08.9787252+00:00"
     }
   ],
-  "updated": "2026-12-13T02:46:04.8184771+00:00"
+  "updated": "2026-12-13T02:56:08.9787252+00:00"
 }
