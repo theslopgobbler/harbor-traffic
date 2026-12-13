@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T18:19:10.6205835+00:00",
+  "updated": "2026-12-13T18:26:05.4473276+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,12 +8,12 @@
       "reg": "N55MM",
       "type": "S22T",
       "cat": "A1",
-      "alt": 3575,
-      "gs": 150.3,
-      "track": 25.2,
-      "rate": -512,
-      "lat": 47.28658,
-      "lon": -122.92815,
+      "alt": 1325,
+      "gs": 112.0,
+      "track": 52.62,
+      "rate": 1600,
+      "lat": 47.48999,
+      "lon": -122.76229,
       "squawk": "4712",
       "emergency": "none",
       "mil": false
