@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-13T02:36:03.4168895+00:00",
+  "updated": "2026-12-13T02:46:04.8184771+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "a2421b",
+      "flight": "N2446X",
+      "reg": "N2446X",
+      "type": "C206",
+      "cat": "A1",
+      "alt": 2000,
+      "gs": 122.3,
+      "track": 45.99,
+      "rate": 506,
+      "lat": 47.03512,
+      "lon": -122.83701,
+      "squawk": "5523",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
