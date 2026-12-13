@@ -696,7 +696,8 @@
     "366999884": "2026-12-12T21:16:12.9971333+00:00",
     "367816000": "2026-12-13T00:30:06.7661211+00:00",
     "248530000": "2026-12-13T04:25:59.504683+00:00",
-    "352006043": "2026-12-13T08:36:03.3408786+00:00"
+    "352006043": "2026-12-13T08:36:03.3408786+00:00",
+    "353446000": "2026-12-13T08:56:05.6829272+00:00"
   },
   "candidates": [
     {
@@ -8273,7 +8274,127 @@
       "date": "1 July 2022 (according to Exif data)",
       "caption": "MV TAC Imola at anchor in the Chesapeake Bay on 1 JUL 2022",
       "found": "2026-12-11T08:16:03.6777111+00:00"
+    },
+    {
+      "mmsi": "353446000",
+      "ship": "BALTIC ACE",
+      "file": "File:Baltic Ace - Nassau IMO 9386213.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Baltic_Ace_-_Nassau_IMO_9386213.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Baltic_Ace_-_Nassau_IMO_9386213.jpg/1280px-Baltic_Ace_-_Nassau_IMO_9386213.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 930,
+      "author": "Joost J. Bakker from IJmuiden",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2009-10-14 18:16",
+      "caption": "Finnhawk - Helsinki IMO 9207895 build 2001",
+      "found": "2026-12-13T08:56:05.6829272+00:00"
+    },
+    {
+      "mmsi": "353446000",
+      "ship": "BALTIC ACE",
+      "file": "File:Baltic Ace 2007-09-09 (1).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Baltic_Ace_2007-09-09_(1).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Baltic_Ace_2007-09-09_%281%29.jpg/1280px-Baltic_Ace_2007-09-09_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 960,
+      "author": "Garitzko",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "2007-09-09",
+      "caption": "The car carrier Baltic Ace in the port of Bremerhaven, Germany",
+      "found": "2026-12-13T08:56:05.6829272+00:00"
+    },
+    {
+      "mmsi": "353446000",
+      "ship": "BALTIC ACE",
+      "file": "File:Baltic Ace 2007-09-09 (2).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Baltic_Ace_2007-09-09_(2).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Baltic_Ace_2007-09-09_%282%29.jpg/1280px-Baltic_Ace_2007-09-09_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 960,
+      "author": "Garitzko",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "2007-09-09",
+      "caption": "The car carrier Baltic Ace in the port of Bremerhaven, Germany",
+      "found": "2026-12-13T08:56:05.6829272+00:00"
+    },
+    {
+      "mmsi": "353446000",
+      "ship": "BALTIC ACE",
+      "file": "File:Baltic Ace 2007-09-09 (3).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Baltic_Ace_2007-09-09_(3).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Baltic_Ace_2007-09-09_%283%29.jpg/1280px-Baltic_Ace_2007-09-09_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 960,
+      "author": "Garitzko",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "2007-09-09",
+      "caption": "The car carrier Baltic Ace in the port of Bremerhaven, Germany",
+      "found": "2026-12-13T08:56:05.6829272+00:00"
+    },
+    {
+      "mmsi": "353446000",
+      "ship": "BALTIC ACE",
+      "file": "File:Baltic Ace 2007-09-09 (4).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Baltic_Ace_2007-09-09_(4).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Baltic_Ace_2007-09-09_%284%29.jpg/1280px-Baltic_Ace_2007-09-09_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 960,
+      "author": "Garitzko",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "2007-09-09",
+      "caption": "The car carrier Baltic Ace in the port of Bremerhaven, Germany",
+      "found": "2026-12-13T08:56:05.6829272+00:00"
+    },
+    {
+      "mmsi": "353446000",
+      "ship": "BALTIC ACE",
+      "file": "File:Baltic Ace 2007-09-09 (5).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Baltic_Ace_2007-09-09_(5).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Baltic_Ace_2007-09-09_%285%29.jpg/1280px-Baltic_Ace_2007-09-09_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 960,
+      "author": "Garitzko",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "2007-09-09",
+      "caption": "The car carrier Baltic Ace in the port of Bremerhaven, Germany",
+      "found": "2026-12-13T08:56:05.6829272+00:00"
+    },
+    {
+      "mmsi": "353446000",
+      "ship": "BALTIC ACE",
+      "file": "File:Baltic Ace 2007-09-09 (6).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Baltic_Ace_2007-09-09_(6).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Baltic_Ace_2007-09-09_%286%29.jpg/1280px-Baltic_Ace_2007-09-09_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 960,
+      "author": "Garitzko",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "2007-09-09",
+      "caption": "The car carrier Baltic Ace in the port of Bremerhaven, Germany",
+      "found": "2026-12-13T08:56:05.6829272+00:00"
+    },
+    {
+      "mmsi": "353446000",
+      "ship": "BALTIC ACE",
+      "file": "File:Car carrier Baltic Ace.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Car_carrier_Baltic_Ace.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/90/Car_carrier_Baltic_Ace.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 1280,
+      "h": 960,
+      "author": "Garitzko",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "2007-09-09",
+      "caption": "The car carrier \"Baltic Ace\" in the port of Bremerhaven, Germany",
+      "found": "2026-12-13T08:56:05.6829272+00:00"
     }
   ],
-  "updated": "2026-12-13T08:46:09.0840144+00:00"
+  "updated": "2026-12-13T08:56:05.6829272+00:00"
 }
