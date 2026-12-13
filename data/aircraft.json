@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-13T17:06:02.7977767+00:00",
+  "updated": "2026-12-13T17:16:02.7229960+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "a9a518",
+      "flight": "N720RW",
+      "reg": "N720RW",
+      "type": "C56X",
+      "cat": "A2",
+      "alt": 4775,
+      "gs": 269.5,
+      "track": 22.47,
+      "rate": 72,
+      "lat": 47.18463,
+      "lon": -122.75484,
+      "squawk": "6757",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
