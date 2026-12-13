@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-13T01:16:05.5384627+00:00",
+  "updated": "2026-12-13T01:26:04.1494667+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "a599a5",
+      "flight": "N460AK",
+      "reg": "N460AK",
+      "type": "GLF4",
+      "cat": "A2",
+      "alt": 6875,
+      "gs": 254.8,
+      "track": 168.91,
+      "rate": 1572,
+      "lat": 47.36852,
+      "lon": -122.81616,
+      "squawk": "3534",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
