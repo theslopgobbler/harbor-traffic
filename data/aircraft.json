@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-13T07:16:03.1485962+00:00",
+  "updated": "2026-12-13T07:26:04.0932453+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "a06bb6",
+      "flight": "N126TS",
+      "reg": "N126TS",
+      "type": "PC12",
+      "cat": "A1",
+      "alt": 7650,
+      "gs": 202.2,
+      "track": 205.17,
+      "rate": 0,
+      "lat": 46.92334,
+      "lon": -122.90426,
+      "squawk": "4645",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
