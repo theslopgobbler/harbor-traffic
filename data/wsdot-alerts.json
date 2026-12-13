@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T11:26:04.2866402+00:00",
+  "updated": "2026-12-13T11:36:02.3650869+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -631,6 +631,27 @@
       "start": "2026-04-03T13:36:00.0000000+00:00",
       "end": "2026-12-31T16:00:00.0000000+00:00",
       "updated": "2026-04-03T13:43:00.9300000+00:00"
+    },
+    {
+      "id": 730651,
+      "kind": "collision",
+      "category": "Collision",
+      "priority": "Highest",
+      "headline": "Collision on US 101 southbound at milepost 362.83 near Mud Bay beginning at 3:30 am on December 13, 2026 until further notice. The left lane is blocked.",
+      "description": "",
+      "link": null,
+      "road": "101",
+      "roadLabel": "US 101",
+      "direction": "S",
+      "milepost": 362.83,
+      "lat": 47.045161098,
+      "lon": -122.99082295,
+      "lat2": 0,
+      "lon2": 0,
+      "county": "Thurston",
+      "start": "2026-12-13T11:30:00.0000000+00:00",
+      "end": null,
+      "updated": "2026-12-13T11:32:50.5930000+00:00"
     },
     {
       "id": 698910,
