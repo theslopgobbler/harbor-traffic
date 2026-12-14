@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T15:46:08.3028754+00:00",
+  "updated": "2026-12-14T15:56:10.1316137+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -9,28 +9,12 @@
       "type": "B429",
       "cat": "A7",
       "alt": 3750,
-      "gs": 176.0,
-      "track": 36.22,
+      "gs": 165.0,
+      "track": 1.39,
       "rate": 0,
-      "lat": 47.31537,
-      "lon": -122.97286,
+      "lat": 47.76764,
+      "lon": -122.7429,
       "squawk": "4647",
-      "emergency": "none",
-      "mil": false
-    },
-    {
-      "hex": "a49f4f",
-      "flight": "N3971K",
-      "reg": "N3971K",
-      "type": "P28A",
-      "cat": "A1",
-      "alt": 3750,
-      "gs": 113.4,
-      "track": 300.18,
-      "rate": null,
-      "lat": 47.90904,
-      "lon": -122.82674,
-      "squawk": "1200",
       "emergency": "none",
       "mil": false
     }
