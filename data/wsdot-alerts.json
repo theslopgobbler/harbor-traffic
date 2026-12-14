@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T16:06:17.8046557+00:00",
+  "updated": "2026-12-14T16:16:09.7435367+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -1405,6 +1405,27 @@
       "start": "2026-04-03T13:36:00.0000000+00:00",
       "end": "2026-12-31T16:00:00.0000000+00:00",
       "updated": "2026-04-03T13:43:00.9300000+00:00"
+    },
+    {
+      "id": 730745,
+      "kind": "work",
+      "category": "Road work",
+      "priority": "High",
+      "headline": "Road work on US 12 both directions at milepost 15.41 near Satsop River beginning at 8:08 am on December 14, 2026 until about 3:00 pm.",
+      "description": "",
+      "link": null,
+      "road": "012",
+      "roadLabel": "US 12",
+      "direction": "B",
+      "milepost": 15.41,
+      "lat": 46.997632343,
+      "lon": -123.501625927,
+      "lat2": 0,
+      "lon2": 0,
+      "county": "Grays Harbor",
+      "start": "2026-12-14T16:08:00.0000000+00:00",
+      "end": "2026-12-14T23:00:00.0000000+00:00",
+      "updated": "2026-12-14T16:10:10.3670000+00:00"
     },
     {
       "id": 698910,
