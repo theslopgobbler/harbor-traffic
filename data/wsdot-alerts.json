@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T17:26:09.0390666+00:00",
+  "updated": "2026-12-14T17:36:08.0953708+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -1386,27 +1386,6 @@
       ]
     },
     {
-      "id": 692593,
-      "kind": "work",
-      "category": "Maintenance",
-      "priority": "High",
-      "headline": "Reduced speeds and one-way alternating traffic controlled by a signal is in place until further notice on US 101 near Cedar Creek at milepost 165.",
-      "description": "",
-      "link": null,
-      "road": "101",
-      "roadLabel": "US 101",
-      "direction": "B",
-      "milepost": 164.95,
-      "lat": 47.710427666,
-      "lon": -124.410772805,
-      "lat2": 0,
-      "lon2": 0,
-      "county": null,
-      "start": "2026-04-03T13:36:00.0000000+00:00",
-      "end": "2026-12-31T16:00:00.0000000+00:00",
-      "updated": "2026-04-03T13:43:00.9300000+00:00"
-    },
-    {
       "id": 730745,
       "kind": "work",
       "category": "Road work",
@@ -1426,6 +1405,27 @@
       "start": "2026-12-14T16:08:00.0000000+00:00",
       "end": "2026-12-14T23:00:00.0000000+00:00",
       "updated": "2026-12-14T16:10:10.3670000+00:00"
+    },
+    {
+      "id": 692593,
+      "kind": "work",
+      "category": "Maintenance",
+      "priority": "High",
+      "headline": "Reduced speeds and one-way alternating traffic controlled by a signal is in place until further notice on US 101 near Cedar Creek at milepost 165.",
+      "description": "",
+      "link": null,
+      "road": "101",
+      "roadLabel": "US 101",
+      "direction": "B",
+      "milepost": 164.95,
+      "lat": 47.710427666,
+      "lon": -124.410772805,
+      "lat2": 0,
+      "lon2": 0,
+      "county": null,
+      "start": "2026-04-03T13:36:00.0000000+00:00",
+      "end": "2026-12-31T16:00:00.0000000+00:00",
+      "updated": "2026-04-03T13:43:00.9300000+00:00"
     },
     {
       "id": 698910,
@@ -1489,6 +1489,27 @@
       "start": "2025-01-13T18:36:00.0000000+00:00",
       "end": "2026-12-31T18:36:00.0000000+00:00",
       "updated": "2025-01-13T18:39:15.4830000+00:00"
+    },
+    {
+      "id": 730766,
+      "kind": "work",
+      "category": "Road work",
+      "priority": "High",
+      "headline": "Road work on SR 507 both directions at milepost 16.77 near Old Military Rd SE beginning at 9:28 am on December 14, 2026 until about 5:00 pm.",
+      "description": "",
+      "link": null,
+      "road": "507",
+      "roadLabel": "SR 507",
+      "direction": "B",
+      "milepost": 16.77,
+      "lat": 46.858940794,
+      "lon": -122.803574506,
+      "lat2": 0,
+      "lon2": 0,
+      "county": "Thurston",
+      "start": "2026-12-14T17:28:00.0000000+00:00",
+      "end": "2026-12-15T01:00:00.0000000+00:00",
+      "updated": "2026-12-14T17:30:22.7100000+00:00"
     },
     {
       "id": 584226,
