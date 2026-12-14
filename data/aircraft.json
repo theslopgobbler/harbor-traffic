@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T16:46:10.9352847+00:00",
+  "updated": "2026-12-14T16:56:16.8972589+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -9,11 +9,11 @@
       "type": "C182",
       "cat": "A1",
       "alt": 3750,
-      "gs": 94.2,
-      "track": 232.77,
-      "rate": -128,
-      "lat": 47.08978,
-      "lon": -123.55196,
+      "gs": 123.2,
+      "track": 125.75,
+      "rate": -64,
+      "lat": 46.98985,
+      "lon": -123.18572,
       "squawk": "4732",
       "emergency": "none",
       "mil": false
@@ -24,12 +24,12 @@
       "reg": "N756EM",
       "type": "C82R",
       "cat": "A1",
-      "alt": 6800,
-      "gs": 128.4,
-      "track": 198.15,
-      "rate": 0,
-      "lat": 46.93485,
-      "lon": -122.91891,
+      "alt": 6700,
+      "gs": 132.2,
+      "track": 194.46,
+      "rate": -64,
+      "lat": 46.56143,
+      "lon": -123.05732,
       "squawk": "4627",
       "emergency": "none",
       "mil": false
