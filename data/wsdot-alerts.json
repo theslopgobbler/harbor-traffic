@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T22:26:09.8511994+00:00",
+  "updated": "2026-12-14T22:36:09.4249510+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -390,27 +390,6 @@
       ]
     },
     {
-      "id": 631745,
-      "kind": "work",
-      "category": "Maintenance",
-      "priority": "Medium",
-      "headline": "The climbing lane on northbound US 101 approaching Cosi Hill is closed.",
-      "description": "",
-      "link": null,
-      "road": "101",
-      "roadLabel": "US 101",
-      "direction": "N",
-      "milepost": 77.3,
-      "lat": 46.922830762,
-      "lon": -123.718605673,
-      "lat2": 0,
-      "lon2": 0,
-      "county": null,
-      "start": "2025-01-13T18:36:00.0000000+00:00",
-      "end": "2026-12-31T18:36:00.0000000+00:00",
-      "updated": "2025-01-13T18:39:15.4830000+00:00"
-    },
-    {
       "id": 729387,
       "kind": "work",
       "category": "Maintenance",
@@ -430,6 +409,27 @@
       "start": "2026-12-13T08:05:00.0000000+00:00",
       "end": "2026-12-20T00:30:00.0000000+00:00",
       "updated": "2026-12-10T20:15:36.0200000+00:00"
+    },
+    {
+      "id": 631745,
+      "kind": "work",
+      "category": "Maintenance",
+      "priority": "Medium",
+      "headline": "The climbing lane on northbound US 101 approaching Cosi Hill is closed.",
+      "description": "",
+      "link": null,
+      "road": "101",
+      "roadLabel": "US 101",
+      "direction": "N",
+      "milepost": 77.3,
+      "lat": 46.922830762,
+      "lon": -123.718605673,
+      "lat2": 0,
+      "lon2": 0,
+      "county": null,
+      "start": "2025-01-13T18:36:00.0000000+00:00",
+      "end": "2026-12-31T18:36:00.0000000+00:00",
+      "updated": "2025-01-13T18:39:15.4830000+00:00"
     },
     {
       "id": 730434,
@@ -1470,27 +1470,6 @@
       "updated": "2026-10-27T17:29:08.9430000+00:00"
     },
     {
-      "id": 730776,
-      "kind": "work",
-      "category": "Road work",
-      "priority": "High",
-      "headline": "Road work on US 101 both directions at milepost 185.65 near Bogachiel River beginning at 10:31 am on December 14, 2026 until about 3:30 pm.",
-      "description": "",
-      "link": null,
-      "road": "101",
-      "roadLabel": "US 101",
-      "direction": "B",
-      "milepost": 185.65,
-      "lat": 47.894591817,
-      "lon": -124.357377245,
-      "lat2": 0,
-      "lon2": 0,
-      "county": "Clallam",
-      "start": "2026-12-14T18:31:00.0000000+00:00",
-      "end": "2026-12-14T23:30:00.0000000+00:00",
-      "updated": "2026-12-14T18:36:05.4270000+00:00"
-    },
-    {
       "id": 698912,
       "kind": "work",
       "category": "Construction",
@@ -1552,6 +1531,61 @@
       "start": "2026-12-14T17:28:00.0000000+00:00",
       "end": "2026-12-15T01:00:00.0000000+00:00",
       "updated": "2026-12-14T17:30:22.7100000+00:00"
+    },
+    {
+      "id": 730776,
+      "kind": "work",
+      "category": "Road work",
+      "priority": "High",
+      "headline": "Road work on US 101 both directions from milepost 184.5 near Jefferson/Clallam County Line to milepost 184.8 near Kallman Rd beginning at 10:31 am on December 14, 2026 until about 3:30 pm on December 15, 2026.",
+      "description": "",
+      "link": null,
+      "road": "101",
+      "roadLabel": "US 101",
+      "direction": "B",
+      "milepost": 184.5,
+      "lat": 47.879744939,
+      "lon": -124.350752575,
+      "lat2": 47.883526302,
+      "lon2": -124.353839782,
+      "county": "Clallam",
+      "start": "2026-12-14T18:31:00.0000000+00:00",
+      "end": "2026-12-15T23:30:00.0000000+00:00",
+      "updated": "2026-12-14T22:34:12.4170000+00:00",
+      "path": [
+        [
+          -124.35073,
+          47.87973
+        ],
+        [
+          -124.35156,
+          47.88062
+        ],
+        [
+          -124.3517,
+          47.88084
+        ],
+        [
+          -124.35189,
+          47.88102
+        ],
+        [
+          -124.35229,
+          47.8815
+        ],
+        [
+          -124.35237,
+          47.88162
+        ],
+        [
+          -124.35382,
+          47.88349
+        ],
+        [
+          -124.35382,
+          47.88349
+        ]
+      ]
     },
     {
       "id": 730768,
