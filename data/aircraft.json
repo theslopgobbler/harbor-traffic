@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-14T08:36:09.5181400+00:00",
+  "updated": "2026-12-14T08:46:05.9712593+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
-      "hex": "89916d",
-      "flight": "CAL021",
-      "reg": "B-18916",
-      "type": "A359",
+      "hex": "899097",
+      "flight": "EVA025",
+      "reg": "B-17807",
+      "type": "B78X",
       "cat": "A5",
-      "alt": 14625,
-      "gs": 354.4,
-      "track": 318.89,
-      "rate": 1920,
-      "lat": 47.60385,
-      "lon": -122.86264,
-      "squawk": "6665",
+      "alt": 13725,
+      "gs": 291.2,
+      "track": 318.76,
+      "rate": 2102,
+      "lat": 47.51857,
+      "lon": -122.7525,
+      "squawk": "6651",
       "emergency": "none",
       "mil": false
     }
