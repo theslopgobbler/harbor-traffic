@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T03:16:07.6313187+00:00",
+  "updated": "2026-12-14T03:26:10.4563534+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -1081,27 +1081,6 @@
       "start": "2025-01-13T18:36:00.0000000+00:00",
       "end": "2026-12-31T18:36:00.0000000+00:00",
       "updated": "2025-01-13T18:39:15.4830000+00:00"
-    },
-    {
-      "id": 730700,
-      "kind": "collision",
-      "category": "Collision",
-      "priority": "Highest",
-      "headline": "Collision on I-5 southbound at milepost 105 near Capitol Blvd SE beginning at 5:12 pm on December 13, 2026 until further notice. The ramp to exit 105 is blocked.",
-      "description": "",
-      "link": null,
-      "road": "005",
-      "roadLabel": "I-5",
-      "direction": "S",
-      "milepost": 105.0,
-      "lat": 47.028045475,
-      "lon": -122.895866526,
-      "lat2": 0,
-      "lon2": 0,
-      "county": "Thurston",
-      "start": "2026-12-14T01:12:00.0000000+00:00",
-      "end": null,
-      "updated": "2026-12-14T01:19:26.6830000+00:00"
     },
     {
       "id": 584226,
