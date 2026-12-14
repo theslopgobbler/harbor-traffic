@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T20:36:10.6564738+00:00",
+  "updated": "2026-12-14T20:46:11.9099783+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -1449,27 +1449,6 @@
       "updated": "2026-12-14T16:10:10.3670000+00:00"
     },
     {
-      "id": 730776,
-      "kind": "work",
-      "category": "Road work",
-      "priority": "High",
-      "headline": "Road work on US 101 both directions at milepost 185.65 near Bogachiel River beginning at 10:31 am on December 14, 2026 until about 3:30 pm.",
-      "description": "",
-      "link": null,
-      "road": "101",
-      "roadLabel": "US 101",
-      "direction": "B",
-      "milepost": 185.65,
-      "lat": 47.894591817,
-      "lon": -124.357377245,
-      "lat2": 0,
-      "lon2": 0,
-      "county": "Clallam",
-      "start": "2026-12-14T18:31:00.0000000+00:00",
-      "end": "2026-12-14T23:30:00.0000000+00:00",
-      "updated": "2026-12-14T18:36:05.4270000+00:00"
-    },
-    {
       "id": 698910,
       "kind": "work",
       "category": "Construction",
@@ -1489,6 +1468,27 @@
       "start": "2026-05-20T20:40:00.0000000+00:00",
       "end": "2026-12-31T21:40:00.0000000+00:00",
       "updated": "2026-10-27T17:29:08.9430000+00:00"
+    },
+    {
+      "id": 730776,
+      "kind": "work",
+      "category": "Road work",
+      "priority": "High",
+      "headline": "Road work on US 101 both directions at milepost 185.65 near Bogachiel River beginning at 10:31 am on December 14, 2026 until about 3:30 pm.",
+      "description": "",
+      "link": null,
+      "road": "101",
+      "roadLabel": "US 101",
+      "direction": "B",
+      "milepost": 185.65,
+      "lat": 47.894591817,
+      "lon": -124.357377245,
+      "lat2": 0,
+      "lon2": 0,
+      "county": "Clallam",
+      "start": "2026-12-14T18:31:00.0000000+00:00",
+      "end": "2026-12-14T23:30:00.0000000+00:00",
+      "updated": "2026-12-14T18:36:05.4270000+00:00"
     },
     {
       "id": 698912,
