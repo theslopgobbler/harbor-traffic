@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-14T21:56:08.6344217+00:00",
+  "updated": "2026-12-14T22:06:13.1707927+00:00",
   "buoy": {
     "station": "46211",
     "name": "Grays Harbor buoy",
-    "time": "2026-12-14T20:56:00.0000000+00:00",
+    "time": "2026-12-14T21:26:00.0000000+00:00",
     "waveFt": 10.5,
-    "periodS": 13.0,
-    "dirDeg": 281.0,
+    "periodS": 11.0,
+    "dirDeg": 279.0,
     "waterF": 54.5
   },
   "bar": {
@@ -36,16 +36,16 @@
       "headline": "Gale Warning issued December 14 at 1:40PM PST until December 14 at 10:00PM PST by NWS Seattle WA"
     },
     {
-      "event": "Hazardous Seas Warning",
-      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm",
-      "ends": "2026-12-16T00:00:00+00:00",
-      "headline": "Hazardous Seas Warning issued December 14 at 12:54PM PST until December 15 at 4:00PM PST by NWS Portland OR"
-    },
-    {
       "event": "Small Craft Advisory",
       "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm",
       "ends": "2026-12-15T00:00:00+00:00",
       "headline": "Small Craft Advisory issued December 14 at 12:54PM PST until December 14 at 4:00PM PST by NWS Portland OR"
+    },
+    {
+      "event": "Hazardous Seas Warning",
+      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm",
+      "ends": "2026-12-16T00:00:00+00:00",
+      "headline": "Hazardous Seas Warning issued December 14 at 12:54PM PST until December 15 at 4:00PM PST by NWS Portland OR"
     },
     {
       "event": "Gale Warning",
