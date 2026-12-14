@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-14T13:36:14.4599235+00:00",
+  "updated": "2026-12-14T13:46:14.9458487+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "a6e720",
-      "flight": "DAL440",
-      "reg": "N544DN",
-      "type": "A21N",
-      "cat": "A3",
-      "alt": 11375,
-      "gs": 362.1,
-      "track": 39.85,
-      "rate": -1600,
-      "lat": 47.06772,
-      "lon": -123.06995,
-      "squawk": "2651",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
