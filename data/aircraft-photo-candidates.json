@@ -7,8 +7,8 @@
     "Eurocopter EC135 T2": "2026-12-15T07:56:05.5652011+00:00",
     "Boeing 737NG 790/W": "2026-12-15T12:56:08.2925807+00:00",
     "Bell 206B Jet Ranger III": "2026-12-15T16:56:05.792758+00:00",
-    "Robinson R22 Beta II": "2026-10-16T17:15:12.4074526+00:00",
-    "Cessna Citation CJ3+": "2026-10-16T17:15:12.4074526+00:00",
+    "Robinson R22 Beta II": "2026-12-15T17:16:20.8891616+00:00",
+    "Cessna Citation CJ3+": "2026-12-15T17:16:20.8891616+00:00",
     "Boeing 737NG 990ER/W": "2026-10-16T17:46:46.335945+00:00",
     "Eurocopter EC135 T2+": "2026-10-16T18:10:30.0956807+00:00",
     "Beech King Air A90": "2026-10-16T18:10:30.0956807+00:00",
@@ -20261,7 +20261,49 @@
       "date": "10 June 2006 (according to Exif data)",
       "caption": "Bell 206B Jet Ranger III (UK registration G-MFMF, built 1981) at Filton Airfield, Bristol, England. Used for electricity pylon patrols for Western Power Distribution. Photographed by Adrian Pingstone in June 2006 and ...",
       "found": "2026-12-15T16:56:05.792758+00:00"
+    },
+    {
+      "model": "Cessna Citation CJ3+",
+      "file": "File:Cessna 525B CitationJet CJ3 (cn 640, D-CHAT) 2024-08-25 Andre Gerwing Collection ID 021780.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_525B_CitationJet_CJ3_(cn_640,_D-CHAT)_2024-08-25_Andre_Gerwing_Collection_ID_021780.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Cessna_525B_CitationJet_CJ3_%28cn_640%2C_D-CHAT%29_2024-08-25_Andre_Gerwing_Collection_ID_021780.jpg/960px-Cessna_525B_CitationJet_CJ3_%28cn_640%2C_D-CHAT%29_2024-08-25_Andre_Gerwing_Collection_ID_021780.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "André Gerwing",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-08-25",
+      "caption": "Cessna 525B / CitationJet CJ3+ (c/n 640, D-CHAT) landing at Schönefeld, Flughafen / EDDB (DE), 2024-08-25 - The André Gerwing Collection ID: 021780",
+      "found": "2026-12-15T17:16:20.8891616+00:00"
+    },
+    {
+      "model": "Cessna Citation CJ3+",
+      "file": "File:Cessna Citation CJ3+ N18K at Monmouth Executive Airport, August 2025.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_Citation_CJ3%2B_N18K_at_Monmouth_Executive_Airport,_August_2025.png",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Cessna_Citation_CJ3%2B_N18K_at_Monmouth_Executive_Airport%2C_August_2025.png/960px-Cessna_Citation_CJ3%2B_N18K_at_Monmouth_Executive_Airport%2C_August_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 540,
+      "author": "Szeremeta",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "date": "2025-08-28",
+      "caption": "Cessna 525B Citation CJ3+ registered N18K (built 2023) taxiing at Monmouth Executive Airport (KBLM) in Wall Township, Monmouth County, New Jersey, on 28 August 2025.",
+      "found": "2026-12-15T17:16:20.8891616+00:00"
+    },
+    {
+      "model": "Cessna Citation CJ3+",
+      "file": "File:N264CE Cessna 525B Citation CJ3+ 3.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:N264CE_Cessna_525B_Citation_CJ3%2B_3.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/N264CE_Cessna_525B_Citation_CJ3%2B_3.jpg/960px-N264CE_Cessna_525B_Citation_CJ3%2B_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 535,
+      "author": "Kakoula10",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2023-06-12 19:20:57",
+      "caption": "Cessna 525 Citation immatriculé N264CE en attente de décollage, à l'aérodrome d'Aubenas Ardèche Méridionale, le 12 juin 2023.",
+      "found": "2026-12-15T17:16:20.8891616+00:00"
     }
   ],
-  "updated": "2026-12-15T17:06:12.1499657+00:00"
+  "updated": "2026-12-15T17:16:20.8891616+00:00"
 }
