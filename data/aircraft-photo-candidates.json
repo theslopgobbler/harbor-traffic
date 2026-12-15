@@ -15,7 +15,7 @@
     "Robinson R44 Raven": "2026-12-15T18:56:08.1660108+00:00",
     "Boeing-Vertol CH-47F Chinook": "2026-12-15T18:56:08.1660108+00:00",
     "Cessna 208 B": "2026-12-15T19:36:13.9104736+00:00",
-    "Airbus Helicopters Squirrel AS.350 B3e": "2026-12-15T19:56:15.3595630+00:00",
+    "Airbus Helicopters Squirrel AS.350 B3e": "2026-12-15T19:56:15.359563+00:00",
     "Boeing C-17A Globemaster III": "2026-10-16T21:13:13.6448289+00:00",
     "Robinson R66 Turbine": "2026-10-16T21:46:27.9966833+00:00",
     "Bell 206B Jet Ranger II": "2026-10-16T22:46:58.2531962+00:00",
@@ -346,7 +346,8 @@
     "Cessna 152": "2026-12-15T19:26:15.1983998+00:00",
     "Piper PA-31-350": "2026-12-15T19:36:13.9104736+00:00",
     "William M Oprendek PITTS S1S": "2026-12-15T19:46:09.0964681+00:00",
-    "Piper PA-46 JetPROP": "2026-12-15T19:56:15.3595630+00:00"
+    "Piper PA-46 JetPROP": "2026-12-15T19:56:15.359563+00:00",
+    "Van'S RV-6A": "2026-12-15T20:06:18.0016622+00:00"
   },
   "candidates": [
     {
@@ -20816,7 +20817,91 @@
       "date": "2023-12-06 08:47:19",
       "caption": "The Cessna 208 Caravan VH-UOZ heading north over Cockburn Sound after having landed and taken off again in Mangles Bay, Rockingham, Western Australia.",
       "found": "2026-12-15T19:36:13.9104736+00:00"
+    },
+    {
+      "model": "Van'S RV-6A",
+      "file": "File:Van's RV-6A (N18AZ, cn 20524) (4-10-2024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Van%27s_RV-6A_(N18AZ,_cn_20524)_(4-10-2024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Van%27s_RV-6A_%28N18AZ%2C_cn_20524%29_%284-10-2024%29.jpg/960px-Van%27s_RV-6A_%28N18AZ%2C_cn_20524%29_%284-10-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-04-10",
+      "caption": "Van's RV-6A (N18AZ, cn 20524) at 2024 Sun 'n Fun, Lakeland Linder International Airport.",
+      "found": "2026-12-15T20:06:18.0016622+00:00"
+    },
+    {
+      "model": "Van'S RV-6A",
+      "file": "File:Van's RV-6A (N449DA, cn 22124) (4-10-2024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Van%27s_RV-6A_(N449DA,_cn_22124)_(4-10-2024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Van%27s_RV-6A_%28N449DA%2C_cn_22124%29_%284-10-2024%29.jpg/960px-Van%27s_RV-6A_%28N449DA%2C_cn_22124%29_%284-10-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-04-10",
+      "caption": "Van's RV-6A (N449DA, cn 22124) at 2024 Sun 'n Fun, Lakeland Linder International Airport.",
+      "found": "2026-12-15T20:06:18.0016622+00:00"
+    },
+    {
+      "model": "Van'S RV-6A",
+      "file": "File:Van's RV-6A (N710BJ, cn 60062) (4-13-2024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Van%27s_RV-6A_(N710BJ,_cn_60062)_(4-13-2024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Van%27s_RV-6A_%28N710BJ%2C_cn_60062%29_%284-13-2024%29.jpg/960px-Van%27s_RV-6A_%28N710BJ%2C_cn_60062%29_%284-13-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-04-13",
+      "caption": "Van's RV-6A (N710BJ, cn 60062) at 2024 Sun 'n Fun, Lakeland Linder International Airport.",
+      "found": "2026-12-15T20:06:18.0016622+00:00"
+    },
+    {
+      "model": "Van'S RV-6A",
+      "file": "File:Van's RV-6A AN0873104.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Van%27s_RV-6A_AN0873104.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Van%27s_RV-6A_AN0873104.jpg/960px-Van%27s_RV-6A_AN0873104.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 722,
+      "author": "Renato Spilimbergo Carvalho",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "25 June 2005",
+      "caption": "Expo Aero Brasil 2005 [Fuji FinePix S7000]",
+      "found": "2026-12-15T20:06:18.0016622+00:00"
+    },
+    {
+      "model": "Van'S RV-6A",
+      "file": "File:Van's RV-6A AN0873109.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Van%27s_RV-6A_AN0873109.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Van%27s_RV-6A_AN0873109.jpg/960px-Van%27s_RV-6A_AN0873109.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 722,
+      "author": "Renato Spilimbergo Carvalho",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "25 June 2005",
+      "caption": "Expo Aero Brasil 2005 [Fuji FinePix S7000]",
+      "found": "2026-12-15T20:06:18.0016622+00:00"
+    },
+    {
+      "model": "Van'S RV-6A",
+      "file": "File:Van's RV-6A VH-CBO @ Serpentine Airfield.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Van%27s_RV-6A_VH-CBO_@_Serpentine_Airfield.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Van%27s_RV-6A_VH-CBO_%40_Serpentine_Airfield.jpg/960px-Van%27s_RV-6A_VH-CBO_%40_Serpentine_Airfield.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 540,
+      "author": "ZidaneHartono",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2021-10-17 14:03:33",
+      "caption": "A Van's RV-6A registered as VH-CBO, seen at Serpentine Airfield/YSEN.",
+      "found": "2026-12-15T20:06:18.0016622+00:00"
     }
   ],
-  "updated": "2026-12-15T19:56:15.3595630+00:00"
+  "updated": "2026-12-15T20:06:18.0016622+00:00"
 }
