@@ -340,7 +340,8 @@
     "Textron Aviation Citation CJ4 Gen2": "2026-12-15T17:06:12.1499657+00:00",
     "Hamilton Tom GLASAIR": "2026-12-15T18:26:05.8187114+00:00",
     "Cessna 182G": "2026-12-15T18:46:20.1714701+00:00",
-    "Grumman American AA-5B Tiger": "2026-12-15T19:06:19.4559163+00:00"
+    "Grumman American AA-5B Tiger": "2026-12-15T19:06:19.4559163+00:00",
+    "Cessna 182D": "2026-12-15T19:16:11.4950098+00:00"
   },
   "candidates": [
     {
@@ -20446,7 +20447,91 @@
       "date": "1985 ",
       "caption": "",
       "found": "2026-12-15T19:06:19.4559163+00:00"
+    },
+    {
+      "model": "Cessna 182D",
+      "file": "File:Cessna 182D AN0329028.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_182D_AN0329028.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Cessna_182D_AN0329028.jpg/960px-Cessna_182D_AN0329028.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 568,
+      "author": "Alan D R Brown",
+      "license": "GFDL",
+      "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+      "date": "1997 ",
+      "caption": "",
+      "found": "2026-12-15T19:16:11.4950098+00:00"
+    },
+    {
+      "model": "Cessna 182D",
+      "file": "File:Cessna 182D Skylane (HA-TUB) 01.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_182D_Skylane_(HA-TUB)_01.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Cessna_182D_Skylane_%28HA-TUB%29_01.jpg/960px-Cessna_182D_Skylane_%28HA-TUB%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Huhu Uetersen",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2014-11-02",
+      "caption": "Cessna 182D Skylane (HA-TUB) auf dem Flugplatz Uetersen",
+      "found": "2026-12-15T19:16:11.4950098+00:00"
+    },
+    {
+      "model": "Cessna 182D",
+      "file": "File:Cessna 182D Skylane (N8717X, cn 18253117) (4-11-2024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_182D_Skylane_(N8717X,_cn_18253117)_(4-11-2024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Cessna_182D_Skylane_%28N8717X%2C_cn_18253117%29_%284-11-2024%29.jpg/960px-Cessna_182D_Skylane_%28N8717X%2C_cn_18253117%29_%284-11-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-04-11",
+      "caption": "Cessna 182D Skylane N8717X at 2024 Sun 'n Fun, Lakeland Linder International Airport.",
+      "found": "2026-12-15T19:16:11.4950098+00:00"
+    },
+    {
+      "model": "Cessna 182D",
+      "file": "File:Cessna 182D Skylane (N8904X) (26846299671).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_182D_Skylane_(N8904X)_(26846299671).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Cessna_182D_Skylane_%28N8904X%29_%2826846299671%29.jpg/960px-Cessna_182D_Skylane_%28N8904X%29_%2826846299671%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "先従隗始",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "2019-09-20 12:54:08",
+      "caption": "c/n 182-53304. Built 1961. It is now on display at Planes of Fame Air Museum, Chino, California, USA. 20th September 2019",
+      "found": "2026-12-15T19:16:11.4950098+00:00"
+    },
+    {
+      "model": "Cessna 182D",
+      "file": "File:Cessna 182D Skylane (N8904X) (26846299672).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_182D_Skylane_(N8904X)_(26846299672).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Cessna_182D_Skylane_%28N8904X%29_%2826846299672%29.jpg/960px-Cessna_182D_Skylane_%28N8904X%29_%2826846299672%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "先従隗始",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "2019-09-20 12:54:23",
+      "caption": "c/n 182-53304. Built 1961. It is now on display at Planes of Fame Air Museum, Chino, California, USA. 20th September 2019",
+      "found": "2026-12-15T19:16:11.4950098+00:00"
+    },
+    {
+      "model": "Cessna 182D",
+      "file": "File:Cessna 182D Skylane Cockpit.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_182D_Skylane_Cockpit.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Cessna_182D_Skylane_Cockpit.jpg/960px-Cessna_182D_Skylane_Cockpit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 636,
+      "author": "Olga Ernst",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2017-08-27 15:48:29",
+      "caption": "Cockpit of Cessna 182D Skylane",
+      "found": "2026-12-15T19:16:11.4950098+00:00"
     }
   ],
-  "updated": "2026-12-15T19:06:19.4559163+00:00"
+  "updated": "2026-12-15T19:16:11.4950098+00:00"
 }
