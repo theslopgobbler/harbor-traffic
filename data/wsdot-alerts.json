@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T05:06:09.3170807+00:00",
+  "updated": "2026-12-15T05:16:05.6027979+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -1523,27 +1523,6 @@
       "start": "2026-05-20T20:52:00.0000000+00:00",
       "end": "2026-12-31T21:52:00.0000000+00:00",
       "updated": "2026-10-27T17:24:59.6700000+00:00"
-    },
-    {
-      "id": 730861,
-      "kind": "closure",
-      "category": "Trees down",
-      "priority": "Highest",
-      "headline": "Trees down on SR 109 both directions at milepost 10.01 near Gillis Slough beginning at 7:55 pm on December 14, 2026 until further notice. Roadway is fully blocked.",
-      "description": "",
-      "link": null,
-      "road": "109",
-      "roadLabel": "SR 109",
-      "direction": "B",
-      "milepost": 10.01,
-      "lat": 47.047954005,
-      "lon": -124.040067193,
-      "lat2": 0,
-      "lon2": 0,
-      "county": "Grays Harbor",
-      "start": "2026-12-15T03:55:00.0000000+00:00",
-      "end": null,
-      "updated": "2026-12-15T03:56:50.6600000+00:00"
     },
     {
       "id": 631745,
