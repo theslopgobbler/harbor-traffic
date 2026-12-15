@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-15T13:16:16.6309018+00:00",
+  "updated": "2026-12-15T13:26:12.4322003+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "a862e3",
+      "flight": "N64AA",
+      "reg": "N64AA",
+      "type": "P46T",
+      "cat": "A1",
+      "alt": 0,
+      "gs": 0.0,
+      "track": null,
+      "rate": null,
+      "lat": 46.97534,
+      "lon": -122.89881,
+      "squawk": "1200",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
