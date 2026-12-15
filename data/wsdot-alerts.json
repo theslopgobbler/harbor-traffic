@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T18:56:08.1660108+00:00",
+  "updated": "2026-12-15T19:06:19.4559163+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -1481,6 +1481,48 @@
       "start": "2026-05-20T20:40:00.0000000+00:00",
       "end": "2026-12-31T21:40:00.0000000+00:00",
       "updated": "2026-10-27T17:29:08.9430000+00:00"
+    },
+    {
+      "id": 730938,
+      "kind": "work",
+      "category": "Road work",
+      "priority": "High",
+      "headline": "Road work on SR 507 both directions at milepost 17.85 near Military Rd SE beginning at 11:00 am on December 15, 2026 until about 5:00 pm.",
+      "description": "",
+      "link": null,
+      "road": "507",
+      "roadLabel": "SR 507",
+      "direction": "B",
+      "milepost": 17.85,
+      "lat": 46.860809549,
+      "lon": -122.78126518,
+      "lat2": 0,
+      "lon2": 0,
+      "county": "Thurston",
+      "start": "2026-12-15T18:59:00.0000000+00:00",
+      "end": "2026-12-16T01:00:00.0000000+00:00",
+      "updated": "2026-12-15T19:02:49.1200000+00:00"
+    },
+    {
+      "id": 730937,
+      "kind": "work",
+      "category": "Road work",
+      "priority": "High",
+      "headline": "Road work on US 101 both directions at milepost 189.37 near Mansfield Rd beginning at 10:52 am on December 15, 2026 until about 4:00 pm.",
+      "description": "",
+      "link": null,
+      "road": "101",
+      "roadLabel": "US 101",
+      "direction": "B",
+      "milepost": 189.37,
+      "lat": 47.927885608,
+      "lon": -124.409487237,
+      "lat2": 0,
+      "lon2": 0,
+      "county": "Clallam",
+      "start": "2026-12-15T18:52:00.0000000+00:00",
+      "end": "2026-12-16T00:00:00.0000000+00:00",
+      "updated": "2026-12-15T18:55:16.0100000+00:00"
     },
     {
       "id": 730894,

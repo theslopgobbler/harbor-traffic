@@ -339,7 +339,8 @@
     "Cessna 170B": "2026-12-15T02:56:08.7853543+00:00",
     "Textron Aviation Citation CJ4 Gen2": "2026-12-15T17:06:12.1499657+00:00",
     "Hamilton Tom GLASAIR": "2026-12-15T18:26:05.8187114+00:00",
-    "Cessna 182G": "2026-12-15T18:46:20.1714701+00:00"
+    "Cessna 182G": "2026-12-15T18:46:20.1714701+00:00",
+    "Grumman American AA-5B Tiger": "2026-12-15T19:06:19.4559163+00:00"
   },
   "candidates": [
     {
@@ -20361,7 +20362,91 @@
       "date": "2022-05-08",
       "caption": "Robinson R44 Raven II - D-HIBT - over Cologne",
       "found": "2026-12-15T18:56:08.1660108+00:00"
+    },
+    {
+      "model": "Grumman American AA-5B Tiger",
+      "file": "File:Grumman American AA-5A Cheetah 3-view line drawing.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Grumman_American_AA-5A_Cheetah_3-view_line_drawing.png",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Grumman_American_AA-5A_Cheetah_3-view_line_drawing.png/960px-Grumman_American_AA-5A_Cheetah_3-view_line_drawing.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 1398,
+      "author": "Grumman American Aviation Corporation",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "1975-09",
+      "caption": "A 3-view line drawing of the Grumman American AA-5A Cheetah and AA-5B Tiger.",
+      "found": "2026-12-15T19:06:19.4559163+00:00"
+    },
+    {
+      "model": "Grumman American AA-5B Tiger",
+      "file": "File:Grumman American AA-5B Tiger (N1SX, cn AA5B-0387) (4-13-2024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Grumman_American_AA-5B_Tiger_(N1SX,_cn_AA5B-0387)_(4-13-2024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Grumman_American_AA-5B_Tiger_%28N1SX%2C_cn_AA5B-0387%29_%284-13-2024%29.jpg/960px-Grumman_American_AA-5B_Tiger_%28N1SX%2C_cn_AA5B-0387%29_%284-13-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-04-13",
+      "caption": "Grumman American AA-5B Tiger N1SX",
+      "found": "2026-12-15T19:06:19.4559163+00:00"
+    },
+    {
+      "model": "Grumman American AA-5B Tiger",
+      "file": "File:Grumman American AA-5B Tiger (N74636, cn AA5B-0306) (4-13-2024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Grumman_American_AA-5B_Tiger_(N74636,_cn_AA5B-0306)_(4-13-2024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Grumman_American_AA-5B_Tiger_%28N74636%2C_cn_AA5B-0306%29_%284-13-2024%29.jpg/960px-Grumman_American_AA-5B_Tiger_%28N74636%2C_cn_AA5B-0306%29_%284-13-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-04-13",
+      "caption": "Grumman American AA-5B Tiger N74636",
+      "found": "2026-12-15T19:06:19.4559163+00:00"
+    },
+    {
+      "model": "Grumman American AA-5B Tiger",
+      "file": "File:Grumman American AA-5B Tiger (N81227, cn AA5B-0460) (4-13-2024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Grumman_American_AA-5B_Tiger_(N81227,_cn_AA5B-0460)_(4-13-2024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Grumman_American_AA-5B_Tiger_%28N81227%2C_cn_AA5B-0460%29_%284-13-2024%29.jpg/960px-Grumman_American_AA-5B_Tiger_%28N81227%2C_cn_AA5B-0460%29_%284-13-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-04-13",
+      "caption": "Grumman American AA-5B Tiger N81227",
+      "found": "2026-12-15T19:06:19.4559163+00:00"
+    },
+    {
+      "model": "Grumman American AA-5B Tiger",
+      "file": "File:Grumman American AA-5B Tiger - D-EKBP - over Cologne-6633.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Grumman_American_AA-5B_Tiger_-_D-EKBP_-_over_Cologne-6633.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Grumman_American_AA-5B_Tiger_-_D-EKBP_-_over_Cologne-6633.jpg/960px-Grumman_American_AA-5B_Tiger_-_D-EKBP_-_over_Cologne-6633.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 685,
+      "author": "Raimond Spekking",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2021-10-24",
+      "caption": "Grumman American AA-5B Tiger - D-EKBP - over Cologne",
+      "found": "2026-12-15T19:06:19.4559163+00:00"
+    },
+    {
+      "model": "Grumman American AA-5B Tiger",
+      "file": "File:Grumman American AA-5B Tiger AN1045570.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Grumman_American_AA-5B_Tiger_AN1045570.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Grumman_American_AA-5B_Tiger_AN1045570.jpg/960px-Grumman_American_AA-5B_Tiger_AN1045570.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 645,
+      "author": "Pedro Aragão",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "1985 ",
+      "caption": "",
+      "found": "2026-12-15T19:06:19.4559163+00:00"
     }
   ],
-  "updated": "2026-12-15T18:56:08.1660108+00:00"
+  "updated": "2026-12-15T19:06:19.4559163+00:00"
 }
