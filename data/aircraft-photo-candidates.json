@@ -357,7 +357,9 @@
     "Cessna 172K": "2026-12-15T21:06:08.6730566+00:00",
     "Piper/Cub Crafters PA-18-150": "2026-12-15T21:26:06.2509346+00:00",
     "Textron Aviation 208": "2026-12-15T21:46:10.0569637+00:00",
-    "Beech M35": "2026-12-15T21:46:10.0569637+00:00"
+    "Beech M35": "2026-12-15T21:46:10.0569637+00:00",
+    "Cessna 177 Cardinal RG": "2026-12-15T21:56:08.9387880+00:00",
+    "Scottish Aviation Bulldog T.1": "2026-12-15T21:56:08.9387880+00:00"
   },
   "candidates": [
     {
@@ -20953,7 +20955,91 @@
       "date": "2018-11-17 14:36",
       "caption": "North Las Vegas Airport (IATA: VGT, ICAO: KVGT, FAA LID: VGT) November 17, 2018 Photo: Tomás Del Coro",
       "found": "2026-12-15T21:46:10.0569637+00:00"
+    },
+    {
+      "model": "Cessna 177 Cardinal RG",
+      "file": "File:C.2000. Cessna Cardinal 177 RG; N1563H. (35597498890).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:C.2000._Cessna_Cardinal_177_RG;_N1563H._(35597498890).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/C.2000._Cessna_Cardinal_177_RG%3B_N1563H._%2835597498890%29.jpg/960px-C.2000._Cessna_Cardinal_177_RG%3B_N1563H._%2835597498890%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 646,
+      "author": "R6, State &amp; Private Forestry, Forest Health Protection",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "2000-01-01 00:00",
+      "caption": "This image or file is a work of a United States Department of Agriculture employee, taken or made as part of that person's official duties. As a work of the U.S. federal government , the image is in the public domain .",
+      "found": "2026-12-15T21:56:08.9387880+00:00"
+    },
+    {
+      "model": "Cessna 177 Cardinal RG",
+      "file": "File:Cessna 177RG Cardinal RG AN0087563.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_177RG_Cardinal_RG_AN0087563.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Cessna_177RG_Cardinal_RG_AN0087563.jpg/960px-Cessna_177RG_Cardinal_RG_AN0087563.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 661,
+      "author": "Ted Quackenbush",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "1 May 1977 ",
+      "caption": "Landing.",
+      "found": "2026-12-15T21:56:08.9387880+00:00"
+    },
+    {
+      "model": "Cessna 177 Cardinal RG",
+      "file": "File:Cessna 177RG Cardinal RG AN2045439.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_177RG_Cardinal_RG_AN2045439.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Cessna_177RG_Cardinal_RG_AN2045439.jpg/960px-Cessna_177RG_Cardinal_RG_AN2045439.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 641,
+      "author": "Andre Wadman",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "18 December 2011",
+      "caption": "",
+      "found": "2026-12-15T21:56:08.9387880+00:00"
+    },
+    {
+      "model": "Cessna 177 Cardinal RG",
+      "file": "File:Cessna 177RG Cardinal RG N2033Q (5671509961).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_177RG_Cardinal_RG_N2033Q_(5671509961).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Cessna_177RG_Cardinal_RG_N2033Q_%285671509961%29.jpg/960px-Cessna_177RG_Cardinal_RG_N2033Q_%285671509961%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 642,
+      "author": "Aleksandr Markin",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2011-04-24 16:08",
+      "caption": "Cessna 177RG Cardinal RG N2033Q",
+      "found": "2026-12-15T21:56:08.9387880+00:00"
+    },
+    {
+      "model": "Cessna 177 Cardinal RG",
+      "file": "File:Cessna Cardinal RG.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_Cardinal_RG.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Cessna_Cardinal_RG.jpg/960px-Cessna_Cardinal_RG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "IBiteBack",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2016-11-12",
+      "caption": "1978 Cessna Cardinal",
+      "found": "2026-12-15T21:56:08.9387880+00:00"
+    },
+    {
+      "model": "Cessna 177 Cardinal RG",
+      "file": "File:Melbourne Aircraft Sales Pty Ltd (VH-CVL) Cessna 177 Cardinal RG taxiing at Wagga Wagga Airport.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Melbourne_Aircraft_Sales_Pty_Ltd_(VH-CVL)_Cessna_177_Cardinal_RG_taxiing_at_Wagga_Wagga_Airport.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Melbourne_Aircraft_Sales_Pty_Ltd_%28VH-CVL%29_Cessna_177_Cardinal_RG_taxiing_at_Wagga_Wagga_Airport.jpg/960px-Melbourne_Aircraft_Sales_Pty_Ltd_%28VH-CVL%29_Cessna_177_Cardinal_RG_taxiing_at_Wagga_Wagga_Airport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Bidgee",
+      "license": "CC BY-SA 3.0 au",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/au/deed.en",
+      "date": "2014-03-28",
+      "caption": "Melbourne Aircraft Sales Pty Ltd (VH-CVL) Cessna 177 Cardinal RG taxiing at Wagga Wagga Airport .",
+      "found": "2026-12-15T21:56:08.9387880+00:00"
     }
   ],
-  "updated": "2026-12-15T21:46:10.0569637+00:00"
+  "updated": "2026-12-15T21:56:08.9387880+00:00"
 }
