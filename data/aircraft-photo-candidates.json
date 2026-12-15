@@ -17,7 +17,7 @@
     "Cessna 208 B": "2026-12-15T19:36:13.9104736+00:00",
     "Airbus Helicopters Squirrel AS.350 B3e": "2026-12-15T19:56:15.359563+00:00",
     "Boeing C-17A Globemaster III": "2026-12-15T21:16:15.4802106+00:00",
-    "Robinson R66 Turbine": "2026-10-16T21:46:27.9966833+00:00",
+    "Robinson R66 Turbine": "2026-12-15T22:06:09.2154269+00:00",
     "Bell 206B Jet Ranger II": "2026-10-16T22:46:58.2531962+00:00",
     "Airbus A321 271NXSL": "2026-10-16T23:32:42.9571432+00:00",
     "Bell 206L Long Ranger IV": "2026-10-16T23:32:42.9571432+00:00",
@@ -358,8 +358,9 @@
     "Piper/Cub Crafters PA-18-150": "2026-12-15T21:26:06.2509346+00:00",
     "Textron Aviation 208": "2026-12-15T21:46:10.0569637+00:00",
     "Beech M35": "2026-12-15T21:46:10.0569637+00:00",
-    "Cessna 177 Cardinal RG": "2026-12-15T21:56:08.9387880+00:00",
-    "Scottish Aviation Bulldog T.1": "2026-12-15T21:56:08.9387880+00:00"
+    "Cessna 177 Cardinal RG": "2026-12-15T21:56:08.938788+00:00",
+    "Scottish Aviation Bulldog T.1": "2026-12-15T21:56:08.938788+00:00",
+    "Bombardier Challenger 601 3A": "2026-12-15T22:06:09.2154269+00:00"
   },
   "candidates": [
     {
@@ -20968,7 +20969,7 @@
       "licenseUrl": "",
       "date": "2000-01-01 00:00",
       "caption": "This image or file is a work of a United States Department of Agriculture employee, taken or made as part of that person's official duties. As a work of the U.S. federal government , the image is in the public domain .",
-      "found": "2026-12-15T21:56:08.9387880+00:00"
+      "found": "2026-12-15T21:56:08.938788+00:00"
     },
     {
       "model": "Cessna 177 Cardinal RG",
@@ -20982,7 +20983,7 @@
       "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
       "date": "1 May 1977 ",
       "caption": "Landing.",
-      "found": "2026-12-15T21:56:08.9387880+00:00"
+      "found": "2026-12-15T21:56:08.938788+00:00"
     },
     {
       "model": "Cessna 177 Cardinal RG",
@@ -20996,7 +20997,7 @@
       "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
       "date": "18 December 2011",
       "caption": "",
-      "found": "2026-12-15T21:56:08.9387880+00:00"
+      "found": "2026-12-15T21:56:08.938788+00:00"
     },
     {
       "model": "Cessna 177 Cardinal RG",
@@ -21010,7 +21011,7 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
       "date": "2011-04-24 16:08",
       "caption": "Cessna 177RG Cardinal RG N2033Q",
-      "found": "2026-12-15T21:56:08.9387880+00:00"
+      "found": "2026-12-15T21:56:08.938788+00:00"
     },
     {
       "model": "Cessna 177 Cardinal RG",
@@ -21024,7 +21025,7 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "date": "2016-11-12",
       "caption": "1978 Cessna Cardinal",
-      "found": "2026-12-15T21:56:08.9387880+00:00"
+      "found": "2026-12-15T21:56:08.938788+00:00"
     },
     {
       "model": "Cessna 177 Cardinal RG",
@@ -21038,8 +21039,92 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/au/deed.en",
       "date": "2014-03-28",
       "caption": "Melbourne Aircraft Sales Pty Ltd (VH-CVL) Cessna 177 Cardinal RG taxiing at Wagga Wagga Airport .",
-      "found": "2026-12-15T21:56:08.9387880+00:00"
+      "found": "2026-12-15T21:56:08.938788+00:00"
+    },
+    {
+      "model": "Bombardier Challenger 601 3A",
+      "file": "File:2-MATO Bombardier Canadair Challenger 601-3A Volare Aviation Limited (29266159985).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:2-MATO_Bombardier_Canadair_Challenger_601-3A_Volare_Aviation_Limited_(29266159985).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/2-MATO_Bombardier_Canadair_Challenger_601-3A_Volare_Aviation_Limited_%2829266159985%29.jpg/960px-2-MATO_Bombardier_Canadair_Challenger_601-3A_Volare_Aviation_Limited_%2829266159985%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "James from Cheltenham, Gloucestershire",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2016-08-26 09:26",
+      "caption": "At Oxford Airport.",
+      "found": "2026-12-15T22:06:09.2154269+00:00"
+    },
+    {
+      "model": "Bombardier Challenger 601 3A",
+      "file": "File:Bombardier CL-600-2B16 Challenger 601-3A-ER (N794SC, cn 5082) (2-19-2023).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Bombardier_CL-600-2B16_Challenger_601-3A-ER_(N794SC,_cn_5082)_(2-19-2023).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Bombardier_CL-600-2B16_Challenger_601-3A-ER_%28N794SC%2C_cn_5082%29_%282-19-2023%29.jpg/960px-Bombardier_CL-600-2B16_Challenger_601-3A-ER_%28N794SC%2C_cn_5082%29_%282-19-2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2023-02-19",
+      "caption": "A Bombardier Challenger 601-3A/ER at Daytona Beach International Airport.",
+      "found": "2026-12-15T22:06:09.2154269+00:00"
+    },
+    {
+      "model": "Bombardier Challenger 601 3A",
+      "file": "File:Bombardier CL-600-2B16 Challenger 601-3A (N400DH, cn 5036) (2-19-2023).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Bombardier_CL-600-2B16_Challenger_601-3A_(N400DH,_cn_5036)_(2-19-2023).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Bombardier_CL-600-2B16_Challenger_601-3A_%28N400DH%2C_cn_5036%29_%282-19-2023%29.jpg/960px-Bombardier_CL-600-2B16_Challenger_601-3A_%28N400DH%2C_cn_5036%29_%282-19-2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2023-02-19",
+      "caption": "A Bombardier Challenger 601-3A at Daytona Beach International Airport.",
+      "found": "2026-12-15T22:06:09.2154269+00:00"
+    },
+    {
+      "model": "Bombardier Challenger 601 3A",
+      "file": "File:G-JFJC Bombardier Canadair Challenger 601-3A Hangar 8 Management Ltd (23810222974).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:G-JFJC_Bombardier_Canadair_Challenger_601-3A_Hangar_8_Management_Ltd_(23810222974).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/G-JFJC_Bombardier_Canadair_Challenger_601-3A_Hangar_8_Management_Ltd_%2823810222974%29.jpg/960px-G-JFJC_Bombardier_Canadair_Challenger_601-3A_Hangar_8_Management_Ltd_%2823810222974%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "James from Cheltenham, Gloucestershire",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2016-01-15 14:27",
+      "caption": "At Oxford Airport.",
+      "found": "2026-12-15T22:06:09.2154269+00:00"
+    },
+    {
+      "model": "Bombardier Challenger 601 3A",
+      "file": "File:G-OCFT Bombardier Canadair Challenger 601-3A Hangar 8 Management Ltd (18573167755).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:G-OCFT_Bombardier_Canadair_Challenger_601-3A_Hangar_8_Management_Ltd_(18573167755).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/G-OCFT_Bombardier_Canadair_Challenger_601-3A_Hangar_8_Management_Ltd_%2818573167755%29.jpg/960px-G-OCFT_Bombardier_Canadair_Challenger_601-3A_Hangar_8_Management_Ltd_%2818573167755%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "James from Cheltenham, Gloucestershire",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2015-06-06 14:00",
+      "caption": "At Oxford Airport.",
+      "found": "2026-12-15T22:06:09.2154269+00:00"
+    },
+    {
+      "model": "Bombardier Challenger 601 3A",
+      "file": "File:Private, 2-BLUE, Bombardier Challenger 601-3A (37433217811).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Private,_2-BLUE,_Bombardier_Challenger_601-3A_(37433217811).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Private%2C_2-BLUE%2C_Bombardier_Challenger_601-3A_%2837433217811%29.jpg/960px-Private%2C_2-BLUE%2C_Bombardier_Challenger_601-3A_%2837433217811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Anna Zvereva from Tallinn, Estonia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2017-09-28 12:53",
+      "caption": "Private, 2-BLUE, Bombardier Challenger 601-3A",
+      "found": "2026-12-15T22:06:09.2154269+00:00"
     }
   ],
-  "updated": "2026-12-15T21:56:08.9387880+00:00"
+  "updated": "2026-12-15T22:06:09.2154269+00:00"
 }
