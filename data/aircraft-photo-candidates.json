@@ -12,8 +12,8 @@
     "Boeing 737NG 990ER/W": "2026-12-15T17:56:09.6204768+00:00",
     "Eurocopter EC135 T2+": "2026-12-15T18:16:17.0095009+00:00",
     "Beech King Air A90": "2026-12-15T18:16:17.0095009+00:00",
-    "Robinson R44 Raven": "2026-10-16T18:54:35.7024721+00:00",
-    "Boeing-Vertol CH-47F Chinook": "2026-10-16T18:54:35.7024721+00:00",
+    "Robinson R44 Raven": "2026-12-15T18:56:08.1660108+00:00",
+    "Boeing-Vertol CH-47F Chinook": "2026-12-15T18:56:08.1660108+00:00",
     "Cessna 208 B": "2026-10-16T19:20:20.1522346+00:00",
     "Airbus Helicopters Squirrel AS.350 B3e": "2026-10-16T19:52:24.2782248+00:00",
     "Boeing C-17A Globemaster III": "2026-10-16T21:13:13.6448289+00:00",
@@ -20305,7 +20305,63 @@
       "date": "2023-06-12 19:20:57",
       "caption": "Cessna 525 Citation immatriculé N264CE en attente de décollage, à l'aérodrome d'Aubenas Ardèche Méridionale, le 12 juin 2023.",
       "found": "2026-12-15T17:16:20.8891616+00:00"
+    },
+    {
+      "model": "Boeing-Vertol CH-47F Chinook",
+      "file": "File:Boeing CH-47F Chinook ILA 2018.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Boeing_CH-47F_Chinook_ILA_2018.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Boeing_CH-47F_Chinook_ILA_2018.jpg/960px-Boeing_CH-47F_Chinook_ILA_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Boevaya mashina",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2018-04-25",
+      "caption": "Boeing CH-47F Chinook in service of U.S. Army, registration 13-08436, ILA Berlin Airshow 2018",
+      "found": "2026-12-15T18:56:08.1660108+00:00"
+    },
+    {
+      "model": "Boeing-Vertol CH-47F Chinook",
+      "file": "File:Boeing CH-47F FDK MD1.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Boeing_CH-47F_FDK_MD1.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Boeing_CH-47F_FDK_MD1.jpg/960px-Boeing_CH-47F_FDK_MD1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 615,
+      "author": "Acroterion",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2022-02-24",
+      "caption": "Boeing CH-47F 15-08191 landing at Frederick Municipal Airport, Maryland, USA",
+      "found": "2026-12-15T18:56:08.1660108+00:00"
+    },
+    {
+      "model": "Robinson R44 Raven",
+      "file": "File:N812BZ Robinson R44 Raven II Over Waimea Canyon (53005577667).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:N812BZ_Robinson_R44_Raven_II_Over_Waimea_Canyon_(53005577667).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/N812BZ_Robinson_R44_Raven_II_Over_Waimea_Canyon_%2853005577667%29.jpg/960px-N812BZ_Robinson_R44_Raven_II_Over_Waimea_Canyon_%2853005577667%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "formulanone",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2023-06-04 12:53",
+      "caption": "Helicopters were a common sight over Waimea Canyon State Park. I wouldn't have minded one for the trek back to the car...",
+      "found": "2026-12-15T18:56:08.1660108+00:00"
+    },
+    {
+      "model": "Robinson R44 Raven",
+      "file": "File:Robinson R44 Raven II - D-HIBT - over Cologne-3343.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Robinson_R44_Raven_II_-_D-HIBT_-_over_Cologne-3343.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Robinson_R44_Raven_II_-_D-HIBT_-_over_Cologne-3343.jpg/960px-Robinson_R44_Raven_II_-_D-HIBT_-_over_Cologne-3343.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 540,
+      "author": "Raimond Spekking",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2022-05-08",
+      "caption": "Robinson R44 Raven II - D-HIBT - over Cologne",
+      "found": "2026-12-15T18:56:08.1660108+00:00"
     }
   ],
-  "updated": "2026-12-15T18:46:20.1714701+00:00"
+  "updated": "2026-12-15T18:56:08.1660108+00:00"
 }
