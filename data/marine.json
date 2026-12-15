@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-15T22:16:08.7600318+00:00",
+  "updated": "2026-12-15T22:26:13.0785971+00:00",
   "buoy": {
     "station": "46211",
     "name": "Grays Harbor buoy",
-    "time": "2026-12-15T21:26:00.0000000+00:00",
-    "waveFt": 12.8,
-    "periodS": 15.0,
-    "dirDeg": 275.0,
+    "time": "2026-12-15T21:56:00.0000000+00:00",
+    "waveFt": 12.1,
+    "periodS": 13.0,
+    "dirDeg": 271.0,
     "waterF": 52.9
   },
   "bar": {
-    "issued": "2026-12-15T16:13:00+00:00",
-    "text": "...SMALL CRAFT ADVISORY IN EFFECT THROUGH LATE TONIGHT... Combined seas 14 to 16 ft, decreasing to 11 to 13 feet this afternoon, further easing to 8 to 10 ft late tonight. Bar conditions severe, becoming rough this afternoon. Maximum ebb currents will occur around 830 AM Tuesday, 815 PM Tuesday, and 930 AM Wednesday.",
-    "conditions": "severe, becoming rough this afternoon",
-    "seas": "14 to 16 ft, decreasing to 11 to 13 feet this afternoon, further easing to 8 to 10 ft late tonight",
+    "issued": "2026-12-15T21:54:00+00:00",
+    "text": "...SMALL CRAFT ADVISORY IN EFFECT UNTIL 1 AM PST WEDNESDAY... Combined seas 11 to 13 feet, subsiding to 8 to 10 ft late tonight. Bar conditions rough, becoming moderate tonight. Maximum ebb currents will occur around= 815 PM Tuesday, and 930 AM Wednesday and 900 PM Wednesday.",
+    "conditions": "rough, becoming moderate tonight",
+    "seas": "11 to 13 feet, subsiding to 8 to 10 ft late tonight",
     "ebb": null
   },
   "alerts": [
@@ -42,16 +42,16 @@
       "headline": "Small Craft Advisory issued December 15 at 1:33PM PST until December 16 at 4:00AM PST by NWS Seattle WA"
     },
     {
-      "event": "Small Craft Advisory",
-      "area": "Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm; Waters from Cape Falcon to Cape Foulweather OR from 10 to 60 nm",
-      "ends": "2026-12-16T12:00:00+00:00",
-      "headline": "Small Craft Advisory issued December 15 at 11:59AM PST until December 16 at 4:00AM PST by NWS Portland OR"
-    },
-    {
       "event": "Gale Warning",
       "area": "Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm; Waters from Cape Falcon to Cape Foulweather OR from 10 to 60 nm",
       "ends": "2026-12-16T21:00:00+00:00",
       "headline": "Gale Warning issued December 15 at 11:59AM PST until December 16 at 1:00PM PST by NWS Portland OR"
+    },
+    {
+      "event": "Small Craft Advisory",
+      "area": "Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm; Waters from Cape Falcon to Cape Foulweather OR from 10 to 60 nm",
+      "ends": "2026-12-16T12:00:00+00:00",
+      "headline": "Small Craft Advisory issued December 15 at 11:59AM PST until December 16 at 4:00AM PST by NWS Portland OR"
     },
     {
       "event": "Small Craft Advisory",
