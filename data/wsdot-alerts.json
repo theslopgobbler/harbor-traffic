@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T06:56:08.2277558+00:00",
+  "updated": "2026-12-15T07:06:11.5882710+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -409,6 +409,27 @@
       "start": "2026-12-13T08:05:00.0000000+00:00",
       "end": "2026-12-20T00:30:00.0000000+00:00",
       "updated": "2026-12-10T20:15:36.0200000+00:00"
+    },
+    {
+      "id": 730865,
+      "kind": "work",
+      "category": "Road work",
+      "priority": "High",
+      "headline": "Road work on US 101 both directions from milepost 334 near Potlatch Rd to milepost 349 near Golden Pheasant Rd beginning at 10:56 pm on December 14, 2026 until about 2:00 am on December 15, 2026.",
+      "description": "",
+      "link": null,
+      "road": "101",
+      "roadLabel": "US 101",
+      "direction": "B",
+      "milepost": 334.0,
+      "lat": 47.182890227,
+      "lon": -123.100724707,
+      "lat2": 47.182890227,
+      "lon2": -123.100724707,
+      "county": "Mason",
+      "start": "2026-12-15T06:56:00.0000000+00:00",
+      "end": "2026-12-15T10:00:00.0000000+00:00",
+      "updated": "2026-12-15T06:57:24.9330000+00:00"
     },
     {
       "id": 730434,
@@ -1056,27 +1077,6 @@
       ]
     },
     {
-      "id": 730433,
-      "kind": "work",
-      "category": "Maintenance",
-      "priority": "Medium",
-      "headline": "From 8 p.m., Monday, Dec. 14 to 6:30 a.m., Tuesday, Dec. 15: The left lane of northbound I-5 will close overnight between the US 12 interchange (milepost 68.5) and the Thurston County line (milepost 85.5) for work to clear catch basins alongside the highway. Travelers should slow down, stay focused and expect delays.",
-      "description": "",
-      "link": null,
-      "road": "005",
-      "roadLabel": "I-5",
-      "direction": "N",
-      "milepost": 68.5,
-      "lat": 46.764382742,
-      "lon": -122.992205631,
-      "lat2": 46.764382742,
-      "lon2": -122.992205631,
-      "county": null,
-      "start": "2026-12-14T20:00:00.0000000+00:00",
-      "end": "2026-12-15T14:30:00.0000000+00:00",
-      "updated": "2026-12-11T04:50:01.1830000+00:00"
-    },
-    {
       "id": 718841,
       "kind": "work",
       "category": "Construction",
@@ -1258,6 +1258,27 @@
           46.73248
         ]
       ]
+    },
+    {
+      "id": 730433,
+      "kind": "work",
+      "category": "Maintenance",
+      "priority": "Medium",
+      "headline": "From 8 p.m., Monday, Dec. 14 to 6:30 a.m., Tuesday, Dec. 15: The left lane of northbound I-5 will close overnight between the US 12 interchange (milepost 68.5) and the Thurston County line (milepost 85.5) for work to clear catch basins alongside the highway. Travelers should slow down, stay focused and expect delays.",
+      "description": "",
+      "link": null,
+      "road": "005",
+      "roadLabel": "I-5",
+      "direction": "N",
+      "milepost": 68.5,
+      "lat": 46.764382742,
+      "lon": -122.992205631,
+      "lat2": 46.764382742,
+      "lon2": -122.992205631,
+      "county": null,
+      "start": "2026-12-14T20:00:00.0000000+00:00",
+      "end": "2026-12-15T14:30:00.0000000+00:00",
+      "updated": "2026-12-11T04:50:01.1830000+00:00"
     },
     {
       "id": 705229,
