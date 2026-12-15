@@ -707,7 +707,8 @@
     "577332000": "2026-12-14T18:46:09.3406201+00:00",
     "636021351": "2026-12-14T21:46:11.861819+00:00",
     "367503980": "2026-12-14T23:06:10.5676522+00:00",
-    "338195571": "2026-12-15T08:46:10.4921295+00:00"
+    "338195571": "2026-12-15T08:46:10.4921295+00:00",
+    "538012808": "2026-12-15T20:16:08.5363868+00:00"
   },
   "candidates": [
     {
@@ -8644,7 +8645,67 @@
       "date": "2011",
       "caption": "Turkish cargo vessel Ocean Freedom, off Belfast.",
       "found": "2026-12-14T23:06:10.5676522+00:00"
+    },
+    {
+      "mmsi": "538012808",
+      "ship": "GRAND AURORA",
+      "file": "File:Car carrier GRAND AURORA en manoeuvre.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Car_carrier_GRAND_AURORA_en_manoeuvre.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Car_carrier_GRAND_AURORA_en_manoeuvre.jpg/1280px-Car_carrier_GRAND_AURORA_en_manoeuvre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 720,
+      "author": "Farid mernissi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2018-12-18",
+      "caption": "Car carrier GRAND AURORA en manoeuvre au port de Casablanca - Morocco - IMO: 9279331 Pavillon: Panama Genre du navire: Cargo Année de Construction: 2004",
+      "found": "2026-12-15T20:16:08.5363868+00:00"
+    },
+    {
+      "mmsi": "538012808",
+      "ship": "GRAND AURORA",
+      "file": "File:Car carrier GRAND AURORA en mer.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Car_carrier_GRAND_AURORA_en_mer.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Car_carrier_GRAND_AURORA_en_mer.jpg/1280px-Car_carrier_GRAND_AURORA_en_mer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 720,
+      "author": "Farid mernissi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2018-12-18",
+      "caption": "Car carrier GRAND AURORA en mer de Casablanca - Morocco - IMO: 9279331 Pavillon: Panama Genre du navire: Cargo Année de Construction: 2004",
+      "found": "2026-12-15T20:16:08.5363868+00:00"
+    },
+    {
+      "mmsi": "538012808",
+      "ship": "GRAND AURORA",
+      "file": "File:Car carrier GRAND AURORA à quai.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Car_carrier_GRAND_AURORA_%C3%A0_quai.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Car_carrier_GRAND_AURORA_%C3%A0_quai.jpg/1280px-Car_carrier_GRAND_AURORA_%C3%A0_quai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 960,
+      "author": "Farid mernissi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2021-07-14",
+      "caption": "Car carrier GRAND AURORA à quai au port de de Casablanca - Morocco - IMO: 9279331 Pavillon: Panama Genre du navire: Car carrier Année de Construction: 2004",
+      "found": "2026-12-15T20:16:08.5363868+00:00"
+    },
+    {
+      "mmsi": "538012808",
+      "ship": "GRAND AURORA",
+      "file": "File:Grand Aurora IMO 9279331 R Hamburg 03-05-2023.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Grand_Aurora_IMO_9279331_R_Hamburg_03-05-2023.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Grand_Aurora_IMO_9279331_R_Hamburg_03-05-2023.jpg/1280px-Grand_Aurora_IMO_9279331_R_Hamburg_03-05-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 794,
+      "author": "Wolfgang Fricke",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "date": "2023-05-03",
+      "caption": "Grand Aurora 2023 in Hamburg",
+      "found": "2026-12-15T20:16:08.5363868+00:00"
     }
   ],
-  "updated": "2026-12-15T20:06:18.0016622+00:00"
+  "updated": "2026-12-15T20:16:08.5363868+00:00"
 }
