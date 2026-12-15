@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T07:56:05.5652011+00:00",
+  "updated": "2026-12-15T08:06:18.4715672+00:00",
   "source": "WSDOT Weather Stations",
   "stations": [
     {
@@ -43,20 +43,6 @@
       "precip": null,
       "humidity": 88,
       "time": "2026-12-15T07:45:00.0000000+00:00"
-    },
-    {
-      "id": 2956,
-      "name": "Queets on US 101",
-      "lat": 47.5358,
-      "lon": -124.333,
-      "temp": 45.5,
-      "wind": 4,
-      "gust": 12,
-      "dir": "N",
-      "vis": 1,
-      "precip": null,
-      "humidity": 96,
-      "time": "2026-12-15T06:00:00.0000000+00:00"
     },
     {
       "id": 2957,
