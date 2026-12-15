@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T15:56:09.3187174+00:00",
+  "updated": "2026-12-15T16:06:08.1778918+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -1481,6 +1481,27 @@
       "start": "2026-05-20T20:40:00.0000000+00:00",
       "end": "2026-12-31T21:40:00.0000000+00:00",
       "updated": "2026-10-27T17:29:08.9430000+00:00"
+    },
+    {
+      "id": 730894,
+      "kind": "work",
+      "category": "Road work",
+      "priority": "High",
+      "headline": "Road work on US 12 both directions at milepost 7.81 near Clemons Rd beginning at 8:01 am on December 15, 2026 until further notice.",
+      "description": "",
+      "link": null,
+      "road": "012",
+      "roadLabel": "US 12",
+      "direction": "B",
+      "milepost": 7.81,
+      "lat": 46.976381304,
+      "lon": -123.655025156,
+      "lat2": 0,
+      "lon2": 0,
+      "county": "Grays Harbor",
+      "start": "2026-12-15T16:01:00.0000000+00:00",
+      "end": "2026-12-15T23:00:00.0000000+00:00",
+      "updated": "2026-12-15T16:03:37.5230000+00:00"
     },
     {
       "id": 698912,
