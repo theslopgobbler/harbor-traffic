@@ -21,7 +21,7 @@
     "Bell 206B Jet Ranger II": "2026-12-15T22:56:08.2224125+00:00",
     "Airbus A321 271NXSL": "2026-12-15T23:36:07.652371+00:00",
     "Bell 206L Long Ranger IV": "2026-12-15T23:36:07.652371+00:00",
-    "Boeing 787 9": "2026-10-16T23:55:27.6329774+00:00",
+    "Boeing 787 9": "2026-12-15T23:56:13.7559365+00:00",
     "Dassault Falcon 2000": "2026-10-16T23:55:27.6329774+00:00",
     "Piper PA-46-500TP": "2026-10-17T00:18:19.4525006+00:00",
     "Bell 429 Global Ranger": "2026-10-17T00:18:19.4525006+00:00",
@@ -367,7 +367,8 @@
     "Embraer Legacy 650": "2026-12-15T22:36:15.0425548+00:00",
     "James J Ruttler RV-10": "2026-12-15T22:56:08.2224125+00:00",
     "Jason Dennis K GLASAIR RG": "2026-12-15T23:26:06.5600888+00:00",
-    "Cessna 172L Skyhawk": "2026-12-15T23:46:11.4832856+00:00"
+    "Cessna 172L Skyhawk": "2026-12-15T23:46:11.4832856+00:00",
+    "Boeing B-52H Stratofortress": "2026-12-15T23:56:13.7559365+00:00"
   },
   "candidates": [
     {
@@ -21243,7 +21244,119 @@
       "date": "2008-12-12 15:26:42",
       "caption": "福岡県警察 航空隊 ベル 206L-4 LongRanger IV JA6174 福岡空港",
       "found": "2026-12-15T23:36:07.652371+00:00"
+    },
+    {
+      "model": "Boeing B-52H Stratofortress",
+      "file": "File:A Boeing B-52H Stratofortress in flight over the Persian Gulf (190521-F-XN348-9173).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:A_Boeing_B-52H_Stratofortress_in_flight_over_the_Persian_Gulf_(190521-F-XN348-9173).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/A_Boeing_B-52H_Stratofortress_in_flight_over_the_Persian_Gulf_%28190521-F-XN348-9173%29.jpg/960px-A_Boeing_B-52H_Stratofortress_in_flight_over_the_Persian_Gulf_%28190521-F-XN348-9173%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 569,
+      "author": "Senior Airman Keifer Bowes",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "2019-05-20 20:00:00",
+      "caption": "A U.S. B-52H Stratofortress prepares to join with Qatar Emiri Air Force Mirage 2000s and U.S. F-35A Lightning IIs to fly in formation over Southwest Asia, May 21, 2019. This flight was conducted to continue building m...",
+      "found": "2026-12-15T23:56:13.7559365+00:00"
+    },
+    {
+      "model": "Boeing B-52H Stratofortress",
+      "file": "File:B17g and b52h in flight.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:B17g_and_b52h_in_flight.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/B17g_and_b52h_in_flight.jpg/960px-B17g_and_b52h_in_flight.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 614,
+      "author": "Master Sgt. Michael A. Kaplan",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "2006-05-12",
+      "caption": "A B-17G Flying Fortress (nose art Thunderbird ), below, and a B-52H Stratofortress flying in a heritage flight formation during 2006 Defenders of Liberty Airshow at Barksdale Air Force Base, LA, USA, on May 12, 2006.",
+      "found": "2026-12-15T23:56:13.7559365+00:00"
+    },
+    {
+      "model": "Boeing B-52H Stratofortress",
+      "file": "File:Barksdale Global Power Museum September 2015 47 (Boeing B-52G Stratofortress).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Barksdale_Global_Power_Museum_September_2015_47_(Boeing_B-52G_Stratofortress).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Barksdale_Global_Power_Museum_September_2015_47_%28Boeing_B-52G_Stratofortress%29.jpg/960px-Barksdale_Global_Power_Museum_September_2015_47_%28Boeing_B-52G_Stratofortress%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Michael Barera",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2015-09-19",
+      "caption": "A Boeing B-52G Stratofortress on display at the Barksdale Global Power Museum at Barksdale Air Force Base near Bossier City , Louisiana ( United States ).",
+      "found": "2026-12-15T23:56:13.7559365+00:00"
+    },
+    {
+      "model": "Boeing B-52H Stratofortress",
+      "file": "File:Barksdale Global Power Museum September 2015 48 (Boeing B-52G Stratofortress).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Barksdale_Global_Power_Museum_September_2015_48_(Boeing_B-52G_Stratofortress).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Barksdale_Global_Power_Museum_September_2015_48_%28Boeing_B-52G_Stratofortress%29.jpg/960px-Barksdale_Global_Power_Museum_September_2015_48_%28Boeing_B-52G_Stratofortress%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Michael Barera",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2015-09-19",
+      "caption": "A Boeing B-52G Stratofortress on display at the Barksdale Global Power Museum at Barksdale Air Force Base near Bossier City , Louisiana ( United States ).",
+      "found": "2026-12-15T23:56:13.7559365+00:00"
+    },
+    {
+      "model": "Boeing B-52H Stratofortress",
+      "file": "File:Barksdale Global Power Museum September 2015 49 (Boeing B-52G Stratofortress).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Barksdale_Global_Power_Museum_September_2015_49_(Boeing_B-52G_Stratofortress).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Barksdale_Global_Power_Museum_September_2015_49_%28Boeing_B-52G_Stratofortress%29.jpg/960px-Barksdale_Global_Power_Museum_September_2015_49_%28Boeing_B-52G_Stratofortress%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Michael Barera",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2015-09-19",
+      "caption": "A Boeing B-52G Stratofortress on display at the Barksdale Global Power Museum at Barksdale Air Force Base near Bossier City , Louisiana ( United States ).",
+      "found": "2026-12-15T23:56:13.7559365+00:00"
+    },
+    {
+      "model": "Boeing B-52H Stratofortress",
+      "file": "File:Boeing B-52H Stratofortress 3 (4818945327).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Boeing_B-52H_Stratofortress_3_(4818945327).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Boeing_B-52H_Stratofortress_3_%284818945327%29.jpg/960px-Boeing_B-52H_Stratofortress_3_%284818945327%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Ronnie Macdonald from Chelmsford, United Kingdom",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2010-07-17 23:31",
+      "caption": "Boeing B-52H Stratofortress 3",
+      "found": "2026-12-15T23:56:13.7559365+00:00"
+    },
+    {
+      "model": "Boeing 787 9",
+      "file": "File:American Airlines Boeing 787-9 (N827AN) @ LHR, July 2024 (01).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:American_Airlines_Boeing_787-9_(N827AN)_@_LHR,_July_2024_(01).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/American_Airlines_Boeing_787-9_%28N827AN%29_%40_LHR%2C_July_2024_%2801%29.jpg/960px-American_Airlines_Boeing_787-9_%28N827AN%29_%40_LHR%2C_July_2024_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "Photograph by Mike Peel ( www.mikepeel.net ).",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-07-21",
+      "caption": "Boeing 787-9 of American Airlines (N827AN) at London Heathrow Airport",
+      "found": "2026-12-15T23:56:13.7559365+00:00"
+    },
+    {
+      "model": "Boeing 787 9",
+      "file": "File:Boeing 787, Frankfurt (P1180128).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Boeing_787,_Frankfurt_(P1180128).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Boeing_787%2C_Frankfurt_%28P1180128%29.jpg/960px-Boeing_787%2C_Frankfurt_%28P1180128%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "Matti Blume",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+      "date": "2024-03-28 17:56:41",
+      "caption": "JAL Boeing 787-9 (JA881J) at Terminal 2, Frankfurt Airport",
+      "found": "2026-12-15T23:56:13.7559365+00:00"
     }
   ],
-  "updated": "2026-12-15T23:46:11.4832856+00:00"
+  "updated": "2026-12-15T23:56:13.7559365+00:00"
 }
