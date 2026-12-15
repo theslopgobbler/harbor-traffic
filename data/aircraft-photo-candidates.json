@@ -14,7 +14,7 @@
     "Beech King Air A90": "2026-12-15T18:16:17.0095009+00:00",
     "Robinson R44 Raven": "2026-12-15T18:56:08.1660108+00:00",
     "Boeing-Vertol CH-47F Chinook": "2026-12-15T18:56:08.1660108+00:00",
-    "Cessna 208 B": "2026-10-16T19:20:20.1522346+00:00",
+    "Cessna 208 B": "2026-12-15T19:36:13.9104736+00:00",
     "Airbus Helicopters Squirrel AS.350 B3e": "2026-10-16T19:52:24.2782248+00:00",
     "Boeing C-17A Globemaster III": "2026-10-16T21:13:13.6448289+00:00",
     "Robinson R66 Turbine": "2026-10-16T21:46:27.9966833+00:00",
@@ -343,7 +343,8 @@
     "Grumman American AA-5B Tiger": "2026-12-15T19:06:19.4559163+00:00",
     "Cessna 182D": "2026-12-15T19:16:11.4950098+00:00",
     "Cessna 150M": "2026-12-15T19:26:15.1983998+00:00",
-    "Cessna 152": "2026-12-15T19:26:15.1983998+00:00"
+    "Cessna 152": "2026-12-15T19:26:15.1983998+00:00",
+    "Piper PA-31-350": "2026-12-15T19:36:13.9104736+00:00"
   },
   "candidates": [
     {
@@ -20701,7 +20702,119 @@
       "date": "2022-03-13",
       "caption": "S2-AEY | Cessna 152 II | Youngone | 15285847 | VGHS.",
       "found": "2026-12-15T19:26:15.1983998+00:00"
+    },
+    {
+      "model": "Piper PA-31-350",
+      "file": "File:Piper PA-31-350 Navajo Chieftain, Eurosense AN1130581.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-31-350_Navajo_Chieftain,_Eurosense_AN1130581.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Piper_PA-31-350_Navajo_Chieftain%2C_Eurosense_AN1130581.jpg/960px-Piper_PA-31-350_Navajo_Chieftain%2C_Eurosense_AN1130581.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 719,
+      "author": "Andre Wadman",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "27 August 2006",
+      "caption": "",
+      "found": "2026-12-15T19:36:13.9104736+00:00"
+    },
+    {
+      "model": "Piper PA-31-350",
+      "file": "File:Piper PA-31-350 Navajo Chieftain, Myflug Air AN1253340.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-31-350_Navajo_Chieftain,_Myflug_Air_AN1253340.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Piper_PA-31-350_Navajo_Chieftain%2C_Myflug_Air_AN1253340.jpg/960px-Piper_PA-31-350_Navajo_Chieftain%2C_Myflug_Air_AN1253340.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Konstantin von Wedelstaedt",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "9 August 2007",
+      "caption": "At home base at the \"Mosquito Lake\".",
+      "found": "2026-12-15T19:36:13.9104736+00:00"
+    },
+    {
+      "model": "Piper PA-31-350",
+      "file": "File:Piper PA-31-350 Navajo Chieftain, Prospectors AN1100598.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-31-350_Navajo_Chieftain,_Prospectors_AN1100598.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Piper_PA-31-350_Navajo_Chieftain%2C_Prospectors_AN1100598.jpg/960px-Piper_PA-31-350_Navajo_Chieftain%2C_Prospectors_AN1100598.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 701,
+      "author": "Renato Spilimbergo Carvalho",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "18 August 2006",
+      "caption": "Notice the warning at the panel: \"Maximum 3 'souls' aboard at any time\". Aircraft under maintenance. [Fuji FinePix S7000]",
+      "found": "2026-12-15T19:36:13.9104736+00:00"
+    },
+    {
+      "model": "Piper PA-31-350",
+      "file": "File:Piper PA-31-350 Navajo Chieftain AN0805259.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-31-350_Navajo_Chieftain_AN0805259.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Piper_PA-31-350_Navajo_Chieftain_AN0805259.jpg/960px-Piper_PA-31-350_Navajo_Chieftain_AN0805259.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 725,
+      "author": "Andre Wadman",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "19 March 2005",
+      "caption": "",
+      "found": "2026-12-15T19:36:13.9104736+00:00"
+    },
+    {
+      "model": "Piper PA-31-350",
+      "file": "File:Piper PA-31-350 Navajo Chieftain AN2323781.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-31-350_Navajo_Chieftain_AN2323781.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Piper_PA-31-350_Navajo_Chieftain_AN2323781.jpg/960px-Piper_PA-31-350_Navajo_Chieftain_AN2323781.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Andre Wadman",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "4 September 2013",
+      "caption": "",
+      "found": "2026-12-15T19:36:13.9104736+00:00"
+    },
+    {
+      "model": "Piper PA-31-350",
+      "file": "File:VH-OCF Piper PA-31-350 Navajo 01.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:VH-OCF_Piper_PA-31-350_Navajo_01.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/VH-OCF_Piper_PA-31-350_Navajo_01.jpg/960px-VH-OCF_Piper_PA-31-350_Navajo_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Ank Kumar",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2016-10-10 11:06:02",
+      "caption": "VH-OCF Piper PA-31-350 Navajo at Cairns Airport, Australia.",
+      "found": "2026-12-15T19:36:13.9104736+00:00"
+    },
+    {
+      "model": "Cessna 208 B",
+      "file": "File:Cessna 208 Caravan VH-UOZ over Cockburn Sound, December 2023 01.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_208_Caravan_VH-UOZ_over_Cockburn_Sound,_December_2023_01.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Cessna_208_Caravan_VH-UOZ_over_Cockburn_Sound%2C_December_2023_01.jpg/960px-Cessna_208_Caravan_VH-UOZ_over_Cockburn_Sound%2C_December_2023_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "Calistemon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2023-12-06 08:47:14",
+      "caption": "The Cessna 208 Caravan VH-UOZ heading north over Cockburn Sound after having landed and taken off again in Mangles Bay, Rockingham, Western Australia.",
+      "found": "2026-12-15T19:36:13.9104736+00:00"
+    },
+    {
+      "model": "Cessna 208 B",
+      "file": "File:Cessna 208 Caravan VH-UOZ over Cockburn Sound, December 2023 02.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_208_Caravan_VH-UOZ_over_Cockburn_Sound,_December_2023_02.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Cessna_208_Caravan_VH-UOZ_over_Cockburn_Sound%2C_December_2023_02.jpg/960px-Cessna_208_Caravan_VH-UOZ_over_Cockburn_Sound%2C_December_2023_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "Calistemon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2023-12-06 08:47:19",
+      "caption": "The Cessna 208 Caravan VH-UOZ heading north over Cockburn Sound after having landed and taken off again in Mangles Bay, Rockingham, Western Australia.",
+      "found": "2026-12-15T19:36:13.9104736+00:00"
     }
   ],
-  "updated": "2026-12-15T19:26:15.1983998+00:00"
+  "updated": "2026-12-15T19:36:13.9104736+00:00"
 }
