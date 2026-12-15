@@ -362,7 +362,9 @@
     "Scottish Aviation Bulldog T.1": "2026-12-15T21:56:08.938788+00:00",
     "Bombardier Challenger 601 3A": "2026-12-15T22:06:09.2154269+00:00",
     "Airbus Helicopters MBB-BK 117 D-3 (H145)": "2026-12-15T22:16:08.7600318+00:00",
-    "Piper PA-22-150": "2026-12-15T22:16:08.7600318+00:00"
+    "Piper PA-22-150": "2026-12-15T22:16:08.7600318+00:00",
+    "Boeing 737MAX 10": "2026-12-15T22:36:15.0425548+00:00",
+    "Embraer Legacy 650": "2026-12-15T22:36:15.0425548+00:00"
   },
   "candidates": [
     {
@@ -21126,7 +21128,91 @@
       "date": "2017-09-28 12:53",
       "caption": "Private, 2-BLUE, Bombardier Challenger 601-3A",
       "found": "2026-12-15T22:06:09.2154269+00:00"
+    },
+    {
+      "model": "Boeing 737MAX 10",
+      "file": "File:Being 737MAX weather radar (54844309191).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Being_737MAX_weather_radar_(54844309191).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Being_737MAX_weather_radar_%2854844309191%29.jpg/960px-Being_737MAX_weather_radar_%2854844309191%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Ian Abbott",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "date": "2023-06-22 09:21:17",
+      "caption": "American Airlines Boeing 737 MAX 8 N343SY , msn 67990, at Dallas Fort Worth International Airport (DFW) on June 22, 2023. This aircraft had just been flown from Boeing Field / King County International Airport (BFI) o...",
+      "found": "2026-12-15T22:36:15.0425548+00:00"
+    },
+    {
+      "model": "Boeing 737MAX 10",
+      "file": "File:Downfall Creek.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Downfall_Creek.png",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Downfall_Creek.png/960px-Downfall_Creek.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 651,
+      "author": "Nswapsj",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2020-09-28",
+      "caption": "Downfall Creek in Virginia, Queensland, Australia.",
+      "found": "2026-12-15T22:36:15.0425548+00:00"
+    },
+    {
+      "model": "Boeing 737MAX 10",
+      "file": "File:Kinder Downfall frozen.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Kinder_Downfall_frozen.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Kinder_Downfall_frozen.jpg/960px-Kinder_Downfall_frozen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 960,
+      "author": "Alex Bishton",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2021-02-13",
+      "caption": "Taken from the south west, this image shows ice climbers scaling the frozen Kinder Downfall on February 13th 2021.",
+      "found": "2026-12-15T22:36:15.0425548+00:00"
+    },
+    {
+      "model": "Boeing 737MAX 10",
+      "file": "File:Reflections, Downfall Creek, Downfall Creek, 7th Brigade Park DSCF5020.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Reflections,_Downfall_Creek,_Downfall_Creek,_7th_Brigade_Park_DSCF5020.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Reflections%2C_Downfall_Creek%2C_Downfall_Creek%2C_7th_Brigade_Park_DSCF5020.jpg/960px-Reflections%2C_Downfall_Creek%2C_Downfall_Creek%2C_7th_Brigade_Park_DSCF5020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "John Robert McPherson",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2009-02-05 17:58:48",
+      "caption": "As with any water surface Downfall Creek presents a mirror to the elements above it.",
+      "found": "2026-12-15T22:36:15.0425548+00:00"
+    },
+    {
+      "model": "Boeing 737MAX 10",
+      "file": "File:Reflections, Downfall Creek, Downfall Creek, 7th Brigade Park DSCF5021.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Reflections,_Downfall_Creek,_Downfall_Creek,_7th_Brigade_Park_DSCF5021.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Reflections%2C_Downfall_Creek%2C_Downfall_Creek%2C_7th_Brigade_Park_DSCF5021.jpg/960px-Reflections%2C_Downfall_Creek%2C_Downfall_Creek%2C_7th_Brigade_Park_DSCF5021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "John Robert McPherson",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2009-02-05 17:59:04",
+      "caption": "As with any water surface Downfall Creek presents a mirror to the elements above it.",
+      "found": "2026-12-15T22:36:15.0425548+00:00"
+    },
+    {
+      "model": "Boeing 737MAX 10",
+      "file": "File:Reflections, Downfall Creek, Downfall Creek, 7th Brigade Park DSCF5022.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Reflections,_Downfall_Creek,_Downfall_Creek,_7th_Brigade_Park_DSCF5022.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Reflections%2C_Downfall_Creek%2C_Downfall_Creek%2C_7th_Brigade_Park_DSCF5022.jpg/960px-Reflections%2C_Downfall_Creek%2C_Downfall_Creek%2C_7th_Brigade_Park_DSCF5022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "John Robert McPherson",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2009-02-05 17:59:20",
+      "caption": "As with any water surface Downfall Creek presents a mirror to the elements above it.",
+      "found": "2026-12-15T22:36:15.0425548+00:00"
     }
   ],
-  "updated": "2026-12-15T22:26:13.0785971+00:00"
+  "updated": "2026-12-15T22:36:15.0425548+00:00"
 }
