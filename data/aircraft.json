@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T15:26:13.9677340+00:00",
+  "updated": "2026-12-15T15:36:15.7106900+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,12 +8,12 @@
       "reg": "N4QP",
       "type": "C172",
       "cat": "A1",
-      "alt": 5000,
-      "gs": 73.9,
-      "track": 219.51,
-      "rate": 256,
-      "lat": 46.98779,
-      "lon": -122.88428,
+      "alt": 8300,
+      "gs": 107.4,
+      "track": 215.91,
+      "rate": 192,
+      "lat": 46.80418,
+      "lon": -123.08546,
       "squawk": "1200",
       "emergency": "none",
       "mil": false
