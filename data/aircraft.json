@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-15T14:36:05.3398207+00:00",
+  "updated": "2026-12-15T14:46:11.9591581+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "a4ff63",
-      "flight": "N421AN",
-      "reg": "N421AN",
-      "type": "C421",
-      "cat": "A1",
-      "alt": 2300,
-      "gs": 136.0,
-      "track": 178.74,
-      "rate": 2113,
-      "lat": 47.44176,
-      "lon": -122.80299,
-      "squawk": "3567",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
