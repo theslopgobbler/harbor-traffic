@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T10:06:06.5415569+00:00",
+  "updated": "2026-12-15T10:16:17.6465251+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -409,27 +409,6 @@
       "start": "2026-12-13T08:05:00.0000000+00:00",
       "end": "2026-12-20T00:30:00.0000000+00:00",
       "updated": "2026-12-10T20:15:36.0200000+00:00"
-    },
-    {
-      "id": 730865,
-      "kind": "work",
-      "category": "Road work",
-      "priority": "High",
-      "headline": "Road work on US 101 both directions from milepost 334 near Potlatch Rd to milepost 349 near Golden Pheasant Rd beginning at 10:56 pm on December 14, 2026 until about 2:00 am on December 15, 2026.",
-      "description": "",
-      "link": null,
-      "road": "101",
-      "roadLabel": "US 101",
-      "direction": "B",
-      "milepost": 334.0,
-      "lat": 47.182890227,
-      "lon": -123.100724707,
-      "lat2": 47.182890227,
-      "lon2": -123.100724707,
-      "county": "Mason",
-      "start": "2026-12-15T06:56:00.0000000+00:00",
-      "end": "2026-12-15T10:00:00.0000000+00:00",
-      "updated": "2026-12-15T06:57:24.9330000+00:00"
     },
     {
       "id": 730434,
