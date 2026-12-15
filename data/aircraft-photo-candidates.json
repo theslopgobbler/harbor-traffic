@@ -355,7 +355,9 @@
     "Piper PA-24": "2026-12-15T20:36:11.5430914+00:00",
     "Maule MX-7-180C": "2026-12-15T20:36:11.5430914+00:00",
     "Cessna 172K": "2026-12-15T21:06:08.6730566+00:00",
-    "Piper/Cub Crafters PA-18-150": "2026-12-15T21:26:06.2509346+00:00"
+    "Piper/Cub Crafters PA-18-150": "2026-12-15T21:26:06.2509346+00:00",
+    "Textron Aviation 208": "2026-12-15T21:46:10.0569637+00:00",
+    "Beech M35": "2026-12-15T21:46:10.0569637+00:00"
   },
   "candidates": [
     {
@@ -20909,7 +20911,49 @@
       "date": "2021-10-17 14:03:33",
       "caption": "A Van's RV-6A registered as VH-CBO, seen at Serpentine Airfield/YSEN.",
       "found": "2026-12-15T20:06:18.0016622+00:00"
+    },
+    {
+      "model": "Beech M35",
+      "file": "File:Beech M35 Bonanza ‘N9798R’ (40298957592).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beech_M35_Bonanza_%E2%80%98N9798R%E2%80%99_(40298957592).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Beech_M35_Bonanza_%E2%80%98N9798R%E2%80%99_%2840298957592%29.jpg/960px-Beech_M35_Bonanza_%E2%80%98N9798R%E2%80%99_%2840298957592%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Alan Wilson from Stilton, Peterborough, Cambs, UK",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "Taken on 18 March 2017, 11:55",
+      "caption": "c/n D-6330. Built 1960. Seen stored by the hangars on the western side of Houston Hobby Airport, Texas, United States. 18th March 2017",
+      "found": "2026-12-15T21:46:10.0569637+00:00"
+    },
+    {
+      "model": "Beech M35",
+      "file": "File:Beech M35 N616S 11-29-13 (11124877293).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beech_M35_N616S_11-29-13_(11124877293).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Beech_M35_N616S_11-29-13_%2811124877293%29.jpg/960px-Beech_M35_N616S_11-29-13_%2811124877293%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 662,
+      "author": "Bill Larkins",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2013-11-29 11:06",
+      "caption": "Beech M35 N616S 11-29-13",
+      "found": "2026-12-15T21:46:10.0569637+00:00"
+    },
+    {
+      "model": "Beech M35",
+      "file": "File:N691V 1960 Beech M35 Bonanza C N D-6430 (31037182057).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:N691V_1960_Beech_M35_Bonanza_C_N_D-6430_(31037182057).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/N691V_1960_Beech_M35_Bonanza_C_N_D-6430_%2831037182057%29.jpg/960px-N691V_1960_Beech_M35_Bonanza_C_N_D-6430_%2831037182057%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 511,
+      "author": "Tomás Del Coro from Fabulous Las Vegas, Nevada, USA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2018-11-17 14:36",
+      "caption": "North Las Vegas Airport (IATA: VGT, ICAO: KVGT, FAA LID: VGT) November 17, 2018 Photo: Tomás Del Coro",
+      "found": "2026-12-15T21:46:10.0569637+00:00"
     }
   ],
-  "updated": "2026-12-15T21:36:07.7973847+00:00"
+  "updated": "2026-12-15T21:46:10.0569637+00:00"
 }
