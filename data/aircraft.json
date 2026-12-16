@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-16T20:56:10.0878578+00:00",
+  "updated": "2026-12-16T21:06:07.6909977+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
-      "hex": "aae65c",
-      "flight": "N801J",
-      "reg": "N801J",
-      "type": "PC12",
+      "hex": "aca75a",
+      "flight": "GFY4914",
+      "reg": "N914US",
+      "type": "DA40",
       "cat": "A1",
-      "alt": 10000,
-      "gs": 269.4,
-      "track": 40.79,
-      "rate": null,
-      "lat": 47.01669,
-      "lon": -122.84384,
-      "squawk": "4677",
+      "alt": 1025,
+      "gs": 80.7,
+      "track": 213.89,
+      "rate": -448,
+      "lat": 47.51922,
+      "lon": -122.73729,
+      "squawk": "4601",
       "emergency": "none",
       "mil": false
     }
