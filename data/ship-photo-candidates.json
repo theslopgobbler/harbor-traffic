@@ -713,7 +713,8 @@
     "352003804": "2026-12-16T00:16:09.806902+00:00",
     "538012586": "2026-12-16T17:46:08.9070754+00:00",
     "314692000": "2026-12-16T17:46:08.9070754+00:00",
-    "538010281": "2026-12-16T21:36:34.9697007+00:00"
+    "538010281": "2026-12-16T21:36:34.9697007+00:00",
+    "538008110": "2026-12-16T21:46:23.1630146+00:00"
   },
   "candidates": [
     {
@@ -8815,7 +8816,22 @@
       "date": "1909",
       "caption": "The romance of polar exploration ; interesting descriptions of Arctic and Antarctic adventure from the earliest time to the voyage of the \"Discovery,\" /",
       "found": "2026-12-16T19:06:06.9873483+00:00"
+    },
+    {
+      "mmsi": "538008110",
+      "ship": "BLUE HORIZON",
+      "file": "File:Navire BLUE HORIZON à quai.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Navire_BLUE_HORIZON_%C3%A0_quai.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Navire_BLUE_HORIZON_%C3%A0_quai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 1280,
+      "h": 960,
+      "author": "Farid mernissi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2016-01-27",
+      "caption": "Navire BLUE HORIZON à quai . casablanca - Morocco - IMO: 9420394 Pavillon: Panama Genre du navire: Cargo Année de Construction: 2007",
+      "found": "2026-12-16T21:46:23.1630146+00:00"
     }
   ],
-  "updated": "2026-12-16T21:36:34.9697007+00:00"
+  "updated": "2026-12-16T21:46:23.1630146+00:00"
 }
