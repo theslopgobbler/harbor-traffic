@@ -33,7 +33,7 @@
     "Textron Aviation King Air 360": "2026-12-16T03:36:06.812152+00:00",
     "Boeing 737NG 790BDSF/W": "2026-12-16T07:16:07.8578964+00:00",
     "Gulfstream Aerospace GIV SP": "2026-12-16T15:06:15.2833802+00:00",
-    "Gulfstream Aerospace G200": "2026-10-17T20:43:29.601906+00:00",
+    "Gulfstream Aerospace G200": "2026-12-16T20:46:11.5835829+00:00",
     "Swearingen Merlin IVC": "2026-10-17T21:30:44.5269016+00:00",
     "Boeing 737MAX 9": "2026-10-17T21:58:14.7885601+00:00",
     "Bombardier Challenger 604": "2026-10-18T00:02:06.736827+00:00",
@@ -21557,7 +21557,35 @@
       "date": "2013-07-05",
       "caption": "Cirrus design Corp SR20 N131CD",
       "found": "2026-12-16T02:56:09.2471809+00:00"
+    },
+    {
+      "model": "Gulfstream Aerospace G200",
+      "file": "File:Gulfstream Aerospace G200 AN1543342.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Gulfstream_Aerospace_G200_AN1543342.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Gulfstream_Aerospace_G200_AN1543342.jpg/960px-Gulfstream_Aerospace_G200_AN1543342.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 689,
+      "author": "Alan Lebeda",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "19 June 2009",
+      "caption": "",
+      "found": "2026-12-16T20:46:11.5835829+00:00"
+    },
+    {
+      "model": "Gulfstream Aerospace G200",
+      "file": "File:Gulfstream Aerospace G200 AN1978175.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Gulfstream_Aerospace_G200_AN1978175.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Gulfstream_Aerospace_G200_AN1978175.jpg/960px-Gulfstream_Aerospace_G200_AN1978175.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 654,
+      "author": "Alan Lebeda",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "17 August 2011",
+      "caption": "",
+      "found": "2026-12-16T20:46:11.5835829+00:00"
     }
   ],
-  "updated": "2026-12-16T20:36:09.0801176+00:00"
+  "updated": "2026-12-16T20:46:11.5835829+00:00"
 }
