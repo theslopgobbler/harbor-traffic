@@ -25,8 +25,8 @@
     "Dassault Falcon 2000": "2026-12-16T00:06:06.3843845+00:00",
     "Piper PA-46-500TP": "2026-12-16T00:26:06.1101762+00:00",
     "Bell 429 Global Ranger": "2026-12-16T00:26:06.1101762+00:00",
-    "Beech 99 C": "2026-10-17T01:02:13.6407049+00:00",
-    "Cessna Citation X": "2026-10-17T01:02:13.6407049+00:00",
+    "Beech 99 C": "2026-12-16T01:06:10.9938913+00:00",
+    "Cessna Citation X": "2026-12-16T01:06:10.9938913+00:00",
     "Boeing 787 10": "2026-10-17T01:33:32.5037894+00:00",
     "Quest Aircraft Company Kodiak 100-II": "2026-10-17T01:33:32.5037894+00:00",
     "Boeing 737NG 890/W": "2026-10-17T03:03:10.5744254+00:00",
@@ -21412,7 +21412,35 @@
       "date": "2010-04-26 13:22",
       "caption": "North Las Vegas Airport (IATA: VGT, ICAO: KVGT, FAA LID: VGT) Photo: Tomas Del Coro 4-26-2010",
       "found": "2026-12-16T00:26:06.1101762+00:00"
+    },
+    {
+      "model": "Beech 99 C",
+      "file": "File:Beech 99 Airliner, Prince Edward Air AN0780801.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beech_99_Airliner,_Prince_Edward_Air_AN0780801.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Beech_99_Airliner%2C_Prince_Edward_Air_AN0780801.jpg/960px-Beech_99_Airliner%2C_Prince_Edward_Air_AN0780801.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "John Davies - CYOW Airport Watch",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "5 February 2005",
+      "caption": "On final for runway 25. ex N796A Altair Airlines and N209BH Bar Harbour Airlines.",
+      "found": "2026-12-16T01:06:10.9938913+00:00"
+    },
+    {
+      "model": "Beech 99 C",
+      "file": "File:Beech 99 Airliner, Prince Edward Air AN0994530.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beech_99_Airliner,_Prince_Edward_Air_AN0994530.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Beech_99_Airliner%2C_Prince_Edward_Air_AN0994530.jpg/960px-Beech_99_Airliner%2C_Prince_Edward_Air_AN0994530.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "John Davies - CYOW Airport Watch",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "7 January 2006",
+      "caption": "Taking off on runway 25. ex N931GP Golden Pacific Airlines, F-BTDV Uni-Air Rouerugue, as well as N112WA and N112PA for Pioneer Airlines. Also operated for Trent Air and Bearskin Airlines under the C-GDSL registration.",
+      "found": "2026-12-16T01:06:10.9938913+00:00"
     }
   ],
-  "updated": "2026-12-16T00:56:08.3765796+00:00"
+  "updated": "2026-12-16T01:06:10.9938913+00:00"
 }
