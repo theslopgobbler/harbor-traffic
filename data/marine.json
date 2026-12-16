@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-16T04:46:06.2415096+00:00",
+  "updated": "2026-12-16T04:56:12.4341381+00:00",
   "buoy": {
     "station": "46211",
     "name": "Grays Harbor buoy",
-    "time": "2026-12-16T03:56:00.0000000+00:00",
-    "waveFt": 10.5,
+    "time": "2026-12-16T04:26:00.0000000+00:00",
+    "waveFt": 10.8,
     "periodS": 14.0,
-    "dirDeg": 278.0,
+    "dirDeg": 274.0,
     "waterF": 52.7
   },
   "bar": {
@@ -18,10 +18,10 @@
   },
   "alerts": [
     {
-      "event": "Small Craft Advisory",
-      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Coastal waters from Cape Falcon to Cape Foulweather OR out 10 nm",
-      "ends": "2026-12-17T18:00:00+00:00",
-      "headline": "Small Craft Advisory issued December 15 at 3:55PM PST until December 17 at 10:00AM PST by NWS Portland OR"
+      "event": "Gale Warning",
+      "area": "Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm; Waters from Cape Falcon to Cape Foulweather OR from 10 to 60 nm",
+      "ends": "2026-12-16T21:00:00+00:00",
+      "headline": "Gale Warning issued December 15 at 3:55PM PST until December 16 at 1:00PM PST by NWS Portland OR"
     },
     {
       "event": "Small Craft Advisory",
@@ -30,10 +30,10 @@
       "headline": "Small Craft Advisory issued December 15 at 3:55PM PST until December 16 at 4:00AM PST by NWS Portland OR"
     },
     {
-      "event": "Gale Warning",
-      "area": "Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm; Waters from Cape Falcon to Cape Foulweather OR from 10 to 60 nm",
-      "ends": "2026-12-16T21:00:00+00:00",
-      "headline": "Gale Warning issued December 15 at 3:55PM PST until December 16 at 1:00PM PST by NWS Portland OR"
+      "event": "Small Craft Advisory",
+      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Coastal waters from Cape Falcon to Cape Foulweather OR out 10 nm",
+      "ends": "2026-12-17T18:00:00+00:00",
+      "headline": "Small Craft Advisory issued December 15 at 3:55PM PST until December 17 at 10:00AM PST by NWS Portland OR"
     },
     {
       "event": "Gale Warning",
