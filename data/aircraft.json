@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T05:56:09.5657064+00:00",
+  "updated": "2026-12-16T06:06:07.4819778+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,12 +8,12 @@
       "reg": "N89071",
       "type": "C152",
       "cat": "A1",
-      "alt": 2700,
-      "gs": 97.8,
-      "track": 73.97,
+      "alt": 2800,
+      "gs": 101.3,
+      "track": 80.91,
       "rate": null,
-      "lat": 47.06934,
-      "lon": -123.48774,
+      "lat": 47.13945,
+      "lon": -123.1027,
       "squawk": "1200",
       "emergency": "none",
       "mil": false
