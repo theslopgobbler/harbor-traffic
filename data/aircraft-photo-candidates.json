@@ -369,7 +369,8 @@
     "Jason Dennis K GLASAIR RG": "2026-12-15T23:26:06.5600888+00:00",
     "Cessna 172L Skyhawk": "2026-12-15T23:46:11.4832856+00:00",
     "Boeing B-52H Stratofortress": "2026-12-15T23:56:13.7559365+00:00",
-    "Cessna 172C Skyhawk": "2026-12-16T02:06:13.4356895+00:00"
+    "Cessna 172C Skyhawk": "2026-12-16T02:06:13.4356895+00:00",
+    "Cirrus Design SR20": "2026-12-16T02:56:09.2471809+00:00"
   },
   "candidates": [
     {
@@ -21469,7 +21470,91 @@
       "date": "2021-08-27 14:05:27",
       "caption": "United Airlines Boeing 787-10 N14001 at Schiphol",
       "found": "2026-12-16T01:36:08.3925178+00:00"
+    },
+    {
+      "model": "Cirrus Design SR20",
+      "file": "File:2000 Cirrus Design Corp SR20 26-09-2004 N153CD.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:2000_Cirrus_Design_Corp_SR20_26-09-2004_N153CD.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/2000_Cirrus_Design_Corp_SR20_26-09-2004_N153CD.jpg/960px-2000_Cirrus_Design_Corp_SR20_26-09-2004_N153CD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "AlfvanBeem",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "Unknown date",
+      "caption": "Photographed at Seppe.",
+      "found": "2026-12-16T02:56:09.2471809+00:00"
+    },
+    {
+      "model": "Cirrus Design SR20",
+      "file": "File:CIRRUS DESIGN CORP SR20 N345BS (2059) (5056614400).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:CIRRUS_DESIGN_CORP_SR20_N345BS_(2059)_(5056614400).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/CIRRUS_DESIGN_CORP_SR20_N345BS_%282059%29_%285056614400%29.jpg/960px-CIRRUS_DESIGN_CORP_SR20_N345BS_%282059%29_%285056614400%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 658,
+      "author": "Tomás Del Coro from Las Vegas, Nevada, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2010-10-05 14:38",
+      "caption": "(Owner) CIRRUS DESIGN CORP DULUTH, MN (Corporation) October 5, 2010 North Las Vegas Airport (IATA: VGT, ICAO: KVGT, FAA LID: VGT) Photo: Tomas Del Coro",
+      "found": "2026-12-16T02:56:09.2471809+00:00"
+    },
+    {
+      "model": "Cirrus Design SR20",
+      "file": "File:Cirrus.sr20.g-cdly.arp.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cirrus.sr20.g-cdly.arp.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Cirrus.sr20.g-cdly.arp.jpg/960px-Cirrus.sr20.g-cdly.arp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 662,
+      "author": "Arpingstone",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "2 August 2005 (original upload date)",
+      "caption": "Cirrus Design Corporation SR20 (UK registration G-CDLY, year of build 2005) at Kemble Airfield, Gloucestershire, England. Photographed by Adrian Pingstone in June 2005 and released to the public domain.",
+      "found": "2026-12-16T02:56:09.2471809+00:00"
+    },
+    {
+      "model": "Cirrus Design SR20",
+      "file": "File:Cirrus Design SR-20 N262MP@ZRH;10.03.2012 (6830458136).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cirrus_Design_SR-20_N262MP@ZRH;10.03.2012_(6830458136).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Cirrus_Design_SR-20_N262MP%40ZRH%3B10.03.2012_%286830458136%29.jpg/960px-Cirrus_Design_SR-20_N262MP%40ZRH%3B10.03.2012_%286830458136%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 642,
+      "author": "Aero Icarus from Zürich, Switzerland",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2012-03-10 14:39",
+      "caption": "Cirrus Design SR-20 N262MP@ZRH;10.03.2012",
+      "found": "2026-12-16T02:56:09.2471809+00:00"
+    },
+    {
+      "model": "Cirrus Design SR20",
+      "file": "File:Cirrus SR20 (14207122834).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cirrus_SR20_(14207122834).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Cirrus_SR20_%2814207122834%29.jpg/960px-Cirrus_SR20_%2814207122834%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Alec Wilson from Hampton-in-Arden, UK",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2014-05-17 12:33",
+      "caption": "Cirrus Design SR-20 sporting it's new Guernsey,Channel Islands prefix of 2- at Wellesbourne Mountford,17/05/14.",
+      "found": "2026-12-16T02:56:09.2471809+00:00"
+    },
+    {
+      "model": "Cirrus Design SR20",
+      "file": "File:Cirrus design Corp SR20 N131CD - geograph.org.uk - 3663703.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cirrus_design_Corp_SR20_N131CD_-_geograph.org.uk_-_3663703.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Cirrus_design_Corp_SR20_N131CD_-_geograph.org.uk_-_3663703.jpg/960px-Cirrus_design_Corp_SR20_N131CD_-_geograph.org.uk_-_3663703.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 603,
+      "author": "J.Hannan-Briggs",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2013-07-05",
+      "caption": "Cirrus design Corp SR20 N131CD",
+      "found": "2026-12-16T02:56:09.2471809+00:00"
     }
   ],
-  "updated": "2026-12-16T02:46:08.3805994+00:00"
+  "updated": "2026-12-16T02:56:09.2471809+00:00"
 }
