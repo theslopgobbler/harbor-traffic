@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-16T06:36:13.0285530+00:00",
+  "updated": "2026-12-16T06:46:18.2824807+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "a60da2",
+      "flight": "N4899G",
+      "reg": "N4899G",
+      "type": "C172",
+      "cat": "A1",
+      "alt": 4300,
+      "gs": 125.4,
+      "track": 8.71,
+      "rate": null,
+      "lat": 46.73144,
+      "lon": -122.88429,
+      "squawk": "1200",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
