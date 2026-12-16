@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T23:36:04.9037301+00:00",
+  "updated": "2026-12-16T23:46:15.5362421+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,29 +8,13 @@
       "reg": "N112NG",
       "type": "DA42",
       "cat": "A1",
-      "alt": 1250,
-      "gs": 69.7,
-      "track": 188.25,
-      "rate": -320,
-      "lat": 47.03093,
-      "lon": -122.88659,
+      "alt": 2925,
+      "gs": 120.8,
+      "track": 280.01,
+      "rate": 0,
+      "lat": 47.11075,
+      "lon": -122.77737,
       "squawk": "4674",
-      "emergency": "none",
-      "mil": false
-    },
-    {
-      "hex": "a32c0d",
-      "flight": "N303SF",
-      "reg": null,
-      "type": null,
-      "cat": "A1",
-      "alt": 3925,
-      "gs": 123.4,
-      "track": 19.9,
-      "rate": 64,
-      "lat": 47.0435,
-      "lon": -122.72546,
-      "squawk": "4751",
       "emergency": "none",
       "mil": false
     }
