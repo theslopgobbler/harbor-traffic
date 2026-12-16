@@ -1,7 +1,50 @@
 {
-  "updated": "2026-12-16T21:46:23.1630146+00:00",
+  "updated": "2026-12-16T21:56:09.3942960+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
+    {
+      "id": 730962,
+      "kind": "work",
+      "category": "Maintenance",
+      "priority": "Medium",
+      "headline": "Wednesday, Dec. 16: Travelers on northbound US 101 will move through a single open lane between Quincy Street (milepost 55.3) and Prospect Avenue (milepost 55.4), from 7 a.m. to 3 p.m., for tree removal work. Flaggers will direct travelers through the area. Plan ahead and expect delays.",
+      "description": "",
+      "link": null,
+      "road": "101",
+      "roadLabel": "US 101",
+      "direction": "N",
+      "milepost": 55.3,
+      "lat": 46.668733971,
+      "lon": -123.786907523,
+      "lat2": 46.669328161,
+      "lon2": -123.784953444,
+      "county": null,
+      "start": "2026-12-16T13:00:00.0000000+00:00",
+      "end": "2026-12-16T23:00:00.0000000+00:00",
+      "updated": "2026-12-15T23:00:49.8200000+00:00",
+      "path": [
+        [
+          -123.78691,
+          46.66871
+        ],
+        [
+          -123.78682,
+          46.66875
+        ],
+        [
+          -123.78649,
+          46.66887
+        ],
+        [
+          -123.78502,
+          46.66932
+        ],
+        [
+          -123.78502,
+          46.66932
+        ]
+      ]
+    },
     {
       "id": 729387,
       "kind": "work",
@@ -22,6 +65,27 @@
       "start": "2026-12-13T08:05:00.0000000+00:00",
       "end": "2026-12-20T00:30:00.0000000+00:00",
       "updated": "2026-12-10T20:15:36.0200000+00:00"
+    },
+    {
+      "id": 631745,
+      "kind": "work",
+      "category": "Maintenance",
+      "priority": "Medium",
+      "headline": "The climbing lane on northbound US 101 approaching Cosi Hill is closed.",
+      "description": "",
+      "link": null,
+      "road": "101",
+      "roadLabel": "US 101",
+      "direction": "N",
+      "milepost": 77.3,
+      "lat": 46.922830762,
+      "lon": -123.718605673,
+      "lat2": 0,
+      "lon2": 0,
+      "county": null,
+      "start": "2025-01-13T18:36:00.0000000+00:00",
+      "end": "2026-12-31T18:36:00.0000000+00:00",
+      "updated": "2025-01-13T18:39:15.4830000+00:00"
     },
     {
       "id": 730434,
@@ -614,112 +678,6 @@
       ]
     },
     {
-      "id": 731044,
-      "kind": "work",
-      "category": "Road work",
-      "priority": "High",
-      "headline": "Road work on US 101 both directions at milepost 133.78 near Boulder Creek beginning at 9:19 am on December 16, 2026 until about 1:00 pm.",
-      "description": "",
-      "link": null,
-      "road": "101",
-      "roadLabel": "US 101",
-      "direction": "B",
-      "milepost": 133.78,
-      "lat": 47.473695605,
-      "lon": -124.022412021,
-      "lat2": 0,
-      "lon2": 0,
-      "county": "Grays Harbor",
-      "start": "2026-12-16T17:19:00.0000000+00:00",
-      "end": "2026-12-16T21:00:00.0000000+00:00",
-      "updated": "2026-12-16T17:23:31.9000000+00:00"
-    },
-    {
-      "id": 631745,
-      "kind": "work",
-      "category": "Maintenance",
-      "priority": "Medium",
-      "headline": "The climbing lane on northbound US 101 approaching Cosi Hill is closed.",
-      "description": "",
-      "link": null,
-      "road": "101",
-      "roadLabel": "US 101",
-      "direction": "N",
-      "milepost": 77.3,
-      "lat": 46.922830762,
-      "lon": -123.718605673,
-      "lat2": 0,
-      "lon2": 0,
-      "county": null,
-      "start": "2025-01-13T18:36:00.0000000+00:00",
-      "end": "2026-12-31T18:36:00.0000000+00:00",
-      "updated": "2025-01-13T18:39:15.4830000+00:00"
-    },
-    {
-      "id": 731011,
-      "kind": "work",
-      "category": "Construction",
-      "priority": "Medium",
-      "headline": "Construction on SR 6 both directions at milepost 31.34 near Jones Creek will be alternating traffic with flaggers, use caution beginning at 7:56 am on December 16, 2026 until further notice.",
-      "description": "",
-      "link": null,
-      "road": "006",
-      "roadLabel": "SR 6",
-      "direction": "B",
-      "milepost": 31.34,
-      "lat": 46.609346965,
-      "lon": -123.275077645,
-      "lat2": 0,
-      "lon2": 0,
-      "county": "Lewis",
-      "start": "2026-12-16T15:56:00.0000000+00:00",
-      "end": null,
-      "updated": "2026-12-16T15:57:10.5870000+00:00"
-    },
-    {
-      "id": 730962,
-      "kind": "work",
-      "category": "Maintenance",
-      "priority": "Medium",
-      "headline": "Wednesday, Dec. 16: Travelers on northbound US 101 will move through a single open lane between Quincy Street (milepost 55.3) and Prospect Avenue (milepost 55.4), from 7 a.m. to 3 p.m., for tree removal work. Flaggers will direct travelers through the area. Plan ahead and expect delays.",
-      "description": "",
-      "link": null,
-      "road": "101",
-      "roadLabel": "US 101",
-      "direction": "N",
-      "milepost": 55.3,
-      "lat": 46.668733971,
-      "lon": -123.786907523,
-      "lat2": 46.669328161,
-      "lon2": -123.784953444,
-      "county": null,
-      "start": "2026-12-16T13:00:00.0000000+00:00",
-      "end": "2026-12-16T23:00:00.0000000+00:00",
-      "updated": "2026-12-15T23:00:49.8200000+00:00",
-      "path": [
-        [
-          -123.78691,
-          46.66871
-        ],
-        [
-          -123.78682,
-          46.66875
-        ],
-        [
-          -123.78649,
-          46.66887
-        ],
-        [
-          -123.78502,
-          46.66932
-        ],
-        [
-          -123.78502,
-          46.66932
-        ]
-      ]
-    },
-    {
       "id": 718841,
       "kind": "work",
       "category": "Construction",
@@ -1229,6 +1187,27 @@
       "start": "2026-05-20T20:52:00.0000000+00:00",
       "end": "2026-12-31T21:52:00.0000000+00:00",
       "updated": "2026-10-27T17:24:59.6700000+00:00"
+    },
+    {
+      "id": 731011,
+      "kind": "work",
+      "category": "Construction",
+      "priority": "Medium",
+      "headline": "Construction on SR 6 both directions at milepost 31.34 near Jones Creek will be alternating traffic with flaggers, use caution beginning at 7:56 am on December 16, 2026 until further notice.",
+      "description": "",
+      "link": null,
+      "road": "006",
+      "roadLabel": "SR 6",
+      "direction": "B",
+      "milepost": 31.34,
+      "lat": 46.609346965,
+      "lon": -123.275077645,
+      "lat2": 0,
+      "lon2": 0,
+      "county": "Lewis",
+      "start": "2026-12-16T15:56:00.0000000+00:00",
+      "end": null,
+      "updated": "2026-12-16T15:57:10.5870000+00:00"
     }
   ]
 }
