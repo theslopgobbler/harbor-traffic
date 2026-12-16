@@ -527,7 +527,7 @@
     "636015567": "2026-12-14T16:06:17.8046557+00:00",
     "368014620": "2026-12-15T18:56:08.1660108+00:00",
     "405000336": "2026-12-16T06:46:18.2824807+00:00",
-    "368205040": "2026-11-16T19:05:20.1488529+00:00",
+    "368205040": "2026-12-16T19:06:06.9873483+00:00",
     "367707330": "2026-11-16T23:35:19.8810248+00:00",
     "367085290": "2026-11-17T01:45:20.3824201+00:00",
     "563108700": "2026-11-17T09:55:20.7294623+00:00",
@@ -8769,7 +8769,52 @@
       "date": "2012-09-30 14:55",
       "caption": "Container Ship Hanjin Xiamen at San Francisco Bay",
       "found": "2026-12-16T10:06:10.8224133+00:00"
+    },
+    {
+      "mmsi": "368205040",
+      "ship": "SOUTHERN CROSS",
+      "file": "File:SS-Southern-Cross-ship-ca-1899.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:SS-Southern-Cross-ship-ca-1899.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/42/SS-Southern-Cross-ship-ca-1899.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 1280,
+      "h": 1069,
+      "author": "Carsten Borchgrevink",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "1899",
+      "caption": "SS Southern Cross on the Southern Cross Expedition ca 1899",
+      "found": "2026-12-16T19:06:06.9873483+00:00"
+    },
+    {
+      "mmsi": "368205040",
+      "ship": "SOUTHERN CROSS",
+      "file": "File:SS Southern Cross, Derwent River, 1898.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:SS_Southern_Cross,_Derwent_River,_1898.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/SS_Southern_Cross%2C_Derwent_River%2C_1898.jpg/1280px-SS_Southern_Cross%2C_Derwent_River%2C_1898.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 908,
+      "author": "Unknown author Unknown author",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "1898",
+      "caption": "Expedition ship SS Southern Cross in the Derwent, Tasmania, used at The British Antarctic Expedition 1898–1900. She was built in Norway in 1886 as whaling ship Pollux .",
+      "found": "2026-12-16T19:06:06.9873483+00:00"
+    },
+    {
+      "mmsi": "368205040",
+      "ship": "SOUTHERN CROSS",
+      "file": "File:The romance of polar exploration; interesting descriptions of Arctic and Antarctic adventure from the earliest time to the voyage of the \"Discovery,\" BHL46232960.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:The_romance_of_polar_exploration;_interesting_descriptions_of_Arctic_and_Antarctic_adventure_from_the_earliest_time_to_the_voyage_of_the_%22Discovery,%22_BHL46232960.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/The_romance_of_polar_exploration%3B_interesting_descriptions_of_Arctic_and_Antarctic_adventure_from_the_earliest_time_to_the_voyage_of_the_%22Discovery%2C%22_BHL46232960.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 847,
+      "author": "Scott, G. Firth",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "1909",
+      "caption": "The romance of polar exploration ; interesting descriptions of Arctic and Antarctic adventure from the earliest time to the voyage of the \"Discovery,\" /",
+      "found": "2026-12-16T19:06:06.9873483+00:00"
     }
   ],
-  "updated": "2026-12-16T18:56:13.2210830+00:00"
+  "updated": "2026-12-16T19:06:06.9873483+00:00"
 }
