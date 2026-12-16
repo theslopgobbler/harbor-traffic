@@ -1,436 +1,7 @@
 {
-  "updated": "2026-12-16T17:36:08.7776771+00:00",
+  "updated": "2026-12-16T17:46:08.9070754+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
-    {
-      "id": 729381,
-      "kind": "work",
-      "category": "Maintenance",
-      "priority": "Medium",
-      "headline": "Monday, Dec. 14 to Thursday, Dec. 17: Travelers in both directions of SR 6 will take turns moving through a single lane between Jones Creek (milepost 30) and Stevens Road (milepost 33) each day from 8 a.m. to 4 p.m., for tree trimming around power lines. Flaggers will direct travelers through the area. Plan ahead and expect delays.",
-      "description": "",
-      "link": null,
-      "road": "006",
-      "roadLabel": "SR 6",
-      "direction": "B",
-      "milepost": 30.7,
-      "lat": 46.60011597,
-      "lon": -123.276461302,
-      "lat2": 46.63089991,
-      "lon2": -123.274432045,
-      "county": null,
-      "start": "2026-12-13T20:00:00.0000000+00:00",
-      "end": "2026-12-18T00:00:00.0000000+00:00",
-      "updated": "2026-12-10T19:22:35.9900000+00:00",
-      "path": [
-        [
-          -123.27648,
-          46.6001
-        ],
-        [
-          -123.27642,
-          46.60021
-        ],
-        [
-          -123.27635,
-          46.60036
-        ],
-        [
-          -123.27621,
-          46.60066
-        ],
-        [
-          -123.27614,
-          46.60081
-        ],
-        [
-          -123.27603,
-          46.60111
-        ],
-        [
-          -123.27593,
-          46.60142
-        ],
-        [
-          -123.27589,
-          46.60157
-        ],
-        [
-          -123.27581,
-          46.60188
-        ],
-        [
-          -123.27575,
-          46.60219
-        ],
-        [
-          -123.27573,
-          46.60235
-        ],
-        [
-          -123.27569,
-          46.60266
-        ],
-        [
-          -123.27563,
-          46.60333
-        ],
-        [
-          -123.2756,
-          46.60362
-        ],
-        [
-          -123.27552,
-          46.60451
-        ],
-        [
-          -123.27544,
-          46.60538
-        ],
-        [
-          -123.27543,
-          46.60559
-        ],
-        [
-          -123.27485,
-          46.61179
-        ],
-        [
-          -123.27471,
-          46.61333
-        ],
-        [
-          -123.27448,
-          46.61608
-        ],
-        [
-          -123.27429,
-          46.61807
-        ],
-        [
-          -123.2742,
-          46.61906
-        ],
-        [
-          -123.27412,
-          46.61999
-        ],
-        [
-          -123.27411,
-          46.62013
-        ],
-        [
-          -123.27411,
-          46.62025
-        ],
-        [
-          -123.27411,
-          46.62036
-        ],
-        [
-          -123.27412,
-          46.62053
-        ],
-        [
-          -123.27415,
-          46.62068
-        ],
-        [
-          -123.27417,
-          46.62082
-        ],
-        [
-          -123.27423,
-          46.62098
-        ],
-        [
-          -123.27428,
-          46.62113
-        ],
-        [
-          -123.27435,
-          46.6213
-        ],
-        [
-          -123.27444,
-          46.62146
-        ],
-        [
-          -123.27453,
-          46.62163
-        ],
-        [
-          -123.27462,
-          46.62176
-        ],
-        [
-          -123.2747,
-          46.62187
-        ],
-        [
-          -123.27486,
-          46.62203
-        ],
-        [
-          -123.27499,
-          46.62216
-        ],
-        [
-          -123.27514,
-          46.6223
-        ],
-        [
-          -123.27533,
-          46.62247
-        ],
-        [
-          -123.27555,
-          46.62263
-        ],
-        [
-          -123.27665,
-          46.62343
-        ],
-        [
-          -123.27688,
-          46.6236
-        ],
-        [
-          -123.27708,
-          46.62376
-        ],
-        [
-          -123.27723,
-          46.6239
-        ],
-        [
-          -123.27736,
-          46.62403
-        ],
-        [
-          -123.27749,
-          46.62418
-        ],
-        [
-          -123.27997,
-          46.62722
-        ],
-        [
-          -123.28009,
-          46.62737
-        ],
-        [
-          -123.28014,
-          46.62746
-        ],
-        [
-          -123.28019,
-          46.62756
-        ],
-        [
-          -123.28024,
-          46.62766
-        ],
-        [
-          -123.28027,
-          46.62775
-        ],
-        [
-          -123.2803,
-          46.62785
-        ],
-        [
-          -123.28031,
-          46.62795
-        ],
-        [
-          -123.28033,
-          46.62805
-        ],
-        [
-          -123.28033,
-          46.62815
-        ],
-        [
-          -123.28033,
-          46.62825
-        ],
-        [
-          -123.28032,
-          46.62835
-        ],
-        [
-          -123.2803,
-          46.62845
-        ],
-        [
-          -123.28027,
-          46.62854
-        ],
-        [
-          -123.28024,
-          46.62864
-        ],
-        [
-          -123.2802,
-          46.62874
-        ],
-        [
-          -123.28015,
-          46.62883
-        ],
-        [
-          -123.28009,
-          46.62892
-        ],
-        [
-          -123.28003,
-          46.62901
-        ],
-        [
-          -123.27996,
-          46.6291
-        ],
-        [
-          -123.27989,
-          46.62919
-        ],
-        [
-          -123.2798,
-          46.62927
-        ],
-        [
-          -123.27972,
-          46.62935
-        ],
-        [
-          -123.27962,
-          46.62942
-        ],
-        [
-          -123.27952,
-          46.6295
-        ],
-        [
-          -123.27942,
-          46.62956
-        ],
-        [
-          -123.27931,
-          46.62963
-        ],
-        [
-          -123.27919,
-          46.62969
-        ],
-        [
-          -123.27907,
-          46.62975
-        ],
-        [
-          -123.27895,
-          46.6298
-        ],
-        [
-          -123.27882,
-          46.62985
-        ],
-        [
-          -123.27869,
-          46.62989
-        ],
-        [
-          -123.27677,
-          46.63048
-        ],
-        [
-          -123.27654,
-          46.63055
-        ],
-        [
-          -123.27617,
-          46.63064
-        ],
-        [
-          -123.27592,
-          46.6307
-        ],
-        [
-          -123.27566,
-          46.63075
-        ],
-        [
-          -123.27541,
-          46.6308
-        ],
-        [
-          -123.27538,
-          46.6308
-        ],
-        [
-          -123.27515,
-          46.63084
-        ],
-        [
-          -123.27489,
-          46.63087
-        ],
-        [
-          -123.27462,
-          46.6309
-        ],
-        [
-          -123.2744,
-          46.63091
-        ],
-        [
-          -123.2744,
-          46.63091
-        ]
-      ]
-    },
-    {
-      "id": 731044,
-      "kind": "work",
-      "category": "Road work",
-      "priority": "High",
-      "headline": "Road work on US 101 both directions at milepost 133.78 near Boulder Creek beginning at 9:19 am on December 16, 2026 until about 1:00 pm.",
-      "description": "",
-      "link": null,
-      "road": "101",
-      "roadLabel": "US 101",
-      "direction": "B",
-      "milepost": 133.78,
-      "lat": 47.473695605,
-      "lon": -124.022412021,
-      "lat2": 0,
-      "lon2": 0,
-      "county": "Grays Harbor",
-      "start": "2026-12-16T17:19:00.0000000+00:00",
-      "end": "2026-12-16T21:00:00.0000000+00:00",
-      "updated": "2026-12-16T17:23:31.9000000+00:00"
-    },
-    {
-      "id": 631745,
-      "kind": "work",
-      "category": "Maintenance",
-      "priority": "Medium",
-      "headline": "The climbing lane on northbound US 101 approaching Cosi Hill is closed.",
-      "description": "",
-      "link": null,
-      "road": "101",
-      "roadLabel": "US 101",
-      "direction": "N",
-      "milepost": 77.3,
-      "lat": 46.922830762,
-      "lon": -123.718605673,
-      "lat2": 0,
-      "lon2": 0,
-      "county": null,
-      "start": "2025-01-13T18:36:00.0000000+00:00",
-      "end": "2026-12-31T18:36:00.0000000+00:00",
-      "updated": "2025-01-13T18:39:15.4830000+00:00"
-    },
     {
       "id": 729387,
       "kind": "work",
@@ -1226,6 +797,104 @@
       ]
     },
     {
+      "id": 730962,
+      "kind": "work",
+      "category": "Maintenance",
+      "priority": "Medium",
+      "headline": "Wednesday, Dec. 16: Travelers on northbound US 101 will move through a single open lane between Quincy Street (milepost 55.3) and Prospect Avenue (milepost 55.4), from 7 a.m. to 3 p.m., for tree removal work. Flaggers will direct travelers through the area. Plan ahead and expect delays.",
+      "description": "",
+      "link": null,
+      "road": "101",
+      "roadLabel": "US 101",
+      "direction": "N",
+      "milepost": 55.3,
+      "lat": 46.668733971,
+      "lon": -123.786907523,
+      "lat2": 46.669328161,
+      "lon2": -123.784953444,
+      "county": null,
+      "start": "2026-12-16T13:00:00.0000000+00:00",
+      "end": "2026-12-16T23:00:00.0000000+00:00",
+      "updated": "2026-12-15T23:00:49.8200000+00:00",
+      "path": [
+        [
+          -123.78691,
+          46.66871
+        ],
+        [
+          -123.78682,
+          46.66875
+        ],
+        [
+          -123.78649,
+          46.66887
+        ],
+        [
+          -123.78502,
+          46.66932
+        ],
+        [
+          -123.78502,
+          46.66932
+        ]
+      ]
+    },
+    {
+      "id": 584226,
+      "kind": "work",
+      "category": "Construction",
+      "priority": "Medium",
+      "headline": "Expect daytime single-lane alternating traffic on US 101 at the Jefferson-Clallam county line. The speed limit is reduced to 25 mph between mileposts 184 and 185. Read more about this fish passage work on the project webpage.",
+      "description": "",
+      "link": "https://wsdot.wa.gov/construction-planning/search-projects/us-101-may-creek-vic-dowans-creek-rd-remove-fish-barrier",
+      "road": "101",
+      "roadLabel": "US 101",
+      "direction": "B",
+      "milepost": 184.51,
+      "lat": 47.879865785,
+      "lon": -124.350871258,
+      "lat2": 47.882385359,
+      "lon2": -124.352948325,
+      "county": null,
+      "start": "2024-02-29T19:18:00.0000000+00:00",
+      "end": "2026-12-31T19:18:00.0000000+00:00",
+      "updated": "2026-10-16T19:28:43.2900000+00:00",
+      "path": [
+        [
+          -124.35089,
+          47.8799
+        ],
+        [
+          -124.35156,
+          47.88062
+        ],
+        [
+          -124.3517,
+          47.88084
+        ],
+        [
+          -124.35189,
+          47.88102
+        ],
+        [
+          -124.35229,
+          47.8815
+        ],
+        [
+          -124.35237,
+          47.88162
+        ],
+        [
+          -124.35296,
+          47.88238
+        ],
+        [
+          -124.35296,
+          47.88238
+        ]
+      ]
+    },
+    {
       "id": 705229,
       "kind": "work",
       "category": "Construction",
@@ -1533,6 +1202,48 @@
       "updated": "2026-10-27T17:24:59.6700000+00:00"
     },
     {
+      "id": 731044,
+      "kind": "work",
+      "category": "Road work",
+      "priority": "High",
+      "headline": "Road work on US 101 both directions at milepost 133.78 near Boulder Creek beginning at 9:19 am on December 16, 2026 until about 1:00 pm.",
+      "description": "",
+      "link": null,
+      "road": "101",
+      "roadLabel": "US 101",
+      "direction": "B",
+      "milepost": 133.78,
+      "lat": 47.473695605,
+      "lon": -124.022412021,
+      "lat2": 0,
+      "lon2": 0,
+      "county": "Grays Harbor",
+      "start": "2026-12-16T17:19:00.0000000+00:00",
+      "end": "2026-12-16T21:00:00.0000000+00:00",
+      "updated": "2026-12-16T17:23:31.9000000+00:00"
+    },
+    {
+      "id": 631745,
+      "kind": "work",
+      "category": "Maintenance",
+      "priority": "Medium",
+      "headline": "The climbing lane on northbound US 101 approaching Cosi Hill is closed.",
+      "description": "",
+      "link": null,
+      "road": "101",
+      "roadLabel": "US 101",
+      "direction": "N",
+      "milepost": 77.3,
+      "lat": 46.922830762,
+      "lon": -123.718605673,
+      "lat2": 0,
+      "lon2": 0,
+      "county": null,
+      "start": "2025-01-13T18:36:00.0000000+00:00",
+      "end": "2026-12-31T18:36:00.0000000+00:00",
+      "updated": "2025-01-13T18:39:15.4830000+00:00"
+    },
+    {
       "id": 731011,
       "kind": "work",
       "category": "Construction",
@@ -1573,104 +1284,6 @@
       "start": "2026-12-16T16:33:00.0000000+00:00",
       "end": null,
       "updated": "2026-12-16T16:33:26.0970000+00:00"
-    },
-    {
-      "id": 730962,
-      "kind": "work",
-      "category": "Maintenance",
-      "priority": "Medium",
-      "headline": "Wednesday, Dec. 16: Travelers on northbound US 101 will move through a single open lane between Quincy Street (milepost 55.3) and Prospect Avenue (milepost 55.4), from 7 a.m. to 3 p.m., for tree removal work. Flaggers will direct travelers through the area. Plan ahead and expect delays.",
-      "description": "",
-      "link": null,
-      "road": "101",
-      "roadLabel": "US 101",
-      "direction": "N",
-      "milepost": 55.3,
-      "lat": 46.668733971,
-      "lon": -123.786907523,
-      "lat2": 46.669328161,
-      "lon2": -123.784953444,
-      "county": null,
-      "start": "2026-12-16T13:00:00.0000000+00:00",
-      "end": "2026-12-16T23:00:00.0000000+00:00",
-      "updated": "2026-12-15T23:00:49.8200000+00:00",
-      "path": [
-        [
-          -123.78691,
-          46.66871
-        ],
-        [
-          -123.78682,
-          46.66875
-        ],
-        [
-          -123.78649,
-          46.66887
-        ],
-        [
-          -123.78502,
-          46.66932
-        ],
-        [
-          -123.78502,
-          46.66932
-        ]
-      ]
-    },
-    {
-      "id": 584226,
-      "kind": "work",
-      "category": "Construction",
-      "priority": "Medium",
-      "headline": "Expect daytime single-lane alternating traffic on US 101 at the Jefferson-Clallam county line. The speed limit is reduced to 25 mph between mileposts 184 and 185. Read more about this fish passage work on the project webpage.",
-      "description": "",
-      "link": "https://wsdot.wa.gov/construction-planning/search-projects/us-101-may-creek-vic-dowans-creek-rd-remove-fish-barrier",
-      "road": "101",
-      "roadLabel": "US 101",
-      "direction": "B",
-      "milepost": 184.51,
-      "lat": 47.879865785,
-      "lon": -124.350871258,
-      "lat2": 47.882385359,
-      "lon2": -124.352948325,
-      "county": null,
-      "start": "2024-02-29T19:18:00.0000000+00:00",
-      "end": "2026-12-31T19:18:00.0000000+00:00",
-      "updated": "2026-10-16T19:28:43.2900000+00:00",
-      "path": [
-        [
-          -124.35089,
-          47.8799
-        ],
-        [
-          -124.35156,
-          47.88062
-        ],
-        [
-          -124.3517,
-          47.88084
-        ],
-        [
-          -124.35189,
-          47.88102
-        ],
-        [
-          -124.35229,
-          47.8815
-        ],
-        [
-          -124.35237,
-          47.88162
-        ],
-        [
-          -124.35296,
-          47.88238
-        ],
-        [
-          -124.35296,
-          47.88238
-        ]
-      ]
     }
   ]
 }
