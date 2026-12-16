@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T08:06:09.2208559+00:00",
+  "updated": "2026-12-16T08:16:12.6131421+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,12 +8,12 @@
       "reg": "N430LF",
       "type": "B429",
       "cat": "A7",
-      "alt": 1750,
-      "gs": 136.1,
-      "track": 240.99,
-      "rate": 0,
-      "lat": 47.25825,
-      "lon": -123.1866,
+      "alt": 2325,
+      "gs": 136.8,
+      "track": 237.24,
+      "rate": null,
+      "lat": 47.04776,
+      "lon": -123.6766,
       "squawk": "0350",
       "emergency": "none",
       "mil": false
