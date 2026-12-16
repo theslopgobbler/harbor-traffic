@@ -23,8 +23,8 @@
     "Bell 206L Long Ranger IV": "2026-12-15T23:36:07.652371+00:00",
     "Boeing 787 9": "2026-12-15T23:56:13.7559365+00:00",
     "Dassault Falcon 2000": "2026-12-16T00:06:06.3843845+00:00",
-    "Piper PA-46-500TP": "2026-10-17T00:18:19.4525006+00:00",
-    "Bell 429 Global Ranger": "2026-10-17T00:18:19.4525006+00:00",
+    "Piper PA-46-500TP": "2026-12-16T00:26:06.1101762+00:00",
+    "Bell 429 Global Ranger": "2026-12-16T00:26:06.1101762+00:00",
     "Beech 99 C": "2026-10-17T01:02:13.6407049+00:00",
     "Cessna Citation X": "2026-10-17T01:02:13.6407049+00:00",
     "Boeing 787 10": "2026-10-17T01:33:32.5037894+00:00",
@@ -21356,7 +21356,63 @@
       "date": "2024-03-28 17:56:41",
       "caption": "JAL Boeing 787-9 (JA881J) at Terminal 2, Frankfurt Airport",
       "found": "2026-12-15T23:56:13.7559365+00:00"
+    },
+    {
+      "model": "Bell 429 Global Ranger",
+      "file": "File:S2-AGP Bell 429 GlobalRanger 57342 Square Air Limited VGHS.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:S2-AGP_Bell_429_GlobalRanger_57342_Square_Air_Limited_VGHS.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/S2-AGP_Bell_429_GlobalRanger_57342_Square_Air_Limited_VGHS.jpg/960px-S2-AGP_Bell_429_GlobalRanger_57342_Square_Air_Limited_VGHS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 541,
+      "author": "Md Shaifuzzaman Ayon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2022-11-11",
+      "caption": "S2-AGP | Bell 429 GlobalRanger | 57342 | Square Air Limited | VGHS.",
+      "found": "2026-12-16T00:26:06.1101762+00:00"
+    },
+    {
+      "model": "Bell 429 Global Ranger",
+      "file": "File:S2-AIC - B429 - Bell 429 GlobalRanger - Meghna Aviation - VGHS.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:S2-AIC_-_B429_-_Bell_429_GlobalRanger_-_Meghna_Aviation_-_VGHS.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/S2-AIC_-_B429_-_Bell_429_GlobalRanger_-_Meghna_Aviation_-_VGHS.jpg/960px-S2-AIC_-_B429_-_Bell_429_GlobalRanger_-_Meghna_Aviation_-_VGHS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 539,
+      "author": "Md Shaifuzzaman Ayon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2021-09-15 16:51:12",
+      "caption": "S2-AIC - B429 - Bell 429 GlobalRanger - Meghna Aviation - VGHS.",
+      "found": "2026-12-16T00:26:06.1101762+00:00"
+    },
+    {
+      "model": "Piper PA-46-500TP",
+      "file": "File:Piper PA-46-500TP Malibu Meridian AN1956920.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-46-500TP_Malibu_Meridian_AN1956920.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Piper_PA-46-500TP_Malibu_Meridian_AN1956920.jpg/960px-Piper_PA-46-500TP_Malibu_Meridian_AN1956920.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 681,
+      "author": "Alan Lebeda",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "21 May 2009",
+      "caption": "",
+      "found": "2026-12-16T00:26:06.1101762+00:00"
+    },
+    {
+      "model": "Piper PA-46-500TP",
+      "file": "File:Piper PA-46-500TP Malibu Meridian N820DM (4557220240).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-46-500TP_Malibu_Meridian_N820DM_(4557220240).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Piper_PA-46-500TP_Malibu_Meridian_N820DM_%284557220240%29.jpg/960px-Piper_PA-46-500TP_Malibu_Meridian_N820DM_%284557220240%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 655,
+      "author": "Tomás Del Coro from Las Vegas, Nevada, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2010-04-26 13:22",
+      "caption": "North Las Vegas Airport (IATA: VGT, ICAO: KVGT, FAA LID: VGT) Photo: Tomas Del Coro 4-26-2010",
+      "found": "2026-12-16T00:26:06.1101762+00:00"
     }
   ],
-  "updated": "2026-12-16T00:16:09.8069020+00:00"
+  "updated": "2026-12-16T00:26:06.1101762+00:00"
 }
