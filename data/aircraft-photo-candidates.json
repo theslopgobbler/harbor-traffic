@@ -47,8 +47,8 @@
     "Hawker Beechcraft Corp Premier IA": "2026-12-17T22:45:49.7118878+00:00",
     "Pilatus PC-12 47E NG": "2026-12-17T23:05:50.1571153+00:00",
     "Bombardier Challenger 300": "2026-12-17T23:35:49.6760304+00:00",
-    "Piaggio P.180 Avanti": "2026-10-18T23:49:24.6395511+00:00",
-    "Bombardier Global 5000": "2026-10-18T23:49:24.6395511+00:00",
+    "Piaggio P.180 Avanti": "2026-12-17T23:56:07.1364174+00:00",
+    "Bombardier Global 5000": "2026-12-17T23:56:07.1364174+00:00",
     "Robinson R44 Raven I": "2026-10-19T00:45:28.6713629+00:00",
     "Boeing 777 F": "2026-10-19T09:19:32.8581773+00:00",
     "Airbus Helicopters Squirrel AS.350 B3e (H125)": "2026-10-19T15:11:06.4713653+00:00",
@@ -21753,7 +21753,35 @@
       "date": "2026-01-26",
       "caption": "Pilatus PC-12-47E NG (N913JR, cn 1603) at Daytona Beach International Airport.",
       "found": "2026-12-17T23:05:50.1571153+00:00"
+    },
+    {
+      "model": "Bombardier Global 5000",
+      "file": "File:AERO 2025, Friedrichshafen (P1046800).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:AERO_2025,_Friedrichshafen_(P1046800).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/AERO_2025%2C_Friedrichshafen_%28P1046800%29.jpg/960px-AERO_2025%2C_Friedrichshafen_%28P1046800%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 1201,
+      "author": "Matti Blume",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+      "date": "2025-04-12",
+      "caption": "Blended wingtip of a Bombardier Global 5000 of the German Air Force showing the national colors",
+      "found": "2026-12-17T23:56:07.1364174+00:00"
+    },
+    {
+      "model": "Bombardier Global 5000",
+      "file": "File:Bombardier Global 5000 14+04 at MUC.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Bombardier_Global_5000_14%2B04_at_MUC.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Bombardier_Global_5000_14%2B04_at_MUC.jpg/960px-Bombardier_Global_5000_14%2B04_at_MUC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Juke Schweizer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2019-02-16 17:16:10",
+      "caption": "German Air Force Bombardier BD-700 Global Express landing at Munich Airport.",
+      "found": "2026-12-17T23:56:07.1364174+00:00"
     }
   ],
-  "updated": "2026-12-17T23:46:10.6690638+00:00"
+  "updated": "2026-12-17T23:56:07.1364174+00:00"
 }
