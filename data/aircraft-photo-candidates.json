@@ -38,7 +38,7 @@
     "Boeing 737MAX 9": "2026-12-16T22:06:10.0869246+00:00",
     "Bombardier Challenger 604": "2026-12-17T00:06:09.2150675+00:00",
     "Quest Aircraft Company Kodiak 100": "2026-12-17T16:46:16.1721771+00:00",
-    "Cessna 425 Conquest I": "2026-10-18T17:08:14.9226606+00:00",
+    "Cessna 425 Conquest I": "2026-12-17T17:16:11.3421698+00:00",
     "Textron Aviation Citation CJ4": "2026-10-18T18:15:47.7230472+00:00",
     "de Havilland Canada DHC-6 Twin Otter 200": "2026-10-18T19:09:09.4046089+00:00",
     "Nanchang CJ-6 A": "2026-10-18T19:32:08.2833325+00:00",
@@ -21613,7 +21613,35 @@
       "date": "2022-02-28 13:43:46",
       "caption": "Bombardier Challenger 604, registration XA-MGM, begins its take off roll at San Diego International Airport",
       "found": "2026-12-17T00:06:09.2150675+00:00"
+    },
+    {
+      "model": "Cessna 425 Conquest I",
+      "file": "File:Cessna 425.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_425.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Cessna_425.jpg/960px-Cessna_425.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "Eike Henning",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2008-09-26",
+      "caption": "Cessna 425 Conquest I at Luneort (EDWB)D-IDAX",
+      "found": "2026-12-17T17:16:11.3421698+00:00"
+    },
+    {
+      "model": "Cessna 425 Conquest I",
+      "file": "File:Cessna 425 Conquest I ‘T7-24J’ (54405072692).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_425_Conquest_I_%E2%80%98T7-24J%E2%80%99_(54405072692).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Cessna_425_Conquest_I_%E2%80%98T7-24J%E2%80%99_%2854405072692%29.jpg/960px-Cessna_425_Conquest_I_%E2%80%98T7-24J%E2%80%99_%2854405072692%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Alan Wilson from Peterborough, Cambs, UK",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2023-04-19 11:55",
+      "caption": "c/n 425-0208 Built in 1984 Stuttgart Airport, Baden-Württemberg, Germany. 19th April 2023",
+      "found": "2026-12-17T17:16:11.3421698+00:00"
     }
   ],
-  "updated": "2026-12-17T17:06:19.5519734+00:00"
+  "updated": "2026-12-17T17:16:11.3421698+00:00"
 }
