@@ -1,19 +1,75 @@
 {
-  "updated": "2026-12-17T03:16:06.8260716+00:00",
+  "updated": "2026-12-17T03:26:08.3955893+00:00",
   "buoy": {
     "station": "46211",
     "name": "Grays Harbor buoy",
-    "time": "2026-12-17T02:26:00.0000000+00:00",
-    "waveFt": 10.2,
-    "periodS": 13.0,
-    "dirDeg": 264.0,
+    "time": "2026-12-17T02:56:00.0000000+00:00",
+    "waveFt": 10.5,
+    "periodS": 12.0,
+    "dirDeg": 263.0,
     "waterF": 54.0
   },
   "bar": {
-    "issued": "2026-12-16T08:32:00+00:00",
-    "text": "...SMALL CRAFT ADVISORY IN EFFECT THROUGH LATE TONIGHT... Combined seas 11 to 13 feet, subsiding to 8 to 10 ft late tonight. Bar conditions rough, becoming moderate tonight. Maximum ebb currents will occur around 930 AM Wednesday, 900 PM Wednesday, and 1030 AM Thursday.",
-    "conditions": "rough, becoming moderate tonight",
-    "seas": "11 to 13 feet, subsiding to 8 to 10 ft late tonight",
+    "issued": "2026-12-17T00:47:00+00:00",
+    "text": "...SMALL CRAFT ADVISORY IN EFFECT THROUGH THURSDAY MORNING... Combined seas 8 to 10 ft late tonight. Bar conditions moderate tonight. Maximum ebb currents will occur around 900 PM Wednesday, 1030 AM Thursday, and 1015 PM Thursday.",
+    "conditions": "moderate tonight",
+    "seas": "8 to 10 ft late tonight",
     "ebb": null
-  }
+  },
+  "alerts": [
+    {
+      "event": "Gale Warning",
+      "area": "Coastal Waters From Cape Flattery To James Island 10 To 60 Nm; Waters From James Island To Point Grenville 10 To 60 Nm; Coastal Waters From Point Grenville To Cape Shoalwater 10 To 60 Nm",
+      "ends": "2026-12-18T05:00:00+00:00",
+      "headline": "Gale Warning issued December 16 at 5:56PM PST until December 17 at 9:00PM PST by NWS Seattle WA"
+    },
+    {
+      "event": "Small Craft Advisory",
+      "area": "Coastal Waters From Cape Flattery To James Island 10 To 60 Nm; Waters From James Island To Point Grenville 10 To 60 Nm; Coastal Waters From Point Grenville To Cape Shoalwater 10 To 60 Nm",
+      "ends": "2026-12-17T18:00:00+00:00",
+      "headline": "Small Craft Advisory issued December 16 at 5:56PM PST until December 17 at 10:00AM PST by NWS Seattle WA"
+    },
+    {
+      "event": "Small Craft Advisory",
+      "area": "Coastal Waters From Cape Flattery To James Island Out 10 Nm; Coastal Waters From James Island To Point Grenville Out 10 Nm; Coastal Waters From Point Grenville To Cape Shoalwater Out 10 Nm",
+      "ends": "2026-12-17T18:00:00+00:00",
+      "headline": "Small Craft Advisory issued December 16 at 5:56PM PST until December 17 at 10:00AM PST by NWS Seattle WA"
+    },
+    {
+      "event": "Gale Warning",
+      "area": "Coastal Waters From Cape Flattery To James Island Out 10 Nm; Coastal Waters From James Island To Point Grenville Out 10 Nm; Coastal Waters From Point Grenville To Cape Shoalwater Out 10 Nm",
+      "ends": "2026-12-18T05:00:00+00:00",
+      "headline": "Gale Warning issued December 16 at 5:56PM PST until December 17 at 9:00PM PST by NWS Seattle WA"
+    },
+    {
+      "event": "Small Craft Advisory",
+      "area": "Grays Harbor Bar",
+      "ends": "2026-12-17T19:00:00+00:00",
+      "headline": "Small Craft Advisory issued December 16 at 5:56PM PST until December 17 at 11:00AM PST by NWS Seattle WA"
+    },
+    {
+      "event": "Hazardous Seas Warning",
+      "area": "Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm",
+      "ends": "2026-12-18T03:00:00+00:00",
+      "headline": "Hazardous Seas Warning issued December 16 at 12:34PM PST until December 17 at 7:00PM PST by NWS Portland OR"
+    },
+    {
+      "event": "Hazardous Seas Warning",
+      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm",
+      "ends": "2026-12-18T03:00:00+00:00",
+      "headline": "Hazardous Seas Warning issued December 16 at 12:34PM PST until December 17 at 7:00PM PST by NWS Portland OR"
+    },
+    {
+      "event": "Small Craft Advisory",
+      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm",
+      "ends": "2026-12-17T21:00:00+00:00",
+      "headline": "Small Craft Advisory issued December 16 at 12:34PM PST until December 17 at 1:00PM PST by NWS Portland OR"
+    },
+    {
+      "event": "Small Craft Advisory",
+      "area": "Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm",
+      "ends": "2026-12-17T18:00:00+00:00",
+      "headline": "Small Craft Advisory issued December 16 at 12:34PM PST until December 17 at 10:00AM PST by NWS Portland OR"
+    }
+  ]
 }
