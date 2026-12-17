@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-17T02:56:10.1813259+00:00",
+  "updated": "2026-12-17T03:06:28.7996409+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "a21e83",
+      "flight": "N2358",
+      "reg": "N2358",
+      "type": "DA62",
+      "cat": "A1",
+      "alt": 5875,
+      "gs": 153.6,
+      "track": 344.52,
+      "rate": 0,
+      "lat": 47.84587,
+      "lon": -122.70362,
+      "squawk": "4665",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
