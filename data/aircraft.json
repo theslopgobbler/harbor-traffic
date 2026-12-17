@@ -1,7 +1,23 @@
 {
-  "updated": "2026-12-17T00:15:11.0978413+00:00",
+  "updated": "2026-12-17T00:17:28.1381123+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
+    {
+      "hex": "a70aa1",
+      "flight": "ASA657",
+      "reg": "N553AS",
+      "type": "B738",
+      "cat": "A3",
+      "alt": 13325,
+      "gs": 291.9,
+      "track": 252.25,
+      "rate": 2944,
+      "lat": 47.30997,
+      "lon": -122.79007,
+      "squawk": "6653",
+      "emergency": "none",
+      "mil": false
+    },
     {
       "hex": "a034d4",
       "flight": "GFY1124",
@@ -9,11 +25,11 @@
       "type": "DA42",
       "cat": "A1",
       "alt": 6425,
-      "gs": 136.8,
-      "track": 74.74,
-      "rate": 384,
-      "lat": 47.07092,
-      "lon": -122.80971,
+      "gs": 137.8,
+      "track": 74.85,
+      "rate": 128,
+      "lat": 47.08781,
+      "lon": -122.72182,
       "squawk": "4725",
       "emergency": "none",
       "mil": false
