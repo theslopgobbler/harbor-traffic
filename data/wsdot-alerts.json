@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T15:46:13.7572736+00:00",
+  "updated": "2026-12-17T15:56:06.7262665+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -1081,6 +1081,27 @@
       "start": "2025-01-13T18:36:00.0000000+00:00",
       "end": "2026-12-31T18:36:00.0000000+00:00",
       "updated": "2025-01-13T18:39:15.4830000+00:00"
+    },
+    {
+      "id": 731136,
+      "kind": "closure",
+      "category": "Rest Area",
+      "priority": "Highest",
+      "headline": "The Scatter Creek rest area on this route 005 at 90.48 milepost is Closed. Please check out Travel Center website for further details. https://wsdot.wa.gov/travel/roads-bridges/rest-areas",
+      "description": "",
+      "link": null,
+      "road": "005",
+      "roadLabel": "I-5",
+      "direction": "N",
+      "milepost": 90.48,
+      "lat": 46.831241122,
+      "lon": -122.989818685,
+      "lat2": 46.831241122,
+      "lon2": -122.989818685,
+      "county": "Thurston",
+      "start": "2026-12-17T15:42:00.0000000+00:00",
+      "end": "2026-12-18T00:00:00.0000000+00:00",
+      "updated": "2026-12-17T15:47:50.9300000+00:00"
     },
     {
       "id": 584226,
