@@ -717,7 +717,8 @@
     "538008110": "2026-12-16T21:46:23.1630146+00:00",
     "367241000": "2026-12-16T22:16:12.6449285+00:00",
     "369493015": "2026-12-16T23:56:12.0566515+00:00",
-    "538011674": "2026-12-17T06:16:08.69034+00:00"
+    "538011674": "2026-12-17T06:16:08.69034+00:00",
+    "367167180": "2026-12-17T12:36:09.2158386+00:00"
   },
   "candidates": [
     {
@@ -8864,7 +8865,22 @@
       "date": "2021-09-24",
       "caption": "Navire IMOGEN à quai au port de Casablanca - Morocco - IMO: 9884370 Pavillon: Singapore Genre du navire: Cargo Année de Construction: 2020",
       "found": "2026-12-17T09:56:07.9370503+00:00"
+    },
+    {
+      "mmsi": "367167180",
+      "ship": "PERSEVERANCE",
+      "file": "File:Hope (steamboat) 002.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Hope_(steamboat)_002.JPG",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Hope_%28steamboat%29_002.JPG/1280px-Hope_%28steamboat%29_002.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 921,
+      "author": "Samuel Ward Stanton (1870-1912)",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "1895",
+      "caption": "Hope early steamboat on Hudson River.",
+      "found": "2026-12-17T12:36:09.2158386+00:00"
     }
   ],
-  "updated": "2026-12-17T12:26:16.9556398+00:00"
+  "updated": "2026-12-17T12:36:09.2158386+00:00"
 }
