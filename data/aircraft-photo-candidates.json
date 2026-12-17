@@ -40,7 +40,7 @@
     "Quest Aircraft Company Kodiak 100": "2026-12-17T16:46:16.1721771+00:00",
     "Cessna 425 Conquest I": "2026-12-17T17:16:11.3421698+00:00",
     "Textron Aviation Citation CJ4": "2026-12-17T18:16:18.8309591+00:00",
-    "de Havilland Canada DHC-6 Twin Otter 200": "2026-10-18T19:09:09.4046089+00:00",
+    "de Havilland Canada DHC-6 Twin Otter 200": "2026-12-17T19:16:07.0058838+00:00",
     "Nanchang CJ-6 A": "2026-10-18T19:32:08.2833325+00:00",
     "Embraer Phenom 300": "2026-10-18T19:56:28.5499395+00:00",
     "EADS SOCATA TBM 850": "2026-10-18T21:05:38.9149483+00:00",
@@ -21641,7 +21641,35 @@
       "date": "2023-04-19 11:55",
       "caption": "c/n 425-0208 Built in 1984 Stuttgart Airport, Baden-Württemberg, Germany. 19th April 2023",
       "found": "2026-12-17T17:16:11.3421698+00:00"
+    },
+    {
+      "model": "de Havilland Canada DHC-6 Twin Otter 200",
+      "file": "File:De Havilland Canada DHC-6-200 Twin Otter, Fayard Enterprises AN1275854.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:De_Havilland_Canada_DHC-6-200_Twin_Otter,_Fayard_Enterprises_AN1275854.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/De_Havilland_Canada_DHC-6-200_Twin_Otter%2C_Fayard_Enterprises_AN1275854.jpg/960px-De_Havilland_Canada_DHC-6-200_Twin_Otter%2C_Fayard_Enterprises_AN1275854.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 638,
+      "author": "Alain Rioux",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "4 September 2005",
+      "caption": "Simple cockpit of a well-worn skydiving platform",
+      "found": "2026-12-17T19:16:07.0058838+00:00"
+    },
+    {
+      "model": "de Havilland Canada DHC-6 Twin Otter 200",
+      "file": "File:De Havilland Canada DHC-6-200 Twin Otter - TG-JOC - ARM Aviación (3).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:De_Havilland_Canada_DHC-6-200_Twin_Otter_-_TG-JOC_-_ARM_Aviaci%C3%B3n_(3).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/De_Havilland_Canada_DHC-6-200_Twin_Otter_-_TG-JOC_-_ARM_Aviaci%C3%B3n_%283%29.jpg/960px-De_Havilland_Canada_DHC-6-200_Twin_Otter_-_TG-JOC_-_ARM_Aviaci%C3%B3n_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 638,
+      "author": "Oscar Josué Elvir Vasquez",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "2022-01-03",
+      "caption": "De Havilland Canada DHC-6-200 Twin Otter - TG-JOC - ARM Aviación",
+      "found": "2026-12-17T19:16:07.0058838+00:00"
     }
   ],
-  "updated": "2026-12-17T19:06:21.1518538+00:00"
+  "updated": "2026-12-17T19:16:07.0058838+00:00"
 }
