@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T15:56:06.7262665+00:00",
+  "updated": "2026-12-17T16:06:38.7174585+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -614,6 +614,221 @@
       ]
     },
     {
+      "id": 731139,
+      "kind": "work",
+      "category": "Construction",
+      "priority": "Medium",
+      "headline": "Construction on SR 6 both directions from milepost 31.34 near Jones Creek to milepost 32.77 near Stevens Road will be alternating traffic with flaggers, use caution beginning at 7:56 am on December 17, 2026 until further notice.",
+      "description": "",
+      "link": null,
+      "road": "006",
+      "roadLabel": "SR 6",
+      "direction": "B",
+      "milepost": 31.34,
+      "lat": 46.609346965,
+      "lon": -123.275077645,
+      "lat2": 46.628681671,
+      "lon2": -123.280194361,
+      "county": "Lewis",
+      "start": "2026-12-17T15:56:00.0000000+00:00",
+      "end": null,
+      "updated": "2026-12-17T15:56:59.5400000+00:00",
+      "path": [
+        [
+          -123.27508,
+          46.6093
+        ],
+        [
+          -123.27485,
+          46.61179
+        ],
+        [
+          -123.27471,
+          46.61333
+        ],
+        [
+          -123.27448,
+          46.61608
+        ],
+        [
+          -123.27429,
+          46.61807
+        ],
+        [
+          -123.2742,
+          46.61906
+        ],
+        [
+          -123.27412,
+          46.61999
+        ],
+        [
+          -123.27411,
+          46.62013
+        ],
+        [
+          -123.27411,
+          46.62025
+        ],
+        [
+          -123.27411,
+          46.62036
+        ],
+        [
+          -123.27412,
+          46.62053
+        ],
+        [
+          -123.27415,
+          46.62068
+        ],
+        [
+          -123.27417,
+          46.62082
+        ],
+        [
+          -123.27423,
+          46.62098
+        ],
+        [
+          -123.27428,
+          46.62113
+        ],
+        [
+          -123.27435,
+          46.6213
+        ],
+        [
+          -123.27444,
+          46.62146
+        ],
+        [
+          -123.27453,
+          46.62163
+        ],
+        [
+          -123.27462,
+          46.62176
+        ],
+        [
+          -123.2747,
+          46.62187
+        ],
+        [
+          -123.27486,
+          46.62203
+        ],
+        [
+          -123.27499,
+          46.62216
+        ],
+        [
+          -123.27514,
+          46.6223
+        ],
+        [
+          -123.27533,
+          46.62247
+        ],
+        [
+          -123.27555,
+          46.62263
+        ],
+        [
+          -123.27665,
+          46.62343
+        ],
+        [
+          -123.27688,
+          46.6236
+        ],
+        [
+          -123.27708,
+          46.62376
+        ],
+        [
+          -123.27723,
+          46.6239
+        ],
+        [
+          -123.27736,
+          46.62403
+        ],
+        [
+          -123.27749,
+          46.62418
+        ],
+        [
+          -123.27997,
+          46.62722
+        ],
+        [
+          -123.28009,
+          46.62737
+        ],
+        [
+          -123.28014,
+          46.62746
+        ],
+        [
+          -123.28019,
+          46.62756
+        ],
+        [
+          -123.28024,
+          46.62766
+        ],
+        [
+          -123.28027,
+          46.62775
+        ],
+        [
+          -123.2803,
+          46.62785
+        ],
+        [
+          -123.28031,
+          46.62795
+        ],
+        [
+          -123.28033,
+          46.62805
+        ],
+        [
+          -123.28033,
+          46.62815
+        ],
+        [
+          -123.28033,
+          46.62825
+        ],
+        [
+          -123.28032,
+          46.62835
+        ],
+        [
+          -123.2803,
+          46.62845
+        ],
+        [
+          -123.28027,
+          46.62854
+        ],
+        [
+          -123.28024,
+          46.62864
+        ],
+        [
+          -123.28021,
+          46.6287
+        ],
+        [
+          -123.28021,
+          46.6287
+        ]
+      ]
+    },
+    {
       "id": 718841,
       "kind": "work",
       "category": "Construction",
@@ -797,6 +1012,49 @@
       ]
     },
     {
+      "id": 693084,
+      "kind": "work",
+      "category": "Construction",
+      "priority": "Medium",
+      "headline": "The temporary traffic lights on SR 109 near Canyon Way have been removed for winter. Travelers will see a temporary speed limit of 40 mph between mileposts 36.19 and 36.63. The new speed limit is enforceable as soon as signs are uncovered. Work is scheduled to resume in spring 2027. Read more on the project webpage.",
+      "description": "",
+      "link": "https://wsdot.wa.gov/construction-planning/search-projects/sr-109-ocean-city-taholah-remove-fish-barriers",
+      "road": "109",
+      "roadLabel": "SR 109",
+      "direction": "B",
+      "milepost": 36.3,
+      "lat": 47.298400431,
+      "lon": -124.245612655,
+      "lat2": 47.299438615,
+      "lon2": -124.247091536,
+      "county": null,
+      "start": "2026-04-08T14:05:00.0000000+00:00",
+      "end": "2026-12-31T15:05:00.0000000+00:00",
+      "updated": "2026-11-20T20:35:39.9670000+00:00",
+      "path": [
+        [
+          -124.2456,
+          47.2984
+        ],
+        [
+          -124.24624,
+          47.29884
+        ],
+        [
+          -124.24674,
+          47.29919
+        ],
+        [
+          -124.24706,
+          47.29942
+        ],
+        [
+          -124.24706,
+          47.29942
+        ]
+      ]
+    },
+    {
       "id": 705229,
       "kind": "work",
       "category": "Construction",
@@ -952,49 +1210,6 @@
         [
           -124.25011,
           47.8099
-        ]
-      ]
-    },
-    {
-      "id": 693084,
-      "kind": "work",
-      "category": "Construction",
-      "priority": "Medium",
-      "headline": "The temporary traffic lights on SR 109 near Canyon Way have been removed for winter. Travelers will see a temporary speed limit of 40 mph between mileposts 36.19 and 36.63. The new speed limit is enforceable as soon as signs are uncovered. Work is scheduled to resume in spring 2027. Read more on the project webpage.",
-      "description": "",
-      "link": "https://wsdot.wa.gov/construction-planning/search-projects/sr-109-ocean-city-taholah-remove-fish-barriers",
-      "road": "109",
-      "roadLabel": "SR 109",
-      "direction": "B",
-      "milepost": 36.3,
-      "lat": 47.298400431,
-      "lon": -124.245612655,
-      "lat2": 47.299438615,
-      "lon2": -124.247091536,
-      "county": null,
-      "start": "2026-04-08T14:05:00.0000000+00:00",
-      "end": "2026-12-31T15:05:00.0000000+00:00",
-      "updated": "2026-11-20T20:35:39.9670000+00:00",
-      "path": [
-        [
-          -124.2456,
-          47.2984
-        ],
-        [
-          -124.24624,
-          47.29884
-        ],
-        [
-          -124.24674,
-          47.29919
-        ],
-        [
-          -124.24706,
-          47.29942
-        ],
-        [
-          -124.24706,
-          47.29942
         ]
       ]
     },
