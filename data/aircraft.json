@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-17T22:55:53.5403164+00:00",
+  "updated": "2026-12-17T23:05:50.1571153+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "a24c85",
-      "flight": "N2471K",
-      "reg": "N2471K",
-      "type": "L8",
-      "cat": "A1",
-      "alt": 1175,
-      "gs": 65.0,
-      "track": 126.87,
-      "rate": null,
-      "lat": 46.59998,
-      "lon": -123.14388,
-      "squawk": null,
-      "emergency": null,
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }

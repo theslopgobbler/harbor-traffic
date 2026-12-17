@@ -45,7 +45,7 @@
     "Embraer Phenom 300": "2026-12-17T20:06:27.0727252+00:00",
     "EADS SOCATA TBM 850": "2026-12-17T21:05:44.5520323+00:00",
     "Hawker Beechcraft Corp Premier IA": "2026-12-17T22:45:49.7118878+00:00",
-    "Pilatus PC-12 47E NG": "2026-10-18T23:04:03.139069+00:00",
+    "Pilatus PC-12 47E NG": "2026-12-17T23:05:50.1571153+00:00",
     "Bombardier Challenger 300": "2026-10-18T23:28:33.6932216+00:00",
     "Piaggio P.180 Avanti": "2026-10-18T23:49:24.6395511+00:00",
     "Bombardier Global 5000": "2026-10-18T23:49:24.6395511+00:00",
@@ -21725,7 +21725,35 @@
       "date": "2026-06-18",
       "caption": "2021 Flexjet Embraer Penom 300 N387FX on final approach at Baltimore-Washington International Thurgood Marshall Airport, Maryland, USA",
       "found": "2026-12-17T20:06:27.0727252+00:00"
+    },
+    {
+      "model": "Pilatus PC-12 47E NG",
+      "file": "File:Pilatus PC-12-47E NG (N812GS, cn 1086) (1-9-2023).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Pilatus_PC-12-47E_NG_(N812GS,_cn_1086)_(1-9-2023).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Pilatus_PC-12-47E_NG_%28N812GS%2C_cn_1086%29_%281-9-2023%29.jpg/960px-Pilatus_PC-12-47E_NG_%28N812GS%2C_cn_1086%29_%281-9-2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2023-01-09",
+      "caption": "Pilatus PC-12-47E NG (N812GS, cn 1086) at Daytona Beach International Airport.",
+      "found": "2026-12-17T23:05:50.1571153+00:00"
+    },
+    {
+      "model": "Pilatus PC-12 47E NG",
+      "file": "File:Pilatus PC-12-47E NG (N913JR, cn 1603) (1-26-2026).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Pilatus_PC-12-47E_NG_(N913JR,_cn_1603)_(1-26-2026).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Pilatus_PC-12-47E_NG_%28N913JR%2C_cn_1603%29_%281-26-2026%29.jpg/960px-Pilatus_PC-12-47E_NG_%28N913JR%2C_cn_1603%29_%281-26-2026%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2026-01-26",
+      "caption": "Pilatus PC-12-47E NG (N913JR, cn 1603) at Daytona Beach International Airport.",
+      "found": "2026-12-17T23:05:50.1571153+00:00"
     }
   ],
-  "updated": "2026-12-17T22:55:53.5403164+00:00"
+  "updated": "2026-12-17T23:05:50.1571153+00:00"
 }
