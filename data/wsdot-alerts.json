@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T01:56:05.4736990+00:00",
+  "updated": "2026-12-17T02:06:09.4174023+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -956,27 +956,6 @@
       ]
     },
     {
-      "id": 692593,
-      "kind": "work",
-      "category": "Maintenance",
-      "priority": "High",
-      "headline": "Reduced speeds and one-way alternating traffic controlled by a signal is in place until further notice on US 101 near Cedar Creek at milepost 165.",
-      "description": "",
-      "link": null,
-      "road": "101",
-      "roadLabel": "US 101",
-      "direction": "B",
-      "milepost": 164.95,
-      "lat": 47.710427666,
-      "lon": -124.410772805,
-      "lat2": 0,
-      "lon2": 0,
-      "county": null,
-      "start": "2026-04-03T13:36:00.0000000+00:00",
-      "end": "2026-12-31T16:00:00.0000000+00:00",
-      "updated": "2026-04-03T13:43:00.9300000+00:00"
-    },
-    {
       "id": 693084,
       "kind": "work",
       "category": "Construction",
@@ -1020,6 +999,27 @@
       ]
     },
     {
+      "id": 692593,
+      "kind": "work",
+      "category": "Maintenance",
+      "priority": "High",
+      "headline": "Reduced speeds and one-way alternating traffic controlled by a signal is in place until further notice on US 101 near Cedar Creek at milepost 165.",
+      "description": "",
+      "link": null,
+      "road": "101",
+      "roadLabel": "US 101",
+      "direction": "B",
+      "milepost": 164.95,
+      "lat": 47.710427666,
+      "lon": -124.410772805,
+      "lat2": 0,
+      "lon2": 0,
+      "county": null,
+      "start": "2026-04-03T13:36:00.0000000+00:00",
+      "end": "2026-12-31T16:00:00.0000000+00:00",
+      "updated": "2026-04-03T13:43:00.9300000+00:00"
+    },
+    {
       "id": 698910,
       "kind": "work",
       "category": "Construction",
@@ -1041,25 +1041,25 @@
       "updated": "2026-10-27T17:29:08.9430000+00:00"
     },
     {
-      "id": 731015,
-      "kind": "work",
-      "category": "Maintenance",
-      "priority": "Medium",
-      "headline": "Maintenance on SR 105 both directions at milepost 20 near Panoramic Lane will be alternating traffic with flaggers, use caution beginning at 8:06 am on December 16, 2026 until further notice.",
+      "id": 731104,
+      "kind": "collision",
+      "category": "Collision",
+      "priority": "Highest",
+      "headline": "Collision on I-5 northbound at milepost 109.1 beyond Martin Way E beginning at 5:58 pm on December 16, 2026 until further notice. The right lane is blocked.",
       "description": "",
       "link": null,
-      "road": "105",
-      "roadLabel": "SR 105",
-      "direction": "B",
-      "milepost": 20.0,
-      "lat": 46.727561115,
-      "lon": -124.048740326,
+      "road": "005",
+      "roadLabel": "I-5",
+      "direction": "N",
+      "milepost": 109.1,
+      "lat": 47.048266269,
+      "lon": -122.819331314,
       "lat2": 0,
       "lon2": 0,
-      "county": "Pacific",
-      "start": "2026-12-16T16:06:00.0000000+00:00",
+      "county": "Thurston",
+      "start": "2026-12-17T01:58:00.0000000+00:00",
       "end": null,
-      "updated": "2026-12-16T16:07:32.9300000+00:00"
+      "updated": "2026-12-17T01:58:39.6630000+00:00"
     },
     {
       "id": 698912,
