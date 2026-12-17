@@ -36,7 +36,7 @@
     "Gulfstream Aerospace G200": "2026-12-16T20:46:11.5835829+00:00",
     "Swearingen Merlin IVC": "2026-12-16T21:36:34.9697007+00:00",
     "Boeing 737MAX 9": "2026-12-16T22:06:10.0869246+00:00",
-    "Bombardier Challenger 604": "2026-10-18T00:02:06.736827+00:00",
+    "Bombardier Challenger 604": "2026-12-17T00:06:09.2150675+00:00",
     "Quest Aircraft Company Kodiak 100": "2026-10-18T16:45:49.2322543+00:00",
     "Cessna 425 Conquest I": "2026-10-18T17:08:14.9226606+00:00",
     "Textron Aviation Citation CJ4": "2026-10-18T18:15:47.7230472+00:00",
@@ -21585,7 +21585,35 @@
       "date": "17 August 2011",
       "caption": "",
       "found": "2026-12-16T20:46:11.5835829+00:00"
+    },
+    {
+      "model": "Bombardier Challenger 604",
+      "file": "File:Bombardier CL-600-2B16 Challenger 604, Private JP6058163.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Bombardier_CL-600-2B16_Challenger_604,_Private_JP6058163.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Bombardier_CL-600-2B16_Challenger_604%2C_Private_JP6058163.jpg/960px-Bombardier_CL-600-2B16_Challenger_604%2C_Private_JP6058163.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 639,
+      "author": "Peter Bakema",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "6 September 2007",
+      "caption": "N604TB departure for a non-stop flight to Teteboro.",
+      "found": "2026-12-17T00:06:09.2150675+00:00"
+    },
+    {
+      "model": "Bombardier Challenger 604",
+      "file": "File:XA-MGM at SAN.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:XA-MGM_at_SAN.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/XA-MGM_at_SAN.jpg/960px-XA-MGM_at_SAN.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 455,
+      "author": "Mertbiol",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "2022-02-28 13:43:46",
+      "caption": "Bombardier Challenger 604, registration XA-MGM, begins its take off roll at San Diego International Airport",
+      "found": "2026-12-17T00:06:09.2150675+00:00"
     }
   ],
-  "updated": "2026-12-16T23:56:12.0566515+00:00"
+  "updated": "2026-12-17T00:06:09.2150675+00:00"
 }
