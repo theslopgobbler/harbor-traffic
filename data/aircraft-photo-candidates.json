@@ -42,7 +42,7 @@
     "Textron Aviation Citation CJ4": "2026-12-17T18:16:18.8309591+00:00",
     "de Havilland Canada DHC-6 Twin Otter 200": "2026-12-17T19:16:07.0058838+00:00",
     "Nanchang CJ-6 A": "2026-12-17T19:36:13.8783741+00:00",
-    "Embraer Phenom 300": "2026-10-18T19:56:28.5499395+00:00",
+    "Embraer Phenom 300": "2026-12-17T20:06:27.0727252+00:00",
     "EADS SOCATA TBM 850": "2026-10-18T21:05:38.9149483+00:00",
     "Hawker Beechcraft Corp Premier IA": "2026-10-18T22:45:19.476094+00:00",
     "Pilatus PC-12 47E NG": "2026-10-18T23:04:03.139069+00:00",
@@ -21697,7 +21697,35 @@
       "date": "2024-08-13",
       "caption": "Nanchang CJ-6 N22591 at Frederick Municipal Airport, Maryland, USA",
       "found": "2026-12-17T19:36:13.8783741+00:00"
+    },
+    {
+      "model": "Embraer Phenom 300",
+      "file": "File:Embraer Phenom 300 N482QS IAD VA1.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Embraer_Phenom_300_N482QS_IAD_VA1.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Embraer_Phenom_300_N482QS_IAD_VA1.jpg/960px-Embraer_Phenom_300_N482QS_IAD_VA1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 571,
+      "author": "Acroterion",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2026-12-11",
+      "caption": "2024 Netjets Embraer Phenom 300 N482QS on final approach at Washington Dulles International Airport, Virginia, USA",
+      "found": "2026-12-17T20:06:27.0727252+00:00"
+    },
+    {
+      "model": "Embraer Phenom 300",
+      "file": "File:Flexjet Embraer Phenom 300 N387FX BWI MD1.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Flexjet_Embraer_Phenom_300_N387FX_BWI_MD1.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Flexjet_Embraer_Phenom_300_N387FX_BWI_MD1.jpg/960px-Flexjet_Embraer_Phenom_300_N387FX_BWI_MD1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 532,
+      "author": "Acroterion",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2026-06-18",
+      "caption": "2021 Flexjet Embraer Penom 300 N387FX on final approach at Baltimore-Washington International Thurgood Marshall Airport, Maryland, USA",
+      "found": "2026-12-17T20:06:27.0727252+00:00"
     }
   ],
-  "updated": "2026-12-17T19:56:10.8732256+00:00"
+  "updated": "2026-12-17T20:06:27.0727252+00:00"
 }
