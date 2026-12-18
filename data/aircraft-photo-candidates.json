@@ -374,7 +374,7 @@
     "Flight Design Gmbh CTLS": "2026-12-16T03:06:11.3002624+00:00",
     "Boeing 747 409LCF": "2026-12-16T15:06:15.2833802+00:00",
     "Rockwell Turbo Commander 690B": "2026-12-16T16:36:15.5425555+00:00",
-    "Diamond Aircraft DA-42 Guardian": "2026-12-18T17:35:50.1438770+00:00"
+    "Diamond Aircraft DA-42 Guardian": "2026-12-18T17:35:50.143877+00:00"
   },
   "candidates": [
     {
@@ -21823,7 +21823,7 @@
       "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
       "date": "29 July 2011",
       "caption": "",
-      "found": "2026-12-18T17:35:50.1438770+00:00"
+      "found": "2026-12-18T17:35:50.143877+00:00"
     },
     {
       "model": "Diamond Aircraft DA-42 Guardian",
@@ -21837,7 +21837,7 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "date": "",
       "caption": "OE-FMF is a Diamond DA-42-MP Guardian on display at the 2010 Farnborough Airshow",
-      "found": "2026-12-18T17:35:50.1438770+00:00"
+      "found": "2026-12-18T17:35:50.143877+00:00"
     },
     {
       "model": "Diamond Aircraft DA-42 Guardian",
@@ -21851,8 +21851,8 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "date": "2010-07-20",
       "caption": "OE-FMF is a Diamond DA-42-MP Guardian on display at the 2010 Farnborough Airshow",
-      "found": "2026-12-18T17:35:50.1438770+00:00"
+      "found": "2026-12-18T17:35:50.143877+00:00"
     }
   ],
-  "updated": "2026-12-18T17:35:50.1438770+00:00"
+  "updated": "2026-12-18T17:45:48.6088230+00:00"
 }
