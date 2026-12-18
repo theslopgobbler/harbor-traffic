@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T16:46:04.6690117+00:00",
+  "updated": "2026-12-18T16:55:53.7140279+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -1039,6 +1039,27 @@
       "start": "2026-05-20T20:40:00.0000000+00:00",
       "end": "2026-12-31T21:40:00.0000000+00:00",
       "updated": "2026-10-27T17:29:08.9430000+00:00"
+    },
+    {
+      "id": 731282,
+      "kind": "work",
+      "category": "Road work",
+      "priority": "High",
+      "headline": "Road work on US 101 both directions at milepost 189.37 near Mansfield Rd beginning at 8:47 am on December 18, 2026 until about 12:00 pm.",
+      "description": "",
+      "link": null,
+      "road": "101",
+      "roadLabel": "US 101",
+      "direction": "B",
+      "milepost": 189.37,
+      "lat": 47.927885608,
+      "lon": -124.409487237,
+      "lat2": 0,
+      "lon2": 0,
+      "county": "Clallam",
+      "start": "2026-12-18T16:47:00.0000000+00:00",
+      "end": "2026-12-18T20:00:00.0000000+00:00",
+      "updated": "2026-12-18T16:53:09.3400000+00:00"
     },
     {
       "id": 698912,
