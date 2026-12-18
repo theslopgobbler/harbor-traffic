@@ -373,7 +373,8 @@
     "Cirrus Design SR20": "2026-12-16T02:56:09.2471809+00:00",
     "Flight Design Gmbh CTLS": "2026-12-16T03:06:11.3002624+00:00",
     "Boeing 747 409LCF": "2026-12-16T15:06:15.2833802+00:00",
-    "Rockwell Turbo Commander 690B": "2026-12-16T16:36:15.5425555+00:00"
+    "Rockwell Turbo Commander 690B": "2026-12-16T16:36:15.5425555+00:00",
+    "Diamond Aircraft DA-42 Guardian": "2026-12-18T17:35:50.1438770+00:00"
   },
   "candidates": [
     {
@@ -21809,7 +21810,49 @@
       "date": "2022-08-13",
       "caption": "4R-ALA - SriLankan Airlines - Airbus A330-243 - VGHS.",
       "found": "2026-12-18T16:35:49.6175769+00:00"
+    },
+    {
+      "model": "Diamond Aircraft DA-42 Guardian",
+      "file": "File:Diamond DA-42 MPP NG Guardian, Ukraine - Border Guard AN1977901.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Diamond_DA-42_MPP_NG_Guardian,_Ukraine_-_Border_Guard_AN1977901.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Diamond_DA-42_MPP_NG_Guardian%2C_Ukraine_-_Border_Guard_AN1977901.jpg/960px-Diamond_DA-42_MPP_NG_Guardian%2C_Ukraine_-_Border_Guard_AN1977901.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Igor Bubin",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "29 July 2011",
+      "caption": "",
+      "found": "2026-12-18T17:35:50.1438770+00:00"
+    },
+    {
+      "model": "Diamond Aircraft DA-42 Guardian",
+      "file": "File:OE-FMF-DA42-1679.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:OE-FMF-DA42-1679.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/OE-FMF-DA42-1679.jpg/960px-OE-FMF-DA42-1679.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 540,
+      "author": "MilborneOne",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "",
+      "caption": "OE-FMF is a Diamond DA-42-MP Guardian on display at the 2010 Farnborough Airshow",
+      "found": "2026-12-18T17:35:50.1438770+00:00"
+    },
+    {
+      "model": "Diamond Aircraft DA-42 Guardian",
+      "file": "File:OE-FMF-DA42-1682.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:OE-FMF-DA42-1682.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/OE-FMF-DA42-1682.jpg/960px-OE-FMF-DA42-1682.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 540,
+      "author": "MilborneOne",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2010-07-20",
+      "caption": "OE-FMF is a Diamond DA-42-MP Guardian on display at the 2010 Farnborough Airshow",
+      "found": "2026-12-18T17:35:50.1438770+00:00"
     }
   ],
-  "updated": "2026-12-18T17:26:11.7267144+00:00"
+  "updated": "2026-12-18T17:35:50.1438770+00:00"
 }
