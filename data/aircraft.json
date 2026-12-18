@@ -1,54 +1,22 @@
 {
-  "updated": "2026-12-18T02:05:56.6871517+00:00",
+  "updated": "2026-12-18T02:15:49.6141165+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
-    {
-      "hex": "a69472",
-      "flight": "N523DV",
-      "reg": "N523DV",
-      "type": "C25B",
-      "cat": "A1",
-      "alt": 3675,
-      "gs": 135.5,
-      "track": 174.92,
-      "rate": -73,
-      "lat": 46.86552,
-      "lon": -122.99409,
-      "squawk": "4704",
-      "emergency": "none",
-      "mil": false
-    },
     {
       "hex": "a2790a",
       "flight": "RFS705",
       "reg": "N259BD",
       "type": "C172",
       "cat": "A1",
-      "alt": 2800,
-      "gs": 83.3,
-      "track": 184.82,
-      "rate": -64,
-      "lat": 47.2624,
-      "lon": -122.83292,
+      "alt": 1850,
+      "gs": 61.2,
+      "track": 191.31,
+      "rate": -448,
+      "lat": 47.06383,
+      "lon": -122.87679,
       "squawk": "4732",
       "emergency": "none",
       "mil": false
-    },
-    {
-      "hex": "ae6c7b",
-      "flight": "COUGR96",
-      "reg": "21-21196",
-      "type": "H60",
-      "cat": "A7",
-      "alt": 625,
-      "gs": 84.6,
-      "track": 241.01,
-      "rate": -192,
-      "lat": 46.95794,
-      "lon": -122.70257,
-      "squawk": "0002",
-      "emergency": "none",
-      "mil": true
     }
   ]
 }
