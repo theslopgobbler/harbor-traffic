@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-18T09:16:05.5898581+00:00",
+  "updated": "2026-12-18T09:25:46.5309466+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "ad3fd7",
-      "flight": "N953AL",
-      "reg": "N953AL",
-      "type": "EC35",
-      "cat": "A7",
-      "alt": 400,
-      "gs": 81.4,
-      "track": 190.62,
-      "rate": -448,
-      "lat": 46.98131,
-      "lon": -122.90102,
-      "squawk": "5543",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
