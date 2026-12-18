@@ -53,8 +53,8 @@
     "Boeing 777 F": "2026-12-18T09:25:46.5309466+00:00",
     "Airbus Helicopters Squirrel AS.350 B3e (H125)": "2026-12-18T15:15:46.4022886+00:00",
     "de Havilland Canada DHC-2 Beaver U-6A": "2026-12-18T16:15:49.6683453+00:00",
-    "Cirrus Jet Vision SF50 G2+": "2026-10-19T16:35:29.1443006+00:00",
-    "Airbus A330 243": "2026-10-19T16:35:29.1443006+00:00",
+    "Cirrus Jet Vision SF50 G2+": "2026-12-18T16:35:49.6175769+00:00",
+    "Airbus A330 243": "2026-12-18T16:35:49.6175769+00:00",
     "Cessna Citation Bravo": "2026-10-19T20:11:25.7311932+00:00",
     "Sikorsky HH-60M Blackhawk": "2026-10-20T03:28:30.0196204+00:00",
     "Boeing 737NG 7CT/W": "2026-10-20T05:37:00.4246641+00:00",
@@ -21781,7 +21781,35 @@
       "date": "2019-02-16 17:16:10",
       "caption": "German Air Force Bombardier BD-700 Global Express landing at Munich Airport.",
       "found": "2026-12-17T23:56:07.1364174+00:00"
+    },
+    {
+      "model": "Airbus A330 243",
+      "file": "File:4R-ALA - Airbus A330-243 - SriLankan Airlines - 303 - VGHS.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:4R-ALA_-_Airbus_A330-243_-_SriLankan_Airlines_-_303_-_VGHS.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/4R-ALA_-_Airbus_A330-243_-_SriLankan_Airlines_-_303_-_VGHS.jpg/960px-4R-ALA_-_Airbus_A330-243_-_SriLankan_Airlines_-_303_-_VGHS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 540,
+      "author": "Md Shaifuzzaman Ayon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2022-08-14",
+      "caption": "4R-ALA | Airbus A330-243 | SriLankan Airlines | 303 | VGHS.",
+      "found": "2026-12-18T16:35:49.6175769+00:00"
+    },
+    {
+      "model": "Airbus A330 243",
+      "file": "File:4R-ALA - SriLankan Airlines - Airbus A330-243 - VGHS.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:4R-ALA_-_SriLankan_Airlines_-_Airbus_A330-243_-_VGHS.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/4R-ALA_-_SriLankan_Airlines_-_Airbus_A330-243_-_VGHS.jpg/960px-4R-ALA_-_SriLankan_Airlines_-_Airbus_A330-243_-_VGHS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 540,
+      "author": "Md Shaifuzzaman Ayon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2022-08-13",
+      "caption": "4R-ALA - SriLankan Airlines - Airbus A330-243 - VGHS.",
+      "found": "2026-12-18T16:35:49.6175769+00:00"
     }
   ],
-  "updated": "2026-12-18T16:25:54.5402300+00:00"
+  "updated": "2026-12-18T16:35:49.6175769+00:00"
 }
