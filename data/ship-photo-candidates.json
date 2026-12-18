@@ -725,7 +725,8 @@
     "369061000": "2026-12-17T22:25:43.8606454+00:00",
     "636026372": "2026-12-17T23:05:50.1571153+00:00",
     "548818000": "2026-12-18T03:05:58.654758+00:00",
-    "538010198": "2026-12-18T05:05:48.4910151+00:00"
+    "538010198": "2026-12-18T05:05:48.4910151+00:00",
+    "374407000": "2026-12-18T18:15:46.0896096+00:00"
   },
   "candidates": [
     {
@@ -8887,7 +8888,22 @@
       "date": "1895",
       "caption": "Hope early steamboat on Hudson River.",
       "found": "2026-12-17T12:36:09.2158386+00:00"
+    },
+    {
+      "mmsi": "374407000",
+      "ship": "CEPHEUS OCEAN",
+      "file": "File:Cepheus Ocean.Riga.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cepheus_Ocean.Riga.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Cepheus_Ocean.Riga.jpg/1280px-Cepheus_Ocean.Riga.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 960,
+      "author": "Егор Журавлёв from Smarde, Latvia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2017-09-23 10:23",
+      "caption": "\"Cepheus Ocean\" bulk carrier (2015, length 229 m, DWT 82072 t). Port of Riga. Балкер \"Cepheus Ocean\" в рижском порту.",
+      "found": "2026-12-18T18:15:46.0896096+00:00"
     }
   ],
-  "updated": "2026-12-18T18:06:08.2192919+00:00"
+  "updated": "2026-12-18T18:15:46.0896096+00:00"
 }
