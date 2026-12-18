@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T19:46:01.0279372+00:00",
+  "updated": "2026-12-18T20:25:53.7225408+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -1041,27 +1041,6 @@
       "updated": "2026-10-27T17:29:08.9430000+00:00"
     },
     {
-      "id": 731282,
-      "kind": "work",
-      "category": "Road work",
-      "priority": "High",
-      "headline": "Road work on US 101 both directions at milepost 189.37 near Mansfield Rd beginning at 8:47 am on December 18, 2026 until about 12:00 pm.",
-      "description": "",
-      "link": null,
-      "road": "101",
-      "roadLabel": "US 101",
-      "direction": "B",
-      "milepost": 189.37,
-      "lat": 47.927885608,
-      "lon": -124.409487237,
-      "lat2": 0,
-      "lon2": 0,
-      "county": "Clallam",
-      "start": "2026-12-18T16:47:00.0000000+00:00",
-      "end": "2026-12-18T20:00:00.0000000+00:00",
-      "updated": "2026-12-18T16:53:09.3400000+00:00"
-    },
-    {
       "id": 698912,
       "kind": "work",
       "category": "Construction",
@@ -1102,6 +1081,27 @@
       "start": "2025-01-13T18:36:00.0000000+00:00",
       "end": "2026-12-31T18:36:00.0000000+00:00",
       "updated": "2025-01-13T18:39:15.4830000+00:00"
+    },
+    {
+      "id": 731282,
+      "kind": "work",
+      "category": "Road work",
+      "priority": "High",
+      "headline": "Road work on US 101 both directions at milepost 189.37 near Mansfield Rd beginning at 8:47 am on December 18, 2026 until about 1:00 pm.",
+      "description": "",
+      "link": null,
+      "road": "101",
+      "roadLabel": "US 101",
+      "direction": "B",
+      "milepost": 189.37,
+      "lat": 47.927885608,
+      "lon": -124.409487237,
+      "lat2": 0,
+      "lon2": 0,
+      "county": "Clallam",
+      "start": "2026-12-18T16:47:00.0000000+00:00",
+      "end": "2026-12-18T21:00:00.0000000+00:00",
+      "updated": "2026-12-18T20:12:12.6330000+00:00"
     },
     {
       "id": 584226,

@@ -55,7 +55,7 @@
     "de Havilland Canada DHC-2 Beaver U-6A": "2026-12-18T16:15:49.6683453+00:00",
     "Cirrus Jet Vision SF50 G2+": "2026-12-18T16:35:49.6175769+00:00",
     "Airbus A330 243": "2026-12-18T16:35:49.6175769+00:00",
-    "Cessna Citation Bravo": "2026-10-19T20:11:25.7311932+00:00",
+    "Cessna Citation Bravo": "2026-12-18T20:25:53.7225408+00:00",
     "Sikorsky HH-60M Blackhawk": "2026-10-20T03:28:30.0196204+00:00",
     "Boeing 737NG 7CT/W": "2026-10-20T05:37:00.4246641+00:00",
     "Boeing 767 300F": "2026-10-20T11:15:46.7992113+00:00",
@@ -21937,7 +21937,77 @@
       "date": "2024-04-13",
       "caption": "Cessna 172P Skyhawk P N98874 at 2024 Sun 'n Fun, Lakeland Linder International Airport.",
       "found": "2026-12-18T18:55:49.199955+00:00"
+    },
+    {
+      "model": "Cessna Citation Bravo",
+      "file": "File:Cessna 550B Citation Bravo (N418RR, cn 550-1048) (11-2-2024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_550B_Citation_Bravo_(N418RR,_cn_550-1048)_(11-2-2024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Cessna_550B_Citation_Bravo_%28N418RR%2C_cn_550-1048%29_%2811-2-2024%29.jpg/960px-Cessna_550B_Citation_Bravo_%28N418RR%2C_cn_550-1048%29_%2811-2-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-11-02",
+      "caption": "Cessna 550B Citation Bravo (N418RR, cn 550-1048) at Embry-Riddle Aeronautical University.",
+      "found": "2026-12-18T20:25:53.7225408+00:00"
+    },
+    {
+      "model": "Cessna Citation Bravo",
+      "file": "File:Cessna 550B Citation Bravo (N421JB, cn 550-0996) (2-19-2023).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_550B_Citation_Bravo_(N421JB,_cn_550-0996)_(2-19-2023).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Cessna_550B_Citation_Bravo_%28N421JB%2C_cn_550-0996%29_%282-19-2023%29.jpg/960px-Cessna_550B_Citation_Bravo_%28N421JB%2C_cn_550-0996%29_%282-19-2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2023-02-19",
+      "caption": "A Cessna Citation Bravo at Daytona Beach International Airport.",
+      "found": "2026-12-18T20:25:53.7225408+00:00"
+    },
+    {
+      "model": "Cessna Citation Bravo",
+      "file": "File:Cessna Citation Bravo N711KT (4194739428).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_Citation_Bravo_N711KT_(4194739428).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Cessna_Citation_Bravo_N711KT_%284194739428%29.jpg/960px-Cessna_Citation_Bravo_N711KT_%284194739428%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 783,
+      "author": "Tomás Del Coro from Las Vegas, Nevada, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2009-12-17 05:46",
+      "caption": "North Las Vegas Airport (IATA: VGT, ICAO: KVGT, FAA LID: VGT) Photo: Tomas Del Coro 12-17-2009",
+      "found": "2026-12-18T20:25:53.7225408+00:00"
+    },
+    {
+      "model": "Cessna Citation Bravo",
+      "file": "File:Cessna Citation Bravo ‘G-JHEX’.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_Citation_Bravo_%E2%80%98G-JHEX%E2%80%99.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Cessna_Citation_Bravo_%E2%80%98G-JHEX%E2%80%99.jpg/960px-Cessna_Citation_Bravo_%E2%80%98G-JHEX%E2%80%99.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "HawkeyeUK",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2022-04-29 16:49:53",
+      "caption": "Biggin Hill Airport. 29-4-2022",
+      "found": "2026-12-18T20:25:53.7225408+00:00"
+    },
+    {
+      "model": "Cessna Citation Bravo",
+      "file": "File:YV266T Cessna Citation 550 Bravo (7461185976).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:YV266T_Cessna_Citation_550_Bravo_(7461185976).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/YV266T_Cessna_Citation_550_Bravo_%287461185976%29.jpg/960px-YV266T_Cessna_Citation_550_Bravo_%287461185976%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Aeroprints.com",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2012-06-28 16:37:31",
+      "caption": "At Charallave Aeropuerto",
+      "found": "2026-12-18T20:25:53.7225408+00:00"
     }
   ],
-  "updated": "2026-12-18T19:46:01.0279372+00:00"
+  "updated": "2026-12-18T20:25:53.7225408+00:00"
 }
