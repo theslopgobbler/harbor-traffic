@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-19T11:55:51.8516753+00:00",
+  "updated": "2026-12-19T12:05:52.1935838+00:00",
   "buoy": {
     "station": "46211",
     "name": "Grays Harbor buoy",
-    "time": "2026-12-19T10:56:00.0000000+00:00",
-    "waveFt": 16.7,
-    "periodS": 15.0,
-    "dirDeg": 272.0,
+    "time": "2026-12-19T11:26:00.0000000+00:00",
+    "waveFt": 18.0,
+    "periodS": 13.0,
+    "dirDeg": 274.0,
     "waterF": 52.5
   },
   "bar": {
@@ -43,15 +43,15 @@
     },
     {
       "event": "Small Craft Advisory",
-      "area": "Grays Harbor Bar",
-      "ends": "2026-12-20T12:00:00+00:00",
-      "headline": "Small Craft Advisory issued December 19 at 1:46AM PST until December 20 at 4:00AM PST by NWS Seattle WA"
-    },
-    {
-      "event": "Small Craft Advisory",
       "area": "Coastal Waters From Cape Flattery To James Island Out 10 Nm; Coastal Waters From James Island To Point Grenville Out 10 Nm; Coastal Waters From Point Grenville To Cape Shoalwater Out 10 Nm; Coastal Waters From Cape Flattery To James Island 10 To 60 Nm; Waters From James Island To Point Grenville 10 To 60 Nm; Coastal Waters From Point Grenville To Cape Shoalwater 10 To 60 Nm",
       "ends": "2026-12-21T00:00:00+00:00",
       "headline": "Small Craft Advisory issued December 19 at 1:46AM PST until December 20 at 4:00PM PST by NWS Seattle WA"
+    },
+    {
+      "event": "Small Craft Advisory",
+      "area": "Grays Harbor Bar",
+      "ends": "2026-12-20T12:00:00+00:00",
+      "headline": "Small Craft Advisory issued December 19 at 1:46AM PST until December 20 at 4:00AM PST by NWS Seattle WA"
     }
   ]
 }
