@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-19T01:55:53.6067021+00:00",
+  "updated": "2026-12-19T02:15:52.0599739+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "ab3b8b",
+      "flight": "AMF1972",
+      "reg": "N8226Z",
+      "type": "BE99",
+      "cat": "A6",
+      "alt": 3950,
+      "gs": 213.6,
+      "track": 49.75,
+      "rate": 0,
+      "lat": 47.59748,
+      "lon": -122.75193,
+      "squawk": "4703",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
