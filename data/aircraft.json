@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T23:45:49.3380080+00:00",
+  "updated": "2026-12-19T23:55:47.2400326+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,13 +8,45 @@
       "reg": "N36JC",
       "type": "C172",
       "cat": "A1",
-      "alt": 1100,
-      "gs": 83.5,
-      "track": 11.04,
-      "rate": -300,
-      "lat": 46.98573,
-      "lon": -122.87307,
+      "alt": 1200,
+      "gs": 93.6,
+      "track": 319.33,
+      "rate": null,
+      "lat": 46.96101,
+      "lon": -122.92493,
       "squawk": "1200",
+      "emergency": "none",
+      "mil": false
+    },
+    {
+      "hex": "a54ec4",
+      "flight": "N441EM",
+      "reg": "N441EM",
+      "type": "C441",
+      "cat": "A1",
+      "alt": 13125,
+      "gs": 251.2,
+      "track": 357.95,
+      "rate": -960,
+      "lat": 46.84109,
+      "lon": -122.89526,
+      "squawk": "3252",
+      "emergency": "none",
+      "mil": false
+    },
+    {
+      "hex": "a6237b",
+      "flight": "N495JH",
+      "reg": "N495JH",
+      "type": "E55P",
+      "cat": "A2",
+      "alt": 12275,
+      "gs": 350.2,
+      "track": 350.13,
+      "rate": -2176,
+      "lat": 46.62291,
+      "lon": -122.81174,
+      "squawk": "1352",
       "emergency": "none",
       "mil": false
     }

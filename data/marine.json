@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-19T23:45:49.3380080+00:00",
+  "updated": "2026-12-19T23:55:47.2400326+00:00",
   "buoy": {
     "station": "46211",
     "name": "Grays Harbor buoy",
-    "time": "2026-12-19T22:56:00.0000000+00:00",
-    "waveFt": 14.8,
+    "time": "2026-12-19T23:26:00.0000000+00:00",
+    "waveFt": 16.4,
     "periodS": 15.0,
-    "dirDeg": 275.0,
+    "dirDeg": 278.0,
     "waterF": 52.7
   },
   "bar": {
@@ -31,13 +31,13 @@
     },
     {
       "event": "Hazardous Seas Warning",
-      "area": "Coastal waters from Cape Falcon to Cape Foulweather OR out 10 nm; Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm",
+      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm",
       "ends": "2026-12-21T00:00:00+00:00",
       "headline": "Hazardous Seas Warning issued December 19 at 2:07PM PST until December 20 at 4:00PM PST by NWS Portland OR"
     },
     {
       "event": "Hazardous Seas Warning",
-      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm",
+      "area": "Coastal waters from Cape Falcon to Cape Foulweather OR out 10 nm; Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm",
       "ends": "2026-12-21T00:00:00+00:00",
       "headline": "Hazardous Seas Warning issued December 19 at 2:07PM PST until December 20 at 4:00PM PST by NWS Portland OR"
     },
