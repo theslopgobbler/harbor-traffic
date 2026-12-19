@@ -66,8 +66,8 @@
     "Alenia HC-27J": "2026-12-19T17:45:50.6774322+00:00",
     "Robinson R22 Beta": "2026-12-19T18:15:45.2023243+00:00",
     "Boeing 737NG 9GPER/W": "2026-12-19T19:05:48.3654104+00:00",
-    "Cessna Citation Excel": "2026-10-20T19:59:14.8747322+00:00",
-    "Boeing 737NG 79P/W": "2026-10-20T19:59:14.8747322+00:00",
+    "Cessna Citation Excel": "2026-12-19T20:05:47.2840481+00:00",
+    "Boeing 737NG 79P/W": "2026-12-19T20:05:47.2840481+00:00",
     "Aerospatiale MH-65D Dolphin": "2026-10-20T20:58:41.1790323+00:00",
     "Eurocopter EC135 P2+": "2026-10-20T20:58:41.1790323+00:00",
     "Airbus A350 941": "2026-10-20T22:55:27.0048068+00:00",
@@ -22091,7 +22091,63 @@
       "date": "2021-06-05 09:46:54",
       "caption": "OK-TOM in flight",
       "found": "2026-12-19T18:15:45.2023243+00:00"
+    },
+    {
+      "model": "Cessna Citation Excel",
+      "file": "File:Cessna Citation Excel N22QS BWI MD1.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_Citation_Excel_N22QS_BWI_MD1.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Cessna_Citation_Excel_N22QS_BWI_MD1.jpg/960px-Cessna_Citation_Excel_N22QS_BWI_MD1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 484,
+      "author": "Acroterion",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2026-11-19",
+      "caption": "2026 Netjets Cessna Citation Excel N22QS on final approach at Baltimore-Washington International Thurgood Marshall Airport, Maryland, USA",
+      "found": "2026-12-19T20:05:47.2840481+00:00"
+    },
+    {
+      "model": "Cessna Citation Excel",
+      "file": "File:Cessna Citation Excel N264VR FDK MD1.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_Citation_Excel_N264VR_FDK_MD1.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Cessna_Citation_Excel_N264VR_FDK_MD1.jpg/960px-Cessna_Citation_Excel_N264VR_FDK_MD1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 416,
+      "author": "Acroterion",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2022-04-08",
+      "caption": "Cessna Citation Excel N264VR at Frederick Municipal Airport, Maryland, USA",
+      "found": "2026-12-19T20:05:47.2840481+00:00"
+    },
+    {
+      "model": "Cessna Citation Excel",
+      "file": "File:Cessna Citation Excel N614QS FDK MD1.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_Citation_Excel_N614QS_FDK_MD1.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Cessna_Citation_Excel_N614QS_FDK_MD1.jpg/960px-Cessna_Citation_Excel_N614QS_FDK_MD1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 390,
+      "author": "Acroterion",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2021-12-13",
+      "caption": "2005 Cessna Citation Excel N614QS at Frederick Municipal Airport, Maryland, USA",
+      "found": "2026-12-19T20:05:47.2840481+00:00"
+    },
+    {
+      "model": "Cessna Citation Excel",
+      "file": "File:Cessna Citation Excel N620TX at Monmouth Executive Airport, August 2025.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_Citation_Excel_N620TX_at_Monmouth_Executive_Airport,_August_2025.png",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Cessna_Citation_Excel_N620TX_at_Monmouth_Executive_Airport%2C_August_2025.png/960px-Cessna_Citation_Excel_N620TX_at_Monmouth_Executive_Airport%2C_August_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 540,
+      "author": "Szeremeta",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "date": "2025-08-10",
+      "caption": "Cessna 560XL Citation Excel registered N620TX (built 2002), in Vista America livery, parked on the ramp at Monmouth Executive Airport (KBLM) in Wall Township, Monmouth County, New Jersey, on 10 August 2025.",
+      "found": "2026-12-19T20:05:47.2840481+00:00"
     }
   ],
-  "updated": "2026-12-19T19:55:50.7648098+00:00"
+  "updated": "2026-12-19T20:05:47.2840481+00:00"
 }
