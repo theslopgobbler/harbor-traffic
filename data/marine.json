@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-19T18:15:45.2023243+00:00",
+  "updated": "2026-12-19T18:25:53.3102784+00:00",
   "buoy": {
     "station": "46211",
     "name": "Grays Harbor buoy",
-    "time": "2026-12-19T17:26:00.0000000+00:00",
-    "waveFt": 16.1,
+    "time": "2026-12-19T17:56:00.0000000+00:00",
+    "waveFt": 14.4,
     "periodS": 18.0,
-    "dirDeg": 275.0,
-    "waterF": 51.8
+    "dirDeg": 279.0,
+    "waterF": 52.0
   },
   "bar": {
     "issued": "2026-12-19T17:46:00+00:00",
@@ -30,14 +30,14 @@
       "headline": "Small Craft Advisory issued December 19 at 9:40AM PST until December 20 at 4:00PM PST by NWS Seattle WA"
     },
     {
-      "event": "Gale Warning",
+      "event": "Hazardous Seas Warning",
       "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm",
-      "ends": "2026-12-21T06:00:00+00:00",
-      "headline": "Gale Warning issued December 19 at 2:22AM PST until December 20 at 10:00PM PST by NWS Portland OR"
+      "ends": "2026-12-20T18:00:00+00:00",
+      "headline": "Hazardous Seas Warning issued December 19 at 2:22AM PST until December 20 at 10:00AM PST by NWS Portland OR"
     },
     {
       "event": "Hazardous Seas Warning",
-      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm",
+      "area": "Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm; Waters from Cape Falcon to Cape Foulweather OR from 10 to 60 nm",
       "ends": "2026-12-20T18:00:00+00:00",
       "headline": "Hazardous Seas Warning issued December 19 at 2:22AM PST until December 20 at 10:00AM PST by NWS Portland OR"
     },
@@ -48,10 +48,10 @@
       "headline": "Gale Warning issued December 19 at 2:22AM PST until December 20 at 10:00PM PST by NWS Portland OR"
     },
     {
-      "event": "Hazardous Seas Warning",
-      "area": "Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm; Waters from Cape Falcon to Cape Foulweather OR from 10 to 60 nm",
-      "ends": "2026-12-20T18:00:00+00:00",
-      "headline": "Hazardous Seas Warning issued December 19 at 2:22AM PST until December 20 at 10:00AM PST by NWS Portland OR"
+      "event": "Gale Warning",
+      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm",
+      "ends": "2026-12-21T06:00:00+00:00",
+      "headline": "Gale Warning issued December 19 at 2:22AM PST until December 20 at 10:00PM PST by NWS Portland OR"
     }
   ]
 }
