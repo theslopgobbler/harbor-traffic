@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-19T17:35:51.3128905+00:00",
+  "updated": "2026-12-19T17:45:50.6774322+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "76cd42",
-      "flight": "SIA27",
-      "reg": "9V-SJB",
-      "type": "A359",
-      "cat": "A5",
-      "alt": 12850,
-      "gs": 312.5,
-      "track": 318.76,
-      "rate": 704,
-      "lat": 47.4852,
-      "lon": -122.71008,
-      "squawk": "1511",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
