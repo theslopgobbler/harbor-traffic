@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-19T17:17:11.5775633+00:00",
+  "updated": "2026-12-19T17:25:49.4692841+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "ac1e57",
+      "flight": "CFS8657",
+      "reg": "N880FE",
+      "type": "C208",
+      "cat": "A1",
+      "alt": 5950,
+      "gs": 165.9,
+      "track": 5.88,
+      "rate": 0,
+      "lat": 47.63718,
+      "lon": -122.71144,
+      "squawk": "4770",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
