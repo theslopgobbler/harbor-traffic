@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-19T03:55:59.8055180+00:00",
+  "updated": "2026-12-19T04:06:00.5296024+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "a9aebc",
-      "flight": "ASA226",
-      "reg": "N723AL",
-      "type": "B39M",
-      "cat": "A3",
-      "alt": 14475,
-      "gs": 349.4,
-      "track": 318.83,
-      "rate": 2048,
-      "lat": 47.58747,
-      "lon": -122.84208,
-      "squawk": "6611",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
