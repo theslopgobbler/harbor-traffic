@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-19T03:05:58.0247142+00:00",
+  "updated": "2026-12-19T03:16:08.0421211+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "ac1c29",
-      "flight": "N88GY",
-      "reg": "N88GY",
-      "type": "S22T",
-      "cat": "A1",
-      "alt": 5900,
-      "gs": 184.1,
-      "track": 18.04,
-      "rate": -512,
-      "lat": 47.2137,
-      "lon": -122.7775,
-      "squawk": "0623",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
