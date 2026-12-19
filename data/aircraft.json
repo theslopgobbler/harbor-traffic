@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-19T06:26:10.9848267+00:00",
+  "updated": "2026-12-19T06:35:50.0535017+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "a5a8e2",
+      "flight": "N464EG",
+      "reg": "N464EG",
+      "type": "C25C",
+      "cat": "A2",
+      "alt": 10875,
+      "gs": 354.4,
+      "track": 41.11,
+      "rate": -1144,
+      "lat": 47.1144,
+      "lon": -122.72017,
+      "squawk": "4755",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
