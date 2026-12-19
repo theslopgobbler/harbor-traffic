@@ -58,7 +58,7 @@
     "Cessna Citation Bravo": "2026-12-18T20:25:53.7225408+00:00",
     "Sikorsky HH-60M Blackhawk": "2026-12-19T03:35:54.2045723+00:00",
     "Boeing 737NG 7CT/W": "2026-12-19T05:45:49.0710254+00:00",
-    "Boeing 767 300F": "2026-10-20T11:15:46.7992113+00:00",
+    "Boeing 767 300F": "2026-12-19T11:16:00.1504371+00:00",
     "Airbus A220 300": "2026-10-20T15:24:08.7267821+00:00",
     "Boeing 737NG 900ER/W": "2026-10-20T16:00:23.1874509+00:00",
     "Cessna / Air Repair 305F Bird Dog": "2026-10-20T16:36:11.4251159+00:00",
@@ -22035,7 +22035,35 @@
       "date": "2014-08-04 14:58",
       "caption": "An Oregon Army National Guard HH-60M Black Hawk helicopter lifts off from the helibase at the Beaver Complex Fire, near the Oregon-California border, Aug. 4. As part of the overall fire suppression efforts, the Oregon...",
       "found": "2026-12-19T03:35:54.2045723+00:00"
+    },
+    {
+      "model": "Boeing 767 300F",
+      "file": "File:FedEx Express Boeing 767-300F N145FE on final approach to Boston July 2026 1.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:FedEx_Express_Boeing_767-300F_N145FE_on_final_approach_to_Boston_July_2026_1.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/FedEx_Express_Boeing_767-300F_N145FE_on_final_approach_to_Boston_July_2026_1.jpg/960px-FedEx_Express_Boeing_767-300F_N145FE_on_final_approach_to_Boston_July_2026_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 540,
+      "author": "4300streetcar",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "date": "2026-07-08 19:53:01",
+      "caption": "FedEx Express Boeing 767-300F N145FE, operating flight 367 from Memphis, makes its final approach to runway 04R at Boston Logan International Airport.",
+      "found": "2026-12-19T11:16:00.1504371+00:00"
+    },
+    {
+      "model": "Boeing 767 300F",
+      "file": "File:FedEx Express Boeing 767-300F N168FE on final approach to Boston July 2026 2.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:FedEx_Express_Boeing_767-300F_N168FE_on_final_approach_to_Boston_July_2026_2.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/FedEx_Express_Boeing_767-300F_N168FE_on_final_approach_to_Boston_July_2026_2.jpg/960px-FedEx_Express_Boeing_767-300F_N168FE_on_final_approach_to_Boston_July_2026_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 540,
+      "author": "4300streetcar",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "date": "2026-07-08 19:09:03",
+      "caption": "FedEx Express Boeing 767-300F N168FE, operating flight 3714 from Indianapolis, makes its final approach to runway 04R at Boston Logan International Airport.",
+      "found": "2026-12-19T11:16:00.1504371+00:00"
     }
   ],
-  "updated": "2026-12-19T11:06:11.6475396+00:00"
+  "updated": "2026-12-19T11:16:00.1504371+00:00"
 }
