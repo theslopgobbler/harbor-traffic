@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T01:05:55.4191151+00:00",
+  "updated": "2026-12-19T01:14:03.5756046+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,12 +8,12 @@
       "reg": "N914US",
       "type": "DA40",
       "cat": "A1",
-      "alt": 3925,
-      "gs": 89.0,
-      "track": 207.43,
-      "rate": 0,
-      "lat": 47.38554,
-      "lon": -122.85207,
+      "alt": 2050,
+      "gs": 124.8,
+      "track": 68.37,
+      "rate": 64,
+      "lat": 47.25865,
+      "lon": -122.98707,
       "squawk": "4631",
       "emergency": "none",
       "mil": false
