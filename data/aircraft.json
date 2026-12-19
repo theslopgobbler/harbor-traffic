@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-19T07:45:48.4596093+00:00",
+  "updated": "2026-12-19T07:55:46.8272617+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "a8cf3a",
+      "flight": "N667LF",
+      "reg": "N667LF",
+      "type": "PC12",
+      "cat": "A1",
+      "alt": 5600,
+      "gs": 166.9,
+      "track": 264.15,
+      "rate": -768,
+      "lat": 46.98875,
+      "lon": -123.05642,
+      "squawk": "4757",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
