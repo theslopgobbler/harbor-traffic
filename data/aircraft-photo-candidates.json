@@ -64,7 +64,7 @@
     "Cessna / Air Repair 305F Bird Dog": "2026-12-19T16:45:50.5613489+00:00",
     "Boeing 737 505": "2026-12-19T17:45:50.6774322+00:00",
     "Alenia HC-27J": "2026-12-19T17:45:50.6774322+00:00",
-    "Robinson R22 Beta": "2026-10-20T18:12:18.3172928+00:00",
+    "Robinson R22 Beta": "2026-12-19T18:15:45.2023243+00:00",
     "Boeing 737NG 9GPER/W": "2026-10-20T18:57:06.0487471+00:00",
     "Cessna Citation Excel": "2026-10-20T19:59:14.8747322+00:00",
     "Boeing 737NG 79P/W": "2026-10-20T19:59:14.8747322+00:00",
@@ -22063,7 +22063,35 @@
       "date": "2026-07-08 19:09:03",
       "caption": "FedEx Express Boeing 767-300F N168FE, operating flight 3714 from Indianapolis, makes its final approach to runway 04R at Boston Logan International Airport.",
       "found": "2026-12-19T11:16:00.1504371+00:00"
+    },
+    {
+      "model": "Robinson R22 Beta",
+      "file": "File:Robinson R22 Beta 1.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Robinson_R22_Beta_1.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Robinson_R22_Beta_1.jpg/960px-Robinson_R22_Beta_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 638,
+      "author": "https://www.flickr.com/photos/hengist/",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2008-04-19 12:15:48",
+      "caption": "Robinson R22 Beta; Aviosuperficie FlyRoma. Full view",
+      "found": "2026-12-19T18:15:45.2023243+00:00"
+    },
+    {
+      "model": "Robinson R22 Beta",
+      "file": "File:Robinson R22 Beta II (OK-TOM).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Robinson_R22_Beta_II_(OK-TOM).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Robinson_R22_Beta_II_%28OK-TOM%29.jpg/960px-Robinson_R22_Beta_II_%28OK-TOM%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 561,
+      "author": "GeXeS",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2021-06-05 09:46:54",
+      "caption": "OK-TOM in flight",
+      "found": "2026-12-19T18:15:45.2023243+00:00"
     }
   ],
-  "updated": "2026-12-19T18:05:48.3535628+00:00"
+  "updated": "2026-12-19T18:15:45.2023243+00:00"
 }
