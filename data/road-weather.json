@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T11:25:51.1931496+00:00",
+  "updated": "2026-12-19T11:35:48.0625258+00:00",
   "source": "WSDOT Weather Stations",
   "stations": [
     {
@@ -91,14 +91,14 @@
       "name": "Grand Mound on I-5",
       "lat": 46.80226113,
       "lon": -123.007164104,
-      "temp": 41.9,
-      "wind": 3,
-      "gust": 6,
+      "temp": 42.08,
+      "wind": 5,
+      "gust": 7,
       "dir": "SE",
       "vis": 1,
       "precip": null,
       "humidity": 100,
-      "time": "2026-12-19T11:15:00.0000000+00:00"
+      "time": "2026-12-19T11:30:00.0000000+00:00"
     }
   ]
 }
