@@ -56,7 +56,7 @@
     "Cirrus Jet Vision SF50 G2+": "2026-12-18T16:35:49.6175769+00:00",
     "Airbus A330 243": "2026-12-18T16:35:49.6175769+00:00",
     "Cessna Citation Bravo": "2026-12-18T20:25:53.7225408+00:00",
-    "Sikorsky HH-60M Blackhawk": "2026-10-20T03:28:30.0196204+00:00",
+    "Sikorsky HH-60M Blackhawk": "2026-12-19T03:35:54.2045723+00:00",
     "Boeing 737NG 7CT/W": "2026-10-20T05:37:00.4246641+00:00",
     "Boeing 767 300F": "2026-10-20T11:15:46.7992113+00:00",
     "Airbus A220 300": "2026-10-20T15:24:08.7267821+00:00",
@@ -22007,7 +22007,35 @@
       "date": "2012-06-28 16:37:31",
       "caption": "At Charallave Aeropuerto",
       "found": "2026-12-18T20:25:53.7225408+00:00"
+    },
+    {
+      "model": "Sikorsky HH-60M Blackhawk",
+      "file": "File:140721-Z-PL933-130 (14722206985).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:140721-Z-PL933-130_(14722206985).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/140721-Z-PL933-130_%2814722206985%29.jpg/960px-140721-Z-PL933-130_%2814722206985%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 539,
+      "author": "Oregon National Guard from Salem, Oregon, United States",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2014-07-21 18:28",
+      "caption": "Two Oregon Army National Guard HH-60M Blackhawk helicopters from Charlie Company, 7-158 Aviation, land at the Madras Airport after completing multiple fire suppression missions at the Logging Unit fire west of Madras,...",
+      "found": "2026-12-19T03:35:54.2045723+00:00"
+    },
+    {
+      "model": "Sikorsky HH-60M Blackhawk",
+      "file": "File:140804-Z-UI440-671 (14843216944).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:140804-Z-UI440-671_(14843216944).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/140804-Z-UI440-671_%2814843216944%29.jpg/960px-140804-Z-UI440-671_%2814843216944%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 641,
+      "author": "Oregon National Guard from Salem, Oregon, United States",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2014-08-04 14:58",
+      "caption": "An Oregon Army National Guard HH-60M Black Hawk helicopter lifts off from the helibase at the Beaver Complex Fire, near the Oregon-California border, Aug. 4. As part of the overall fire suppression efforts, the Oregon...",
+      "found": "2026-12-19T03:35:54.2045723+00:00"
     }
   ],
-  "updated": "2026-12-19T03:25:51.5886238+00:00"
+  "updated": "2026-12-19T03:35:54.2045723+00:00"
 }
