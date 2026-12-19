@@ -68,8 +68,8 @@
     "Boeing 737NG 9GPER/W": "2026-12-19T19:05:48.3654104+00:00",
     "Cessna Citation Excel": "2026-12-19T20:05:47.2840481+00:00",
     "Boeing 737NG 79P/W": "2026-12-19T20:05:47.2840481+00:00",
-    "Aerospatiale MH-65D Dolphin": "2026-10-20T20:58:41.1790323+00:00",
-    "Eurocopter EC135 P2+": "2026-10-20T20:58:41.1790323+00:00",
+    "Aerospatiale MH-65D Dolphin": "2026-12-19T21:05:52.1917578+00:00",
+    "Eurocopter EC135 P2+": "2026-12-19T21:05:52.1917578+00:00",
     "Airbus A350 941": "2026-10-20T22:55:27.0048068+00:00",
     "Cessna Citation CJ3": "2026-10-20T23:18:27.8684965+00:00",
     "Hughes 369 D": "2026-10-20T23:46:05.1199383+00:00",
@@ -22147,7 +22147,35 @@
       "date": "2025-08-10",
       "caption": "Cessna 560XL Citation Excel registered N620TX (built 2002), in Vista America livery, parked on the ramp at Monmouth Executive Airport (KBLM) in Wall Township, Monmouth County, New Jersey, on 10 August 2025.",
       "found": "2026-12-19T20:05:47.2840481+00:00"
+    },
+    {
+      "model": "Eurocopter EC135 P2+",
+      "file": "File:Eurocopter EC135 D-HZSH.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Eurocopter_EC135_D-HZSH.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Eurocopter_EC135_D-HZSH.jpg/960px-Eurocopter_EC135_D-HZSH.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Jürgen Matern",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2021-09-08 12:41:33",
+      "caption": "German air rescue helicopter Eurocopter EC135 with callsign D-HZSH.",
+      "found": "2026-12-19T21:05:52.1917578+00:00"
+    },
+    {
+      "model": "Eurocopter EC135 P2+",
+      "file": "File:Queensland Police Service Eurocopter EC135 P2+.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Queensland_Police_Service_Eurocopter_EC135_P2%2B.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Queensland_Police_Service_Eurocopter_EC135_P2%2B.jpg/960px-Queensland_Police_Service_Eurocopter_EC135_P2%2B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "FlightJeremy",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2023-10-30",
+      "caption": "Queensland Police Eurocopter EC135 P2+, registration VH-NVF, operating as POLAIR 1 at Caloundra Westpac Base refuelling during operations.",
+      "found": "2026-12-19T21:05:52.1917578+00:00"
     }
   ],
-  "updated": "2026-12-19T20:55:49.7941171+00:00"
+  "updated": "2026-12-19T21:05:52.1917578+00:00"
 }
