@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-19T02:46:03.7130584+00:00",
+  "updated": "2026-12-19T02:55:51.0866407+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
-      "hex": "a1c9a0",
-      "flight": "N214NX",
-      "reg": "N214NX",
-      "type": "PC12",
+      "hex": "ac1c29",
+      "flight": "N88GY",
+      "reg": "N88GY",
+      "type": "S22T",
       "cat": "A1",
-      "alt": 10775,
-      "gs": 185.3,
-      "track": 195.01,
-      "rate": 832,
-      "lat": 46.94449,
-      "lon": -122.91257,
-      "squawk": "4773",
+      "alt": 9900,
+      "gs": 177.1,
+      "track": 15.06,
+      "rate": 128,
+      "lat": 46.68984,
+      "lon": -123.01144,
+      "squawk": "0623",
       "emergency": "none",
       "mil": false
     }
