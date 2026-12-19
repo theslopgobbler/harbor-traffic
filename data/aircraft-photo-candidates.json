@@ -71,7 +71,7 @@
     "Aerospatiale MH-65D Dolphin": "2026-12-19T21:05:52.1917578+00:00",
     "Eurocopter EC135 P2+": "2026-12-19T21:05:52.1917578+00:00",
     "Airbus A350 941": "2026-12-19T22:56:02.1027109+00:00",
-    "Cessna Citation CJ3": "2026-10-20T23:18:27.8684965+00:00",
+    "Cessna Citation CJ3": "2026-12-19T23:26:03.6585472+00:00",
     "Hughes 369 D": "2026-10-20T23:46:05.1199383+00:00",
     "Bombardier Challenger 350": "2026-10-21T00:46:48.2611717+00:00",
     "Boeing 767 383ERBDSF": "2026-10-21T02:00:38.4907704+00:00",
@@ -22203,7 +22203,35 @@
       "date": "Taken on 3 June 2016, 17:17:34",
       "caption": "Airbus A350-941 (reg. F-WWCF, MSN 002) in Airbus promotional CFRP livery at ILA Berlin Air Show 2016.",
       "found": "2026-12-19T22:56:02.1027109+00:00"
+    },
+    {
+      "model": "Cessna Citation CJ3",
+      "file": "File:Cessna Citation CJ3+ N18K at Monmouth Executive Airport, August 2025.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_Citation_CJ3%2B_N18K_at_Monmouth_Executive_Airport,_August_2025.png",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Cessna_Citation_CJ3%2B_N18K_at_Monmouth_Executive_Airport%2C_August_2025.png/960px-Cessna_Citation_CJ3%2B_N18K_at_Monmouth_Executive_Airport%2C_August_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 540,
+      "author": "Szeremeta",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "date": "2025-08-28",
+      "caption": "Cessna 525B Citation CJ3+ registered N18K (built 2023) taxiing at Monmouth Executive Airport (KBLM) in Wall Township, Monmouth County, New Jersey, on 28 August 2025.",
+      "found": "2026-12-19T23:26:03.6585472+00:00"
+    },
+    {
+      "model": "Cessna Citation CJ3",
+      "file": "File:M-MIKE Cessna Citation CJ3 (31159911554).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:M-MIKE_Cessna_Citation_CJ3_(31159911554).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/M-MIKE_Cessna_Citation_CJ3_%2831159911554%29.jpg/960px-M-MIKE_Cessna_Citation_CJ3_%2831159911554%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "James from Cheltenham, Gloucestershire",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2016-12-09 13:02",
+      "caption": "At Oxford Airport.",
+      "found": "2026-12-19T23:26:03.6585472+00:00"
     }
   ],
-  "updated": "2026-12-19T23:15:50.3064248+00:00"
+  "updated": "2026-12-19T23:26:03.6585472+00:00"
 }
