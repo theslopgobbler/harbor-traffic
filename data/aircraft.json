@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-19T23:26:03.6585472+00:00",
+  "updated": "2026-12-19T23:35:54.7480553+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "ad7ff5",
-      "flight": "N9690H",
-      "reg": "N9690H",
-      "type": "C172",
-      "cat": "A1",
-      "alt": 700,
-      "gs": 70.3,
-      "track": 255.17,
-      "rate": -832,
-      "lat": 46.98958,
-      "lon": -122.89416,
-      "squawk": "1200",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
