@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-19T19:45:52.7566739+00:00",
+  "updated": "2026-12-19T19:55:50.7648098+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "ad867d",
+      "flight": "N9703Y",
+      "reg": "N9703Y",
+      "type": "BE35",
+      "cat": "A1",
+      "alt": 1900,
+      "gs": 144.0,
+      "track": 16.55,
+      "rate": -154,
+      "lat": 47.07698,
+      "lon": -123.0761,
+      "squawk": "1200",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
