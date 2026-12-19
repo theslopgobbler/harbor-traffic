@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-19T03:35:54.2045723+00:00",
+  "updated": "2026-12-19T03:45:44.8157061+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "a81dbc",
+      "flight": "ASA64",
+      "reg": "N622AS",
+      "type": "B737",
+      "cat": "A3",
+      "alt": 7350,
+      "gs": 286.0,
+      "track": 155.85,
+      "rate": -1280,
+      "lat": 47.80603,
+      "lon": -122.72876,
+      "squawk": "5730",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
