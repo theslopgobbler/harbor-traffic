@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T07:25:47.6747854+00:00",
+  "updated": "2026-12-19T07:35:51.6956073+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -1081,27 +1081,6 @@
       "start": "2025-01-13T18:36:00.0000000+00:00",
       "end": "2026-12-31T18:36:00.0000000+00:00",
       "updated": "2025-01-13T18:39:15.4830000+00:00"
-    },
-    {
-      "id": 731382,
-      "kind": "collision",
-      "category": "Collision",
-      "priority": "Medium",
-      "headline": "Collision on US 12 eastbound at milepost 43.49 near Denmark St SW beginning at 11:14 pm on December 18, 2026 until further notice. The right lane is blocked.",
-      "description": "",
-      "link": null,
-      "road": "012",
-      "roadLabel": "US 12",
-      "direction": "E",
-      "milepost": 43.49,
-      "lat": 46.815655122,
-      "lon": -123.065537383,
-      "lat2": 0,
-      "lon2": 0,
-      "county": "Thurston",
-      "start": "2026-12-19T07:14:00.0000000+00:00",
-      "end": null,
-      "updated": "2026-12-19T07:15:28.1300000+00:00"
     },
     {
       "id": 731379,
