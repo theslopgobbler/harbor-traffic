@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-19T19:25:52.1643163+00:00",
+  "updated": "2026-12-19T19:35:52.1198829+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "a9d284",
-      "flight": "ASA393",
-      "reg": "N732AL",
-      "type": "B39M",
-      "cat": "A3",
-      "alt": 12200,
-      "gs": 335.4,
-      "track": 249.4,
-      "rate": 1408,
-      "lat": 47.30218,
-      "lon": -122.82275,
-      "squawk": "3537",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
