@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-20T23:46:02.8259258+00:00",
+  "updated": "2026-12-20T23:56:01.7753526+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "ac91ec",
-      "flight": "N909PM",
-      "reg": "N909PM",
-      "type": "F900",
-      "cat": "A2",
-      "alt": 3700,
-      "gs": 120.8,
-      "track": 25.5,
-      "rate": 2,
-      "lat": 47.35886,
-      "lon": -122.87679,
-      "squawk": "1506",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
