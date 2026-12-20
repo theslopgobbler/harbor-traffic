@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-20T18:16:01.5581114+00:00",
+  "updated": "2026-12-20T18:25:46.1434833+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "aa0d95",
-      "flight": "N747LR",
-      "reg": "N747LR",
-      "type": "RV7",
-      "cat": "A1",
-      "alt": 1225,
-      "gs": 70.0,
-      "track": 30.96,
-      "rate": -256,
-      "lat": 47.46042,
-      "lon": -122.79292,
-      "squawk": "1200",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
