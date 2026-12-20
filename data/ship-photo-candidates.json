@@ -560,7 +560,7 @@
     "368017810": "2026-12-19T22:05:46.9932577+00:00",
     "338517846": "2026-12-19T23:55:47.2400326+00:00",
     "338534526": "2026-12-20T05:35:51.2153421+00:00",
-    "431434000": "2026-11-20T06:05:20.6216415+00:00",
+    "431434000": "2026-12-20T06:05:52.8695061+00:00",
     "338129000": "2026-11-20T06:15:59.0759312+00:00",
     "368420210": "2026-11-20T07:56:04.8904111+00:00",
     "368504450": "2026-11-20T09:06:04.4077782+00:00",
@@ -8922,7 +8922,67 @@
       "date": "2021-11-30",
       "caption": "Navire PEARL IVY à quai au port de Casablanca - Morocco - IMO: 9580015 Pavillon: Panama Genre du navire: Cargo Année de Construction: 2013",
       "found": "2026-12-19T04:46:04.4931058+00:00"
+    },
+    {
+      "mmsi": "431434000",
+      "ship": "EUPHONY ACE",
+      "file": "File:Euphony Ace, Fremantle, 2021 (07).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Euphony_Ace,_Fremantle,_2021_(07).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Euphony_Ace%2C_Fremantle%2C_2021_%2807%29.jpg/1280px-Euphony_Ace%2C_Fremantle%2C_2021_%2807%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 720,
+      "author": "Bahnfrend",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2021-03-25 16:48:35",
+      "caption": "Mitsui O.S.K. Lines car carrier Euphony Ace entering the inner harbour of the Port of Fremantle , Western Australia, at the conclusion of a liner voyage from overseas",
+      "found": "2026-12-20T06:05:52.8695061+00:00"
+    },
+    {
+      "mmsi": "431434000",
+      "ship": "EUPHONY ACE",
+      "file": "File:Euphony Ace, Fremantle, 2021 (08).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Euphony_Ace,_Fremantle,_2021_(08).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Euphony_Ace%2C_Fremantle%2C_2021_%2808%29.jpg/1280px-Euphony_Ace%2C_Fremantle%2C_2021_%2808%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 854,
+      "author": "Bahnfrend",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2021-03-25 16:40:51",
+      "caption": "Mitsui O.S.K. Lines car carrier Euphony Ace entering the inner harbour of the Port of Fremantle , Western Australia, at the conclusion of a liner voyage from overseas",
+      "found": "2026-12-20T06:05:52.8695061+00:00"
+    },
+    {
+      "mmsi": "431434000",
+      "ship": "EUPHONY ACE",
+      "file": "File:Hambantota Port Docks two ships.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Hambantota_Port_Docks_two_ships.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Hambantota_Port_Docks_two_ships.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 1280,
+      "h": 960,
+      "author": "Deneth17",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2013-09-27 18:40:40",
+      "caption": "Hambantota Port Docks two ships",
+      "found": "2026-12-20T06:05:52.8695061+00:00"
+    },
+    {
+      "mmsi": "431434000",
+      "ship": "EUPHONY ACE",
+      "file": "File:Svitzer Falcon, Fremantle, 2021 (01).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Svitzer_Falcon,_Fremantle,_2021_(01).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Svitzer_Falcon%2C_Fremantle%2C_2021_%2801%29.jpg/1280px-Svitzer_Falcon%2C_Fremantle%2C_2021_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 835,
+      "author": "Bahnfrend",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2021-03-25 16:39:40",
+      "caption": "Tugboat Svitzer Falcon assisting car carrier Euphony Ace as she enters the inner harbour of the Port of Fremantle , Western Australia",
+      "found": "2026-12-20T06:05:52.8695061+00:00"
     }
   ],
-  "updated": "2026-12-20T05:55:51.6700342+00:00"
+  "updated": "2026-12-20T06:05:52.8695061+00:00"
 }
