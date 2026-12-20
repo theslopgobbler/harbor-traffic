@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-20T23:15:51.6427872+00:00",
+  "updated": "2026-12-20T23:25:50.2218160+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "aa5de3",
+      "flight": "N7670B",
+      "reg": "N7670B",
+      "type": "CL30",
+      "cat": "A2",
+      "alt": 12425,
+      "gs": 329.2,
+      "track": 56.02,
+      "rate": -1723,
+      "lat": 47.00943,
+      "lon": -122.82673,
+      "squawk": "6726",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
