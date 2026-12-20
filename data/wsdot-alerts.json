@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T18:05:47.7999813+00:00",
+  "updated": "2026-12-20T18:16:01.5581114+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -1665,27 +1665,6 @@
       "start": "2026-05-20T20:40:00.0000000+00:00",
       "end": "2026-12-31T21:40:00.0000000+00:00",
       "updated": "2026-10-27T17:29:08.9430000+00:00"
-    },
-    {
-      "id": 731489,
-      "kind": "other",
-      "category": "Trees down",
-      "priority": "Highest",
-      "headline": "Trees reported down on SR 105 southbound at milepost 37.07 near John River Rd beginning at 9:40 am on December 20, 2026 until further notice.",
-      "description": "",
-      "link": null,
-      "road": "105",
-      "roadLabel": "SR 105",
-      "direction": "S",
-      "milepost": 37.07,
-      "lat": 46.896898015,
-      "lon": -124.000421538,
-      "lat2": 0,
-      "lon2": 0,
-      "county": "Grays Harbor",
-      "start": "2026-12-20T17:40:00.0000000+00:00",
-      "end": null,
-      "updated": "2026-12-20T17:42:48.7670000+00:00"
     },
     {
       "id": 698912,
