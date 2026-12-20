@@ -376,7 +376,8 @@
     "Rockwell Turbo Commander 690B": "2026-12-16T16:36:15.5425555+00:00",
     "Diamond Aircraft DA-42 Guardian": "2026-12-18T17:35:50.143877+00:00",
     "Cessna 172P Skyhawk": "2026-12-18T18:55:49.199955+00:00",
-    "Cessna 441 Conquest II": "2026-12-19T23:55:47.2400326+00:00"
+    "Cessna 441 Conquest II": "2026-12-19T23:55:47.2400326+00:00",
+    "Cessna 182 Skylane": "2026-12-20T00:25:46.7591245+00:00"
   },
   "candidates": [
     {
@@ -22232,7 +22233,91 @@
       "date": "2016-12-09 13:02",
       "caption": "At Oxford Airport.",
       "found": "2026-12-19T23:26:03.6585472+00:00"
+    },
+    {
+      "model": "Cessna 182 Skylane",
+      "file": "File:Cessna 182N Skylane.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_182N_Skylane.JPG",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Cessna_182N_Skylane.JPG/960px-Cessna_182N_Skylane.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 624,
+      "author": "Felix König",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "date": "2010-08-22",
+      "caption": "Eine Cessna 182N Skylane in Löchgau, Baden-Württemberg.",
+      "found": "2026-12-20T00:25:46.7591245+00:00"
+    },
+    {
+      "model": "Cessna 182 Skylane",
+      "file": "File:Cessna 182P D-EGBX Skylane AN1410027.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_182P_D-EGBX_Skylane_AN1410027.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Cessna_182P_D-EGBX_Skylane_AN1410027.jpg/960px-Cessna_182P_D-EGBX_Skylane_AN1410027.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Igor Dvurekov",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "13 September 2008",
+      "caption": "",
+      "found": "2026-12-20T00:25:46.7591245+00:00"
+    },
+    {
+      "model": "Cessna 182 Skylane",
+      "file": "File:Cessna 182 Skylane II (5193838020).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_182_Skylane_II_(5193838020).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Cessna_182_Skylane_II_%285193838020%29.jpg/960px-Cessna_182_Skylane_II_%285193838020%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Pablo Andrés Ortega Chávez",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "2010-11-16 10:34:40",
+      "caption": "Cessna 182 Skylane II",
+      "found": "2026-12-20T00:25:46.7591245+00:00"
+    },
+    {
+      "model": "Cessna 182 Skylane",
+      "file": "File:Cessna 182 Skylane ‘Cessna Skylane’ (20090914282).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_182_Skylane_%E2%80%98Cessna_Skylane%E2%80%99_(20090914282).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Cessna_182_Skylane_%E2%80%98Cessna_Skylane%E2%80%99_%2820090914282%29.jpg/960px-Cessna_182_Skylane_%E2%80%98Cessna_Skylane%E2%80%99_%2820090914282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "先従隗始",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "2020-09-09 14:28:16",
+      "caption": "c/n and civil registry number unknown. On display at Kyoto Olympia, a photo booth shop, Nakagyō, Kyōto, Japan. 9th September 2020",
+      "found": "2026-12-20T00:25:46.7591245+00:00"
+    },
+    {
+      "model": "Cessna 182 Skylane",
+      "file": "File:Cessna C-182 Skylane V2R0100.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_C-182_Skylane_V2R0100.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Cessna_C-182_Skylane_V2R0100.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 960,
+      "h": 720,
+      "author": "AeroDASH",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "",
+      "caption": "motorcycle pod on Skylane",
+      "found": "2026-12-20T00:25:46.7591245+00:00"
+    },
+    {
+      "model": "Cessna 182 Skylane",
+      "file": "File:The Cessna 182 Skylane (1443382146).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Cessna_182_Skylane_(1443382146).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/The_Cessna_182_Skylane_%281443382146%29.jpg/960px-The_Cessna_182_Skylane_%281443382146%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 619,
+      "author": "Cory W. Watts from Madison, Wisconsin, United States of America",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2007-09-23 12:42",
+      "caption": "Garmin 1000 and pretty new, not a bad airplane at all!!!",
+      "found": "2026-12-20T00:25:46.7591245+00:00"
     }
   ],
-  "updated": "2026-12-20T00:15:49.6004862+00:00"
+  "updated": "2026-12-20T00:25:46.7591245+00:00"
 }
