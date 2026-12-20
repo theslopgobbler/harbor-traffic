@@ -77,7 +77,7 @@
     "Boeing 767 383ERBDSF": "2026-12-20T02:05:49.0645283+00:00",
     "Beech C-12U-3 Huron": "2026-12-20T17:05:47.5246506+00:00",
     "Cessna UC-35A Citation": "2026-12-20T18:46:05.3954734+00:00",
-    "Cessna Citation VII": "2026-10-21T19:57:17.5852096+00:00",
+    "Cessna Citation VII": "2026-12-20T20:06:01.1627732+00:00",
     "Robinson R44 Raven II": "2026-10-21T20:22:49.2902285+00:00",
     "Cessna O-1E Bird Dog": "2026-10-21T21:59:00.1216363+00:00",
     "Helicopteres Guimbal Cabri G2": "2026-10-22T17:55:23.9225476+00:00",
@@ -22445,7 +22445,35 @@
       "date": "Taken on 18 October 2023",
       "caption": "Gear belonging to the 86th Aeromedical Evacuation Squadron waits to be loaded onto a UC-35A Cessna Citation V at Ramstein Air Base, Germany, Oct. 19, 2023. The 86th AES works with the Landstuhl Regional Medical Center...",
       "found": "2026-12-20T18:46:05.3954734+00:00"
+    },
+    {
+      "model": "Cessna Citation VII",
+      "file": "File:D-CWII Cessna Citation VII (7836681024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:D-CWII_Cessna_Citation_VII_(7836681024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/D-CWII_Cessna_Citation_VII_%287836681024%29.jpg/960px-D-CWII_Cessna_Citation_VII_%287836681024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Aeroprints.com",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2012-02-26 09:07:47",
+      "caption": "At Moenchengladbach",
+      "found": "2026-12-20T20:06:01.1627732+00:00"
+    },
+    {
+      "model": "Cessna Citation VII",
+      "file": "File:N18GB Cessna Citation VII (7534323238).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:N18GB_Cessna_Citation_VII_(7534323238).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/N18GB_Cessna_Citation_VII_%287534323238%29.jpg/960px-N18GB_Cessna_Citation_VII_%287534323238%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Aeroprints.com",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2012-07-09 10:24:07",
+      "caption": "At Lincoln Airport Nebraska",
+      "found": "2026-12-20T20:06:01.1627732+00:00"
     }
   ],
-  "updated": "2026-12-20T19:55:47.8969232+00:00"
+  "updated": "2026-12-20T20:06:01.1627732+00:00"
 }
