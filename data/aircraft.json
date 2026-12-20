@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-20T16:55:49.0338620+00:00",
+  "updated": "2026-12-20T17:05:47.5246506+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "a4e7fb",
+      "flight": "PXT415",
+      "reg": "N415PC",
+      "type": "C25B",
+      "cat": "A1",
+      "alt": 12550,
+      "gs": 320.4,
+      "track": 40.95,
+      "rate": -861,
+      "lat": 47.06818,
+      "lon": -122.77905,
+      "squawk": "6374",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
