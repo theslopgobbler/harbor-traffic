@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-20T18:36:03.0887471+00:00",
+  "updated": "2026-12-20T18:46:05.3954734+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "a97659",
+      "flight": "N709DS",
+      "reg": "N709DS",
+      "type": "GLF6",
+      "cat": "A3",
+      "alt": 11550,
+      "gs": 343.0,
+      "track": 41.22,
+      "rate": -1280,
+      "lat": 47.08814,
+      "lon": -122.75333,
+      "squawk": "7303",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
