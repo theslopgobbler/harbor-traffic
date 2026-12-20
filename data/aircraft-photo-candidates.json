@@ -78,7 +78,7 @@
     "Beech C-12U-3 Huron": "2026-12-20T17:05:47.5246506+00:00",
     "Cessna UC-35A Citation": "2026-12-20T18:46:05.3954734+00:00",
     "Cessna Citation VII": "2026-12-20T20:06:01.1627732+00:00",
-    "Robinson R44 Raven II": "2026-10-21T20:22:49.2902285+00:00",
+    "Robinson R44 Raven II": "2026-12-20T20:25:46.9886334+00:00",
     "Cessna O-1E Bird Dog": "2026-10-21T21:59:00.1216363+00:00",
     "Helicopteres Guimbal Cabri G2": "2026-10-22T17:55:23.9225476+00:00",
     "Airbus Helicopters EC130 T2 (H130)": "2026-10-22T19:08:25.7612092+00:00",
@@ -22473,7 +22473,35 @@
       "date": "2012-07-09 10:24:07",
       "caption": "At Lincoln Airport Nebraska",
       "found": "2026-12-20T20:06:01.1627732+00:00"
+    },
+    {
+      "model": "Robinson R44 Raven II",
+      "file": "File:N812BZ Robinson R44 Raven II Over Waimea Canyon (53005577667).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:N812BZ_Robinson_R44_Raven_II_Over_Waimea_Canyon_(53005577667).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/N812BZ_Robinson_R44_Raven_II_Over_Waimea_Canyon_%2853005577667%29.jpg/960px-N812BZ_Robinson_R44_Raven_II_Over_Waimea_Canyon_%2853005577667%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "formulanone",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2023-06-04 12:53",
+      "caption": "Helicopters were a common sight over Waimea Canyon State Park. I wouldn't have minded one for the trek back to the car...",
+      "found": "2026-12-20T20:25:46.9886334+00:00"
+    },
+    {
+      "model": "Robinson R44 Raven II",
+      "file": "File:Robinson R44 Raven II - D-HIBT - over Cologne-3343.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Robinson_R44_Raven_II_-_D-HIBT_-_over_Cologne-3343.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Robinson_R44_Raven_II_-_D-HIBT_-_over_Cologne-3343.jpg/960px-Robinson_R44_Raven_II_-_D-HIBT_-_over_Cologne-3343.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 540,
+      "author": "Raimond Spekking",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2022-05-08",
+      "caption": "Robinson R44 Raven II - D-HIBT - over Cologne",
+      "found": "2026-12-20T20:25:46.9886334+00:00"
     }
   ],
-  "updated": "2026-12-20T20:15:49.2073744+00:00"
+  "updated": "2026-12-20T20:25:46.9886334+00:00"
 }
