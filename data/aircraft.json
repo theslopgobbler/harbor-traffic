@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-20T20:25:46.9886334+00:00",
+  "updated": "2026-12-20T20:35:48.6197813+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
-      "hex": "a35d79",
-      "flight": "DAL1356",
-      "reg": "N316DU",
-      "type": "BCS3",
+      "hex": "a8cfae",
+      "flight": "QXE2013",
+      "reg": "N667QX",
+      "type": "E75L",
       "cat": "A3",
-      "alt": 13275,
-      "gs": 397.8,
-      "track": 36.93,
-      "rate": -1730,
-      "lat": 46.81215,
-      "lon": -122.70603,
-      "squawk": "3234",
+      "alt": 14925,
+      "gs": 365.1,
+      "track": 358.59,
+      "rate": -832,
+      "lat": 46.70358,
+      "lon": -122.73569,
+      "squawk": "1773",
       "emergency": "none",
       "mil": false
     }
