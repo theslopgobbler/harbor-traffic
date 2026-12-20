@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-20T14:45:47.4902675+00:00",
+  "updated": "2026-12-20T14:55:49.9524741+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "a5e48a",
-      "flight": "SWA4519",
-      "reg": "N479WN",
-      "type": "B737",
-      "cat": "A3",
-      "alt": 12775,
-      "gs": 361.0,
-      "track": 359.84,
-      "rate": -1728,
-      "lat": 46.75667,
-      "lon": -122.73812,
-      "squawk": "3372",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
