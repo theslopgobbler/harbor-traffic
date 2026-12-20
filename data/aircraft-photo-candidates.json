@@ -377,7 +377,8 @@
     "Diamond Aircraft DA-42 Guardian": "2026-12-18T17:35:50.143877+00:00",
     "Cessna 172P Skyhawk": "2026-12-18T18:55:49.199955+00:00",
     "Cessna 441 Conquest II": "2026-12-19T23:55:47.2400326+00:00",
-    "Cessna 182 Skylane": "2026-12-20T00:25:46.7591245+00:00"
+    "Cessna 182 Skylane": "2026-12-20T00:25:46.7591245+00:00",
+    "Lockheed C-130T Hercules": "2026-12-20T03:35:46.0676577+00:00"
   },
   "candidates": [
     {
@@ -22317,7 +22318,91 @@
       "date": "2007-09-23 12:42",
       "caption": "Garmin 1000 and pretty new, not a bad airplane at all!!!",
       "found": "2026-12-20T00:25:46.7591245+00:00"
+    },
+    {
+      "model": "Lockheed C-130T Hercules",
+      "file": "File:Fat Albert low level pass.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Fat_Albert_low_level_pass.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Fat_Albert_low_level_pass.jpg/960px-Fat_Albert_low_level_pass.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "DoD photo by Staff Sgt. Oscar L. Olive IV, U.S. Marine Corps/Released",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "Taken on 4 March 2014",
+      "caption": "Fat Albert, a U.S. Marine Corps C-130T Hercules with the Blue Angels, the Navy's flight demonstration squadron, flies over Marines with the Silent Drill Platoon at Marine Corps Air Station Yuma, Ariz., March 4, 2014.",
+      "found": "2026-12-20T03:35:46.0676577+00:00"
+    },
+    {
+      "model": "Lockheed C-130T Hercules",
+      "file": "File:Lockheed C-130T Hercules (L-382), USA - Navy AN0423566.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Lockheed_C-130T_Hercules_(L-382),_USA_-_Navy_AN0423566.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Lockheed_C-130T_Hercules_%28L-382%29%2C_USA_-_Navy_AN0423566.jpg/960px-Lockheed_C-130T_Hercules_%28L-382%29%2C_USA_-_Navy_AN0423566.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 678,
+      "author": "JetPix",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "14 April 2003",
+      "caption": "",
+      "found": "2026-12-20T03:35:46.0676577+00:00"
+    },
+    {
+      "model": "Lockheed C-130T Hercules",
+      "file": "File:Lockheed C-130T Hercules (L-382) - U.S. Navy - 001.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Lockheed_C-130T_Hercules_(L-382)_-_U.S._Navy_-_001.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/33/Lockheed_C-130T_Hercules_%28L-382%29_-_U.S._Navy_-_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 960,
+      "h": 587,
+      "author": "Benny Bartels",
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "date": "2003-04",
+      "caption": "Lockheed C-130T Hercules (L-382) der United States Navy . Fotografiert im April 2003 am Flughafen Stuttgart , Deutschland",
+      "found": "2026-12-20T03:35:46.0676577+00:00"
+    },
+    {
+      "model": "Lockheed C-130T Hercules",
+      "file": "File:Lockheed Martin C-130T Hercules (L-382), USA - Navy AN0423132.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Lockheed_Martin_C-130T_Hercules_(L-382),_USA_-_Navy_AN0423132.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Lockheed_Martin_C-130T_Hercules_%28L-382%29%2C_USA_-_Navy_AN0423132.jpg/960px-Lockheed_Martin_C-130T_Hercules_%28L-382%29%2C_USA_-_Navy_AN0423132.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 669,
+      "author": "JetPix",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "31 August 2003",
+      "caption": "",
+      "found": "2026-12-20T03:35:46.0676577+00:00"
+    },
+    {
+      "model": "Lockheed C-130T Hercules",
+      "file": "File:Lockheed Martin C-130T Hercules (L-382), USA - Navy AN0881669.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Lockheed_Martin_C-130T_Hercules_(L-382),_USA_-_Navy_AN0881669.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Lockheed_Martin_C-130T_Hercules_%28L-382%29%2C_USA_-_Navy_AN0881669.jpg/960px-Lockheed_Martin_C-130T_Hercules_%28L-382%29%2C_USA_-_Navy_AN0881669.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 666,
+      "author": "JetPix",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "8 July 2005",
+      "caption": "",
+      "found": "2026-12-20T03:35:46.0676577+00:00"
+    },
+    {
+      "model": "Lockheed C-130T Hercules",
+      "file": "File:US Navy, 165158, Lockheed C-130T Hercules (18175463215).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:US_Navy,_165158,_Lockheed_C-130T_Hercules_(18175463215).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/US_Navy%2C_165158%2C_Lockheed_C-130T_Hercules_%2818175463215%29.jpg/960px-US_Navy%2C_165158%2C_Lockheed_C-130T_Hercules_%2818175463215%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Anna Zvereva from Tallinn, Estonia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2015-05-27 16:09",
+      "caption": "US Navy, 165158, Lockheed C-130T Hercules",
+      "found": "2026-12-20T03:35:46.0676577+00:00"
     }
   ],
-  "updated": "2026-12-20T03:25:57.9510418+00:00"
+  "updated": "2026-12-20T03:35:46.0676577+00:00"
 }
