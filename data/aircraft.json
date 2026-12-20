@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-20T17:16:00.3491635+00:00",
+  "updated": "2026-12-20T17:25:49.2468331+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "a831b2",
-      "flight": "QXE2204",
-      "reg": "N627QX",
-      "type": "E75L",
-      "cat": "A3",
-      "alt": 10300,
-      "gs": 311.4,
-      "track": 5.34,
-      "rate": 0,
-      "lat": 47.18838,
-      "lon": -122.83127,
-      "squawk": "1372",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
