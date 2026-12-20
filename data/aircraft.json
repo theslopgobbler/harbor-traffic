@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-20T22:05:44.9208936+00:00",
+  "updated": "2026-12-20T22:15:53.6481752+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "a1e194",
-      "flight": "LXJ220",
-      "reg": "N220FX",
-      "type": "CL35",
-      "cat": "A2",
-      "alt": 12325,
-      "gs": 340.8,
-      "track": 355.96,
-      "rate": -1885,
-      "lat": 47.02944,
-      "lon": -122.91391,
-      "squawk": "3231",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
