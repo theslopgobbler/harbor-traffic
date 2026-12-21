@@ -1,5 +1,38 @@
 {
-  "updated": "2026-12-21T20:35:48.1402443+00:00",
+  "updated": "2026-12-21T20:45:54.3400618+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "873006",
+      "flight": "ANA118",
+      "reg": "JA926A",
+      "type": "B789",
+      "cat": "A5",
+      "alt": 14375,
+      "gs": 303.8,
+      "track": 191.2,
+      "rate": -902,
+      "lat": 47.68714,
+      "lon": -123.13899,
+      "squawk": "7457",
+      "emergency": "none",
+      "mil": false
+    },
+    {
+      "hex": "aae5c7",
+      "flight": "N801CA",
+      "reg": "N801CA",
+      "type": "SR22",
+      "cat": "A1",
+      "alt": 6675,
+      "gs": 162.4,
+      "track": 343.91,
+      "rate": -64,
+      "lat": 47.70653,
+      "lon": -122.93481,
+      "squawk": "1200",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
