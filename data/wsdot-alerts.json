@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T22:35:49.0547917+00:00",
+  "updated": "2026-12-21T22:43:59.5927814+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -1594,27 +1594,6 @@
       "updated": "2026-04-03T13:43:00.9300000+00:00"
     },
     {
-      "id": 731557,
-      "kind": "closure",
-      "category": "Trees down",
-      "priority": "Highest",
-      "headline": "Trees down on SR 121 both directions at milepost .9 near Gunstone St SW beginning at 5:01 pm on December 20, 2026 until further notice.  Road is closed.",
-      "description": "",
-      "link": null,
-      "road": "121",
-      "roadLabel": "SR 121",
-      "direction": "B",
-      "milepost": 0.9,
-      "lat": 46.895914165,
-      "lon": -122.941992617,
-      "lat2": 0,
-      "lon2": 0,
-      "county": "Thurston",
-      "start": "2026-12-21T01:01:00.0000000+00:00",
-      "end": null,
-      "updated": "2026-12-21T18:47:46.3670000+00:00"
-    },
-    {
       "id": 698910,
       "kind": "work",
       "category": "Construction",
@@ -1634,6 +1613,27 @@
       "start": "2026-05-20T20:40:00.0000000+00:00",
       "end": "2026-12-31T21:40:00.0000000+00:00",
       "updated": "2026-10-27T17:29:08.9430000+00:00"
+    },
+    {
+      "id": 731557,
+      "kind": "closure",
+      "category": "Trees down",
+      "priority": "Highest",
+      "headline": "Trees down on SR 121 both directions at milepost .9 near Gunstone St SW beginning at 5:01 pm on December 20, 2026 until further notice.  Road is closed.",
+      "description": "",
+      "link": null,
+      "road": "121",
+      "roadLabel": "SR 121",
+      "direction": "B",
+      "milepost": 0.9,
+      "lat": 46.895914165,
+      "lon": -122.941992617,
+      "lat2": 0,
+      "lon2": 0,
+      "county": "Thurston",
+      "start": "2026-12-21T01:01:00.0000000+00:00",
+      "end": null,
+      "updated": "2026-12-21T18:47:46.3670000+00:00"
     },
     {
       "id": 731730,
@@ -1676,6 +1676,27 @@
       "start": "2026-05-20T20:52:00.0000000+00:00",
       "end": "2026-12-31T21:52:00.0000000+00:00",
       "updated": "2026-10-27T17:24:59.6700000+00:00"
+    },
+    {
+      "id": 731743,
+      "kind": "collision",
+      "category": "Collision",
+      "priority": "Highest",
+      "headline": "Collision on I-5 southbound at milepost 97.7 near 113th Ave SW beginning at 2:30 pm on December 21, 2026 until further notice. The two right lanes are blocked.",
+      "description": "",
+      "link": null,
+      "road": "005",
+      "roadLabel": "I-5",
+      "direction": "S",
+      "milepost": 97.7,
+      "lat": 46.930405603,
+      "lon": -122.944182167,
+      "lat2": 0,
+      "lon2": 0,
+      "county": "Thurston",
+      "start": "2026-12-21T22:30:00.0000000+00:00",
+      "end": null,
+      "updated": "2026-12-21T22:38:06.7130000+00:00"
     },
     {
       "id": 631745,
