@@ -1540,34 +1540,34 @@
     if (track.firstElementChild) { tickerNext = html; return; }
     putTicker(track, html);
   }
-  // The scroll moves exactly one whole pixel every k screen refreshes, k picked from the monitor's refresh rate
-  // (60 Hz: every frame, 144 Hz: every 2nd, 165 Hz: every 3rd), so it's 55-80 px a second with a perfectly even
-  // step. Whole pixels keep the text sharp; the CSS animation it replaces moved in fractions of a pixel, which
-  // blurred the letters and stuttered whenever the step didn't line up with the monitor's refresh.
-  let tickerNext = null, tkPos = 0, tkHalf = 0, tkK = 0, tkFrames = 0, tkT0 = 0;
+  // The scroll moves at a steady 30 px a second by the clock, in whole pixels so the text stays sharp.
+  // (Dec 21: it used to step one pixel every k screen refreshes, so whenever the map was busy and the browser dropped
+  // to half its frame rate, the ticker dropped to half speed too, and it kept switching between the two. Chris liked
+  // the slow one, so that's the speed now, and frame drops no longer change it.)
+  const TK_PXS = 30;
+  let tickerNext = null, tkPos = 0, tkHalf = 0, tkT0 = 0, tkShown = 0;
   function putTicker(track, html) {
     track.style.animation = 'none';
     track.innerHTML = `<div class="tk">${html}<i class="sep">◆</i></div><div class="tk">${html}<i class="sep">◆</i></div>`;
     tkHalf = Math.round(track.firstElementChild.getBoundingClientRect().width);
-    tkPos = 0;
+    tkPos = 0; tkT0 = 0; tkShown = 0;
     track.style.transform = 'translate3d(0,0,0)';
   }
+  let tkLast = 0;
   function tickerFrame(ts) {
     requestAnimationFrame(tickerFrame);
     if (!tkHalf) return;
-    tkFrames++;
-    if (!tkK) { // first second: measure the refresh rate
-      if (!tkT0) tkT0 = ts;
-      if (ts - tkT0 < 1000) return;
-      tkK = Math.max(1, Math.round((tkFrames / ((ts - tkT0) / 1000)) / 60)); tkFrames = 0;
-    }
-    if (tkFrames % tkK) return;
-    tkPos -= 1;
-    if (-tkPos >= tkHalf) {
-      tkPos += tkHalf;
+    // (a long gap, like a hidden tab, doesn't jump the text ahead: the clock just picks up from here)
+    if (!tkT0 || ts - tkLast > 500) tkT0 = ts - (tkPos / TK_PXS) * 1000;
+    tkLast = ts;
+    tkPos = Math.floor((ts - tkT0) * TK_PXS / 1000);
+    if (tkPos >= tkHalf) {
+      tkT0 += (tkHalf / TK_PXS) * 1000; tkPos -= tkHalf;
       if (tickerNext != null) { const html = tickerNext; tickerNext = null; putTicker($('#ticker'), html); return; }
     }
-    $('#ticker').style.transform = `translate3d(${tkPos}px,0,0)`;
+    if (tkPos === tkShown) return;
+    tkShown = tkPos;
+    $('#ticker').style.transform = `translate3d(${-tkPos}px,0,0)`;
   }
   if (TV) requestAnimationFrame(tickerFrame);
   window.htTickerRefresh = () => { clearTimeout(renderTicker._t); renderTicker._t = setTimeout(renderTicker, 400); };
