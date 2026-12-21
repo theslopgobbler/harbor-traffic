@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T17:35:54.3374859+00:00",
+  "updated": "2026-12-21T17:45:49.8921306+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,12 +8,12 @@
       "reg": "N236TS",
       "type": "DA42",
       "cat": "A1",
-      "alt": 4775,
-      "gs": 43.0,
-      "track": 287.59,
-      "rate": -320,
-      "lat": 47.29175,
-      "lon": -122.85571,
+      "alt": 5700,
+      "gs": 117.7,
+      "track": 9.78,
+      "rate": -192,
+      "lat": 47.35803,
+      "lon": -122.87755,
       "squawk": "1200",
       "emergency": "none",
       "mil": false
