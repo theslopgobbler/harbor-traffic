@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T12:46:03.8530298+00:00",
+  "updated": "2026-12-21T12:56:03.9039561+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -2491,7 +2491,7 @@
       "kind": "collision",
       "category": "Collision",
       "priority": "Highest",
-      "headline": "Collision reported on I-5 northbound at milepost 90.8 near Scatter Creek Rest Area beginning at 4:30 am on December 21, 2026 until further notice.",
+      "headline": "Collision on I-5 northbound at milepost 90.8 near Scatter Creek Rest Area beginning at 4:47 am on December 21, 2026 until further notice. Two right lanes are blocked.",
       "description": "",
       "link": null,
       "road": "005",
@@ -2503,9 +2503,9 @@
       "lat2": 0,
       "lon2": 0,
       "county": "Thurston",
-      "start": "2026-12-21T12:30:00.0000000+00:00",
+      "start": "2026-12-21T12:47:00.0000000+00:00",
       "end": null,
-      "updated": "2026-12-21T12:30:28.4530000+00:00"
+      "updated": "2026-12-21T12:48:19.4000000+00:00"
     },
     {
       "id": 698912,
