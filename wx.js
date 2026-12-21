@@ -172,12 +172,13 @@
     if (map.getSource('radar')) return;
     // (Dec 21: back to the crisp Oct look, zoom-10 tiles at a steady 0.62. The Nov 6 zoom-8 stretch made the cells a
     // blurry wash. It's gone entirely once the scale bar reads 500 ft or less, about zoom 14.1 here (100 px under
-    // 1000 ft), with a quick fade just before so it doesn't pop off)
+    // 1000 ft). It dims well before that: full at county view, about 0.25 when the scale reads 2 mi (zoom ~10.1-10.7),
+    // 0.16 at 1 mi (~10.7-11.7), under 0.1 by town streets, then off)
     map.addSource('radar', { type: 'raster', tiles: [radarUrl()], tileSize: 256, maxzoom: 10,
       attribution: 'Radar: NWS NEXRAD via Iowa Environmental Mesonet' });
     map.addLayer({ id: 'radar', type: 'raster', source: 'radar', maxzoom: 14.1,
       layout: { visibility: radarOn ? 'visible' : 'none' },
-      paint: { 'raster-opacity': ['interpolate', ['linear'], ['zoom'], 13.7, 0.62, 14.1, 0], 'raster-fade-duration': 0, 'raster-contrast': 0.15 } }, 'flow-glow');
+      paint: { 'raster-opacity': ['interpolate', ['linear'], ['zoom'], 8.5, 0.62, 9.8, 0.4, 10.6, 0.25, 11.6, 0.16, 13, 0.09, 14.1, 0], 'raster-fade-duration': 0, 'raster-contrast': 0.15 } }, 'flow-glow');
   }
   async function radarTime() {
     try {
