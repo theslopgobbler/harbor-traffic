@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-21T18:15:54.4585613+00:00",
+  "updated": "2026-12-21T18:25:49.9851056+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "a9ec96",
-      "flight": "SJN4",
-      "reg": "N739BC",
-      "type": "C172",
-      "cat": "A1",
-      "alt": 1800,
-      "gs": 127.6,
-      "track": 166.4,
-      "rate": null,
-      "lat": 47.87316,
-      "lon": -122.75081,
-      "squawk": "4647",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
