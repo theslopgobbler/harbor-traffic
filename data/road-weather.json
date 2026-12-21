@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T00:25:47.1467821+00:00",
+  "updated": "2026-12-21T00:30:41.9756888+00:00",
   "source": "WSDOT Weather Stations",
   "stations": [
     {
@@ -71,20 +71,6 @@
       "precip": null,
       "humidity": 99,
       "time": "2026-12-21T00:15:00.0000000+00:00"
-    },
-    {
-      "id": 2958,
-      "name": "Pt. Grenville on SR 109",
-      "lat": 47.3029,
-      "lon": -124.2504,
-      "temp": 35.6,
-      "wind": 5,
-      "gust": 11,
-      "dir": "NNE",
-      "vis": 1,
-      "precip": null,
-      "humidity": null,
-      "time": "2026-12-20T22:30:00.0000000+00:00"
     },
     {
       "id": 3776,
