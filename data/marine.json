@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-21T09:45:49.0949464+00:00",
+  "updated": "2026-12-21T09:55:48.4616964+00:00",
   "buoy": {
     "station": "46211",
     "name": "Grays Harbor buoy",
-    "time": "2026-12-21T08:56:00.0000000+00:00",
-    "waveFt": 16.7,
-    "periodS": 12.0,
-    "dirDeg": 278.0,
+    "time": "2026-12-21T09:26:00.0000000+00:00",
+    "waveFt": 17.1,
+    "periodS": 11.0,
+    "dirDeg": 286.0,
     "waterF": 53.2
   },
   "bar": {
-    "issued": "2026-12-20T22:30:00+00:00",
-    "text": "...SMALL CRAFT ADVISORY IN EFFECT THROUGH MONDAY AFTERNOON... Combined seas 12 to 14 feet. Bar conditions rough. Maximum ebb currents will occur around 145 AM Monday morning, 200 PM Monday afternoon and 230 AM Tuesday morning. The afternoon ebbs will be strong.",
-    "conditions": "rough",
-    "seas": "12 to 14 feet",
-    "ebb": "The afternoon ebbs will be strong"
+    "issued": "2026-12-21T09:48:00+00:00",
+    "text": "...SMALL CRAFT ADVISORY IN EFFECT THROUGH LATE TONIGHT... Combined seas 12 to 14 feet, subsiding to 10 ft tonight, then 8 to 9 ft on Tuesday. Bar conditions rough, becoming moderate on Tuesday. Maximum ebb currents will occur around 200 PM Monday, 230 AM Tuesday, and 300 PM Tuesday. The Monday afternoon ebb will be strong. The Tuesday afternoon ebb will be very strong.",
+    "conditions": "rough, becoming moderate on Tuesday",
+    "seas": "12 to 14 feet, subsiding to 10 ft tonight, then 8 to 9 ft on Tuesday",
+    "ebb": "afternoon ebb will be strong"
   },
   "alerts": [
     {
