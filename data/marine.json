@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-21T22:05:47.7691120+00:00",
+  "updated": "2026-12-21T22:15:47.8065888+00:00",
   "buoy": {
     "station": "46211",
     "name": "Grays Harbor buoy",
-    "time": "2026-12-21T21:26:00.0000000+00:00",
-    "waveFt": 14.8,
-    "periodS": 11.0,
-    "dirDeg": 295.0,
-    "waterF": 54.5
+    "time": "2026-12-21T21:56:00.0000000+00:00",
+    "waveFt": 15.1,
+    "periodS": 12.0,
+    "dirDeg": 288.0,
+    "waterF": 52.3
   },
   "bar": {
     "issued": "2026-12-21T09:48:00+00:00",
@@ -18,10 +18,10 @@
   },
   "alerts": [
     {
-      "event": "Storm Watch",
+      "event": "Hazardous Seas Warning",
       "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm",
-      "ends": "2026-12-24T18:00:00+00:00",
-      "headline": "Storm Watch issued December 21 at 12:25PM PST until December 24 at 10:00AM PST by NWS Portland OR"
+      "ends": "2026-12-22T12:00:00+00:00",
+      "headline": "Hazardous Seas Warning issued December 21 at 12:25PM PST until December 22 at 4:00AM PST by NWS Portland OR"
     },
     {
       "event": "Small Craft Advisory",
@@ -30,10 +30,10 @@
       "headline": "Small Craft Advisory issued December 21 at 12:25PM PST until December 22 at 4:00PM PST by NWS Portland OR"
     },
     {
-      "event": "Hazardous Seas Warning",
+      "event": "Storm Watch",
       "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm",
-      "ends": "2026-12-22T12:00:00+00:00",
-      "headline": "Hazardous Seas Warning issued December 21 at 12:25PM PST until December 22 at 4:00AM PST by NWS Portland OR"
+      "ends": "2026-12-24T18:00:00+00:00",
+      "headline": "Storm Watch issued December 21 at 12:25PM PST until December 24 at 10:00AM PST by NWS Portland OR"
     },
     {
       "event": "Small Craft Advisory",
