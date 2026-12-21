@@ -1,526 +1,7 @@
 {
-  "updated": "2026-12-21T15:26:04.7156361+00:00",
+  "updated": "2026-12-21T15:35:46.5867170+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
-    {
-      "id": 731641,
-      "kind": "closure",
-      "category": "Trees down",
-      "priority": "Highest",
-      "headline": "Trees down on SR 507 from milepost 9 near Bucoda South City Limits to milepost 11 near 184th Ave SE beginning at 6:36 am on December 21, 2026 until further notice.  Road is closed.",
-      "description": "",
-      "link": null,
-      "road": "507",
-      "roadLabel": "SR 507",
-      "direction": null,
-      "milepost": 9.0,
-      "lat": 46.79764196,
-      "lon": -122.885902754,
-      "lat2": 46.813668764,
-      "lon2": -122.86268509,
-      "county": "Thurston",
-      "start": "2026-12-21T14:36:00.0000000+00:00",
-      "end": null,
-      "updated": "2026-12-21T14:41:50.2600000+00:00",
-      "path": [
-        [
-          -122.88588,
-          46.79763
-        ],
-        [
-          -122.88569,
-          46.79756
-        ],
-        [
-          -122.88491,
-          46.7973
-        ],
-        [
-          -122.8828,
-          46.79657
-        ],
-        [
-          -122.88263,
-          46.79651
-        ],
-        [
-          -122.88212,
-          46.79636
-        ],
-        [
-          -122.88191,
-          46.79631
-        ],
-        [
-          -122.88186,
-          46.79629
-        ],
-        [
-          -122.88159,
-          46.79624
-        ],
-        [
-          -122.88145,
-          46.79621
-        ],
-        [
-          -122.88131,
-          46.79618
-        ],
-        [
-          -122.88074,
-          46.79609
-        ],
-        [
-          -122.87974,
-          46.79594
-        ],
-        [
-          -122.87949,
-          46.79591
-        ],
-        [
-          -122.87926,
-          46.79587
-        ],
-        [
-          -122.87663,
-          46.79551
-        ],
-        [
-          -122.87618,
-          46.79545
-        ],
-        [
-          -122.87596,
-          46.79543
-        ],
-        [
-          -122.87575,
-          46.79542
-        ],
-        [
-          -122.87554,
-          46.79543
-        ],
-        [
-          -122.87534,
-          46.79545
-        ],
-        [
-          -122.87512,
-          46.7955
-        ],
-        [
-          -122.87494,
-          46.79554
-        ],
-        [
-          -122.87476,
-          46.7956
-        ],
-        [
-          -122.87458,
-          46.79567
-        ],
-        [
-          -122.87385,
-          46.79597
-        ],
-        [
-          -122.87348,
-          46.79615
-        ],
-        [
-          -122.8731,
-          46.79634
-        ],
-        [
-          -122.87272,
-          46.79656
-        ],
-        [
-          -122.87217,
-          46.7969
-        ],
-        [
-          -122.87199,
-          46.79702
-        ],
-        [
-          -122.87182,
-          46.79714
-        ],
-        [
-          -122.87165,
-          46.79727
-        ],
-        [
-          -122.87136,
-          46.79751
-        ],
-        [
-          -122.87118,
-          46.79767
-        ],
-        [
-          -122.8709,
-          46.79794
-        ],
-        [
-          -122.87021,
-          46.79865
-        ],
-        [
-          -122.86998,
-          46.7989
-        ],
-        [
-          -122.86983,
-          46.79906
-        ],
-        [
-          -122.86972,
-          46.7992
-        ],
-        [
-          -122.86962,
-          46.79934
-        ],
-        [
-          -122.86945,
-          46.79964
-        ],
-        [
-          -122.8693,
-          46.79993
-        ],
-        [
-          -122.8692,
-          46.8001
-        ],
-        [
-          -122.86911,
-          46.80026
-        ],
-        [
-          -122.869,
-          46.80041
-        ],
-        [
-          -122.86888,
-          46.80055
-        ],
-        [
-          -122.86708,
-          46.80248
-        ],
-        [
-          -122.8663,
-          46.80333
-        ],
-        [
-          -122.8662,
-          46.80344
-        ],
-        [
-          -122.8655,
-          46.80418
-        ],
-        [
-          -122.86475,
-          46.80498
-        ],
-        [
-          -122.86447,
-          46.8053
-        ],
-        [
-          -122.86355,
-          46.8064
-        ],
-        [
-          -122.86341,
-          46.80657
-        ],
-        [
-          -122.86332,
-          46.80671
-        ],
-        [
-          -122.86323,
-          46.80688
-        ],
-        [
-          -122.86314,
-          46.80706
-        ],
-        [
-          -122.86307,
-          46.80722
-        ],
-        [
-          -122.86303,
-          46.8074
-        ],
-        [
-          -122.86298,
-          46.80764
-        ],
-        [
-          -122.86293,
-          46.80789
-        ],
-        [
-          -122.86289,
-          46.80833
-        ],
-        [
-          -122.86287,
-          46.80878
-        ],
-        [
-          -122.86273,
-          46.81278
-        ],
-        [
-          -122.8627,
-          46.81345
-        ],
-        [
-          -122.8627,
-          46.8137
-        ],
-        [
-          -122.8627,
-          46.8137
-        ]
-      ]
-    },
-    {
-      "id": 693084,
-      "kind": "work",
-      "category": "Construction",
-      "priority": "Medium",
-      "headline": "The temporary traffic lights on SR 109 near Canyon Way have been removed for winter. Travelers will see a temporary speed limit of 40 mph between mileposts 36.19 and 36.63. The new speed limit is enforceable as soon as signs are uncovered. Work is scheduled to resume in spring 2027. Read more on the project webpage.",
-      "description": "",
-      "link": "https://wsdot.wa.gov/construction-planning/search-projects/sr-109-ocean-city-taholah-remove-fish-barriers",
-      "road": "109",
-      "roadLabel": "SR 109",
-      "direction": "B",
-      "milepost": 36.3,
-      "lat": 47.298400431,
-      "lon": -124.245612655,
-      "lat2": 47.299438615,
-      "lon2": -124.247091536,
-      "county": null,
-      "start": "2026-04-08T14:05:00.0000000+00:00",
-      "end": "2026-12-31T15:05:00.0000000+00:00",
-      "updated": "2026-11-20T20:35:39.9670000+00:00",
-      "path": [
-        [
-          -124.2456,
-          47.2984
-        ],
-        [
-          -124.24624,
-          47.29884
-        ],
-        [
-          -124.24674,
-          47.29919
-        ],
-        [
-          -124.24706,
-          47.29942
-        ],
-        [
-          -124.24706,
-          47.29942
-        ]
-      ]
-    },
-    {
-      "id": 698910,
-      "kind": "work",
-      "category": "Construction",
-      "priority": "Medium",
-      "headline": "Expect daytime single-lane alternating traffic on SR 109 at milepost 33.8 north of Moclips. Crews are working on landscaping and other final touches for a fish passage project. Read more on the project webpage.",
-      "description": "",
-      "link": "https://wsdot.wa.gov/construction-planning/search-projects/sr-109-ocean-city-taholah-remove-fish-barriers",
-      "road": "109",
-      "roadLabel": "SR 109",
-      "direction": "B",
-      "milepost": 33.87,
-      "lat": 47.266481174,
-      "lon": -124.2255995,
-      "lat2": 0,
-      "lon2": 0,
-      "county": null,
-      "start": "2026-05-20T20:40:00.0000000+00:00",
-      "end": "2026-12-31T21:40:00.0000000+00:00",
-      "updated": "2026-10-27T17:29:08.9430000+00:00"
-    },
-    {
-      "id": 731639,
-      "kind": "other",
-      "category": "Debris",
-      "priority": "Medium",
-      "headline": "Debris on SR 6 eastbound at milepost 2 near Romane Road use caution and expect delays beginning at 6:29 am on December 21, 2026 until further notice.",
-      "description": "",
-      "link": null,
-      "road": "006",
-      "roadLabel": "SR 6",
-      "direction": "E",
-      "milepost": 2.0,
-      "lat": 46.66956219,
-      "lon": -123.69550104,
-      "lat2": 0,
-      "lon2": 0,
-      "county": "Pacific",
-      "start": "2026-12-21T14:29:00.0000000+00:00",
-      "end": null,
-      "updated": "2026-12-21T14:31:59.5100000+00:00"
-    },
-    {
-      "id": 731557,
-      "kind": "closure",
-      "category": "Trees down",
-      "priority": "High",
-      "headline": "Trees down on SR 121 both directions at milepost 4.23 near 113th Ave SW beginning at 5:01 pm on December 20, 2026 until further notice.  Road is closed.",
-      "description": "",
-      "link": null,
-      "road": "121",
-      "roadLabel": "SR 121",
-      "direction": "B",
-      "milepost": 4.23,
-      "lat": 46.923701632,
-      "lon": -122.907896998,
-      "lat2": 0,
-      "lon2": 0,
-      "county": "Thurston",
-      "start": "2026-12-21T01:01:00.0000000+00:00",
-      "end": null,
-      "updated": "2026-12-21T06:41:00.5170000+00:00"
-    },
-    {
-      "id": 731619,
-      "kind": "collision",
-      "category": "Collision",
-      "priority": "Highest",
-      "headline": "Collision on I-5 northbound at milepost 90.8 near Scatter Creek Rest Area beginning at 4:47 am on December 21, 2026 until further notice. Two right lanes are blocked.",
-      "description": "",
-      "link": null,
-      "road": "005",
-      "roadLabel": "I-5",
-      "direction": "N",
-      "milepost": 90.8,
-      "lat": 46.835533417,
-      "lon": -122.987246081,
-      "lat2": 0,
-      "lon2": 0,
-      "county": "Thurston",
-      "start": "2026-12-21T12:47:00.0000000+00:00",
-      "end": null,
-      "updated": "2026-12-21T12:48:19.4000000+00:00"
-    },
-    {
-      "id": 698912,
-      "kind": "work",
-      "category": "Construction",
-      "priority": "Medium",
-      "headline": "Expect daytime single-lane alternating on SR 109 at milepost 37 near Taholah. Crews are working on landscaping and other final touches for a fish passage project. Read more on the project webpage.",
-      "description": "",
-      "link": "https://wsdot.wa.gov/construction-planning/search-projects/sr-109-ocean-city-taholah-remove-fish-barriers",
-      "road": "109",
-      "roadLabel": "SR 109",
-      "direction": "B",
-      "milepost": 37.43,
-      "lat": 47.3103662,
-      "lon": -124.261741123,
-      "lat2": 0,
-      "lon2": 0,
-      "county": null,
-      "start": "2026-05-20T20:52:00.0000000+00:00",
-      "end": "2026-12-31T21:52:00.0000000+00:00",
-      "updated": "2026-10-27T17:24:59.6700000+00:00"
-    },
-    {
-      "id": 631745,
-      "kind": "work",
-      "category": "Maintenance",
-      "priority": "Medium",
-      "headline": "The climbing lane on northbound US 101 approaching Cosi Hill is closed.",
-      "description": "",
-      "link": null,
-      "road": "101",
-      "roadLabel": "US 101",
-      "direction": "N",
-      "milepost": 77.3,
-      "lat": 46.922830762,
-      "lon": -123.718605673,
-      "lat2": 0,
-      "lon2": 0,
-      "county": null,
-      "start": "2025-01-13T18:36:00.0000000+00:00",
-      "end": "2026-12-31T18:36:00.0000000+00:00",
-      "updated": "2025-01-13T18:39:15.4830000+00:00"
-    },
-    {
-      "id": 584226,
-      "kind": "work",
-      "category": "Construction",
-      "priority": "Medium",
-      "headline": "Expect daytime single-lane alternating traffic on US 101 at the Jefferson-Clallam county line. The speed limit is reduced to 25 mph between mileposts 184 and 185. Read more about this fish passage work on the project webpage.",
-      "description": "",
-      "link": "https://wsdot.wa.gov/construction-planning/search-projects/us-101-may-creek-vic-dowans-creek-rd-remove-fish-barrier",
-      "road": "101",
-      "roadLabel": "US 101",
-      "direction": "B",
-      "milepost": 184.51,
-      "lat": 47.879865785,
-      "lon": -124.350871258,
-      "lat2": 47.882385359,
-      "lon2": -124.352948325,
-      "county": null,
-      "start": "2024-02-29T19:18:00.0000000+00:00",
-      "end": "2026-12-31T19:18:00.0000000+00:00",
-      "updated": "2026-10-16T19:28:43.2900000+00:00",
-      "path": [
-        [
-          -124.35089,
-          47.8799
-        ],
-        [
-          -124.35156,
-          47.88062
-        ],
-        [
-          -124.3517,
-          47.88084
-        ],
-        [
-          -124.35189,
-          47.88102
-        ],
-        [
-          -124.35229,
-          47.8815
-        ],
-        [
-          -124.35237,
-          47.88162
-        ],
-        [
-          -124.35296,
-          47.88238
-        ],
-        [
-          -124.35296,
-          47.88238
-        ]
-      ]
-    },
     {
       "id": 730434,
       "kind": "work",
@@ -2118,6 +1599,525 @@
         [
           -123.1921,
           46.63279
+        ]
+      ]
+    },
+    {
+      "id": 731641,
+      "kind": "closure",
+      "category": "Trees down",
+      "priority": "Highest",
+      "headline": "Trees down on SR 507 from milepost 9 near Bucoda South City Limits to milepost 11 near 184th Ave SE beginning at 6:36 am on December 21, 2026 until further notice.  Road is closed.",
+      "description": "",
+      "link": null,
+      "road": "507",
+      "roadLabel": "SR 507",
+      "direction": null,
+      "milepost": 9.0,
+      "lat": 46.79764196,
+      "lon": -122.885902754,
+      "lat2": 46.813668764,
+      "lon2": -122.86268509,
+      "county": "Thurston",
+      "start": "2026-12-21T14:36:00.0000000+00:00",
+      "end": null,
+      "updated": "2026-12-21T14:41:50.2600000+00:00",
+      "path": [
+        [
+          -122.88588,
+          46.79763
+        ],
+        [
+          -122.88569,
+          46.79756
+        ],
+        [
+          -122.88491,
+          46.7973
+        ],
+        [
+          -122.8828,
+          46.79657
+        ],
+        [
+          -122.88263,
+          46.79651
+        ],
+        [
+          -122.88212,
+          46.79636
+        ],
+        [
+          -122.88191,
+          46.79631
+        ],
+        [
+          -122.88186,
+          46.79629
+        ],
+        [
+          -122.88159,
+          46.79624
+        ],
+        [
+          -122.88145,
+          46.79621
+        ],
+        [
+          -122.88131,
+          46.79618
+        ],
+        [
+          -122.88074,
+          46.79609
+        ],
+        [
+          -122.87974,
+          46.79594
+        ],
+        [
+          -122.87949,
+          46.79591
+        ],
+        [
+          -122.87926,
+          46.79587
+        ],
+        [
+          -122.87663,
+          46.79551
+        ],
+        [
+          -122.87618,
+          46.79545
+        ],
+        [
+          -122.87596,
+          46.79543
+        ],
+        [
+          -122.87575,
+          46.79542
+        ],
+        [
+          -122.87554,
+          46.79543
+        ],
+        [
+          -122.87534,
+          46.79545
+        ],
+        [
+          -122.87512,
+          46.7955
+        ],
+        [
+          -122.87494,
+          46.79554
+        ],
+        [
+          -122.87476,
+          46.7956
+        ],
+        [
+          -122.87458,
+          46.79567
+        ],
+        [
+          -122.87385,
+          46.79597
+        ],
+        [
+          -122.87348,
+          46.79615
+        ],
+        [
+          -122.8731,
+          46.79634
+        ],
+        [
+          -122.87272,
+          46.79656
+        ],
+        [
+          -122.87217,
+          46.7969
+        ],
+        [
+          -122.87199,
+          46.79702
+        ],
+        [
+          -122.87182,
+          46.79714
+        ],
+        [
+          -122.87165,
+          46.79727
+        ],
+        [
+          -122.87136,
+          46.79751
+        ],
+        [
+          -122.87118,
+          46.79767
+        ],
+        [
+          -122.8709,
+          46.79794
+        ],
+        [
+          -122.87021,
+          46.79865
+        ],
+        [
+          -122.86998,
+          46.7989
+        ],
+        [
+          -122.86983,
+          46.79906
+        ],
+        [
+          -122.86972,
+          46.7992
+        ],
+        [
+          -122.86962,
+          46.79934
+        ],
+        [
+          -122.86945,
+          46.79964
+        ],
+        [
+          -122.8693,
+          46.79993
+        ],
+        [
+          -122.8692,
+          46.8001
+        ],
+        [
+          -122.86911,
+          46.80026
+        ],
+        [
+          -122.869,
+          46.80041
+        ],
+        [
+          -122.86888,
+          46.80055
+        ],
+        [
+          -122.86708,
+          46.80248
+        ],
+        [
+          -122.8663,
+          46.80333
+        ],
+        [
+          -122.8662,
+          46.80344
+        ],
+        [
+          -122.8655,
+          46.80418
+        ],
+        [
+          -122.86475,
+          46.80498
+        ],
+        [
+          -122.86447,
+          46.8053
+        ],
+        [
+          -122.86355,
+          46.8064
+        ],
+        [
+          -122.86341,
+          46.80657
+        ],
+        [
+          -122.86332,
+          46.80671
+        ],
+        [
+          -122.86323,
+          46.80688
+        ],
+        [
+          -122.86314,
+          46.80706
+        ],
+        [
+          -122.86307,
+          46.80722
+        ],
+        [
+          -122.86303,
+          46.8074
+        ],
+        [
+          -122.86298,
+          46.80764
+        ],
+        [
+          -122.86293,
+          46.80789
+        ],
+        [
+          -122.86289,
+          46.80833
+        ],
+        [
+          -122.86287,
+          46.80878
+        ],
+        [
+          -122.86273,
+          46.81278
+        ],
+        [
+          -122.8627,
+          46.81345
+        ],
+        [
+          -122.8627,
+          46.8137
+        ],
+        [
+          -122.8627,
+          46.8137
+        ]
+      ]
+    },
+    {
+      "id": 693084,
+      "kind": "work",
+      "category": "Construction",
+      "priority": "Medium",
+      "headline": "The temporary traffic lights on SR 109 near Canyon Way have been removed for winter. Travelers will see a temporary speed limit of 40 mph between mileposts 36.19 and 36.63. The new speed limit is enforceable as soon as signs are uncovered. Work is scheduled to resume in spring 2027. Read more on the project webpage.",
+      "description": "",
+      "link": "https://wsdot.wa.gov/construction-planning/search-projects/sr-109-ocean-city-taholah-remove-fish-barriers",
+      "road": "109",
+      "roadLabel": "SR 109",
+      "direction": "B",
+      "milepost": 36.3,
+      "lat": 47.298400431,
+      "lon": -124.245612655,
+      "lat2": 47.299438615,
+      "lon2": -124.247091536,
+      "county": null,
+      "start": "2026-04-08T14:05:00.0000000+00:00",
+      "end": "2026-12-31T15:05:00.0000000+00:00",
+      "updated": "2026-11-20T20:35:39.9670000+00:00",
+      "path": [
+        [
+          -124.2456,
+          47.2984
+        ],
+        [
+          -124.24624,
+          47.29884
+        ],
+        [
+          -124.24674,
+          47.29919
+        ],
+        [
+          -124.24706,
+          47.29942
+        ],
+        [
+          -124.24706,
+          47.29942
+        ]
+      ]
+    },
+    {
+      "id": 698910,
+      "kind": "work",
+      "category": "Construction",
+      "priority": "Medium",
+      "headline": "Expect daytime single-lane alternating traffic on SR 109 at milepost 33.8 north of Moclips. Crews are working on landscaping and other final touches for a fish passage project. Read more on the project webpage.",
+      "description": "",
+      "link": "https://wsdot.wa.gov/construction-planning/search-projects/sr-109-ocean-city-taholah-remove-fish-barriers",
+      "road": "109",
+      "roadLabel": "SR 109",
+      "direction": "B",
+      "milepost": 33.87,
+      "lat": 47.266481174,
+      "lon": -124.2255995,
+      "lat2": 0,
+      "lon2": 0,
+      "county": null,
+      "start": "2026-05-20T20:40:00.0000000+00:00",
+      "end": "2026-12-31T21:40:00.0000000+00:00",
+      "updated": "2026-10-27T17:29:08.9430000+00:00"
+    },
+    {
+      "id": 731639,
+      "kind": "other",
+      "category": "Debris",
+      "priority": "Medium",
+      "headline": "Debris on SR 6 eastbound at milepost 2 near Romane Road use caution and expect delays beginning at 6:29 am on December 21, 2026 until further notice.",
+      "description": "",
+      "link": null,
+      "road": "006",
+      "roadLabel": "SR 6",
+      "direction": "E",
+      "milepost": 2.0,
+      "lat": 46.66956219,
+      "lon": -123.69550104,
+      "lat2": 0,
+      "lon2": 0,
+      "county": "Pacific",
+      "start": "2026-12-21T14:29:00.0000000+00:00",
+      "end": null,
+      "updated": "2026-12-21T14:31:59.5100000+00:00"
+    },
+    {
+      "id": 731557,
+      "kind": "closure",
+      "category": "Trees down",
+      "priority": "High",
+      "headline": "Trees down on SR 121 both directions at milepost 4.23 near 113th Ave SW beginning at 5:01 pm on December 20, 2026 until further notice.  Road is closed.",
+      "description": "",
+      "link": null,
+      "road": "121",
+      "roadLabel": "SR 121",
+      "direction": "B",
+      "milepost": 4.23,
+      "lat": 46.923701632,
+      "lon": -122.907896998,
+      "lat2": 0,
+      "lon2": 0,
+      "county": "Thurston",
+      "start": "2026-12-21T01:01:00.0000000+00:00",
+      "end": null,
+      "updated": "2026-12-21T06:41:00.5170000+00:00"
+    },
+    {
+      "id": 731619,
+      "kind": "collision",
+      "category": "Collision",
+      "priority": "Highest",
+      "headline": "Collision on I-5 northbound at milepost 90.8 near Scatter Creek Rest Area beginning at 4:47 am on December 21, 2026 until further notice. Two right lanes are blocked.",
+      "description": "",
+      "link": null,
+      "road": "005",
+      "roadLabel": "I-5",
+      "direction": "N",
+      "milepost": 90.8,
+      "lat": 46.835533417,
+      "lon": -122.987246081,
+      "lat2": 0,
+      "lon2": 0,
+      "county": "Thurston",
+      "start": "2026-12-21T12:47:00.0000000+00:00",
+      "end": null,
+      "updated": "2026-12-21T12:48:19.4000000+00:00"
+    },
+    {
+      "id": 698912,
+      "kind": "work",
+      "category": "Construction",
+      "priority": "Medium",
+      "headline": "Expect daytime single-lane alternating on SR 109 at milepost 37 near Taholah. Crews are working on landscaping and other final touches for a fish passage project. Read more on the project webpage.",
+      "description": "",
+      "link": "https://wsdot.wa.gov/construction-planning/search-projects/sr-109-ocean-city-taholah-remove-fish-barriers",
+      "road": "109",
+      "roadLabel": "SR 109",
+      "direction": "B",
+      "milepost": 37.43,
+      "lat": 47.3103662,
+      "lon": -124.261741123,
+      "lat2": 0,
+      "lon2": 0,
+      "county": null,
+      "start": "2026-05-20T20:52:00.0000000+00:00",
+      "end": "2026-12-31T21:52:00.0000000+00:00",
+      "updated": "2026-10-27T17:24:59.6700000+00:00"
+    },
+    {
+      "id": 631745,
+      "kind": "work",
+      "category": "Maintenance",
+      "priority": "Medium",
+      "headline": "The climbing lane on northbound US 101 approaching Cosi Hill is closed.",
+      "description": "",
+      "link": null,
+      "road": "101",
+      "roadLabel": "US 101",
+      "direction": "N",
+      "milepost": 77.3,
+      "lat": 46.922830762,
+      "lon": -123.718605673,
+      "lat2": 0,
+      "lon2": 0,
+      "county": null,
+      "start": "2025-01-13T18:36:00.0000000+00:00",
+      "end": "2026-12-31T18:36:00.0000000+00:00",
+      "updated": "2025-01-13T18:39:15.4830000+00:00"
+    },
+    {
+      "id": 584226,
+      "kind": "work",
+      "category": "Construction",
+      "priority": "Medium",
+      "headline": "Expect daytime single-lane alternating traffic on US 101 at the Jefferson-Clallam county line. The speed limit is reduced to 25 mph between mileposts 184 and 185. Read more about this fish passage work on the project webpage.",
+      "description": "",
+      "link": "https://wsdot.wa.gov/construction-planning/search-projects/us-101-may-creek-vic-dowans-creek-rd-remove-fish-barrier",
+      "road": "101",
+      "roadLabel": "US 101",
+      "direction": "B",
+      "milepost": 184.51,
+      "lat": 47.879865785,
+      "lon": -124.350871258,
+      "lat2": 47.882385359,
+      "lon2": -124.352948325,
+      "county": null,
+      "start": "2024-02-29T19:18:00.0000000+00:00",
+      "end": "2026-12-31T19:18:00.0000000+00:00",
+      "updated": "2026-10-16T19:28:43.2900000+00:00",
+      "path": [
+        [
+          -124.35089,
+          47.8799
+        ],
+        [
+          -124.35156,
+          47.88062
+        ],
+        [
+          -124.3517,
+          47.88084
+        ],
+        [
+          -124.35189,
+          47.88102
+        ],
+        [
+          -124.35229,
+          47.8815
+        ],
+        [
+          -124.35237,
+          47.88162
+        ],
+        [
+          -124.35296,
+          47.88238
+        ],
+        [
+          -124.35296,
+          47.88238
         ]
       ]
     }
