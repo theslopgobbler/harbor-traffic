@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T00:15:50.6183189+00:00",
+  "updated": "2026-12-21T00:25:47.1467821+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -2464,6 +2464,27 @@
       "start": "2026-12-20T23:38:00.0000000+00:00",
       "end": null,
       "updated": "2026-12-20T23:39:36.6600000+00:00"
+    },
+    {
+      "id": 731516,
+      "kind": "collision",
+      "category": "Collision",
+      "priority": "High",
+      "headline": "Collision reported SR 109 both directions at milepost 6.3 near Grass Creek St beginning at 2:00 pm on December 20, 2026 until further notice.",
+      "description": "",
+      "link": null,
+      "road": "109",
+      "roadLabel": "SR 109",
+      "direction": "B",
+      "milepost": 6.3,
+      "lat": 47.001698345,
+      "lon": -124.000718191,
+      "lat2": 0,
+      "lon2": 0,
+      "county": "Grays Harbor",
+      "start": "2026-12-20T22:00:00.0000000+00:00",
+      "end": null,
+      "updated": "2026-12-21T00:21:00.3870000+00:00"
     },
     {
       "id": 584226,
