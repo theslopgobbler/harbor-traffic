@@ -715,8 +715,8 @@ body.tv .top-toggle { display: none; }
 .ship-mk.ghost-grp { filter: drop-shadow(0 0 3px rgba(143,168,168,.45)); }
 
 /* driving-hazard banner (Dec 21): NWS winter/ice/wind/fog/flood alerts, across the top of the map */
-.hazard-bar { position: absolute; top: 20px; left: 160px; right: 60px; z-index: 4; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px;
-  padding: 7px 34px 7px 10px; background: rgba(40,26,0,.82); border: 1px solid var(--amber); box-shadow: 0 0 12px rgba(255,196,0,.35);
+.hazard-bar { position: absolute; top: 46px; left: 14px; right: 14px; z-index: 1001; display: flex; flex-wrap: wrap; align-items: center; justify-content: center;
+  text-align: center; gap: 4px 10px; padding: 7px 34px; background: rgba(40,26,0,.82); border: 1px solid var(--amber); box-shadow: 0 0 12px rgba(255,196,0,.35);
   font: 13px/1.3 var(--mono); letter-spacing: .08em; color: var(--text); }
 .hazard-bar[hidden] { display: none; }
 .hazard-bar.warn { background: rgba(48,4,8,.84); border-color: var(--red); box-shadow: 0 0 14px rgba(255,42,61,.45); }
@@ -724,9 +724,11 @@ body.tv .top-toggle { display: none; }
 .hazard-bar .hz-t { color: var(--amber); font-weight: 600; } .hazard-bar.warn .hz-t { color: #ff6b78; }
 .hazard-bar .hz-m { color: var(--text); opacity: .9; }
 .hazard-bar .hz-x { position: absolute; top: 4px; right: 6px; background: none; border: 0; color: var(--dim); font-size: 18px; cursor: pointer; padding: 2px 6px; }
-.map-wrap.has-hazard .follow-bar { top: 74px; }
-/* (phones: below the ☰ menu button and the ^ tab, like the follow bar) */
-@media (max-width: 760px) { .hazard-bar { left: 8px; right: 8px; top: 46px; font-size: 12px; } .map-wrap.has-hazard .follow-bar { top: 104px; } }
+/* (Dec 21: full width under the ☰ row, centered; the map buttons and the follow bar move down below it, by its
+   height, which app.js puts in --hz-h. It sat between them before and the buttons covered its left end) */
+.map-wrap.has-hazard .follow-bar { top: calc(54px + var(--hz-h, 40px)); }
+.map-wrap.has-hazard .map-tools { top: calc(56px + var(--hz-h, 40px)); }
+@media (max-width: 760px) { .hazard-bar { left: 8px; right: 8px; font-size: 12px; } .map-wrap.has-hazard .map-tools { top: auto; } }
 
 /* one-time notice (menu.js NOTICE) */
 .notice-pop { position: absolute; inset: 0; z-index: 1003; display: flex; align-items: center; justify-content: center; padding: 16px; background: rgba(0,0,0,.45); }

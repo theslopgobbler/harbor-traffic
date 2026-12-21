@@ -170,17 +170,14 @@
   const radarUrl = () => `${RADAR_TILES}?v=${Math.floor(Date.now() / 300000)}`; // new URL every 5 min = fresh frame
   function addRadar() {
     if (map.getSource('radar')) return;
-    // maxzoom 8: the radar's cells are ~400-550 m, about one pixel of a zoom-8 tile. Stretching those tiles lets the
-    // map's smoothing blend neighboring cells into soft shapes; zoom-10 tiles already had each cell as a 4x4 block,
-    // which zooming in blew up into big squares
-    map.addSource('radar', { type: 'raster', tiles: [radarUrl()], tileSize: 256, maxzoom: 8,
+    // (Dec 21: back to the crisp Oct look, zoom-10 tiles at a steady 0.62. The Nov 6 zoom-8 stretch made the cells a
+    // blurry wash. It's gone entirely once the scale bar reads 500 ft or less, about zoom 14.1 here (100 px under
+    // 1000 ft), with a quick fade just before so it doesn't pop off)
+    map.addSource('radar', { type: 'raster', tiles: [radarUrl()], tileSize: 256, maxzoom: 10,
       attribution: 'Radar: NWS NEXRAD via Iowa Environmental Mesonet' });
-    map.addLayer({ id: 'radar', type: 'raster', source: 'radar',
+    map.addLayer({ id: 'radar', type: 'raster', source: 'radar', maxzoom: 14.1,
       layout: { visibility: radarOn ? 'visible' : 'none' },
-      // fades steadily as you zoom in past town level, so the stretched radar cells read as a soft wash rather than
-      // blocks (a radar cell covers several blocks, so up close it can only be a rough guide)
-      paint: { 'raster-opacity': ['interpolate', ['linear'], ['zoom'], 9, 0.62, 11, 0.48, 13, 0.3, 15, 0.18], 'raster-resampling': 'linear',
-        'raster-fade-duration': 0, 'raster-contrast': 0.15 } }, 'flow-glow');
+      paint: { 'raster-opacity': ['interpolate', ['linear'], ['zoom'], 13.7, 0.62, 14.1, 0], 'raster-fade-duration': 0, 'raster-contrast': 0.15 } }, 'flow-glow');
   }
   async function radarTime() {
     try {

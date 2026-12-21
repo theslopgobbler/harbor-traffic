@@ -12,6 +12,7 @@
   // what's new: newest first, in plain words (add one whenever something people would notice goes out)
   // (kept general on purpose: a line of what got better, not every detail)
   const NEWS = [
+    ['Dec 21', 'Sharper weather radar again, and it steps aside when you zoom in close.'],
     ['Dec 21', 'Sorry: during Sunday’s snow the map didn’t warn about icy roads the way it should have. Winter weather and other driving hazards now show in a banner across the top of the map, and icy spots show up sooner.'],
     ['Nov 14', 'Slow traffic now shows on a lot more roads, downtowns included.'],
     ['Nov 12', 'Slow traffic now shows on the roads: a faint yellow line for a little slow, a colored one with a turtle for really slow.'],

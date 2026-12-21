@@ -1047,6 +1047,7 @@
     if (!bar) {
       bar = document.createElement('div'); bar.id = 'hazardBar'; bar.className = 'hazard-bar'; bar.hidden = true; bar.setAttribute('role', 'alert');
       document.querySelector('.map-wrap')?.appendChild(bar);
+      addEventListener('resize', () => { if (!bar.hidden) document.querySelector('.map-wrap')?.style.setProperty('--hz-h', `${bar.offsetHeight}px`); });
       bar.addEventListener('click', (e) => { if (e.target.closest('.hz-x')) { hazardHidden = bar.dataset.key || ''; bar.hidden = true; document.querySelector('.map-wrap')?.classList.remove('has-hazard'); } });
     }
     const list = alerts.filter((a) => HAZARD.test(a.event || '') && !/tsunami/i.test(a.event || ''));
@@ -1061,6 +1062,7 @@
     bar.dataset.key = key;
     bar.classList.toggle('warn', items.some((x) => x.sev));
     const says = [...new Set(items.map((x) => (HAZARD_SAYS.find(([re]) => re.test(x.event)) || [0, ''])[1]).filter(Boolean))].join(' · ');
+    requestAnimationFrame(() => document.querySelector('.map-wrap')?.style.setProperty('--hz-h', `${bar.offsetHeight}px`));
     bar.innerHTML = `<span class="hz-ic">⚠</span><span class="hz-t">${items.map((x) => `${esc(x.event.toUpperCase())} UNTIL ${esc(fmtWhen(x.end))}`).join(' · ')}</span>
       ${says ? `<span class="hz-m">${esc(says.toUpperCase())}</span>` : ''}<button type="button" class="hz-x" aria-label="Hide">×</button>`;
   }
