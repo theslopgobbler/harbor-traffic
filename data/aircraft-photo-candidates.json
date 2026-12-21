@@ -80,7 +80,7 @@
     "Cessna Citation VII": "2026-12-20T20:06:01.1627732+00:00",
     "Robinson R44 Raven II": "2026-12-20T20:25:46.9886334+00:00",
     "Cessna O-1E Bird Dog": "2026-12-20T22:05:44.9208936+00:00",
-    "Helicopteres Guimbal Cabri G2": "2026-10-22T17:55:23.9225476+00:00",
+    "Helicopteres Guimbal Cabri G2": "2026-12-21T17:55:53.3742091+00:00",
     "Airbus Helicopters EC130 T2 (H130)": "2026-10-22T19:08:25.7612092+00:00",
     "Beech C-12R+ Huron": "2026-10-22T19:39:48.1967578+00:00",
     "Pilatus PC-12 45": "2026-10-22T23:13:05.1549614+00:00",
@@ -22544,7 +22544,35 @@
       "date": "2023-05-08 17:11:06",
       "caption": "A retired Cessna O-1E/L-19E Bird Dog of the Pakistani Army on display at Vintage Park (open-air military museum, area within Ayub Park), in Rawalpindi, Pakistan.",
       "found": "2026-12-20T22:05:44.9208936+00:00"
+    },
+    {
+      "model": "Helicopteres Guimbal Cabri G2",
+      "file": "File:Guimbal Cabri G2.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Guimbal_Cabri_G2.JPG",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Guimbal_Cabri_G2.JPG/960px-Guimbal_Cabri_G2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Jan Krčil",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2012-04-04 14:45:21",
+      "caption": "Helicopter Guimbal Cabri G2 - Tail number OK-CAB, S/N 1032",
+      "found": "2026-12-21T17:55:53.3742091+00:00"
+    },
+    {
+      "model": "Helicopteres Guimbal Cabri G2",
+      "file": "File:Melbourne Helicopters (VH-PDV) Guimbal Cabri G2 on display at the 2019 Australian International Airshow.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Melbourne_Helicopters_(VH-PDV)_Guimbal_Cabri_G2_on_display_at_the_2019_Australian_International_Airshow.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Melbourne_Helicopters_%28VH-PDV%29_Guimbal_Cabri_G2_on_display_at_the_2019_Australian_International_Airshow.jpg/960px-Melbourne_Helicopters_%28VH-PDV%29_Guimbal_Cabri_G2_on_display_at_the_2019_Australian_International_Airshow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Bidgee",
+      "license": "CC BY-SA 3.0 au",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/au/deed.en",
+      "date": "2019-03-03 12:08:42",
+      "caption": "Melbourne Helicopters (VH-PDV) Guimbal Cabri G2 on display at the 2019 Australian International Airshow",
+      "found": "2026-12-21T17:55:53.3742091+00:00"
     }
   ],
-  "updated": "2026-12-21T17:45:49.8921306+00:00"
+  "updated": "2026-12-21T17:55:53.3742091+00:00"
 }
