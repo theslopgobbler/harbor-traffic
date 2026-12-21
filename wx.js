@@ -255,7 +255,9 @@
   const kindWord = { rain: 'RAIN', snow: 'SNOW', hail: 'HAIL', storm: 'T-STORM', fog: 'FOG' };
   function zoneLabel(c) {
     const parts = [];
-    if (c.kind !== 'none') parts.push(c.kind === 'storm' || c.kind === 'hail' ? kindWord[c.kind] : `${words[c.level]} ${kindWord[c.kind]}`);
+    // (towns in the zone split between rain and snow: say both, since each area draws its own)
+    const both = c.kind === 'snow' && (c.towns || []).some((t) => t.kind === 'rain' || t.kind === 'storm');
+    if (c.kind !== 'none') parts.push(c.kind === 'storm' || c.kind === 'hail' ? kindWord[c.kind] : `${words[c.level]} ${both ? `${kindWord.rain} / ${kindWord.snow}` : kindWord[c.kind]}`);
     if (c.wind) parts.push(`WIND ${c.windMph ? c.windMph + ' MPH' : ''}`.trim());
     return parts.join(' · ');
   }
@@ -317,8 +319,10 @@
       const c = radarCheck(classify(w.f, w.windMph), await echoAt(t.lat, t.lon), w.f, w.temp);
       c.windMph = w.windMph; c.windDir = w.windDir; c.pop = w.rain; c.town = t.id;
       if (t.id === 'aberdeen') homeCond = c;
+      const here = { lon: t.lon, lat: t.lat, kind: c.kind, temp: w.temp };
       const z = byZone[url];
-      if (!z) { byZone[url] = c; continue; }
+      if (!z) { byZone[url] = { ...c, towns: [here] }; continue; }
+      z.towns.push(here);
       if (w.rain != null) z.pop = Math.max(z.pop ?? 0, w.rain);
       if (RANK[c.kind] > RANK[z.kind] || (c.kind === z.kind && c.level > z.level)) Object.assign(z, { kind: c.kind, level: c.level });
       if (c.wind > z.wind || (c.windMph || 0) > (z.windMph || 0)) Object.assign(z, { wind: Math.max(c.wind, z.wind), windMph: c.windMph, windDir: c.windDir });
@@ -326,7 +330,11 @@
     }
     const next = [];
     for (const [url, c] of Object.entries(byZone)) {
+      const before = c.kind;
       fromAlerts(url, nws, c);
+      // a winter alert made the zone snow: the towns at 35°F or colder get the snow; warmer ones keep what they had
+      // (a zone-wide alert is often about the hills, not the harbor)
+      if (c.kind === 'snow' && before !== 'snow') for (const t of c.towns || []) if (t.temp != null && t.temp <= 35) t.kind = 'snow';
       if (c.kind === 'none' && !c.wind && !SIM.length) continue;
       if (['rain', 'storm', 'snow', 'hail'].includes(c.kind) && !previewing) c.rate = await precipRate(c.town, c.kind === 'snow');
       try {
@@ -416,6 +424,11 @@
         });
         z.path.closePath();
       }
+      // each town's spot on screen: rain, snow or nothing is drawn by the nearest town (Dec 21: a zone took its
+      // worst town's weather everywhere, so Montesano's rain-and-snow drew snow over rainy Hoquiam and Aberdeen)
+      const tw = z.cond.towns || [];
+      z.mixed = !SIM.length && new Set(tw.map((t) => t.kind)).size > 1;
+      z.tpos = z.mixed ? tw.map((t) => { const p = map.project([t.lon, t.lat]); return { x: p.x, y: p.y, kind: t.kind === 'storm' ? 'rain' : t.kind }; }) : null;
       // only the part of the zone that's on screen matters
       z.box = { x0: Math.max(0, x0), y0: Math.max(0, y0), x1: Math.min(W, x1), y1: Math.min(H, y1) };
     }
@@ -577,6 +590,13 @@
         p.x += p.vx; p.y += p.vy;
         if (p.kind === 'snow') { p.ph += 0.05; p.x += Math.sin(p.ph) * 0.4; }
         if (p.y > b.y1 + 10 || p.x < b.x0 - 20 || p.x > b.x1 + 20) { z.fall[i] = spawn(z, p.kind, false); continue; }
+        if (z.mixed) {
+          let best = null, bd = Infinity;
+          for (const t of z.tpos) { const d = (t.x - p.x) ** 2 + (t.y - p.y) ** 2; if (d < bd) { bd = d; best = t; } }
+          const k = best.kind;
+          if (!FALLING.includes(k) && k !== 'rain') continue; // a dry (or foggy) town's area: nothing falls here
+          if (k !== p.kind) { const q = spawn(z, k, false); q.x = p.x; q.y = p.y; z.fall[i] = q; continue; }
+        }
         if (p.kind === 'rain') {
           ctx.strokeStyle = z.cond.kind === 'storm' ? 'rgba(200,120,255,.55)' : 'rgba(0,229,255,.5)';
           ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(p.x - p.vx * p.len / p.vy, p.y - p.len); ctx.stroke();
