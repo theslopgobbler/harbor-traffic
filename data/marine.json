@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-21T11:45:47.7364590+00:00",
+  "updated": "2026-12-21T11:55:52.1952109+00:00",
   "buoy": {
     "station": "46211",
     "name": "Grays Harbor buoy",
-    "time": "2026-12-21T10:56:00.0000000+00:00",
-    "waveFt": 18.0,
-    "periodS": 11.0,
-    "dirDeg": 289.0,
+    "time": "2026-12-21T11:26:00.0000000+00:00",
+    "waveFt": 17.1,
+    "periodS": 12.0,
+    "dirDeg": 281.0,
     "waterF": 53.4
   },
   "bar": {
@@ -17,6 +17,18 @@
     "ebb": "afternoon ebb will be strong"
   },
   "alerts": [
+    {
+      "event": "Hazardous Seas Warning",
+      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm",
+      "ends": "2026-12-22T12:00:00+00:00",
+      "headline": "Hazardous Seas Warning issued December 21 at 3:53AM PST until December 22 at 4:00AM PST by NWS Portland OR"
+    },
+    {
+      "event": "Gale Warning",
+      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm",
+      "ends": "2026-12-21T18:00:00+00:00",
+      "headline": "Gale Warning issued December 21 at 3:53AM PST until December 21 at 10:00AM PST by NWS Portland OR"
+    },
     {
       "event": "Small Craft Advisory",
       "area": "Coastal Waters From Cape Flattery To James Island Out 10 Nm; Coastal Waters From James Island To Point Grenville Out 10 Nm; Coastal Waters From Point Grenville To Cape Shoalwater Out 10 Nm; Coastal Waters From Cape Flattery To James Island 10 To 60 Nm; Waters From James Island To Point Grenville 10 To 60 Nm; Coastal Waters From Point Grenville To Cape Shoalwater 10 To 60 Nm",
@@ -34,18 +46,6 @@
       "area": "Coastal Waters From Cape Flattery To James Island Out 10 Nm; Coastal Waters From James Island To Point Grenville Out 10 Nm; Coastal Waters From Point Grenville To Cape Shoalwater Out 10 Nm; Coastal Waters From Cape Flattery To James Island 10 To 60 Nm; Waters From James Island To Point Grenville 10 To 60 Nm; Coastal Waters From Point Grenville To Cape Shoalwater 10 To 60 Nm",
       "ends": "2026-12-22T00:00:00+00:00",
       "headline": "Gale Warning issued December 21 at 1:59AM PST until December 21 at 4:00PM PST by NWS Seattle WA"
-    },
-    {
-      "event": "Gale Warning",
-      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm",
-      "ends": "2026-12-21T18:00:00+00:00",
-      "headline": "Gale Warning issued December 21 at 12:22AM PST until December 21 at 10:00AM PST by NWS Portland OR"
-    },
-    {
-      "event": "Hazardous Seas Warning",
-      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm",
-      "ends": "2026-12-22T12:00:00+00:00",
-      "headline": "Hazardous Seas Warning issued December 21 at 12:22AM PST until December 22 at 4:00AM PST by NWS Portland OR"
     }
   ]
 }
