@@ -504,6 +504,35 @@
   });
   window.addEventListener('resize', () => TV && showRegion(region, false));
 
+  // ---------------- burn-in care (Dec 21, for OLED screens: TV, and computers when idle) ----------------
+  // 1. Everything shifts by a few pixels every 90 s, walking a small ring, so no edge sits on the same pixels for long.
+  // 2. Every 8 minutes a soft dark band sweeps slowly down the screen, resting each row for a moment.
+  // 3. A map held on one region (no tour) drifts a little every 5 minutes, round a ring and back, so its roads and
+  //    labels don't sit still all day. (?burn=0 turns all of it off.)
+  // On a computer (not phones) it runs too, but only once nobody has touched the mouse or keys for 2 minutes, so
+  // nothing moves while you're using it.
+  const burnBody = TV || !phone();
+  let lastInput = Date.now();
+  if (!TV) for (const ev of ['pointermove', 'pointerdown', 'keydown', 'wheel', 'touchstart']) addEventListener(ev, () => (lastInput = Date.now()), { passive: true });
+  const burnIdle = () => TV || (!phone() && Date.now() - lastInput > 2 * 60 * 1000);
+  if (burnBody && qs.get('burn') !== '0') {
+    document.body.classList.add('burn');
+    const ORBIT = [[0, 0], [2, 1], [4, 0], [3, -2], [1, -4], [-1, -3], [-3, -4], [-4, -2], [-3, 0], [-4, 2], [-2, 4], [0, 3], [2, 4], [4, 2], [2, -1], [-1, 1]];
+    let oi = 0;
+    setInterval(() => { if (!burnIdle()) return; oi = (oi + 1) % ORBIT.length; document.body.style.transform = `translate(${ORBIT[oi][0]}px,${ORBIT[oi][1]}px)`; }, 90 * 1000);
+    const sweep = document.createElement('div');
+    sweep.className = 'burn-sweep';
+    document.body.append(sweep);
+    setInterval(() => { if (!burnIdle()) return; sweep.classList.remove('go'); void sweep.offsetWidth; sweep.classList.add('go'); }, 8 * 60 * 1000);
+    const DRIFT = [[0, 0], [24, 0], [24, 18], [0, 24], [-24, 18], [-24, 0], [-24, -18], [0, -24], [24, -18]];
+    let di = 0;
+    setInterval(() => {
+      if (!burnIdle() || cycleTimer || followingBus()) return; // the tour moves the map anyway; a followed bus moves it too
+      const [x0, y0] = DRIFT[di]; di = (di + 1) % DRIFT.length; const [x1, y1] = DRIFT[di];
+      map.panBy([x1 - x0, y1 - y0], { duration: 4000 });
+    }, 5 * 60 * 1000);
+  }
+
   // the label (and button) follow wherever you pan: zoomed out it's FULL, otherwise the smallest region
   // containing the middle of the view, or the nearest one if you're between them
   map.on('moveend', (ev) => {

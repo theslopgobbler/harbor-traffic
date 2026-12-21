@@ -737,3 +737,11 @@ body.tv .top-toggle { display: none; }
 .np-card p { margin: 0 0 12px; }
 .np-ok { font: 600 13px/1 var(--disp); letter-spacing: .14em; padding: 8px 18px; background: none; color: var(--cyan); border: 1px solid var(--cyan); cursor: pointer; }
 body.big-text .np-card { font-size: 17px; }
+
+/* burn-in care (app.js; TV always, computers when idle): the page's small shifts glide; the dark band sweeps down every 8 minutes */
+body.burn { transition: transform 3s ease; }
+html:has(body.burn) { background: #000; }
+.burn-sweep { position: fixed; left: -10px; right: -10px; top: -30vh; height: 30vh; z-index: 5000; pointer-events: none; opacity: 0;
+  background: linear-gradient(to bottom, rgba(0,0,0,0), rgba(0,0,0,.7) 45%, rgba(0,0,0,.7) 55%, rgba(0,0,0,0)); }
+.burn-sweep.go { animation: burnSweep 14s linear 1; }
+@keyframes burnSweep { 0% { opacity: 1; transform: translateY(0); } 99% { opacity: 1; transform: translateY(160vh); } 100% { opacity: 0; transform: translateY(160vh); } }
