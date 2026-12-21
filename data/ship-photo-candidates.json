@@ -340,7 +340,7 @@
     "256683000": "2026-12-20T23:05:59.2799463+00:00",
     "367133160": "2026-12-21T01:25:46.4052594+00:00",
     "367780770": "2026-12-21T01:55:45.7977737+00:00",
-    "366971000": "2026-11-21T03:56:00.5606237+00:00",
+    "366971000": "2026-12-21T04:06:06.4751079+00:00",
     "636025279": "2026-11-21T06:16:14.3963784+00:00",
     "538008453": "2026-11-21T06:56:01.4878558+00:00",
     "636020486": "2026-11-21T08:26:00.4884374+00:00",
@@ -9109,7 +9109,67 @@
       "date": "2008-12-13 12:00:32",
       "caption": "Photographed at Port of Amsterdam, The Netherlands",
       "found": "2026-12-20T10:06:07.1093649+00:00"
+    },
+    {
+      "mmsi": "366971000",
+      "ship": "YAQUINA",
+      "file": "File:Inverted draghead for oil recovery on USAV Yaquina.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Inverted_draghead_for_oil_recovery_on_USAV_Yaquina.png",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Inverted_draghead_for_oil_recovery_on_USAV_Yaquina.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 1280,
+      "h": 860,
+      "author": "US Army Corps of Engineers",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "1989-05-01",
+      "caption": "Inverted draghead for oil recovery on USAV Yaquina",
+      "found": "2026-12-21T04:06:06.4751079+00:00"
+    },
+    {
+      "mmsi": "366971000",
+      "ship": "YAQUINA",
+      "file": "File:USAV Yaquina - port.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:USAV_Yaquina_-_port.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/USAV_Yaquina_-_port.jpg/1280px-USAV_Yaquina_-_port.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 1016,
+      "author": "U.S. Army Corps of Engineers",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "2019-12-31",
+      "caption": "The USAV Yaquina, a hopper dredge of the United States Army Corps of Engineers",
+      "found": "2026-12-21T04:06:06.4751079+00:00"
+    },
+    {
+      "mmsi": "366971000",
+      "ship": "YAQUINA",
+      "file": "File:USAV Yaquina dredging.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:USAV_Yaquina_dredging.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/USAV_Yaquina_dredging.jpg/1280px-USAV_Yaquina_dredging.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 539,
+      "author": "Jordanroderick",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2022-04-23 14:50:49",
+      "caption": "USAV Yaquina dredging the mouth of Grays Harbor, Washington in 2022",
+      "found": "2026-12-21T04:06:06.4751079+00:00"
+    },
+    {
+      "mmsi": "366971000",
+      "ship": "YAQUINA",
+      "file": "File:Yaquina and Tracy Cheri II ships.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Yaquina_and_Tracy_Cheri_II_ships.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Yaquina_and_Tracy_Cheri_II_ships.jpg/1280px-Yaquina_and_Tracy_Cheri_II_ships.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 853,
+      "author": "Mike Baird",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2010-05-23 09:14:35",
+      "caption": "Yaquina and Tracy Cheri II ships.",
+      "found": "2026-12-21T04:06:06.4751079+00:00"
     }
   ],
-  "updated": "2026-12-21T03:55:45.2095416+00:00"
+  "updated": "2026-12-21T04:06:06.4751079+00:00"
 }
