@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T16:35:52.2026600+00:00",
+  "updated": "2026-12-21T16:45:49.8067950+00:00",
   "source": "WSDOT Weather Stations",
   "stations": [
     {
@@ -7,84 +7,84 @@
       "name": "Rock Candy Mountain on SR 8",
       "lat": 47.0338,
       "lon": -123.0971,
-      "temp": 33.98,
-      "wind": 2,
-      "gust": 16,
+      "temp": 34.52,
+      "wind": 4,
+      "gust": 14,
       "dir": "S",
       "vis": 1,
       "precip": null,
-      "humidity": 95,
-      "time": "2026-12-21T16:15:00.0000000+00:00"
+      "humidity": 94,
+      "time": "2026-12-21T16:30:00.0000000+00:00"
     },
     {
       "id": 2280,
       "name": "Cosmopolis Hill on US 101",
       "lat": 46.9343,
       "lon": -123.7282,
-      "temp": 34.34,
-      "wind": 4,
-      "gust": 9,
-      "dir": "E",
+      "temp": 35.6,
+      "wind": 6,
+      "gust": 18,
+      "dir": "ESE",
       "vis": 1,
       "precip": null,
       "humidity": null,
-      "time": "2026-12-21T16:15:00.0000000+00:00"
+      "time": "2026-12-21T16:30:00.0000000+00:00"
     },
     {
       "id": 2281,
       "name": "State Camp Hill on US 101",
       "lat": 47.1402,
       "lon": -123.8922,
-      "temp": 33.44,
-      "wind": 3,
-      "gust": 4,
-      "dir": "SE",
+      "temp": 36.5,
+      "wind": 9,
+      "gust": 21,
+      "dir": "SW",
       "vis": 1,
       "precip": null,
-      "humidity": 98,
-      "time": "2026-12-21T16:15:00.0000000+00:00"
+      "humidity": 90,
+      "time": "2026-12-21T16:30:00.0000000+00:00"
     },
     {
       "id": 2956,
       "name": "Queets on US 101",
       "lat": 47.5358,
       "lon": -124.333,
-      "temp": 42.98,
-      "wind": 3,
-      "gust": 17,
-      "dir": "NNW",
+      "temp": 43.16,
+      "wind": 7,
+      "gust": 18,
+      "dir": "NW",
       "vis": 1,
       "precip": null,
-      "humidity": 63,
-      "time": "2026-12-21T16:15:00.0000000+00:00"
+      "humidity": 61,
+      "time": "2026-12-21T16:30:00.0000000+00:00"
     },
     {
       "id": 2957,
       "name": "Oyster Bay Rd on US 101",
       "lat": 47.0849,
       "lon": -123.0331,
-      "temp": 35.78,
-      "wind": 4,
-      "gust": 11,
-      "dir": "WSW",
+      "temp": 35.24,
+      "wind": 1,
+      "gust": 3,
+      "dir": "WNW",
       "vis": 1,
       "precip": null,
-      "humidity": 93,
-      "time": "2026-12-21T16:15:00.0000000+00:00"
+      "humidity": 96,
+      "time": "2026-12-21T16:30:00.0000000+00:00"
     },
     {
       "id": 2958,
       "name": "Pt. Grenville on SR 109",
       "lat": 47.3029,
       "lon": -124.2504,
-      "temp": 39.2,
-      "wind": 2,
-      "gust": 11,
-      "dir": "NNW",
+      "temp": 40.82,
+      "wind": 4,
+      "gust": 14,
+      "dir": "NE",
       "vis": 1,
       "precip": null,
-      "humidity": 95,
-      "time": "2026-12-21T16:15:00.0000000+00:00"
+      "humidity": 81,
+      "time": "2026-12-21T16:30:00.0000000+00:00"
     }
   ]
 }
