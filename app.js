@@ -118,7 +118,11 @@
         elevationKey: 'ele', levelKey: 'level', contourLayer: 'contours'
       })] },
       outside: { type: 'geojson', data: outside },
-      regionboxes: { type: 'geojson', data: { type: 'FeatureCollection', features: C.regions.filter((r) => r.bounds).map((r) => {
+      // a city region's limits (Hoquiam): the outline, and a mask with the city cut out of it
+      citylimit: { type: 'geojson', data: { type: 'FeatureCollection', features: C.regions.filter((r) => r.limits).flatMap((r) => [
+        { type: 'Feature', properties: { r: r.id, part: 'mask' }, geometry: { type: 'Polygon', coordinates: [[[-180, -85], [180, -85], [180, 85], [-180, 85], [-180, -85]], r.limits] } },
+        { type: 'Feature', properties: { r: r.id, part: 'line' }, geometry: { type: 'LineString', coordinates: r.limits } }]) } },
+      regionboxes: { type: 'geojson', data: { type: 'FeatureCollection', features: C.regions.filter((r) => r.bounds && !r.limits).map((r) => {
         const [w, s, e, n] = r.bounds;
         return { type: 'Feature', properties: { name: r.name }, geometry: { type: 'Polygon', coordinates: [[[w, s], [e, s], [e, n], [w, n], [w, s]]] } };
       }) } },
@@ -208,6 +212,11 @@
         paint: { 'line-color': ['get', 'color'], 'line-width': zwIf(['==', ['get', 'kind'], 'closure'], [4, 9], [3, 7]), 'line-opacity-transition': { duration: 0 } } },
       { id: 'outside', type: 'fill', source: 'outside', paint: { 'fill-color': '#000000', 'fill-opacity': 0.6 } },
       { id: 'outside-edge', type: 'line', source: 'outside', paint: { 'line-color': K.cyan, 'line-opacity': 0.35, 'line-width': 1, 'line-dasharray': [4, 4] } },
+      // city-limit focus (shown only while a city region like Hoquiam is picked: setCityFocus)
+      { id: 'city-mask', type: 'fill', source: 'citylimit', layout: { visibility: 'none' }, filter: ['==', ['get', 'part'], 'mask'],
+        paint: { 'fill-color': '#000000', 'fill-opacity': 0.45 } },
+      { id: 'city-line', type: 'line', source: 'citylimit', layout: { visibility: 'none', 'line-join': 'round' }, filter: ['==', ['get', 'part'], 'line'],
+        paint: { 'line-color': K.cyan, 'line-opacity': 0.8, 'line-width': 2, 'line-dasharray': [3, 2] } },
       // the region boxes, only in the zoomed-out overview
       { id: 'region-box', type: 'line', source: 'regionboxes', maxzoom: OVERVIEW_Z,
         paint: { 'line-color': K.cyan, 'line-opacity': 0.5, 'line-width': 1, 'line-dasharray': [2, 3] } },
@@ -405,8 +414,18 @@
   if (!regionById[region]) region = 'all';
   const regionBar = $('#regions');
   regionBar.innerHTML = C.regions.map((r) => `<button type="button" data-r="${r.id}">${esc(r.name)}</button>`).join('');
+  // a city region (one with limits) outlines its city and dims the rest; any other region clears that
+  function setCityFocus(id) {
+    const on = !!regionById[id]?.limits;
+    for (const l of ['city-mask', 'city-line']) {
+      if (!map.getLayer(l)) continue;
+      map.setLayoutProperty(l, 'visibility', on ? 'visible' : 'none');
+      if (on) map.setFilter(l, ['all', ['==', ['get', 'part'], l === 'city-mask' ? 'mask' : 'line'], ['==', ['get', 'r'], id]]);
+    }
+  }
   function showRegion(id, animate = true) {
     region = id;
+    setCityFocus(id);
     const r = regionById[id];
     regionBar.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', b.dataset.r === id));
     if (!cycleTimer) $('#regionName').textContent = `▸ ${r.name.toUpperCase()}`;
@@ -497,14 +516,18 @@
     const c = map.unproject([box.width / 2, (box.height - cover) / 2]);
     let id = 'all';
     if (map.getZoom() >= OVERVIEW_Z) {
-      const withB = C.regions.filter((r) => r.bounds);
+      const withB = C.regions.filter((r) => r.bounds && !r.limits); // (a city region is only ever picked, not panned into)
       const inside = withB.filter(({ bounds: [w, s, e, n] }) => c.lng >= w && c.lng <= e && c.lat >= s && c.lat <= n)
         .sort((a, b) => (a.bounds[2] - a.bounds[0]) * (a.bounds[3] - a.bounds[1]) - (b.bounds[2] - b.bounds[0]) * (b.bounds[3] - b.bounds[1]));
       const mid = (r) => [(r.bounds[0] + r.bounds[2]) / 2, (r.bounds[1] + r.bounds[3]) / 2];
       id = (inside[0] || withB.sort((a, b) => Math.hypot(mid(a)[0] - c.lng, mid(a)[1] - c.lat) - Math.hypot(mid(b)[0] - c.lng, mid(b)[1] - c.lat))[0]).id;
     }
+    // (panning around inside a picked city keeps it; leaving it goes back to the usual region)
+    const cr = regionById[region];
+    if (cr?.limits && map.getZoom() >= OVERVIEW_Z && inBox(c.lat, c.lng, cr.bounds)) id = region;
     if (id !== region) {
       region = id;
+      setCityFocus(id);
       regionBar.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', b.dataset.r === id));
     }
     placeLabel(c, id);
@@ -847,7 +870,7 @@
     for (const { el } of Object.values(bridgeMarkers)) el.style.display = z >= 11 ? '' : 'none';
     const ov = z < OVERVIEW_Z;
     document.body.classList.toggle('overview-mode', ov);
-    regionChips.forEach(({ el }) => (el.style.display = ov ? '' : 'none'));
+    regionChips.forEach(({ r, el }) => (el.style.display = ov && !r.limits ? '' : 'none'));
     if (ov !== lastOverview) { lastOverview = ov; renderOverview(); }
     for (const { el, dot, minor } of Object.values(wxMarkers)) {
       const hide = minor && z < 8.6;
@@ -1540,36 +1563,29 @@
     if (track.firstElementChild) { tickerNext = html; return; }
     putTicker(track, html);
   }
-  // The scroll moves at a steady 30 px a second by the clock, in whole pixels so the text stays sharp.
-  // (Dec 21: it used to step one pixel every k screen refreshes, so whenever the map was busy and the browser dropped
-  // to half its frame rate, the ticker dropped to half speed too, and it kept switching between the two. Chris liked
-  // the slow one, so that's the speed now, and frame drops no longer change it.)
+  // The scroll moves at a steady 30 px a second, one whole pixel at a time so the text stays sharp.
+  // (Dec 21, second try: the browser's compositor runs it now, as a stepped animation, instead of the page's own frame
+  // loop. A busy map, which on a big ultrawide TV is a lot of pixels to redraw, used to hold up the loop, so the
+  // text stalled and then caught up in jumps, which read as the speed changing. The compositor keeps the steps even
+  // however busy the page is.)
   const TK_PXS = 30;
-  let tickerNext = null, tkPos = 0, tkHalf = 0, tkT0 = 0, tkShown = 0;
+  let tickerNext = null, tkHalf = 0, tkAnim = null, tkIter = 0;
   function putTicker(track, html) {
     track.style.animation = 'none';
     track.innerHTML = `<div class="tk">${html}<i class="sep">◆</i></div><div class="tk">${html}<i class="sep">◆</i></div>`;
     tkHalf = Math.round(track.firstElementChild.getBoundingClientRect().width);
-    tkPos = 0; tkT0 = 0; tkShown = 0;
-    track.style.transform = 'translate3d(0,0,0)';
-  }
-  let tkLast = 0;
-  function tickerFrame(ts) {
-    requestAnimationFrame(tickerFrame);
+    tkAnim?.cancel();
     if (!tkHalf) return;
-    // (a long gap, like a hidden tab, doesn't jump the text ahead: the clock just picks up from here)
-    if (!tkT0 || ts - tkLast > 500) tkT0 = ts - (tkPos / TK_PXS) * 1000;
-    tkLast = ts;
-    tkPos = Math.floor((ts - tkT0) * TK_PXS / 1000);
-    if (tkPos >= tkHalf) {
-      tkT0 += (tkHalf / TK_PXS) * 1000; tkPos -= tkHalf;
-      if (tickerNext != null) { const html = tickerNext; tickerNext = null; putTicker($('#ticker'), html); return; }
-    }
-    if (tkPos === tkShown) return;
-    tkShown = tkPos;
-    $('#ticker').style.transform = `translate3d(${-tkPos}px,0,0)`;
+    tkAnim = track.animate([{ transform: 'translate3d(0,0,0)' }, { transform: `translate3d(-${tkHalf}px,0,0)` }],
+      { duration: tkHalf / TK_PXS * 1000, iterations: Infinity, easing: `steps(${tkHalf}, end)` });
+    tkIter = 0;
   }
-  if (TV) requestAnimationFrame(tickerFrame);
+  // new text swaps in at the seam, when a lap finishes (checked 10 times a second, so it lands within a few pixels)
+  if (TV) setInterval(() => {
+    if (!tkAnim || tickerNext == null) return;
+    const it = tkAnim.effect.getComputedTiming().currentIteration || 0;
+    if (it !== tkIter) { const html = tickerNext; tickerNext = null; putTicker($('#ticker'), html); }
+  }, 100);
   window.htTickerRefresh = () => { clearTimeout(renderTicker._t); renderTicker._t = setTimeout(renderTicker, 400); };
   if (TV) {
     setInterval(renderTicker, 60 * 1000);
