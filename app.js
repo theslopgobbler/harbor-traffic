@@ -1023,6 +1023,7 @@
     // WX ALERTS instrument: the whole area
     const allZones = new Set(Object.values(state.zonesByTown).flat());
     const areaAlerts = state.nws.filter((a) => (a.affectedZones || []).some((z) => allZones.has(z)));
+    renderHazard(areaAlerts);
     $('#insWx').innerHTML = areaAlerts.length ? `<span class="a">⚠${areaAlerts.length}</span>` : '<span class="ok">NONE</span>';
     $('#insWxSub').textContent = [...new Set(areaAlerts.map((a) => a.event.toUpperCase()))].join(' · ');
     $('#alertList').innerHTML = list.length ? list.map((a) => {
@@ -1031,6 +1032,37 @@
         <div class="m">${towns.length ? esc(towns.join(', ')) + ' · ' : ''}UNTIL ${esc(fmtWhen(a.ends || a.expires))}</div>
         ${TV ? '' : `<details><summary class="m">DETAILS</summary><p class="m">${esc(a.description).replace(/\n\n/g, '<br><br>')}</p></details>`}</li>`;
     }).join('') : `<li class="empty">NO WEATHER ALERTS ${corridor() ? 'ON ROUTE' : 'IN REGION'}</li>`;
+  }
+
+  // ---- driving-hazard banner (Dec 21): NWS alerts that make roads dangerous get a bar across the top of the map, not
+  // just a line in the alert list (the Dec 20 Winter Weather Advisory was only a count). Tap × to hide it until the
+  // set of alerts changes
+  const HAZARD = /Winter|Snow|Ice|Freez|Blizzard|Sleet|High Wind|Wind Advisory|Dense Fog|Flood|Avalanche|Extreme Cold|Cold Weather/i;
+  const HAZARD_SAYS = [[/Winter|Snow|Ice|Freez|Blizzard|Sleet|Extreme Cold|Cold Weather/i, 'icy, slick roads possible: slow down, leave room'],
+    [/Wind/i, 'trees and lines may come down: watch for debris'], [/Fog/i, 'low visibility: lights on, slow down'],
+    [/Flood/i, 'water over roads: turn around, don\'t drown'], [/Avalanche/i, 'mountain roads risky']];
+  let hazardHidden = '';
+  function renderHazard(alerts) {
+    let bar = document.getElementById('hazardBar');
+    if (!bar) {
+      bar = document.createElement('div'); bar.id = 'hazardBar'; bar.className = 'hazard-bar'; bar.hidden = true; bar.setAttribute('role', 'alert');
+      document.querySelector('.map-wrap')?.appendChild(bar);
+      bar.addEventListener('click', (e) => { if (e.target.closest('.hz-x')) { hazardHidden = bar.dataset.key || ''; bar.hidden = true; document.querySelector('.map-wrap')?.classList.remove('has-hazard'); } });
+    }
+    const list = alerts.filter((a) => HAZARD.test(a.event || '') && !/tsunami/i.test(a.event || ''));
+    const byEvent = new Map();
+    for (const a of list) { const o = byEvent.get(a.event); const end = a.ends || a.expires; if (!o || new Date(end) > new Date(o.end)) byEvent.set(a.event, { event: a.event, end, sev: /Warning/i.test(a.event) }); }
+    const items = [...byEvent.values()].sort((x, y) => y.sev - x.sev);
+    const key = items.map((x) => x.event + x.end).join('|');
+    const show = items.length && key !== hazardHidden;
+    bar.hidden = !show;
+    document.querySelector('.map-wrap')?.classList.toggle('has-hazard', !!show);
+    if (!show) return;
+    bar.dataset.key = key;
+    bar.classList.toggle('warn', items.some((x) => x.sev));
+    const says = [...new Set(items.map((x) => (HAZARD_SAYS.find(([re]) => re.test(x.event)) || [0, ''])[1]).filter(Boolean))].join(' · ');
+    bar.innerHTML = `<span class="hz-ic">⚠</span><span class="hz-t">${items.map((x) => `${esc(x.event.toUpperCase())} UNTIL ${esc(fmtWhen(x.end))}`).join(' · ')}</span>
+      ${says ? `<span class="hz-m">${esc(says.toUpperCase())}</span>` : ''}<button type="button" class="hz-x" aria-label="Hide">×</button>`;
   }
 
   const midpoint = (path) => path[Math.floor(path.length / 2)];

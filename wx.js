@@ -39,7 +39,8 @@
       if (/High Wind Warning/.test(e)) c.wind = 3;
       else if (/Wind/.test(e)) c.wind = Math.max(c.wind, 2);
       if (/Thunderstorm/.test(e) && RANK[c.kind] < RANK.storm) { c.kind = 'storm'; c.level = /Warning/.test(e) ? 3 : 2; }
-      if (/Winter Storm|Snow|Blizzard|Ice/.test(e) && RANK[c.kind] < RANK.snow) { c.kind = 'snow'; c.level = /Warning/.test(e) ? 3 : 2; }
+      // ("Winter Weather Advisory" didn't match before Dec 21: the Dec 20 advisory drew no snow)
+      if (/Winter|Snow|Blizzard|Ice|Freezing/.test(e) && RANK[c.kind] < RANK.snow) { c.kind = 'snow'; c.level = /Warning/.test(e) ? 3 : 2; }
       if (/Fog/.test(e) && c.kind === 'none') { c.kind = 'fog'; c.level = 3; }
     }
     return c;
@@ -297,8 +298,11 @@
     } catch (e) { echoTiles.clear(); console.warn('radar check', e); return null; }
   }
   const FALLING = ['rain', 'storm', 'snow', 'hail'];
-  function radarCheck(c, echo, f) {
+  function radarCheck(c, echo, f, temp) {
     if (echo == null || SIM.length || previewing) return c;
+    // (at or below 34°F the forecast's snow or ice stands even under a clear radar: light snow and freezing drizzle
+    // often don't show on it. Dec 20 icy roads were drawn as cloud)
+    if (temp != null && temp <= 34 && (c.kind === 'snow' || /freez|sleet|ice/i.test(f || ''))) return c;
     if (FALLING.includes(c.kind) && echo < 0.03) Object.assign(c, { kind: 'none', level: 0, cloud: 2, held: true });
     else if (!FALLING.includes(c.kind) && echo >= 0.15) Object.assign(c, { kind: /snow|flurr/i.test(f) ? 'snow' : 'rain', level: echo >= 0.6 ? 2 : 1, cloud: 2, radar: true });
     return c;
@@ -312,7 +316,7 @@
     for (const t of towns) {
       const url = (zonesByTown[t.id] || [])[0], w = wx[t.id];
       if (!url || !w) continue;
-      const c = radarCheck(classify(w.f, w.windMph), await echoAt(t.lat, t.lon), w.f);
+      const c = radarCheck(classify(w.f, w.windMph), await echoAt(t.lat, t.lon), w.f, w.temp);
       c.windMph = w.windMph; c.windDir = w.windDir; c.pop = w.rain; c.town = t.id;
       if (t.id === 'aberdeen') homeCond = c;
       const z = byZone[url];
@@ -1546,10 +1550,18 @@
   // ================= frost: towns at or below 34°F =================
   // a scatter of ice glints twinkling around each one (they ride along with the map, so they're placed as
   // offsets from the town scaled to the zoom, not as screen points)
+  // (Dec 21) also around WSDOT road sensors reading 34°F or below with damp air (90%+ humidity) or precipitation:
+  // where black ice is likely, towns or not (Dec 20: Cosmopolis Hill and Rock Candy Mountain at 32°F, 100%)
   let frost = [];
   function updateFrost(d) {
-    frost = (d.towns || []).filter((t) => d.wx?.[t.id]?.temp != null && d.wx[t.id].temp <= 34).map((t) => {
-      const cold = clamp((35 - d.wx[t.id].temp) / 8, 0.4, 1); // the colder, the more of them
+    if (!roadWind.length && !updateFrost._ld) { updateFrost._ld = 1; loadRoadWind().then(() => { updateFrost._ld = 0; if (roadWind.length) updateFrost(d); }); }
+    const icy = roadWind.filter(({ s }) => s.temp != null && s.temp <= 34 && ((s.humidity ?? 0) >= 90 || (s.precip ?? 0) > 0))
+      .map(({ s }) => ({ id: 'road' + s.id, lat: s.lat, lon: s.lon, temp: s.temp }));
+    const pts = (d.towns || []).filter((t) => d.wx?.[t.id]?.temp != null && d.wx[t.id].temp <= 34).map((t) => ({ lat: t.lat, lon: t.lon, temp: d.wx[t.id].temp }))
+      .concat(icy.filter((p) => !(d.towns || []).some((t) => Math.hypot((t.lon - p.lon) * 0.68, t.lat - p.lat) < 0.03)));
+    frost = pts.map((t) => {
+      const temp = t.temp;
+      const cold = clamp((35 - temp) / 8, 0.4, 1); // the colder, the more of them
       const glints = Array.from({ length: Math.round(40 * cold) }, () => {
         const a = rnd(0, 6.283), r = Math.sqrt(Math.random());
         return { dx: Math.cos(a) * r, dy: Math.sin(a) * r, ph: rnd(0, 6.283), sp: rnd(0.6, 1.6), s: rnd(2.5, 5) };

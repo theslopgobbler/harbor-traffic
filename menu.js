@@ -12,6 +12,7 @@
   // what's new: newest first, in plain words (add one whenever something people would notice goes out)
   // (kept general on purpose: a line of what got better, not every detail)
   const NEWS = [
+    ['Dec 21', 'Sorry: during Sunday’s snow the map didn’t warn about icy roads the way it should have. Winter weather and other driving hazards now show in a banner across the top of the map, and icy spots show up sooner.'],
     ['Nov 14', 'Slow traffic now shows on a lot more roads, downtowns included.'],
     ['Nov 12', 'Slow traffic now shows on the roads: a faint yellow line for a little slow, a colored one with a turtle for really slow.'],
     ['Nov 11', 'Possible slowdowns now show up on the map: a little turtle where traffic has been crawling.'],
@@ -35,6 +36,20 @@
     ['Since Sept 29', 'Roads, bridges, buses, boats, weather and more around Grays Harbor, live on one map.']
   ];
   const DISCORD = 'https://discord.gg/M7AbfBuTsn';
+
+  // one-time notice (Dec 21): shown once per device on load, until Dec 28; tap OK (or anywhere outside) to close
+  const NOTICE = { id: 'dec21-snow', until: Date.parse('2026-12-28T00:00:00-08:00'), title: 'A NOTE FROM HARBOR TRAFFIC',
+    text: 'Sorry: during Sunday’s snow the map didn’t warn about icy roads the way it should have. Winter weather and other driving hazards now show in a banner across the top of the map, and icy spots show up sooner.' };
+  try {
+    if (Date.now() < NOTICE.until && localStorage.getItem('ht.notice') !== NOTICE.id) {
+      const pop = document.createElement('div');
+      pop.className = 'notice-pop'; pop.setAttribute('role', 'dialog'); pop.setAttribute('aria-label', 'Notice');
+      pop.innerHTML = `<div class="np-card"><div class="menu-title">${NOTICE.title}</div><p>${NOTICE.text}</p><button type="button" class="np-ok">OK</button></div>`;
+      const close = () => { pop.remove(); try { localStorage.setItem('ht.notice', NOTICE.id); } catch {} };
+      pop.addEventListener('click', (e) => { if (e.target === pop || e.target.closest('.np-ok')) close(); });
+      wrap.append(pop);
+    }
+  } catch {}
 
   const btn = document.createElement('button');
   btn.className = 'menu-btn'; btn.type = 'button'; btn.setAttribute('aria-label', 'Menu'); btn.setAttribute('aria-expanded', 'false');
