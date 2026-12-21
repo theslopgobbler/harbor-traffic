@@ -83,7 +83,7 @@
     "Helicopteres Guimbal Cabri G2": "2026-12-21T17:55:53.3742091+00:00",
     "Airbus Helicopters EC130 T2 (H130)": "2026-12-21T19:15:49.7350877+00:00",
     "Beech C-12R+ Huron": "2026-12-21T19:45:50.0347874+00:00",
-    "Pilatus PC-12 45": "2026-10-22T23:13:05.1549614+00:00",
+    "Pilatus PC-12 45": "2026-12-21T23:15:53.8157218+00:00",
     "Robinson R22 Alpha": "2026-10-23T00:07:07.1946147+00:00",
     "Airbus A320 232": "2026-10-23T04:49:18.9773699+00:00",
     "Bombardier Learjet 45 XR": "2026-10-23T05:51:26.9786602+00:00",
@@ -22573,7 +22573,35 @@
       "date": "2019-03-03 12:08:42",
       "caption": "Melbourne Helicopters (VH-PDV) Guimbal Cabri G2 on display at the 2019 Australian International Airshow",
       "found": "2026-12-21T17:55:53.3742091+00:00"
+    },
+    {
+      "model": "Pilatus PC-12 45",
+      "file": "File:Pilatus PC-12-45 (N123CF, cn 286) (2-23-2023).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Pilatus_PC-12-45_(N123CF,_cn_286)_(2-23-2023).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Pilatus_PC-12-45_%28N123CF%2C_cn_286%29_%282-23-2023%29.jpg/960px-Pilatus_PC-12-45_%28N123CF%2C_cn_286%29_%282-23-2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2023-02-23",
+      "caption": "A Pilatus PC-12/45 at Daytona Beach International Airport.",
+      "found": "2026-12-21T23:15:53.8157218+00:00"
+    },
+    {
+      "model": "Pilatus PC-12 45",
+      "file": "File:Youngone Pilatus PC-12-45 S2-AED (8085779098).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Youngone_Pilatus_PC-12-45_S2-AED_(8085779098).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Youngone_Pilatus_PC-12-45_S2-AED_%288085779098%29.jpg/960px-Youngone_Pilatus_PC-12-45_S2-AED_%288085779098%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Faisal Akram from Dhaka, Bangladesh",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2012-10-05 17:19",
+      "caption": "Youngone Pilatus PC-12/45 S2-AED Landing at Hazrat Shahjalal International Airport, Dhaka - VGHS / DAC",
+      "found": "2026-12-21T23:15:53.8157218+00:00"
     }
   ],
-  "updated": "2026-12-21T23:05:52.5741528+00:00"
+  "updated": "2026-12-21T23:15:53.8157218+00:00"
 }
