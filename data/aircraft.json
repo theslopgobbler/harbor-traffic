@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-21T15:55:47.6778510+00:00",
+  "updated": "2026-12-21T16:06:02.1252423+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "ae117c",
+      "flight": "RCH230",
+      "reg": "02-1110",
+      "type": "C17",
+      "cat": "A5",
+      "alt": 10325,
+      "gs": 274.1,
+      "track": 358.12,
+      "rate": 0,
+      "lat": 46.69954,
+      "lon": -122.88757,
+      "squawk": "6307",
+      "emergency": "none",
+      "mil": true
+    }
+  ]
 }
