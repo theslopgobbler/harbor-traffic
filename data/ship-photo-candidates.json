@@ -738,7 +738,8 @@
     "538009278": "2026-12-20T20:06:01.1627732+00:00",
     "367594860": "2026-12-20T20:35:48.6197813+00:00",
     "538012687": "2026-12-21T00:15:50.6183189+00:00",
-    "636019820": "2026-12-21T08:35:45.4135724+00:00"
+    "636019820": "2026-12-21T08:35:45.4135724+00:00",
+    "477050400": "2026-12-21T09:25:51.3208756+00:00"
   },
   "candidates": [
     {
@@ -9170,7 +9171,67 @@
       "date": "2010-05-23 09:14:35",
       "caption": "Yaquina and Tracy Cheri II ships.",
       "found": "2026-12-21T04:06:06.4751079+00:00"
+    },
+    {
+      "mmsi": "477050400",
+      "ship": "WEN DE",
+      "file": "File:Wen De IMO 9642772 B Hamburg 19-07-2024 (1).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Wen_De_IMO_9642772_B_Hamburg_19-07-2024_(1).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Wen_De_IMO_9642772_B_Hamburg_19-07-2024_%281%29.jpg/1280px-Wen_De_IMO_9642772_B_Hamburg_19-07-2024_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 805,
+      "author": "Wolfgang Fricke",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "date": "2024-07-19",
+      "caption": "Wen De 2024 in Hamburg",
+      "found": "2026-12-21T09:25:51.3208756+00:00"
+    },
+    {
+      "mmsi": "477050400",
+      "ship": "WEN DE",
+      "file": "File:Wen De IMO 9642772 B Hamburg 19-07-2024 (2).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Wen_De_IMO_9642772_B_Hamburg_19-07-2024_(2).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Wen_De_IMO_9642772_B_Hamburg_19-07-2024_%282%29.jpg/1280px-Wen_De_IMO_9642772_B_Hamburg_19-07-2024_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 755,
+      "author": "Wolfgang Fricke",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "date": "2024-07-19",
+      "caption": "Wen De 2024 in Hamburg",
+      "found": "2026-12-21T09:25:51.3208756+00:00"
+    },
+    {
+      "mmsi": "477050400",
+      "ship": "WEN DE",
+      "file": "File:Wen De IMO 9642772 B Hamburg 19-07-2024 (3).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Wen_De_IMO_9642772_B_Hamburg_19-07-2024_(3).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Wen_De_IMO_9642772_B_Hamburg_19-07-2024_%283%29.jpg/1280px-Wen_De_IMO_9642772_B_Hamburg_19-07-2024_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 770,
+      "author": "Wolfgang Fricke",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "date": "2024-07-19",
+      "caption": "Wen De 2024 in Hamburg",
+      "found": "2026-12-21T09:25:51.3208756+00:00"
+    },
+    {
+      "mmsi": "477050400",
+      "ship": "WEN DE",
+      "file": "File:Wen De IMO 9642772 B Hamburg 19-07-2024 (4).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Wen_De_IMO_9642772_B_Hamburg_19-07-2024_(4).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Wen_De_IMO_9642772_B_Hamburg_19-07-2024_%284%29.jpg/1280px-Wen_De_IMO_9642772_B_Hamburg_19-07-2024_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 808,
+      "author": "Wolfgang Fricke",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "date": "2024-07-19",
+      "caption": "Wen De 2024 in Hamburg",
+      "found": "2026-12-21T09:25:51.3208756+00:00"
     }
   ],
-  "updated": "2026-12-21T09:15:53.0990339+00:00"
+  "updated": "2026-12-21T09:25:51.3208756+00:00"
 }
