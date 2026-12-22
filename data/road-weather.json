@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T05:55:51.0307553+00:00",
+  "updated": "2026-12-22T06:05:50.0263413+00:00",
   "source": "WSDOT Weather Stations",
   "stations": [
     {
@@ -7,28 +7,28 @@
       "name": "Rock Candy Mountain on SR 8",
       "lat": 47.0338,
       "lon": -123.0971,
-      "temp": 29.12,
+      "temp": 28.94,
       "wind": 1,
       "gust": 1,
-      "dir": "SSE",
-      "vis": 0,
+      "dir": "NE",
+      "vis": 1,
       "precip": null,
       "humidity": 100,
-      "time": "2026-12-22T05:30:00.0000000+00:00"
+      "time": "2026-12-22T05:45:00.0000000+00:00"
     },
     {
       "id": 2280,
       "name": "Cosmopolis Hill on US 101",
       "lat": 46.9343,
       "lon": -123.7282,
-      "temp": 34.16,
-      "wind": 1,
-      "gust": 4,
+      "temp": 33.26,
+      "wind": 2,
+      "gust": 3,
       "dir": "ESE",
       "vis": 1,
       "precip": null,
-      "humidity": 100,
-      "time": "2026-12-22T05:30:00.0000000+00:00"
+      "humidity": null,
+      "time": "2026-12-22T05:45:00.0000000+00:00"
     },
     {
       "id": 2281,
@@ -49,14 +49,14 @@
       "name": "Queets on US 101",
       "lat": 47.5358,
       "lon": -124.333,
-      "temp": 31.46,
+      "temp": 31.28,
       "wind": 2,
-      "gust": 5,
-      "dir": "SE",
+      "gust": 4,
+      "dir": "S",
       "vis": 1,
       "precip": null,
-      "humidity": 98,
-      "time": "2026-12-22T05:30:00.0000000+00:00"
+      "humidity": 97,
+      "time": "2026-12-22T05:45:00.0000000+00:00"
     },
     {
       "id": 2957,
@@ -64,27 +64,27 @@
       "lat": 47.0849,
       "lon": -123.0331,
       "temp": 29.12,
-      "wind": null,
-      "gust": null,
-      "dir": "N/A",
+      "wind": 0,
+      "gust": 3,
+      "dir": "SE",
       "vis": 0,
       "precip": null,
       "humidity": 100,
-      "time": "2026-12-22T05:30:00.0000000+00:00"
+      "time": "2026-12-22T05:45:00.0000000+00:00"
     },
     {
       "id": 2958,
       "name": "Pt. Grenville on SR 109",
       "lat": 47.3029,
       "lon": -124.2504,
-      "temp": 33.98,
+      "temp": 33.62,
       "wind": 4,
       "gust": 7,
       "dir": "NE",
       "vis": 1,
       "precip": null,
-      "humidity": 89,
-      "time": "2026-12-22T05:30:00.0000000+00:00"
+      "humidity": 90,
+      "time": "2026-12-22T05:45:00.0000000+00:00"
     },
     {
       "id": 3776,
