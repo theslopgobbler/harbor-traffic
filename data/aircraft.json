@@ -1,23 +1,7 @@
 {
-  "updated": "2026-12-22T03:35:50.2423914+00:00",
+  "updated": "2026-12-22T03:45:52.3577483+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
-    {
-      "hex": "a5d2d4",
-      "flight": "UAL677",
-      "reg": "N47434",
-      "type": "B39M",
-      "cat": "A3",
-      "alt": 11900,
-      "gs": 338.5,
-      "track": 248.51,
-      "rate": 896,
-      "lat": 47.29093,
-      "lon": -122.86328,
-      "squawk": "6662",
-      "emergency": "none",
-      "mil": false
-    },
     {
       "hex": "a60da2",
       "flight": "N4899G",
@@ -25,11 +9,11 @@
       "type": "C172",
       "cat": "A1",
       "alt": 2500,
-      "gs": 90.8,
-      "track": 341.37,
-      "rate": -100,
-      "lat": 47.24277,
-      "lon": -122.80112,
+      "gs": 98.4,
+      "track": 153.43,
+      "rate": 395,
+      "lat": 47.328,
+      "lon": -122.87199,
       "squawk": "1200",
       "emergency": "none",
       "mil": false
