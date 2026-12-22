@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T22:30:08.8284614+00:00",
+  "updated": "2026-12-22T22:35:49.0558341+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,31 +8,15 @@
       "reg": "N7814M",
       "type": "LGEZ",
       "cat": "A1",
-      "alt": 4225,
-      "gs": 138.8,
-      "track": 126.21,
-      "rate": 128,
-      "lat": 47.95349,
-      "lon": -123.09343,
+      "alt": 4625,
+      "gs": 136.4,
+      "track": 153.43,
+      "rate": 192,
+      "lat": 47.76856,
+      "lon": -122.91332,
       "squawk": "1200",
       "emergency": "none",
       "mil": false
-    },
-    {
-      "hex": "ae26b2",
-      "flight": "C6592",
-      "reg": "6592",
-      "type": "AS65",
-      "cat": "A7",
-      "alt": 2825,
-      "gs": 80.7,
-      "track": 312.99,
-      "rate": null,
-      "lat": 47.95029,
-      "lon": -123.06761,
-      "squawk": "1200",
-      "emergency": "none",
-      "mil": true
     }
   ]
 }
