@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T21:25:53.0104786+00:00",
+  "updated": "2026-12-22T21:35:53.3805351+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,45 +8,13 @@
       "reg": "B-229C",
       "type": "B789",
       "cat": "A5",
-      "alt": 14700,
-      "gs": 161.4,
-      "track": 4.26,
-      "rate": 0,
-      "lat": 46.77653,
-      "lon": -123.45241,
+      "alt": 14525,
+      "gs": 382.7,
+      "track": 17.49,
+      "rate": -599,
+      "lat": 47.56242,
+      "lon": -123.21611,
       "squawk": "4746",
-      "emergency": "none",
-      "mil": false
-    },
-    {
-      "hex": "a1589d",
-      "flight": "SKW3411",
-      "reg": "N186SY",
-      "type": "E75L",
-      "cat": "A3",
-      "alt": 12425,
-      "gs": 301.8,
-      "track": 253.25,
-      "rate": 2432,
-      "lat": 47.31074,
-      "lon": -122.78801,
-      "squawk": "1643",
-      "emergency": "none",
-      "mil": false
-    },
-    {
-      "hex": "a5241e",
-      "flight": "N430LF",
-      "reg": "N430LF",
-      "type": "B429",
-      "cat": "A7",
-      "alt": 2700,
-      "gs": 137.3,
-      "track": 51.21,
-      "rate": 0,
-      "lat": 47.46955,
-      "lon": -122.75229,
-      "squawk": "4667",
       "emergency": "none",
       "mil": false
     }
