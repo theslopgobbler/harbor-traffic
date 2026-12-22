@@ -381,7 +381,8 @@
     "Lockheed C-130T Hercules": "2026-12-20T03:35:46.0676577+00:00",
     "Gulfstream Aerospace G650 ER": "2026-12-20T18:46:05.3954734+00:00",
     "Boeing 737NG 7BX": "2026-12-21T17:15:51.0158962+00:00",
-    "Cessna 172 Skyhawk": "2026-12-21T18:15:54.4585613+00:00"
+    "Cessna 172 Skyhawk": "2026-12-21T18:15:54.4585613+00:00",
+    "Cessna 150F": "2026-12-22T01:35:51.2005107+00:00"
   },
   "candidates": [
     {
@@ -22657,7 +22658,91 @@
       "date": "2022-05-12",
       "caption": "1987 Robinson R22 beta helicopter N2584F at Frederick Municipal Airport, Maryland, USA",
       "found": "2026-12-22T00:15:50.8731757+00:00"
+    },
+    {
+      "model": "Cessna 150F",
+      "file": "File:Cessna 150F (N6519F, cn 15063119) (5-22-2023).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_150F_(N6519F,_cn_15063119)_(5-22-2023).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Cessna_150F_%28N6519F%2C_cn_15063119%29_%285-22-2023%29.jpg/960px-Cessna_150F_%28N6519F%2C_cn_15063119%29_%285-22-2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2023-05-22",
+      "caption": "Cessna 150F at Clermont County Airport.",
+      "found": "2026-12-22T01:35:51.2005107+00:00"
+    },
+    {
+      "model": "Cessna 150F",
+      "file": "File:Cessna 150F (N7040F, cn 15063640) (4-14-2024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_150F_(N7040F,_cn_15063640)_(4-14-2024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Cessna_150F_%28N7040F%2C_cn_15063640%29_%284-14-2024%29.jpg/960px-Cessna_150F_%28N7040F%2C_cn_15063640%29_%284-14-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-04-14",
+      "caption": "Cessna 150F N7040F at 2024 Sun 'n Fun, Lakeland Linder International Airport.",
+      "found": "2026-12-22T01:35:51.2005107+00:00"
+    },
+    {
+      "model": "Cessna 150F",
+      "file": "File:Cessna 150F (N7107F, cn 15063707) (3-18-2023).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_150F_(N7107F,_cn_15063707)_(3-18-2023).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Cessna_150F_%28N7107F%2C_cn_15063707%29_%283-18-2023%29.jpg/960px-Cessna_150F_%28N7107F%2C_cn_15063707%29_%283-18-2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2023-03-18",
+      "caption": "A Cessna 150F at Flagler County Airport.",
+      "found": "2026-12-22T01:35:51.2005107+00:00"
+    },
+    {
+      "model": "Cessna 150F",
+      "file": "File:Cessna 150F 3-view line drawing.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_150F_3-view_line_drawing.png",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Cessna_150F_3-view_line_drawing.png/960px-Cessna_150F_3-view_line_drawing.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 1352,
+      "author": "Cessna Aircraft Company",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "Unknown date",
+      "caption": "A 3-view line drawing of the Cessna 150F.",
+      "found": "2026-12-22T01:35:51.2005107+00:00"
+    },
+    {
+      "model": "Cessna 150F",
+      "file": "File:Cessna 150F N8736G (4535807785).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_150F_N8736G_(4535807785).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Cessna_150F_N8736G_%284535807785%29.jpg/960px-Cessna_150F_N8736G_%284535807785%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 540,
+      "author": "Tomás Del Coro from Las Vegas, Nevada, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2009-09-20 13:16",
+      "caption": "\"2009 PR Planespotters Fly-In\" Rafael Hernandez Airport \"Ramey AF April 25, 2009 Aguadilla, Puerto Rico Photo: Tomás Del Coro",
+      "found": "2026-12-22T01:35:51.2005107+00:00"
+    },
+    {
+      "model": "Cessna 150F",
+      "file": "File:G-ATHV Cessna 150F (36966353831).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:G-ATHV_Cessna_150F_(36966353831).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/G-ATHV_Cessna_150F_%2836966353831%29.jpg/960px-G-ATHV_Cessna_150F_%2836966353831%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "James from Cheltenham, Gloucestershire",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2017-09-02 15:00",
+      "caption": "At Sywell Airport.",
+      "found": "2026-12-22T01:35:51.2005107+00:00"
     }
   ],
-  "updated": "2026-12-22T01:25:50.4046776+00:00"
+  "updated": "2026-12-22T01:35:51.2005107+00:00"
 }
