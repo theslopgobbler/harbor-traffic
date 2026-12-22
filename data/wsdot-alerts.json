@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T16:06:01.6807977+00:00",
+  "updated": "2026-12-22T16:15:46.9347088+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -1463,6 +1463,27 @@
       "updated": "2026-04-03T13:43:00.9300000+00:00"
     },
     {
+      "id": 731557,
+      "kind": "closure",
+      "category": "Trees down",
+      "priority": "Highest",
+      "headline": "Trees down on SR 121 both directions at milepost .9 near Gunstone St SW beginning at 5:01 pm on December 20, 2026 until further notice.  Road is closed.",
+      "description": "",
+      "link": null,
+      "road": "121",
+      "roadLabel": "SR 121",
+      "direction": "B",
+      "milepost": 0.9,
+      "lat": 46.895914165,
+      "lon": -122.941992617,
+      "lat2": 0,
+      "lon2": 0,
+      "county": "Thurston",
+      "start": "2026-12-21T01:01:00.0000000+00:00",
+      "end": null,
+      "updated": "2026-12-21T18:47:46.3670000+00:00"
+    },
+    {
       "id": 698910,
       "kind": "work",
       "category": "Construction",
@@ -1484,25 +1505,25 @@
       "updated": "2026-10-27T17:29:08.9430000+00:00"
     },
     {
-      "id": 731557,
-      "kind": "closure",
-      "category": "Trees down",
-      "priority": "Highest",
-      "headline": "Trees down on SR 121 both directions at milepost .9 near Gunstone St SW beginning at 5:01 pm on December 20, 2026 until further notice.  Road is closed.",
+      "id": 731807,
+      "kind": "work",
+      "category": "Maintenance",
+      "priority": "Medium",
+      "headline": "Maintenance on SR 105 both directions at milepost 20 near Panoramic Lane will be alternating traffic with flaggers, use caution beginning at 8:06 am on December 22, 2026 until further notice.",
       "description": "",
       "link": null,
-      "road": "121",
-      "roadLabel": "SR 121",
+      "road": "105",
+      "roadLabel": "SR 105",
       "direction": "B",
-      "milepost": 0.9,
-      "lat": 46.895914165,
-      "lon": -122.941992617,
+      "milepost": 20.0,
+      "lat": 46.727561115,
+      "lon": -124.048740326,
       "lat2": 0,
       "lon2": 0,
-      "county": "Thurston",
-      "start": "2026-12-21T01:01:00.0000000+00:00",
+      "county": "Pacific",
+      "start": "2026-12-22T16:06:00.0000000+00:00",
       "end": null,
-      "updated": "2026-12-21T18:47:46.3670000+00:00"
+      "updated": "2026-12-22T16:07:06.4830000+00:00"
     },
     {
       "id": 698912,
@@ -1545,6 +1566,27 @@
       "start": "2025-01-13T18:36:00.0000000+00:00",
       "end": "2026-12-31T18:36:00.0000000+00:00",
       "updated": "2025-01-13T18:39:15.4830000+00:00"
+    },
+    {
+      "id": 731808,
+      "kind": "work",
+      "category": "Construction",
+      "priority": "Medium",
+      "headline": "Construction on SR 6 both directions at milepost 31.34 near Jones Creek will be alternating traffic with flaggers, use caution beginning at 8:07 am on December 22, 2026 until further notice.",
+      "description": "",
+      "link": null,
+      "road": "006",
+      "roadLabel": "SR 6",
+      "direction": "B",
+      "milepost": 31.34,
+      "lat": 46.609346965,
+      "lon": -123.275077645,
+      "lat2": 0,
+      "lon2": 0,
+      "county": "Lewis",
+      "start": "2026-12-22T16:07:00.0000000+00:00",
+      "end": null,
+      "updated": "2026-12-22T16:07:50.9100000+00:00"
     },
     {
       "id": 584226,
