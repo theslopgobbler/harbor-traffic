@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T19:35:48.3864509+00:00",
+  "updated": "2026-12-22T19:45:49.6464043+00:00",
   "buoy": {
     "station": "46211",
     "name": "Grays Harbor buoy",
@@ -18,22 +18,22 @@
   },
   "alerts": [
     {
-      "event": "Gale Watch",
+      "event": "Small Craft Advisory",
       "area": "Coastal Waters From Cape Flattery To James Island Out 10 Nm; Coastal Waters From James Island To Point Grenville Out 10 Nm; Coastal Waters From Point Grenville To Cape Shoalwater Out 10 Nm; Coastal Waters From Cape Flattery To James Island 10 To 60 Nm; Waters From James Island To Point Grenville 10 To 60 Nm; Coastal Waters From Point Grenville To Cape Shoalwater 10 To 60 Nm",
-      "ends": "2026-12-24T02:00:00+00:00",
-      "headline": "Gale Watch issued December 22 at 4:23AM PST until December 23 at 6:00PM PST by NWS Seattle WA"
+      "ends": "2026-12-22T20:00:00+00:00",
+      "headline": "Small Craft Advisory issued December 22 at 11:36AM PST until December 22 at 12:00PM PST by NWS Seattle WA"
     },
     {
       "event": "Small Craft Advisory",
       "area": "Grays Harbor Bar",
       "ends": "2026-12-22T20:00:00+00:00",
-      "headline": "Small Craft Advisory issued December 22 at 4:23AM PST until December 22 at 12:00PM PST by NWS Seattle WA"
+      "headline": "Small Craft Advisory issued December 22 at 11:36AM PST until December 22 at 12:00PM PST by NWS Seattle WA"
     },
     {
-      "event": "Small Craft Advisory",
+      "event": "Gale Watch",
       "area": "Coastal Waters From Cape Flattery To James Island Out 10 Nm; Coastal Waters From James Island To Point Grenville Out 10 Nm; Coastal Waters From Point Grenville To Cape Shoalwater Out 10 Nm; Coastal Waters From Cape Flattery To James Island 10 To 60 Nm; Waters From James Island To Point Grenville 10 To 60 Nm; Coastal Waters From Point Grenville To Cape Shoalwater 10 To 60 Nm",
-      "ends": "2026-12-22T20:00:00+00:00",
-      "headline": "Small Craft Advisory issued December 22 at 4:23AM PST until December 22 at 12:00PM PST by NWS Seattle WA"
+      "ends": "2026-12-24T02:00:00+00:00",
+      "headline": "Gale Watch issued December 22 at 11:36AM PST until December 23 at 6:00PM PST by NWS Seattle WA"
     },
     {
       "event": "Gale Watch",
