@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-22T09:35:55.1538705+00:00",
+  "updated": "2026-12-22T09:45:50.7905923+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "8990ca",
-      "flight": "SJX031",
-      "reg": "B-58509",
-      "type": "A359",
-      "cat": "A5",
-      "alt": 13650,
-      "gs": 330.9,
-      "track": 318.8,
-      "rate": 2112,
-      "lat": 47.52736,
-      "lon": -122.76411,
-      "squawk": "3541",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
