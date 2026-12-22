@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-22T02:16:09.9440963+00:00",
+  "updated": "2026-12-22T02:25:51.0254494+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "873006",
+      "flight": "ANA117",
+      "reg": "JA926A",
+      "type": "B789",
+      "cat": "A5",
+      "alt": 11700,
+      "gs": 331.7,
+      "track": 318.91,
+      "rate": 974,
+      "lat": 47.48114,
+      "lon": -122.70412,
+      "squawk": "1603",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
