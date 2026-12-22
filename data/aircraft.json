@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-22T21:35:53.3805351+00:00",
+  "updated": "2026-12-22T21:46:06.6741805+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
-      "hex": "782440",
-      "flight": "BOE112",
-      "reg": "B-229C",
-      "type": "B789",
-      "cat": "A5",
-      "alt": 14525,
-      "gs": 382.7,
-      "track": 17.49,
-      "rate": -599,
-      "lat": 47.56242,
-      "lon": -123.21611,
-      "squawk": "4746",
+      "hex": "ac7958",
+      "flight": "N90227",
+      "reg": "N90227",
+      "type": "T206",
+      "cat": "A1",
+      "alt": 9700,
+      "gs": 117.3,
+      "track": 355.6,
+      "rate": 0,
+      "lat": 46.81517,
+      "lon": -122.88402,
+      "squawk": "4742",
       "emergency": "none",
       "mil": false
     }
