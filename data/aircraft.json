@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-22T07:06:21.5142137+00:00",
+  "updated": "2026-12-22T07:15:51.4899792+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "a7ef08",
-      "flight": "SKW4124",
-      "reg": "N610CZ",
-      "type": "E75L",
-      "cat": "A3",
-      "alt": 13425,
-      "gs": 295.2,
-      "track": 272.33,
-      "rate": 2112,
-      "lat": 47.31473,
-      "lon": -122.72285,
-      "squawk": "4624",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
