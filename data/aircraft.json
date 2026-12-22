@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T20:15:45.0441403+00:00",
+  "updated": "2026-12-22T20:25:53.9936695+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,12 +8,12 @@
       "reg": "N465AS",
       "type": "DA42",
       "cat": "A1",
-      "alt": 4900,
-      "gs": 82.9,
-      "track": 311.58,
-      "rate": 128,
-      "lat": 47.44041,
-      "lon": -122.84708,
+      "alt": 4750,
+      "gs": 124.0,
+      "track": 16.39,
+      "rate": 0,
+      "lat": 47.49376,
+      "lon": -122.85358,
       "squawk": "4660",
       "emergency": "none",
       "mil": false
