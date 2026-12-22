@@ -1,5 +1,38 @@
 {
-  "updated": "2026-12-22T17:05:54.2742906+00:00",
+  "updated": "2026-12-22T17:15:49.8389011+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "86e430",
+      "flight": "JAL68",
+      "reg": "JA863J",
+      "type": "B789",
+      "cat": "A5",
+      "alt": 9550,
+      "gs": 289.2,
+      "track": 172.85,
+      "rate": -1207,
+      "lat": 47.82138,
+      "lon": -122.75031,
+      "squawk": "1103",
+      "emergency": "none",
+      "mil": false
+    },
+    {
+      "hex": "76cdb9",
+      "flight": "SIA27",
+      "reg": "9V-SMY",
+      "type": "A359",
+      "cat": "A5",
+      "alt": 12875,
+      "gs": 309.7,
+      "track": 318.8,
+      "rate": 704,
+      "lat": 47.47902,
+      "lon": -122.70156,
+      "squawk": "3577",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
