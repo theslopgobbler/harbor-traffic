@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T22:35:49.0558341+00:00",
+  "updated": "2026-12-22T22:45:50.7761145+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,13 +8,29 @@
       "reg": "N7814M",
       "type": "LGEZ",
       "cat": "A1",
-      "alt": 4625,
-      "gs": 136.4,
-      "track": 153.43,
-      "rate": 192,
-      "lat": 47.76856,
-      "lon": -122.91332,
+      "alt": 3100,
+      "gs": 136.1,
+      "track": 280.15,
+      "rate": 64,
+      "lat": 47.6982,
+      "lon": -122.80147,
       "squawk": "1200",
+      "emergency": "none",
+      "mil": false
+    },
+    {
+      "hex": "a06f83",
+      "flight": "UPS2990",
+      "reg": "N127UP",
+      "type": "A306",
+      "cat": "A5",
+      "alt": 14800,
+      "gs": 330.6,
+      "track": 42.43,
+      "rate": -1664,
+      "lat": 47.0739,
+      "lon": -122.77187,
+      "squawk": "2463",
       "emergency": "none",
       "mil": false
     }
