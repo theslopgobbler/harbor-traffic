@@ -84,7 +84,7 @@
     "Airbus Helicopters EC130 T2 (H130)": "2026-12-21T19:15:49.7350877+00:00",
     "Beech C-12R+ Huron": "2026-12-21T19:45:50.0347874+00:00",
     "Pilatus PC-12 45": "2026-12-21T23:15:53.8157218+00:00",
-    "Robinson R22 Alpha": "2026-10-23T00:07:07.1946147+00:00",
+    "Robinson R22 Alpha": "2026-12-22T00:15:50.8731757+00:00",
     "Airbus A320 232": "2026-10-23T04:49:18.9773699+00:00",
     "Bombardier Learjet 45 XR": "2026-10-23T05:51:26.9786602+00:00",
     "Cessna Citation CJ2": "2026-10-23T15:04:37.8003666+00:00",
@@ -22601,7 +22601,63 @@
       "date": "2012-10-05 17:19",
       "caption": "Youngone Pilatus PC-12/45 S2-AED Landing at Hazrat Shahjalal International Airport, Dhaka - VGHS / DAC",
       "found": "2026-12-21T23:15:53.8157218+00:00"
+    },
+    {
+      "model": "Robinson R22 Alpha",
+      "file": "File:Flight.rob.arp.750pix.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Flight.rob.arp.750pix.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/03/Flight.rob.arp.750pix.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 960,
+      "h": 686,
+      "author": "Adrian Pingstone",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "2003-08",
+      "caption": "Vuelo mecánico: helicóptero Robinson R22 Beta.",
+      "found": "2026-12-22T00:15:50.8731757+00:00"
+    },
+    {
+      "model": "Robinson R22 Alpha",
+      "file": "File:IRoQ-Sunday-090 (4855901001).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:IRoQ-Sunday-090_(4855901001).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/IRoQ-Sunday-090_%284855901001%29.jpg/960px-IRoQ-Sunday-090_%284855901001%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 638,
+      "author": "Tom Reynolds from Melbourne, Australia",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2010-08-01 12:38",
+      "caption": "The International Rally of Queensland. Sunday competition images + podium.",
+      "found": "2026-12-22T00:15:50.8731757+00:00"
+    },
+    {
+      "model": "Robinson R22 Alpha",
+      "file": "File:Robinson R22 beta N2584F FDK MD1.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Robinson_R22_beta_N2584F_FDK_MD1.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Robinson_R22_beta_N2584F_FDK_MD1.jpg/960px-Robinson_R22_beta_N2584F_FDK_MD1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 430,
+      "author": "Acroterion",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2021-11-05",
+      "caption": "1987 Robinson R22 beta helicopter N2584F at Frederick Municipal Airport, Maryland, USA",
+      "found": "2026-12-22T00:15:50.8731757+00:00"
+    },
+    {
+      "model": "Robinson R22 Alpha",
+      "file": "File:Robinson R22 beta N2584F FDK MD2.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Robinson_R22_beta_N2584F_FDK_MD2.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Robinson_R22_beta_N2584F_FDK_MD2.jpg/960px-Robinson_R22_beta_N2584F_FDK_MD2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 563,
+      "author": "Acroterion",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2022-05-12",
+      "caption": "1987 Robinson R22 beta helicopter N2584F at Frederick Municipal Airport, Maryland, USA",
+      "found": "2026-12-22T00:15:50.8731757+00:00"
     }
   ],
-  "updated": "2026-12-22T00:05:54.2290422+00:00"
+  "updated": "2026-12-22T00:15:50.8731757+00:00"
 }
