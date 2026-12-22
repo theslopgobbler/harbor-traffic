@@ -85,7 +85,7 @@
     "Beech C-12R+ Huron": "2026-12-21T19:45:50.0347874+00:00",
     "Pilatus PC-12 45": "2026-12-21T23:15:53.8157218+00:00",
     "Robinson R22 Alpha": "2026-12-22T00:15:50.8731757+00:00",
-    "Airbus A320 232": "2026-10-23T04:49:18.9773699+00:00",
+    "Airbus A320 232": "2026-12-22T04:55:45.7148264+00:00",
     "Bombardier Learjet 45 XR": "2026-10-23T05:51:26.9786602+00:00",
     "Cessna Citation CJ2": "2026-10-23T15:04:37.8003666+00:00",
     "Cessna 208": "2026-10-23T15:39:30.542367+00:00",
@@ -22742,7 +22742,35 @@
       "date": "2017-09-02 15:00",
       "caption": "At Sywell Airport.",
       "found": "2026-12-22T01:35:51.2005107+00:00"
+    },
+    {
+      "model": "Airbus A320 232",
+      "file": "File:G-EUUC AIRCRAFT Airbus A320-232.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:G-EUUC_AIRCRAFT_Airbus_A320-232.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/G-EUUC_AIRCRAFT_Airbus_A320-232.jpg/960px-G-EUUC_AIRCRAFT_Airbus_A320-232.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 540,
+      "author": "Sg1959",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "01.12.2025",
+      "caption": "Frankfurt Flughafen Zeppelinheim G-EUUC AIRCRAFT Airbus A320-232 AIRLINE British Airways OPERATOR British Airways TYPE CODE A320 01.12.2025",
+      "found": "2026-12-22T04:55:45.7148264+00:00"
+    },
+    {
+      "model": "Airbus A320 232",
+      "file": "File:Israir - Airbus A320-232 - Tel Aviv Ben Gurion - 4X-ABG-1263.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Israir_-_Airbus_A320-232_-_Tel_Aviv_Ben_Gurion_-_4X-ABG-1263.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Israir_-_Airbus_A320-232_-_Tel_Aviv_Ben_Gurion_-_4X-ABG-1263.jpg/960px-Israir_-_Airbus_A320-232_-_Tel_Aviv_Ben_Gurion_-_4X-ABG-1263.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 441,
+      "author": "Raimond Spekking",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2011-08-16",
+      "caption": "Airplane of Israir - Airbus A320-232 - Airport Tel Aviv Ben Gurion - Registration: 4X-ABG",
+      "found": "2026-12-22T04:55:45.7148264+00:00"
     }
   ],
-  "updated": "2026-12-22T04:45:49.6187732+00:00"
+  "updated": "2026-12-22T04:55:45.7148264+00:00"
 }

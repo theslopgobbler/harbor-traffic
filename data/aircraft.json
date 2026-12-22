@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-22T04:45:49.6187732+00:00",
+  "updated": "2026-12-22T04:55:45.7148264+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "ae26b2",
+      "flight": "C6592",
+      "reg": "6592",
+      "type": "AS65",
+      "cat": "A7",
+      "alt": 2925,
+      "gs": 68.9,
+      "track": 244.18,
+      "rate": null,
+      "lat": 47.95113,
+      "lon": -123.0866,
+      "squawk": "1277",
+      "emergency": "none",
+      "mil": true
+    }
+  ]
 }
