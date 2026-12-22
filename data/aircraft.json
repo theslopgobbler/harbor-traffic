@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-22T23:45:49.9539819+00:00",
+  "updated": "2026-12-22T23:55:52.5456269+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
-      "hex": "a662b5",
-      "flight": "N510PA",
-      "reg": "N510PA",
-      "type": "H500",
-      "cat": "A7",
-      "alt": 1300,
-      "gs": 129.5,
-      "track": 15.22,
-      "rate": null,
-      "lat": 46.79315,
-      "lon": -123.4608,
-      "squawk": "1200",
+      "hex": "a5ac3f",
+      "flight": "GFY4654",
+      "reg": "N465AS",
+      "type": "DA42",
+      "cat": "A1",
+      "alt": 5300,
+      "gs": 111.6,
+      "track": 239.3,
+      "rate": -64,
+      "lat": 47.26598,
+      "lon": -122.76313,
+      "squawk": "4655",
       "emergency": "none",
       "mil": false
     }
