@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T23:55:46.2872457+00:00",
+  "updated": "2026-12-22T00:05:54.2290422+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -1697,6 +1697,27 @@
       "start": "2025-01-13T18:36:00.0000000+00:00",
       "end": "2026-12-31T18:36:00.0000000+00:00",
       "updated": "2025-01-13T18:39:15.4830000+00:00"
+    },
+    {
+      "id": 731743,
+      "kind": "collision",
+      "category": "Collision",
+      "priority": "Highest",
+      "headline": "Collision on I-5 southbound at milepost 97.7 near 113th Ave SW beginning at 2:30 pm on December 21, 2026 until further notice. The right lane is blocked.",
+      "description": "",
+      "link": null,
+      "road": "005",
+      "roadLabel": "I-5",
+      "direction": "S",
+      "milepost": 97.7,
+      "lat": 46.930405603,
+      "lon": -122.944182167,
+      "lat2": 0,
+      "lon2": 0,
+      "county": "Thurston",
+      "start": "2026-12-21T22:30:00.0000000+00:00",
+      "end": null,
+      "updated": "2026-12-21T23:58:52.7330000+00:00"
     },
     {
       "id": 584226,
