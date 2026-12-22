@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T05:25:46.6271011+00:00",
+  "updated": "2026-12-22T05:35:50.3284759+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,14 +8,14 @@
       "reg": "6592",
       "type": "AS65",
       "cat": "A7",
-      "alt": 2750,
-      "gs": 2.9,
-      "track": 315.0,
+      "alt": 2850,
+      "gs": 54.2,
+      "track": 337.22,
       "rate": null,
-      "lat": 47.95002,
-      "lon": -123.0704,
-      "squawk": "1277",
-      "emergency": "none",
+      "lat": 47.95071,
+      "lon": -123.06371,
+      "squawk": null,
+      "emergency": null,
       "mil": true
     }
   ]
