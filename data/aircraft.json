@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T21:55:49.6495504+00:00",
+  "updated": "2026-12-22T22:05:58.1908313+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,13 +8,29 @@
       "reg": "N90227",
       "type": "T206",
       "cat": "A1",
-      "alt": 9700,
-      "gs": 134.6,
-      "track": 5.54,
-      "rate": 0,
-      "lat": 47.14694,
-      "lon": -122.87792,
+      "alt": 7875,
+      "gs": 150.7,
+      "track": 5.71,
+      "rate": -448,
+      "lat": 47.52997,
+      "lon": -122.82392,
       "squawk": "4742",
+      "emergency": "none",
+      "mil": false
+    },
+    {
+      "hex": "a21e83",
+      "flight": "N2358",
+      "reg": "N2358",
+      "type": "DA62",
+      "cat": "A1",
+      "alt": 5700,
+      "gs": 149.9,
+      "track": 335.14,
+      "rate": -64,
+      "lat": 47.84642,
+      "lon": -122.74063,
+      "squawk": "4750",
       "emergency": "none",
       "mil": false
     }
