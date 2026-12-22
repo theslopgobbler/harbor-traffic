@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-22T20:25:53.9936695+00:00",
+  "updated": "2026-12-22T20:35:53.4365895+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "a5ac3f",
-      "flight": "GFY4654",
-      "reg": "N465AS",
-      "type": "DA42",
-      "cat": "A1",
-      "alt": 4750,
-      "gs": 124.0,
-      "track": 16.39,
-      "rate": 0,
-      "lat": 47.49376,
-      "lon": -122.85358,
-      "squawk": "4660",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
