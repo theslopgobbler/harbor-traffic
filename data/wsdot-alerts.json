@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T07:25:48.2863026+00:00",
+  "updated": "2026-12-22T07:35:49.2339060+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -1503,6 +1503,27 @@
       "start": "2026-05-20T20:40:00.0000000+00:00",
       "end": "2026-12-31T21:40:00.0000000+00:00",
       "updated": "2026-10-27T17:29:08.9430000+00:00"
+    },
+    {
+      "id": 731776,
+      "kind": "collision",
+      "category": "Collision",
+      "priority": "Highest",
+      "headline": "Collision on US 12 both directions at milepost 10 near SR 107 beginning at 11:25 pm on December 21, 2026 until further notice. The roadway is closed.",
+      "description": "",
+      "link": null,
+      "road": "012",
+      "roadLabel": "US 12",
+      "direction": "B",
+      "milepost": 10.0,
+      "lat": 46.97316175,
+      "lon": -123.609480717,
+      "lat2": 0,
+      "lon2": 0,
+      "county": "Grays Harbor",
+      "start": "2026-12-22T07:25:00.0000000+00:00",
+      "end": null,
+      "updated": "2026-12-22T07:26:04.0530000+00:00"
     },
     {
       "id": 698912,
