@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T15:35:49.5155408+00:00",
+  "updated": "2026-12-22T15:45:52.3410019+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -1463,27 +1463,6 @@
       "updated": "2026-04-03T13:43:00.9300000+00:00"
     },
     {
-      "id": 731557,
-      "kind": "closure",
-      "category": "Trees down",
-      "priority": "Highest",
-      "headline": "Trees down on SR 121 both directions at milepost .9 near Gunstone St SW beginning at 5:01 pm on December 20, 2026 until further notice.  Road is closed.",
-      "description": "",
-      "link": null,
-      "road": "121",
-      "roadLabel": "SR 121",
-      "direction": "B",
-      "milepost": 0.9,
-      "lat": 46.895914165,
-      "lon": -122.941992617,
-      "lat2": 0,
-      "lon2": 0,
-      "county": "Thurston",
-      "start": "2026-12-21T01:01:00.0000000+00:00",
-      "end": null,
-      "updated": "2026-12-21T18:47:46.3670000+00:00"
-    },
-    {
       "id": 698910,
       "kind": "work",
       "category": "Construction",
@@ -1503,6 +1482,27 @@
       "start": "2026-05-20T20:40:00.0000000+00:00",
       "end": "2026-12-31T21:40:00.0000000+00:00",
       "updated": "2026-10-27T17:29:08.9430000+00:00"
+    },
+    {
+      "id": 731557,
+      "kind": "closure",
+      "category": "Trees down",
+      "priority": "Highest",
+      "headline": "Trees down on SR 121 both directions at milepost .9 near Gunstone St SW beginning at 5:01 pm on December 20, 2026 until further notice.  Road is closed.",
+      "description": "",
+      "link": null,
+      "road": "121",
+      "roadLabel": "SR 121",
+      "direction": "B",
+      "milepost": 0.9,
+      "lat": 46.895914165,
+      "lon": -122.941992617,
+      "lat2": 0,
+      "lon2": 0,
+      "county": "Thurston",
+      "start": "2026-12-21T01:01:00.0000000+00:00",
+      "end": null,
+      "updated": "2026-12-21T18:47:46.3670000+00:00"
     },
     {
       "id": 698912,
