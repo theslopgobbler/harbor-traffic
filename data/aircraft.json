@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-22T06:16:06.2579848+00:00",
+  "updated": "2026-12-22T06:25:47.3012420+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "a092de",
-      "flight": "FFL640",
-      "reg": null,
-      "type": null,
-      "cat": "A1",
-      "alt": 4125,
-      "gs": 241.6,
-      "track": 19.33,
-      "rate": -1216,
-      "lat": 47.03636,
-      "lon": -122.83848,
-      "squawk": "4662",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
