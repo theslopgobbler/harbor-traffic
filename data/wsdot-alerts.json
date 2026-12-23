@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T01:25:50.0133136+00:00",
+  "updated": "2026-12-23T01:35:48.2845577+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -1503,6 +1503,27 @@
       "start": "2026-12-22T16:06:00.0000000+00:00",
       "end": null,
       "updated": "2026-12-22T16:07:06.4830000+00:00"
+    },
+    {
+      "id": 731857,
+      "kind": "closure",
+      "category": "Simpson Ave Bridge",
+      "priority": "Highest",
+      "headline": "Simpson Ave Bridge is closed to vehicle traffic at 5:27 PM Tuesday, December 22. A boat traffic opening is in progress. Travelers can expect delays for up to 15 minutes on US 101 both directions at 88.20 Milepost.",
+      "description": "",
+      "link": null,
+      "road": "101COABERDN",
+      "roadLabel": "US 101",
+      "direction": "S",
+      "milepost": 87.6,
+      "lat": 46.979476391,
+      "lon": -123.887390145,
+      "lat2": 0,
+      "lon2": 0,
+      "county": null,
+      "start": "2026-12-23T01:27:59.7000000+00:00",
+      "end": "2026-12-23T01:42:59.7000000+00:00",
+      "updated": "2026-12-23T01:28:00.4670000+00:00"
     },
     {
       "id": 698912,
