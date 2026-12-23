@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T23:55:52.5456269+00:00",
+  "updated": "2026-12-23T00:05:51.8958062+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,13 +8,29 @@
       "reg": "N465AS",
       "type": "DA42",
       "cat": "A1",
-      "alt": 5300,
-      "gs": 111.6,
-      "track": 239.3,
-      "rate": -64,
-      "lat": 47.26598,
-      "lon": -122.76313,
+      "alt": 5125,
+      "gs": 121.2,
+      "track": 221.32,
+      "rate": -128,
+      "lat": 47.42844,
+      "lon": -123.00349,
       "squawk": "4655",
+      "emergency": "none",
+      "mil": false
+    },
+    {
+      "hex": "a06bb6",
+      "flight": "N126TS",
+      "reg": "N126TS",
+      "type": "PC12",
+      "cat": "A1",
+      "alt": 11675,
+      "gs": 245.4,
+      "track": 31.16,
+      "rate": 0,
+      "lat": 46.99644,
+      "lon": -122.86601,
+      "squawk": "4641",
       "emergency": "none",
       "mil": false
     }
