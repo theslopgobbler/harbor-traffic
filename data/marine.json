@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T17:55:52.5580593+00:00",
+  "updated": "2026-12-23T18:05:53.4652547+00:00",
   "buoy": {
     "station": "46211",
     "name": "Grays Harbor buoy",
@@ -8,56 +8,5 @@
     "periodS": 7.0,
     "dirDeg": 209.0,
     "waterF": 51.8
-  },
-  "bar": {
-    "issued": "2026-12-23T17:50:00+00:00",
-    "text": "...SMALL CRAFT ADVISORY IN EFFECT THROUGH THURSDAY AFTERNOON... Combined seas building to 15 ft Wednesday afternoon, then increasing to 20 ft Wednesday night with breakers. Bar conditions rough to severe. Maximum ebb currents will occur around 330 AM Wednesday, 345 PM Wednesday, and 415 AM Thursday. The afternoon ebb will be very strong.",
-    "conditions": "rough to severe",
-    "seas": "building to 15 ft Wednesday afternoon, then increasing to 20 ft Wednesday night with breakers",
-    "ebb": "The afternoon ebb will be very strong"
-  },
-  "alerts": [
-    {
-      "event": "Storm Warning",
-      "area": "Coastal Waters From Cape Flattery To James Island Out 10 Nm; Coastal Waters From James Island To Point Grenville Out 10 Nm; Coastal Waters From Point Grenville To Cape Shoalwater Out 10 Nm; Coastal Waters From Cape Flattery To James Island 10 To 60 Nm; Waters From James Island To Point Grenville 10 To 60 Nm; Coastal Waters From Point Grenville To Cape Shoalwater 10 To 60 Nm",
-      "ends": "2026-12-24T10:00:00+00:00",
-      "headline": "Storm Warning issued December 23 at 9:47AM PST until December 24 at 2:00AM PST by NWS Seattle WA"
-    },
-    {
-      "event": "Small Craft Advisory",
-      "area": "Grays Harbor Bar",
-      "ends": "2026-12-25T00:00:00+00:00",
-      "headline": "Small Craft Advisory issued December 23 at 9:47AM PST until December 24 at 4:00PM PST by NWS Seattle WA"
-    },
-    {
-      "event": "Small Craft Advisory",
-      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Coastal waters from Cape Falcon to Cape Foulweather OR out 10 nm; Coastal waters from Cape Foulweather to Florence OR out 10 nm",
-      "ends": "2026-12-23T20:00:00+00:00",
-      "headline": "Small Craft Advisory issued December 23 at 12:42AM PST until December 23 at 12:00PM PST by NWS Portland OR"
-    },
-    {
-      "event": "Storm Warning",
-      "area": "Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm; Waters from Cape Falcon to Cape Foulweather OR from 10 to 60 nm; Waters from Cape Foulweather to Florence OR from 10 to 60 nm",
-      "ends": "2026-12-24T18:00:00+00:00",
-      "headline": "Storm Warning issued December 23 at 12:42AM PST until December 24 at 10:00AM PST by NWS Portland OR"
-    },
-    {
-      "event": "Storm Warning",
-      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Coastal waters from Cape Falcon to Cape Foulweather OR out 10 nm; Coastal waters from Cape Foulweather to Florence OR out 10 nm",
-      "ends": "2026-12-24T18:00:00+00:00",
-      "headline": "Storm Warning issued December 23 at 12:42AM PST until December 24 at 10:00AM PST by NWS Portland OR"
-    },
-    {
-      "event": "Gale Warning",
-      "area": "Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm; Waters from Cape Falcon to Cape Foulweather OR from 10 to 60 nm; Waters from Cape Foulweather to Florence OR from 10 to 60 nm",
-      "ends": "2026-12-24T00:00:00+00:00",
-      "headline": "Gale Warning issued December 23 at 12:42AM PST until December 23 at 4:00PM PST by NWS Portland OR"
-    },
-    {
-      "event": "Gale Warning",
-      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Coastal waters from Cape Falcon to Cape Foulweather OR out 10 nm; Coastal waters from Cape Foulweather to Florence OR out 10 nm",
-      "ends": "2026-12-24T03:00:00+00:00",
-      "headline": "Gale Warning issued December 23 at 12:42AM PST until December 23 at 7:00PM PST by NWS Portland OR"
-    }
-  ]
+  }
 }
