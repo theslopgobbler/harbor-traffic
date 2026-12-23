@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T06:25:52.5638703+00:00",
+  "updated": "2026-12-23T06:35:54.9446836+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -1482,6 +1482,27 @@
       "start": "2026-05-20T20:40:00.0000000+00:00",
       "end": "2026-12-31T21:40:00.0000000+00:00",
       "updated": "2026-10-27T17:29:08.9430000+00:00"
+    },
+    {
+      "id": 731866,
+      "kind": "work",
+      "category": "Road work",
+      "priority": "High",
+      "headline": "Road work on US 12 both directions at milepost 38.84 near Grays Harbor/Thurston County Line beginning at 10:23 pm on December 22, 2026 until about 6:00 am on December 23, 2026.",
+      "description": "",
+      "link": null,
+      "road": "012",
+      "roadLabel": "US 12",
+      "direction": "B",
+      "milepost": 38.84,
+      "lat": 46.827019721,
+      "lon": -123.160508667,
+      "lat2": 0,
+      "lon2": 0,
+      "county": "Thurston",
+      "start": "2026-12-23T06:23:00.0000000+00:00",
+      "end": "2026-12-23T14:00:00.0000000+00:00",
+      "updated": "2026-12-23T06:27:38.3900000+00:00"
     },
     {
       "id": 698912,
