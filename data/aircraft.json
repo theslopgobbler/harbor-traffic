@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-23T10:45:47.5886133+00:00",
+  "updated": "2026-12-23T10:55:50.4722526+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "a1c4b2",
-      "flight": "N213AL",
-      "reg": "N213AL",
-      "type": "PC12",
-      "cat": "A1",
-      "alt": 10725,
-      "gs": 252.5,
-      "track": 144.67,
-      "rate": 0,
-      "lat": 46.62117,
-      "lon": -123.47695,
-      "squawk": "4715",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
