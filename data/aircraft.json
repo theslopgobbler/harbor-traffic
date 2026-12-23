@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-23T05:35:49.6537923+00:00",
+  "updated": "2026-12-23T05:45:49.1472692+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "a21ed4",
+      "flight": "ASA208",
+      "reg": "N236AK",
+      "type": "B739",
+      "cat": "A3",
+      "alt": 12950,
+      "gs": 352.2,
+      "track": 318.8,
+      "rate": 2176,
+      "lat": 47.48612,
+      "lon": -122.71042,
+      "squawk": "6602",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
