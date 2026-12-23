@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-23T02:15:49.8777469+00:00",
+  "updated": "2026-12-23T02:25:50.6443382+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "a6bfa6",
+      "flight": "DAL419",
+      "reg": "N534DT",
+      "type": "A21N",
+      "cat": "A3",
+      "alt": 10650,
+      "gs": 348.9,
+      "track": 247.77,
+      "rate": 960,
+      "lat": 47.30049,
+      "lon": -122.8277,
+      "squawk": "3507",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
