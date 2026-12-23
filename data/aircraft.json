@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-23T04:36:00.7752535+00:00",
+  "updated": "2026-12-23T04:45:49.7385128+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "c01e10",
+      "flight": "JZA806",
+      "reg": "C-FLJZ",
+      "type": "CRJ7",
+      "cat": "A3",
+      "alt": 9675,
+      "gs": 301.0,
+      "track": 131.63,
+      "rate": 0,
+      "lat": 47.8352,
+      "lon": -122.72642,
+      "squawk": "7057",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
