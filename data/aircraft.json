@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-24T06:05:52.7142174+00:00",
+  "updated": "2026-12-24T06:15:52.0151869+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "a39d9b",
-      "flight": "DAL928",
-      "reg": "N332DU",
-      "type": "BCS3",
-      "cat": "A3",
-      "alt": 10375,
-      "gs": 265.7,
-      "track": 154.11,
-      "rate": -1500,
-      "lat": 47.86958,
-      "lon": -122.7363,
-      "squawk": "5764",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
