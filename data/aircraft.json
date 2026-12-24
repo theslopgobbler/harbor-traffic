@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-24T23:06:06.1011024+00:00",
+  "updated": "2026-12-24T23:15:44.9901451+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "ac5aba",
+      "flight": "N8953T",
+      "reg": "N8953T",
+      "type": "C172",
+      "cat": "A1",
+      "alt": 3375,
+      "gs": 107.6,
+      "track": 5.87,
+      "rate": -64,
+      "lat": 47.11147,
+      "lon": -122.92096,
+      "squawk": "1200",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
