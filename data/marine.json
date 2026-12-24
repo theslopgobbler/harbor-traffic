@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-24T05:05:58.3198029+00:00",
+  "updated": "2026-12-24T05:15:49.9065321+00:00",
   "buoy": {
     "station": "46211",
     "name": "Grays Harbor buoy",
-    "time": "2026-12-24T03:26:00.0000000+00:00",
-    "waveFt": 17.4,
-    "periodS": 13.0,
-    "dirDeg": 268.0,
-    "waterF": 52.2
+    "time": "2026-12-24T04:56:00.0000000+00:00",
+    "waveFt": 21.3,
+    "periodS": 11.0,
+    "dirDeg": 236.0,
+    "waterF": 52.3
   },
   "bar": {
     "issued": "2026-12-24T03:34:00+00:00",
@@ -36,18 +36,6 @@
       "headline": "Small Craft Advisory issued December 23 at 7:29PM PST until December 25 at 2:00AM PST by NWS Seattle WA"
     },
     {
-      "event": "Hazardous Seas Warning",
-      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm",
-      "ends": "2026-12-25T14:00:00+00:00",
-      "headline": "Hazardous Seas Warning issued December 23 at 2:03PM PST until December 25 at 6:00AM PST by NWS Portland OR"
-    },
-    {
-      "event": "Hazardous Seas Warning",
-      "area": "Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm",
-      "ends": "2026-12-25T14:00:00+00:00",
-      "headline": "Hazardous Seas Warning issued December 23 at 2:03PM PST until December 25 at 6:00AM PST by NWS Portland OR"
-    },
-    {
       "event": "Storm Warning",
       "area": "Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm",
       "ends": "2026-12-24T14:00:00+00:00",
@@ -58,6 +46,18 @@
       "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm",
       "ends": "2026-12-24T14:00:00+00:00",
       "headline": "Storm Warning issued December 23 at 2:03PM PST until December 24 at 6:00AM PST by NWS Portland OR"
+    },
+    {
+      "event": "Hazardous Seas Warning",
+      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm",
+      "ends": "2026-12-25T14:00:00+00:00",
+      "headline": "Hazardous Seas Warning issued December 23 at 2:03PM PST until December 25 at 6:00AM PST by NWS Portland OR"
+    },
+    {
+      "event": "Hazardous Seas Warning",
+      "area": "Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm",
+      "ends": "2026-12-25T14:00:00+00:00",
+      "headline": "Hazardous Seas Warning issued December 23 at 2:03PM PST until December 25 at 6:00AM PST by NWS Portland OR"
     }
   ]
 }
