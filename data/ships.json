@@ -1,20 +1,5 @@
 {
-  "updated": "2026-12-24T07:55:50.4249301+00:00",
+  "updated": "2026-12-24T08:05:52.5975867+00:00",
   "source": "AIS via aisstream.io",
-  "ships": [
-    {
-      "mmsi": 367648240,
-      "type": 30,
-      "callsign": "WDH7448",
-      "lengthM": 14,
-      "beamM": 8,
-      "name": "REDEEMER",
-      "lat": 46.30391,
-      "lon": -124.04086,
-      "sog": 0,
-      "cog": 198.2,
-      "classB": true,
-      "seen": "2026-12-23T07:55:51.5873936+00:00"
-    }
-  ]
+  "ships": []
 }
