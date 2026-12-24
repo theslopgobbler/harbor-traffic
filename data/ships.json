@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T05:45:47.4966711+00:00",
+  "updated": "2026-12-24T05:55:49.0462467+00:00",
   "source": "AIS via aisstream.io",
   "ships": [
     {
@@ -18,6 +18,24 @@
       "seen": "2026-12-23T07:35:52.5070267+00:00"
     },
     {
+      "mmsi": 368486640,
+      "type": 52,
+      "dest": "US^0ZFE>0ZFE",
+      "callsign": "WDR3136",
+      "imo": 7316460,
+      "lengthM": 25,
+      "beamM": 5,
+      "name": "OCEAN JOY",
+      "lat": 46.20035,
+      "lon": -123.76125,
+      "sog": 0.1,
+      "cog": 295.3,
+      "heading": 333,
+      "status": 0,
+      "classB": false,
+      "seen": "2026-12-23T06:55:49.6242295+00:00"
+    },
+    {
       "mmsi": 367648240,
       "type": 30,
       "callsign": "WDH7448",
@@ -30,19 +48,6 @@
       "cog": 198.2,
       "classB": true,
       "seen": "2026-12-23T07:55:51.5873936+00:00"
-    },
-    {
-      "mmsi": 367182290,
-      "type": 37,
-      "lengthM": 7,
-      "beamM": 4,
-      "name": "LONG SHOT",
-      "lat": 46.30517,
-      "lon": -124.04028,
-      "sog": 0,
-      "cog": 329.5,
-      "classB": true,
-      "seen": "2026-12-23T07:35:52.5070267+00:00"
     },
     {
       "mmsi": 308808000,
@@ -72,40 +77,17 @@
       "seen": "2026-12-23T07:45:51.3571713+00:00"
     },
     {
-      "mmsi": 241211000,
-      "name": "FIGALIA PRUDENCE",
-      "lat": 46.25313,
-      "lon": -124.07842,
-      "sog": 7,
-      "cog": 250.6,
-      "heading": 251,
-      "status": 0,
-      "classB": false,
-      "seen": "2026-12-23T05:45:49.1472692+00:00",
-      "type": 70,
-      "callsign": "SVBN2",
-      "imo": 9588316,
-      "lengthM": 229,
-      "beamM": 32,
-      "draughtM": 7.0
-    },
-    {
-      "mmsi": 368486640,
-      "type": 52,
-      "dest": "US^0ZFE>0ZFE",
-      "callsign": "WDR3136",
-      "imo": 7316460,
-      "lengthM": 25,
-      "beamM": 5,
-      "name": "OCEAN JOY",
-      "lat": 46.20035,
-      "lon": -123.76125,
-      "sog": 0.1,
-      "cog": 295.3,
-      "heading": 333,
-      "status": 0,
-      "classB": false,
-      "seen": "2026-12-23T06:55:49.6242295+00:00"
+      "mmsi": 367182290,
+      "type": 37,
+      "lengthM": 7,
+      "beamM": 4,
+      "name": "LONG SHOT",
+      "lat": 46.30517,
+      "lon": -124.04028,
+      "sog": 0,
+      "cog": 329.5,
+      "classB": true,
+      "seen": "2026-12-23T07:35:52.5070267+00:00"
     }
   ]
 }
