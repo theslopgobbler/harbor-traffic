@@ -1,22 +1,7 @@
 {
-  "updated": "2026-12-24T07:35:56.6748040+00:00",
+  "updated": "2026-12-24T07:45:57.1841725+00:00",
   "source": "AIS via aisstream.io",
   "ships": [
-    {
-      "mmsi": 366999934,
-      "type": 51,
-      "lengthM": 15,
-      "beamM": 4,
-      "draughtM": 1.0,
-      "name": "47241",
-      "lat": 46.28128,
-      "lon": -124.04681,
-      "sog": 0,
-      "cog": 90,
-      "status": 5,
-      "classB": false,
-      "seen": "2026-12-23T07:45:51.3571713+00:00"
-    },
     {
       "mmsi": 367648240,
       "type": 30,
