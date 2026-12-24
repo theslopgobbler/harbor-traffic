@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-24T20:53:59.4318526+00:00",
+  "updated": "2026-12-24T20:55:46.7045757+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "a9b70e",
-      "flight": "TDY514",
-      "reg": "N725KP",
-      "type": "PC12",
-      "cat": "A1",
-      "alt": 4225,
-      "gs": 196.2,
-      "track": 336.57,
-      "rate": -64,
-      "lat": 47.86304,
-      "lon": -122.73431,
-      "squawk": "4646",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
