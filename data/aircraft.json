@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T20:35:52.7066782+00:00",
+  "updated": "2026-12-24T20:45:44.9256468+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,12 +8,12 @@
       "reg": "N8518W",
       "type": "R22",
       "cat": "A7",
-      "alt": 400,
-      "gs": 58.6,
-      "track": 36.67,
+      "alt": 0,
+      "gs": 1.9,
+      "track": 329.04,
       "rate": null,
-      "lat": 46.96329,
-      "lon": -122.89426,
+      "lat": 46.96725,
+      "lon": -122.89687,
       "squawk": "1200",
       "emergency": "none",
       "mil": false
