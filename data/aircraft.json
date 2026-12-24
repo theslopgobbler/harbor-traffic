@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T22:45:51.4362727+00:00",
+  "updated": "2026-12-24T22:56:04.3273950+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,12 +8,12 @@
       "reg": "N6032S",
       "type": "BE60",
       "cat": "A1",
-      "alt": 8200,
-      "gs": 191.0,
-      "track": 0.3,
-      "rate": -2402,
-      "lat": 47.3074,
-      "lon": -122.83875,
+      "alt": 6500,
+      "gs": 188.4,
+      "track": 3.65,
+      "rate": -119,
+      "lat": 47.81897,
+      "lon": -122.82905,
       "squawk": "7317",
       "emergency": "none",
       "mil": false
