@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T06:45:51.6443206+00:00",
+  "updated": "2026-12-24T06:55:45.0566707+00:00",
   "source": "AIS via aisstream.io",
   "ships": [
     {
@@ -15,6 +15,33 @@
       "cog": 123.1,
       "status": 5,
       "classB": false,
+      "seen": "2026-12-23T07:35:52.5070267+00:00"
+    },
+    {
+      "mmsi": 367648240,
+      "type": 30,
+      "callsign": "WDH7448",
+      "lengthM": 14,
+      "beamM": 8,
+      "name": "REDEEMER",
+      "lat": 46.30391,
+      "lon": -124.04086,
+      "sog": 0,
+      "cog": 198.2,
+      "classB": true,
+      "seen": "2026-12-23T07:55:51.5873936+00:00"
+    },
+    {
+      "mmsi": 367182290,
+      "type": 37,
+      "lengthM": 7,
+      "beamM": 4,
+      "name": "LONG SHOT",
+      "lat": 46.30517,
+      "lon": -124.04028,
+      "sog": 0,
+      "cog": 329.5,
+      "classB": true,
       "seen": "2026-12-23T07:35:52.5070267+00:00"
     },
     {
@@ -34,33 +61,6 @@
       "status": 0,
       "classB": false,
       "seen": "2026-12-23T06:55:49.6242295+00:00"
-    },
-    {
-      "mmsi": 367182290,
-      "type": 37,
-      "lengthM": 7,
-      "beamM": 4,
-      "name": "LONG SHOT",
-      "lat": 46.30517,
-      "lon": -124.04028,
-      "sog": 0,
-      "cog": 329.5,
-      "classB": true,
-      "seen": "2026-12-23T07:35:52.5070267+00:00"
-    },
-    {
-      "mmsi": 367648240,
-      "type": 30,
-      "callsign": "WDH7448",
-      "lengthM": 14,
-      "beamM": 8,
-      "name": "REDEEMER",
-      "lat": 46.30391,
-      "lon": -124.04086,
-      "sog": 0,
-      "cog": 198.2,
-      "classB": true,
-      "seen": "2026-12-23T07:55:51.5873936+00:00"
     },
     {
       "mmsi": 308808000,
