@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T10:15:48.6523193+00:00",
+  "updated": "2026-12-24T10:25:48.9411749+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -1482,6 +1482,27 @@
       "start": "2026-05-20T20:40:00.0000000+00:00",
       "end": "2026-12-31T21:40:00.0000000+00:00",
       "updated": "2026-10-27T17:29:08.9430000+00:00"
+    },
+    {
+      "id": 731945,
+      "kind": "other",
+      "category": "Trees down",
+      "priority": "Highest",
+      "headline": "Trees down on SR 8 westbound at milepost 17 near Wilson Rd NW beginning at 2:14 am on December 24, 2026 until further notice.",
+      "description": "",
+      "link": null,
+      "road": "008",
+      "roadLabel": "SR 8",
+      "direction": "W",
+      "milepost": 17.0,
+      "lat": 47.039792388,
+      "lon": -123.080191292,
+      "lat2": 0,
+      "lon2": 0,
+      "county": "Thurston",
+      "start": "2026-12-24T10:14:00.0000000+00:00",
+      "end": null,
+      "updated": "2026-12-24T10:19:16.5300000+00:00"
     },
     {
       "id": 698912,

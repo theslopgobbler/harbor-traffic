@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T10:15:48.6523193+00:00",
+  "updated": "2026-12-24T10:25:48.9411749+00:00",
   "buoy": {
     "station": "46211",
     "name": "Grays Harbor buoy",
@@ -10,11 +10,11 @@
     "waterF": 53.1
   },
   "bar": {
-    "issued": "2026-12-24T03:34:00+00:00",
-    "text": "...SMALL CRAFT ADVISORY IN EFFECT THROUGH THURSDAY AFTERNOON... Combined seas building to 15 ft this afternoon, then increasing 18 to 22 ft tonight with breakers. Bar conditions becoming severe. Maximum ebb currents will occur around 415 AM Thursday morning and 430 PM Thursday afternoon. The afternoon ebb will be very strong.",
-    "conditions": "becoming severe",
-    "seas": "building to 15 ft this afternoon, then increasing 18 to 22 ft tonight with breakers",
-    "ebb": "The afternoon ebb will be very strong"
+    "issued": "2026-12-24T10:18:00+00:00",
+    "text": "...SMALL CRAFT ADVISORY IN EFFECT THROUGH LATE TONIGHT... Combined seas 18 to 22 ft, slowly subsiding this afternoon. Bar conditions severe. Maximum ebb currents will occur around 415 AM Thursday, 430 PM Thursday, amd 515 AM Friday. The Thursday afternoon ebb will be very strong.",
+    "conditions": "severe",
+    "seas": "18 to 22 ft, slowly subsiding this afternoon",
+    "ebb": "afternoon ebb will be very strong"
   },
   "alerts": [
     {
