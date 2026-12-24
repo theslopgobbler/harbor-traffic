@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-24T04:15:53.0650265+00:00",
+  "updated": "2026-12-24T04:25:48.4259817+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
-      "hex": "a32fd5",
-      "flight": "SKW3956",
-      "reg": "N304SY",
-      "type": "E75L",
+      "hex": "a697db",
+      "flight": "ASA408",
+      "reg": "N524AS",
+      "type": "B738",
       "cat": "A3",
-      "alt": 14900,
-      "gs": 295.4,
-      "track": 248.56,
-      "rate": 2176,
-      "lat": 47.2548,
-      "lon": -122.99849,
-      "squawk": "1504",
+      "alt": 10725,
+      "gs": 347.4,
+      "track": 324.85,
+      "rate": 1280,
+      "lat": 47.48181,
+      "lon": -122.70204,
+      "squawk": "3516",
       "emergency": "none",
       "mil": false
     }
