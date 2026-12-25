@@ -1,5 +1,38 @@
 {
-  "updated": "2026-12-25T01:35:50.9194760+00:00",
+  "updated": "2026-12-25T01:45:49.7899815+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "adc2ff",
+      "flight": "N986SA",
+      "reg": "N986SA",
+      "type": "LJ35",
+      "cat": "A2",
+      "alt": 9825,
+      "gs": 307.4,
+      "track": 18.79,
+      "rate": -1408,
+      "lat": 46.86488,
+      "lon": -122.88275,
+      "squawk": "4602",
+      "emergency": "none",
+      "mil": false
+    },
+    {
+      "hex": "c05d08",
+      "flight": "JZA806",
+      "reg": "C-GJFZ",
+      "type": "CRJ9",
+      "cat": "A3",
+      "alt": 11375,
+      "gs": 283.4,
+      "track": 162.33,
+      "rate": -1137,
+      "lat": 47.86908,
+      "lon": -122.76,
+      "squawk": "4550",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
