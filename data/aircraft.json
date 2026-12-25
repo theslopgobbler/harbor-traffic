@@ -1,23 +1,7 @@
 {
-  "updated": "2026-12-25T20:25:54.4791249+00:00",
+  "updated": "2026-12-25T20:31:58.6205451+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
-    {
-      "hex": "a30e9f",
-      "flight": "N29631",
-      "reg": "N29631",
-      "type": "T210",
-      "cat": "A1",
-      "alt": 1250,
-      "gs": 83.5,
-      "track": 191.04,
-      "rate": 0,
-      "lat": 46.95616,
-      "lon": -122.90838,
-      "squawk": "4612",
-      "emergency": "none",
-      "mil": false
-    },
     {
       "hex": "add16e",
       "flight": "N99MS",
@@ -25,12 +9,28 @@
       "type": "M20P",
       "cat": "A1",
       "alt": 8950,
-      "gs": 163.6,
-      "track": 192.0,
+      "gs": 163.5,
+      "track": 194.89,
       "rate": 0,
-      "lat": 46.98161,
-      "lon": -122.89822,
+      "lat": 46.71531,
+      "lon": -122.99812,
       "squawk": "1504",
+      "emergency": "none",
+      "mil": false
+    },
+    {
+      "hex": "a30e9f",
+      "flight": "N29631",
+      "reg": "N29631",
+      "type": "T210",
+      "cat": "A1",
+      "alt": 2925,
+      "gs": 140.2,
+      "track": 14.04,
+      "rate": 0,
+      "lat": 47.00058,
+      "lon": -122.83616,
+      "squawk": "4612",
       "emergency": "none",
       "mil": false
     }
