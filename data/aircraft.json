@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T19:55:45.7784292+00:00",
+  "updated": "2026-12-25T20:05:47.3893157+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,13 +8,29 @@
       "reg": "N351AT",
       "type": "BE35",
       "cat": "A1",
-      "alt": 8975,
-      "gs": 148.7,
-      "track": 199.65,
-      "rate": 0,
-      "lat": 46.89747,
-      "lon": -123.49527,
+      "alt": 8925,
+      "gs": 149.0,
+      "track": 200.02,
+      "rate": -128,
+      "lat": 46.50988,
+      "lon": -123.6996,
       "squawk": "6606",
+      "emergency": "none",
+      "mil": false
+    },
+    {
+      "hex": "a30e9f",
+      "flight": "N29631",
+      "reg": "N29631",
+      "type": "T210",
+      "cat": "A1",
+      "alt": 3950,
+      "gs": 145.9,
+      "track": 34.67,
+      "rate": 0,
+      "lat": 46.95431,
+      "lon": -122.77912,
+      "squawk": "4612",
       "emergency": "none",
       "mil": false
     }
