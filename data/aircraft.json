@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-25T08:35:44.9628692+00:00",
+  "updated": "2026-12-25T08:45:49.4278223+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "a5241e",
+      "flight": "N430LF",
+      "reg": "N430LF",
+      "type": "B429",
+      "cat": "A7",
+      "alt": 2100,
+      "gs": null,
+      "track": null,
+      "rate": null,
+      "lat": 47.08214,
+      "lon": -123.38004,
+      "squawk": null,
+      "emergency": null,
+      "mil": false
+    }
+  ]
 }
