@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T00:35:49.3746808+00:00",
+  "updated": "2026-12-25T00:45:49.7487590+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,12 +8,12 @@
       "reg": "N6753B",
       "type": "PA22",
       "cat": "A1",
-      "alt": 1400,
-      "gs": 60.2,
-      "track": 212.11,
+      "alt": 2200,
+      "gs": 95.3,
+      "track": 39.04,
       "rate": -448,
-      "lat": 47.50325,
-      "lon": -122.7525,
+      "lat": 47.49641,
+      "lon": -122.72662,
       "squawk": null,
       "emergency": null,
       "mil": false
