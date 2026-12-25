@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T19:46:04.8487989+00:00",
+  "updated": "2026-12-25T19:55:45.7784292+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,12 +8,12 @@
       "reg": "N351AT",
       "type": "BE35",
       "cat": "A1",
-      "alt": 8950,
-      "gs": 135.2,
-      "track": 248.75,
-      "rate": -128,
-      "lat": 47.20129,
-      "lon": -123.20982,
+      "alt": 8975,
+      "gs": 148.7,
+      "track": 199.65,
+      "rate": 0,
+      "lat": 46.89747,
+      "lon": -123.49527,
       "squawk": "6606",
       "emergency": "none",
       "mil": false
