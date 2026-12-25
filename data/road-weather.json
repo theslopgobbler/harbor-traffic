@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T14:05:47.8352877+00:00",
+  "updated": "2026-12-25T14:15:52.3399716+00:00",
   "source": "WSDOT Weather Stations",
   "stations": [
     {
@@ -7,70 +7,70 @@
       "name": "Rock Candy Mountain on SR 8",
       "lat": 47.0338,
       "lon": -123.0971,
-      "temp": 39.02,
-      "wind": 1,
-      "gust": 4,
-      "dir": "W",
+      "temp": 39.56,
+      "wind": 2,
+      "gust": 15,
+      "dir": "SW",
       "vis": 1,
       "precip": null,
       "humidity": 99,
-      "time": "2026-12-25T13:45:00.0000000+00:00"
+      "time": "2026-12-25T14:00:00.0000000+00:00"
     },
     {
       "id": 2280,
       "name": "Cosmopolis Hill on US 101",
       "lat": 46.9343,
       "lon": -123.7282,
-      "temp": 39.38,
+      "temp": 39.74,
       "wind": 4,
       "gust": 6,
       "dir": "E",
       "vis": 0,
       "precip": null,
       "humidity": null,
-      "time": "2026-12-25T13:45:00.0000000+00:00"
+      "time": "2026-12-25T14:00:00.0000000+00:00"
     },
     {
       "id": 2281,
       "name": "State Camp Hill on US 101",
       "lat": 47.1402,
       "lon": -123.8922,
-      "temp": 40.82,
-      "wind": 1,
-      "gust": 4,
-      "dir": "ESE",
+      "temp": 41.18,
+      "wind": 3,
+      "gust": 7,
+      "dir": "SE",
       "vis": 1,
       "precip": null,
       "humidity": 100,
-      "time": "2026-12-25T13:45:00.0000000+00:00"
+      "time": "2026-12-25T14:00:00.0000000+00:00"
     },
     {
       "id": 2956,
       "name": "Queets on US 101",
       "lat": 47.5358,
       "lon": -124.333,
-      "temp": 41.36,
-      "wind": 1,
-      "gust": 5,
-      "dir": "ENE",
+      "temp": 40.82,
+      "wind": 2,
+      "gust": 9,
+      "dir": "NE",
       "vis": 1,
       "precip": null,
       "humidity": 99,
-      "time": "2026-12-25T13:45:00.0000000+00:00"
+      "time": "2026-12-25T14:00:00.0000000+00:00"
     },
     {
       "id": 2957,
       "name": "Oyster Bay Rd on US 101",
       "lat": 47.0849,
       "lon": -123.0331,
-      "temp": 40.82,
+      "temp": 41.0,
       "wind": 3,
-      "gust": 6,
-      "dir": "NNE",
+      "gust": 9,
+      "dir": "NE",
       "vis": 1,
       "precip": null,
       "humidity": 100,
-      "time": "2026-12-25T13:45:00.0000000+00:00"
+      "time": "2026-12-25T14:00:00.0000000+00:00"
     },
     {
       "id": 2958,
@@ -78,13 +78,13 @@
       "lat": 47.3029,
       "lon": -124.2504,
       "temp": null,
-      "wind": 0,
-      "gust": 2,
-      "dir": "SE",
+      "wind": 1,
+      "gust": 3,
+      "dir": "NNE",
       "vis": 1,
       "precip": null,
       "humidity": null,
-      "time": "2026-12-25T13:45:00.0000000+00:00"
+      "time": "2026-12-25T14:00:00.0000000+00:00"
     },
     {
       "id": 3776,
@@ -92,13 +92,13 @@
       "lat": 46.80226113,
       "lon": -123.007164104,
       "temp": 42.26,
-      "wind": 6,
-      "gust": 13,
-      "dir": "SE",
+      "wind": 7,
+      "gust": 16,
+      "dir": "SSE",
       "vis": 1,
       "precip": null,
       "humidity": 100,
-      "time": "2026-12-25T13:45:00.0000000+00:00"
+      "time": "2026-12-25T14:00:00.0000000+00:00"
     }
   ]
 }
