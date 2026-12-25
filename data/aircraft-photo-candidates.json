@@ -386,7 +386,8 @@
     "Cessna T206H Turbo Stationair": "2026-12-22T18:25:47.9013117+00:00",
     "Temco Globe Swift GC-1B": "2026-12-22T19:45:49.6464043+00:00",
     "Cessna 172G": "2026-12-23T22:25:47.5799675+00:00",
-    "Cessna 172A": "2026-12-24T21:55:49.6889392+00:00"
+    "Cessna 172A": "2026-12-24T21:55:49.6889392+00:00",
+    "Beech Bonanza V35": "2026-12-25T19:35:56.8082105+00:00"
   },
   "candidates": [
     {
@@ -22844,7 +22845,91 @@
       "date": "2019-05-20",
       "caption": "Exhibition stand of Textron Aviation on the Static Display of EBACE 2019, Palexpo , Switzerland",
       "found": "2026-12-24T16:35:48.9349615+00:00"
+    },
+    {
+      "model": "Beech Bonanza V35",
+      "file": "File:Beech V35 Bonanza AN0495341.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beech_V35_Bonanza_AN0495341.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Beech_V35_Bonanza_AN0495341.jpg/960px-Beech_V35_Bonanza_AN0495341.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 722,
+      "author": "Pedro Aragão",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "1985 ",
+      "caption": "",
+      "found": "2026-12-25T19:35:56.8082105+00:00"
+    },
+    {
+      "model": "Beech Bonanza V35",
+      "file": "File:Beech V35 Bonanza AN0583256.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beech_V35_Bonanza_AN0583256.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Beech_V35_Bonanza_AN0583256.jpg/960px-Beech_V35_Bonanza_AN0583256.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "Renato Spilimbergo Carvalho",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "10 May 2004",
+      "caption": "[Fuji FinePix S7000]",
+      "found": "2026-12-25T19:35:56.8082105+00:00"
+    },
+    {
+      "model": "Beech Bonanza V35",
+      "file": "File:Beech V35 Bonanza AN0611915.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beech_V35_Bonanza_AN0611915.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Beech_V35_Bonanza_AN0611915.jpg/960px-Beech_V35_Bonanza_AN0611915.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "Renato Spilimbergo Carvalho",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "10 May 2004",
+      "caption": "[Fuji FinePix S7000]",
+      "found": "2026-12-25T19:35:56.8082105+00:00"
+    },
+    {
+      "model": "Beech Bonanza V35",
+      "file": "File:Beech V35 Bonanza AN2132888.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beech_V35_Bonanza_AN2132888.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Beech_V35_Bonanza_AN2132888.jpg/960px-Beech_V35_Bonanza_AN2132888.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Peter Bakema",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "4 July 2012",
+      "caption": "",
+      "found": "2026-12-25T19:35:56.8082105+00:00"
+    },
+    {
+      "model": "Beech Bonanza V35",
+      "file": "File:Beech V35 Bonanza Private, LUX Luxembourg (Findel), Luxembourg PP1341420271.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beech_V35_Bonanza_Private,_LUX_Luxembourg_(Findel),_Luxembourg_PP1341420271.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Beech_V35_Bonanza_Private%2C_LUX_Luxembourg_%28Findel%29%2C_Luxembourg_PP1341420271.jpg/960px-Beech_V35_Bonanza_Private%2C_LUX_Luxembourg_%28Findel%29%2C_Luxembourg_PP1341420271.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Peter Bakema",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "4 July 2012",
+      "caption": "N47WT c/n D-8217. Built in 1966.",
+      "found": "2026-12-25T19:35:56.8082105+00:00"
+    },
+    {
+      "model": "Beech Bonanza V35",
+      "file": "File:N3799Q Beech V35 Bonanza, Georgetown, CA 05-16-26.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:N3799Q_Beech_V35_Bonanza,_Georgetown,_CA_05-16-26.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/N3799Q_Beech_V35_Bonanza%2C_Georgetown%2C_CA_05-16-26.jpg/960px-N3799Q_Beech_V35_Bonanza%2C_Georgetown%2C_CA_05-16-26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "DUNCAN KIRK",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "date": "2026-05-17 09:44:26",
+      "caption": "N3799Q Beech V35 Bonanza, Georgetown, CA 05-16-26",
+      "found": "2026-12-25T19:35:56.8082105+00:00"
     }
   ],
-  "updated": "2026-12-25T19:25:54.8096404+00:00"
+  "updated": "2026-12-25T19:35:56.8082105+00:00"
 }
