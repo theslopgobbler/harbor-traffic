@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T22:35:51.8478600+00:00",
+  "updated": "2026-12-25T22:45:50.7441759+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -1095,27 +1095,6 @@
       "start": "2026-05-20T20:40:00.0000000+00:00",
       "end": "2026-12-31T21:40:00.0000000+00:00",
       "updated": "2026-10-27T17:29:08.9430000+00:00"
-    },
-    {
-      "id": 732056,
-      "kind": "collision",
-      "category": "Collision",
-      "priority": "Highest",
-      "headline": "Collision reported on SR 8 westbound at milepost 6.03 near SR 108 beginning at 2:24 pm on December 25, 2026 until further notice.",
-      "description": "",
-      "link": null,
-      "road": "008",
-      "roadLabel": "SR 8",
-      "direction": "W",
-      "milepost": 6.03,
-      "lat": 47.054266903,
-      "lon": -123.286472133,
-      "lat2": 0,
-      "lon2": 0,
-      "county": "Grays Harbor",
-      "start": "2026-12-25T22:24:00.0000000+00:00",
-      "end": null,
-      "updated": "2026-12-25T22:28:17.1400000+00:00"
     },
     {
       "id": 732053,
