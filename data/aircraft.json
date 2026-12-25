@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-25T20:45:51.1378697+00:00",
+  "updated": "2026-12-25T20:55:53.4620593+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "a9ac00",
-      "flight": "N722LM",
-      "reg": "N722LM",
-      "type": "B06",
-      "cat": "A7",
-      "alt": 900,
-      "gs": 103.3,
-      "track": 94.44,
-      "rate": null,
-      "lat": 46.97246,
-      "lon": -122.85166,
-      "squawk": "1200",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
