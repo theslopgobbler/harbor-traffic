@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-25T20:55:53.4620593+00:00",
+  "updated": "2026-12-25T21:05:48.2355417+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "a30e9f",
+      "flight": "N29631",
+      "reg": "N29631",
+      "type": "T210",
+      "cat": "A1",
+      "alt": 3925,
+      "gs": 126.8,
+      "track": 251.14,
+      "rate": 0,
+      "lat": 47.1194,
+      "lon": -122.87109,
+      "squawk": "4612",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
