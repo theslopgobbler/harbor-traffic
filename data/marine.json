@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T08:35:52.0136045+00:00",
+  "updated": "2026-12-26T08:45:46.1858655+00:00",
   "buoy": {
     "station": "46211",
     "name": "Grays Harbor buoy",
@@ -10,11 +10,11 @@
     "waterF": 52.5
   },
   "bar": {
-    "issued": "2026-12-25T20:48:00+00:00",
-    "text": "...SMALL CRAFT ADVISORY IN EFFECT THROUGH SATURDAY AFTERNOON... Combined seas 10 or 11 ft rapidly building to 15 to 18 ft midday Saturday and to 19 to 24 ft Saturday afternoon and evening. Bar conditions rough become severe on Saturday with breakers. Maximum ebb currents will occur around 515 PM Friday, 600 AM Saturday, and 615 PM Saturday. The evening ebbs will be very strong.",
+    "issued": "2026-12-26T08:33:00+00:00",
+    "text": "...SMALL CRAFT ADVISORY IN EFFECT THROUGH LATE TONIGHT... Combined seas 10 or 11 ft rapidly building to 15 to 18 ft midday Saturday and to 19 to 24 ft Saturday afternoon and evening. Bar conditions rough become severe on Saturday with breakers. Maximum ebb currents will occur around 600 AM Saturday, 615 PM Saturday, and 700 AM Sunday. The Saturday evening ebb will be very strong.",
     "conditions": "rough become severe on Saturday with breakers",
     "seas": "10 or 11 ft rapidly building to 15 to 18 ft midday Saturday and to 19 to 24 ft Saturday afternoon and evening",
-    "ebb": "The evening ebbs will be very strong"
+    "ebb": "evening ebb will be very strong"
   },
   "alerts": [
     {
