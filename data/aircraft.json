@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T18:27:16.9405650+00:00",
+  "updated": "2026-12-26T18:35:49.1344032+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,12 +8,12 @@
       "reg": "N824WF",
       "type": "S22T",
       "cat": "A1",
-      "alt": 5250,
-      "gs": 133.9,
-      "track": 203.31,
+      "alt": 7250,
+      "gs": 142.0,
+      "track": 180.4,
       "rate": 0,
-      "lat": 47.49037,
-      "lon": -122.85036,
+      "lat": 47.19118,
+      "lon": -122.8952,
       "squawk": "4755",
       "emergency": "none",
       "mil": false
