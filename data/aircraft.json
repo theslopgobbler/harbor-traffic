@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-26T06:36:53.7808295+00:00",
+  "updated": "2026-12-26T06:45:55.7965843+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "a9e706",
+      "flight": "N737WF",
+      "reg": "N737WF",
+      "type": "C170",
+      "cat": "A2",
+      "alt": 1625,
+      "gs": 85.9,
+      "track": 207.76,
+      "rate": -128,
+      "lat": 46.69492,
+      "lon": -122.97011,
+      "squawk": "1200",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
