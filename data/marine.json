@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T14:55:47.9226772+00:00",
+  "updated": "2026-12-26T15:05:50.0809558+00:00",
   "buoy": {
     "station": "46211",
     "name": "Grays Harbor buoy",
@@ -36,20 +36,14 @@
       "headline": "Small Craft Advisory issued December 26 at 12:01AM PST until December 27 at 3:00AM PST by NWS Seattle WA"
     },
     {
-      "event": "Storm Warning",
-      "area": "Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm; Waters from Cape Falcon to Cape Foulweather OR from 10 to 60 nm; Waters from Cape Foulweather to Florence OR from 10 to 60 nm",
-      "ends": "2026-12-26T15:00:00+00:00",
-      "headline": "Storm Warning issued December 25 at 11:06PM PST until December 26 at 7:00AM PST by NWS Portland OR"
-    },
-    {
       "event": "Gale Warning",
-      "area": "Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm; Waters from Cape Falcon to Cape Foulweather OR from 10 to 60 nm; Waters from Cape Foulweather to Florence OR from 10 to 60 nm",
+      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Coastal waters from Cape Falcon to Cape Foulweather OR out 10 nm; Coastal waters from Cape Foulweather to Florence OR out 10 nm",
       "ends": "2026-12-27T03:00:00+00:00",
       "headline": "Gale Warning issued December 25 at 11:06PM PST until December 26 at 7:00PM PST by NWS Portland OR"
     },
     {
       "event": "Gale Warning",
-      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Coastal waters from Cape Falcon to Cape Foulweather OR out 10 nm; Coastal waters from Cape Foulweather to Florence OR out 10 nm",
+      "area": "Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm; Waters from Cape Falcon to Cape Foulweather OR from 10 to 60 nm; Waters from Cape Foulweather to Florence OR from 10 to 60 nm",
       "ends": "2026-12-27T03:00:00+00:00",
       "headline": "Gale Warning issued December 25 at 11:06PM PST until December 26 at 7:00PM PST by NWS Portland OR"
     }
