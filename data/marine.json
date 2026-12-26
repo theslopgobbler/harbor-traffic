@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T16:15:50.0116487+00:00",
+  "updated": "2026-12-26T16:25:52.3752843+00:00",
   "buoy": {
     "station": "46211",
     "name": "Grays Harbor buoy",
@@ -10,10 +10,10 @@
     "waterF": 53.1
   },
   "bar": {
-    "issued": "2026-12-26T08:33:00+00:00",
-    "text": "...SMALL CRAFT ADVISORY IN EFFECT THROUGH LATE TONIGHT... Combined seas 10 or 11 ft rapidly building to 15 to 18 ft midday Saturday and to 19 to 24 ft Saturday afternoon and evening. Bar conditions rough become severe on Saturday with breakers. Maximum ebb currents will occur around 600 AM Saturday, 615 PM Saturday, and 700 AM Sunday. The Saturday evening ebb will be very strong.",
+    "issued": "2026-12-26T16:16:00+00:00",
+    "text": "...SMALL CRAFT ADVISORY IN EFFECT THROUGH LATE TONIGHT... Combined seas 10 or 12 ft rapidly building to 15 to 18 ft midday Saturday and to 19 to 23 ft Saturday afternoon and evening. Bar conditions rough become severe on Saturday with breakers. Maximum ebb currents will occur around 615 PM Saturday and 700 AM Sunday. The Saturday evening ebb will be very strong.",
     "conditions": "rough become severe on Saturday with breakers",
-    "seas": "10 or 11 ft rapidly building to 15 to 18 ft midday Saturday and to 19 to 24 ft Saturday afternoon and evening",
+    "seas": "10 or 12 ft rapidly building to 15 to 18 ft midday Saturday and to 19 to 23 ft Saturday afternoon and evening",
     "ebb": "evening ebb will be very strong"
   },
   "alerts": [
@@ -37,13 +37,13 @@
     },
     {
       "event": "Gale Warning",
-      "area": "Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm; Waters from Cape Falcon to Cape Foulweather OR from 10 to 60 nm; Waters from Cape Foulweather to Florence OR from 10 to 60 nm",
+      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Coastal waters from Cape Falcon to Cape Foulweather OR out 10 nm; Coastal waters from Cape Foulweather to Florence OR out 10 nm",
       "ends": "2026-12-27T03:00:00+00:00",
       "headline": "Gale Warning issued December 26 at 7:36AM PST until December 26 at 7:00PM PST by NWS Portland OR"
     },
     {
       "event": "Gale Warning",
-      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Coastal waters from Cape Falcon to Cape Foulweather OR out 10 nm; Coastal waters from Cape Foulweather to Florence OR out 10 nm",
+      "area": "Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm; Waters from Cape Falcon to Cape Foulweather OR from 10 to 60 nm; Waters from Cape Foulweather to Florence OR from 10 to 60 nm",
       "ends": "2026-12-27T03:00:00+00:00",
       "headline": "Gale Warning issued December 26 at 7:36AM PST until December 26 at 7:00PM PST by NWS Portland OR"
     }
