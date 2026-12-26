@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-26T18:05:53.6227543+00:00",
+  "updated": "2026-12-26T18:15:49.4867207+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "a2a627",
+      "flight": "N27WR",
+      "reg": "N27WR",
+      "type": "P46T",
+      "cat": "A1",
+      "alt": 4250,
+      "gs": 215.2,
+      "track": 33.25,
+      "rate": 0,
+      "lat": 47.51708,
+      "lon": -122.71672,
+      "squawk": "4622",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
