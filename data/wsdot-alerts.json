@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T23:45:51.5050741+00:00",
+  "updated": "2026-12-26T23:55:51.5083829+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -384,27 +384,6 @@
       "start": "2026-04-03T13:36:00.0000000+00:00",
       "end": "2026-12-31T16:00:00.0000000+00:00",
       "updated": "2026-04-03T13:43:00.9300000+00:00"
-    },
-    {
-      "id": 732116,
-      "kind": "other",
-      "category": "Closure",
-      "priority": "High",
-      "headline": "Closure on US 101 both directions at milepost 58.2 near Ocean Avenue, use alternative routes beginning at 1:54 pm on December 26, 2026 until further notice.",
-      "description": "",
-      "link": null,
-      "road": "101",
-      "roadLabel": "US 101",
-      "direction": "B",
-      "milepost": 58.2,
-      "lat": 46.680804078,
-      "lon": -123.735771057,
-      "lat2": 0,
-      "lon2": 0,
-      "county": "Pacific",
-      "start": "2026-12-26T21:54:00.0000000+00:00",
-      "end": null,
-      "updated": "2026-12-26T22:56:13.9870000+00:00"
     },
     {
       "id": 698910,
