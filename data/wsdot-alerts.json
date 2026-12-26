@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T19:55:50.9520222+00:00",
+  "updated": "2026-12-26T20:05:49.3854475+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -405,6 +405,27 @@
       "start": "2026-05-20T20:40:00.0000000+00:00",
       "end": "2026-12-31T21:40:00.0000000+00:00",
       "updated": "2026-10-27T17:29:08.9430000+00:00"
+    },
+    {
+      "id": 732108,
+      "kind": "other",
+      "category": "Pedestrian",
+      "priority": "Highest",
+      "headline": "Pedestrian reported on SR 3 southbound at milepost 3.58 near Shelton North City Limits beginning at 11:55 am on December 26, 2026 until further notice.",
+      "description": "",
+      "link": null,
+      "road": "003",
+      "roadLabel": "SR 3",
+      "direction": "S",
+      "milepost": 3.58,
+      "lat": 47.215458995,
+      "lon": -123.085320225,
+      "lat2": 0,
+      "lon2": 0,
+      "county": "Mason",
+      "start": "2026-12-26T19:55:00.0000000+00:00",
+      "end": null,
+      "updated": "2026-12-26T19:57:01.4170000+00:00"
     },
     {
       "id": 731191,
