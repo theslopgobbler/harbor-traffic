@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T21:55:49.9847749+00:00",
+  "updated": "2026-12-26T22:06:00.2518864+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -1095,6 +1095,27 @@
           47.29942
         ]
       ]
+    },
+    {
+      "id": 732116,
+      "kind": "other",
+      "category": "Water over Roadway",
+      "priority": "Medium",
+      "headline": "Water over Roadway on US 101 both directions at milepost 58.3 near SR 6 use caution when approaching the area beginning at 1:54 pm on December 26, 2026 until further notice.",
+      "description": "",
+      "link": null,
+      "road": "101",
+      "roadLabel": "US 101",
+      "direction": "B",
+      "milepost": 58.3,
+      "lat": 46.681256587,
+      "lon": -123.733803955,
+      "lat2": 0,
+      "lon2": 0,
+      "county": "Pacific",
+      "start": "2026-12-26T21:54:00.0000000+00:00",
+      "end": null,
+      "updated": "2026-12-26T21:56:19.8330000+00:00"
     },
     {
       "id": 698912,
