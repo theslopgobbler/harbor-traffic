@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-26T13:25:50.2868777+00:00",
+  "updated": "2026-12-26T13:35:47.3112748+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "aaa5ae",
-      "flight": "UAL2070",
-      "reg": "N78511",
-      "type": "B738",
-      "cat": "A3",
-      "alt": 14775,
-      "gs": 306.2,
-      "track": 257.55,
-      "rate": 1408,
-      "lat": 47.29493,
-      "lon": -122.73475,
-      "squawk": "3567",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
