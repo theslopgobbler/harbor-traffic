@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-26T18:15:49.4867207+00:00",
+  "updated": "2026-12-26T18:25:46.9128215+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
-      "hex": "a2a627",
-      "flight": "N27WR",
-      "reg": "N27WR",
-      "type": "P46T",
+      "hex": "ab41b1",
+      "flight": "N824WF",
+      "reg": "N824WF",
+      "type": "S22T",
       "cat": "A1",
-      "alt": 4250,
-      "gs": 215.2,
-      "track": 33.25,
+      "alt": 5250,
+      "gs": 131.3,
+      "track": 202.85,
       "rate": 0,
-      "lat": 47.51708,
-      "lon": -122.71672,
-      "squawk": "4622",
+      "lat": 47.54045,
+      "lon": -122.81898,
+      "squawk": "4755",
       "emergency": "none",
       "mil": false
     }
