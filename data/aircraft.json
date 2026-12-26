@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-26T15:25:52.1810463+00:00",
+  "updated": "2026-12-26T15:35:52.3050807+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "abe621",
-      "flight": "N866LF",
-      "reg": "N866LF",
-      "type": "PC12",
-      "cat": "A1",
-      "alt": 10625,
-      "gs": 125.9,
-      "track": 223.07,
-      "rate": 2112,
-      "lat": 47.1172,
-      "lon": -122.70163,
-      "squawk": "4727",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }

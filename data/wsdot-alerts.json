@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T15:25:52.1810463+00:00",
+  "updated": "2026-12-26T15:35:52.3050807+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -1052,27 +1052,6 @@
           47.8099
         ]
       ]
-    },
-    {
-      "id": 732084,
-      "kind": "collision",
-      "category": "Collision",
-      "priority": "Highest",
-      "headline": "Collision on US 101 southbound at milepost 358.1 near Holiday Valley Dr beginning at 7:18 am on December 26, 2026 until further notice. The right lane is blocked.",
-      "description": "",
-      "link": null,
-      "road": "101",
-      "roadLabel": "US 101",
-      "direction": "S",
-      "milepost": 358.1,
-      "lat": 47.087785521,
-      "lon": -123.052080234,
-      "lat2": 0,
-      "lon2": 0,
-      "county": "Thurston",
-      "start": "2026-12-26T15:18:00.0000000+00:00",
-      "end": null,
-      "updated": "2026-12-26T15:19:44.3430000+00:00"
     },
     {
       "id": 693084,
