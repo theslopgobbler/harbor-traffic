@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T18:55:49.7619868+00:00",
+  "updated": "2026-12-26T19:05:48.5746906+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,29 +8,13 @@
       "reg": "N923DP",
       "type": "C310",
       "cat": "A1",
-      "alt": 4200,
-      "gs": 142.0,
-      "track": 260.27,
-      "rate": 2107,
-      "lat": 47.14416,
-      "lon": -123.20769,
-      "squawk": "4701",
-      "emergency": "none",
-      "mil": false
-    },
-    {
-      "hex": "a9ac00",
-      "flight": "N722LM",
-      "reg": "N722LM",
-      "type": "B06",
-      "cat": "A7",
-      "alt": 1300,
-      "gs": 106.3,
-      "track": 73.61,
+      "alt": 3200,
+      "gs": 125.9,
+      "track": 257.62,
       "rate": null,
-      "lat": 46.94407,
-      "lon": -122.7987,
-      "squawk": "1200",
+      "lat": 47.05938,
+      "lon": -123.74754,
+      "squawk": "4701",
       "emergency": "none",
       "mil": false
     }
