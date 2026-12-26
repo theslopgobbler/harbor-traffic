@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-26T08:25:48.6303252+00:00",
+  "updated": "2026-12-26T08:35:52.0136045+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
-      "hex": "8991e7",
-      "flight": "SJX031",
-      "reg": "B-58504",
-      "type": "A359",
+      "hex": "899097",
+      "flight": "EVA025",
+      "reg": "B-17807",
+      "type": "B78X",
       "cat": "A5",
-      "alt": 12975,
-      "gs": 366.3,
-      "track": 318.65,
-      "rate": 2048,
-      "lat": 47.52736,
-      "lon": -122.76391,
-      "squawk": "3527",
+      "alt": 12550,
+      "gs": 378.4,
+      "track": 318.64,
+      "rate": 2407,
+      "lat": 47.52597,
+      "lon": -122.76172,
+      "squawk": "6604",
       "emergency": "none",
       "mil": false
     }
