@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T21:45:51.6466034+00:00",
+  "updated": "2026-12-26T21:55:49.9847749+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -1158,27 +1158,6 @@
       "start": "2026-12-26T20:37:00.0000000+00:00",
       "end": null,
       "updated": "2026-12-26T20:44:51.5730000+00:00"
-    },
-    {
-      "id": 732110,
-      "kind": "collision",
-      "category": "Collision",
-      "priority": "Highest",
-      "headline": "Collision reported on SR 8 westbound at milepost 16 near Summit Lk Rd NW [East-End] beginning at 12:10 pm on December 26, 2026 until further notice.",
-      "description": "",
-      "link": null,
-      "road": "008",
-      "roadLabel": "SR 8",
-      "direction": "W",
-      "milepost": 16.0,
-      "lat": 47.03348925,
-      "lon": -123.099126338,
-      "lat2": 0,
-      "lon2": 0,
-      "county": "Thurston",
-      "start": "2026-12-26T20:10:00.0000000+00:00",
-      "end": null,
-      "updated": "2026-12-26T20:12:03.1400000+00:00"
     },
     {
       "id": 584226,
