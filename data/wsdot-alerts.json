@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T17:55:45.6989441+00:00",
+  "updated": "2026-12-26T18:05:53.6227543+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -206,27 +206,6 @@
       ]
     },
     {
-      "id": 731751,
-      "kind": "closure",
-      "category": "Rest Area",
-      "priority": "Medium",
-      "headline": "May town rest area is closed due to a power outage.",
-      "description": "",
-      "link": null,
-      "road": "005",
-      "roadLabel": "I-5",
-      "direction": "S",
-      "milepost": 93.68,
-      "lat": 46.874708637,
-      "lon": -122.968055328,
-      "lat2": 46.874708637,
-      "lon2": -122.968055328,
-      "county": "Thurston",
-      "start": "2026-12-22T00:10:00.0000000+00:00",
-      "end": null,
-      "updated": "2026-12-26T17:46:12.2330000+00:00"
-    },
-    {
       "id": 731750,
       "kind": "closure",
       "category": "Rest Area",
@@ -245,7 +224,28 @@
       "county": "Thurston",
       "start": "2026-12-22T00:30:00.0000000+00:00",
       "end": null,
-      "updated": "2026-12-26T17:47:33.4400000+00:00"
+      "updated": "2026-12-26T18:01:57.8630000+00:00"
+    },
+    {
+      "id": 731751,
+      "kind": "closure",
+      "category": "Rest Area",
+      "priority": "Medium",
+      "headline": "May town rest area is closed due to a power outage.",
+      "description": "",
+      "link": null,
+      "road": "005",
+      "roadLabel": "I-5",
+      "direction": "S",
+      "milepost": 93.68,
+      "lat": 46.874708637,
+      "lon": -122.968055328,
+      "lat2": 46.874708637,
+      "lon2": -122.968055328,
+      "county": "Thurston",
+      "start": "2026-12-22T00:10:00.0000000+00:00",
+      "end": null,
+      "updated": "2026-12-26T18:01:14.5670000+00:00"
     },
     {
       "id": 731191,

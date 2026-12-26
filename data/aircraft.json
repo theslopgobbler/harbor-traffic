@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-26T17:55:45.6989441+00:00",
+  "updated": "2026-12-26T18:05:53.6227543+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "acec1b",
-      "flight": "N93124",
-      "reg": "N93124",
-      "type": "C152",
-      "cat": "A1",
-      "alt": 2700,
-      "gs": 111.7,
-      "track": 70.1,
-      "rate": 0,
-      "lat": 47.2468,
-      "lon": -122.88729,
-      "squawk": "1200",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
