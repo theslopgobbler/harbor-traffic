@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T05:45:44.9924901+00:00",
+  "updated": "2026-12-27T05:55:53.6282239+00:00",
   "source": "WSDOT Weather Stations",
   "stations": [
     {
@@ -9,68 +9,68 @@
       "lon": -123.0971,
       "temp": 39.38,
       "wind": 3,
-      "gust": 19,
+      "gust": 16,
       "dir": "SE",
       "vis": 1,
       "precip": null,
-      "humidity": 97,
-      "time": "2026-12-27T05:30:00.0000000+00:00"
+      "humidity": 98,
+      "time": "2026-12-27T05:45:00.0000000+00:00"
     },
     {
       "id": 2280,
       "name": "Cosmopolis Hill on US 101",
       "lat": 46.9343,
       "lon": -123.7282,
-      "temp": 40.1,
-      "wind": 4,
-      "gust": 9,
+      "temp": 39.74,
+      "wind": 3,
+      "gust": 6,
       "dir": "E",
       "vis": 1,
       "precip": null,
       "humidity": null,
-      "time": "2026-12-27T05:30:00.0000000+00:00"
+      "time": "2026-12-27T05:45:00.0000000+00:00"
     },
     {
       "id": 2281,
       "name": "State Camp Hill on US 101",
       "lat": 47.1402,
       "lon": -123.8922,
-      "temp": 41.54,
-      "wind": 3,
-      "gust": 9,
-      "dir": "SE",
+      "temp": 41.0,
+      "wind": 2,
+      "gust": 6,
+      "dir": "ENE",
       "vis": 1,
       "precip": null,
       "humidity": 99,
-      "time": "2026-12-27T05:30:00.0000000+00:00"
+      "time": "2026-12-27T05:45:00.0000000+00:00"
     },
     {
       "id": 2956,
       "name": "Queets on US 101",
       "lat": 47.5358,
       "lon": -124.333,
-      "temp": 44.24,
-      "wind": 3,
-      "gust": 7,
-      "dir": "SSE",
+      "temp": 43.88,
+      "wind": 1,
+      "gust": 4,
+      "dir": "NNW",
       "vis": 1,
       "precip": null,
-      "humidity": 89,
-      "time": "2026-12-27T05:30:00.0000000+00:00"
+      "humidity": 91,
+      "time": "2026-12-27T05:45:00.0000000+00:00"
     },
     {
       "id": 2957,
       "name": "Oyster Bay Rd on US 101",
       "lat": 47.0849,
       "lon": -123.0331,
-      "temp": 41.36,
-      "wind": 5,
-      "gust": 9,
+      "temp": 41.72,
+      "wind": 7,
+      "gust": 17,
       "dir": "ENE",
       "vis": 1,
       "precip": null,
       "humidity": 93,
-      "time": "2026-12-27T05:30:00.0000000+00:00"
+      "time": "2026-12-27T05:45:00.0000000+00:00"
     },
     {
       "id": 2958,
@@ -78,27 +78,27 @@
       "lat": 47.3029,
       "lon": -124.2504,
       "temp": 44.42,
-      "wind": 5,
-      "gust": 8,
+      "wind": 3,
+      "gust": 7,
       "dir": "S",
       "vis": 1,
       "precip": null,
-      "humidity": null,
-      "time": "2026-12-27T05:30:00.0000000+00:00"
+      "humidity": 100,
+      "time": "2026-12-27T05:45:00.0000000+00:00"
     },
     {
       "id": 3776,
       "name": "Grand Mound on I-5",
       "lat": 46.80226113,
       "lon": -123.007164104,
-      "temp": 41.36,
-      "wind": 9,
-      "gust": 18,
+      "temp": 41.18,
+      "wind": 10,
+      "gust": 17,
       "dir": "SE",
       "vis": 1,
       "precip": null,
       "humidity": 100,
-      "time": "2026-12-27T05:30:00.0000000+00:00"
+      "time": "2026-12-27T05:45:00.0000000+00:00"
     }
   ]
 }
