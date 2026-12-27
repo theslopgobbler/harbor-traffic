@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T20:25:51.2601807+00:00",
+  "updated": "2026-12-27T20:35:50.7181489+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -469,27 +469,6 @@
       "start": "2026-05-20T20:52:00.0000000+00:00",
       "end": "2026-12-31T21:52:00.0000000+00:00",
       "updated": "2026-10-27T17:24:59.6700000+00:00"
-    },
-    {
-      "id": 732175,
-      "kind": "collision",
-      "category": "Collision",
-      "priority": "Highest",
-      "headline": "Collision on US 101 southbound at milepost 367.4 near I-5 beginning at 11:34 am on December 27, 2026 until further notice. The ramp to northbound I-5 is partially blocked.",
-      "description": "",
-      "link": null,
-      "road": "101",
-      "roadLabel": "US 101",
-      "direction": "S",
-      "milepost": 367.33,
-      "lat": 47.021745307,
-      "lon": -122.907125853,
-      "lat2": 0,
-      "lon2": 0,
-      "county": "Thurston",
-      "start": "2026-12-27T19:34:00.0000000+00:00",
-      "end": null,
-      "updated": "2026-12-27T19:36:27.8730000+00:00"
     },
     {
       "id": 631745,
