@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-27T16:15:49.4964311+00:00",
+  "updated": "2026-12-27T16:25:52.0545040+00:00",
   "buoy": {
     "station": "46211",
     "name": "Grays Harbor buoy",
-    "time": "2026-12-27T15:26:00.0000000+00:00",
-    "waveFt": 17.1,
+    "time": "2026-12-27T15:56:00.0000000+00:00",
+    "waveFt": 17.7,
     "periodS": 13.0,
-    "dirDeg": 278.0,
+    "dirDeg": 267.0,
     "waterF": 53.6
   },
   "bar": {
-    "issued": "2026-12-27T08:57:00+00:00",
-    "text": "...SMALL CRAFT ADVISORY IN EFFECT THROUGH MONDAY AFTERNOON... Combined seas 12 or 14 ft building to 16 to 20 ft Saturday evening. Bar conditions rough become severe Saturday evening with breakers. Maximum ebb currents will occur around 700 AM Sunday, 700 PM Sunday, and 745 AM Monday. The Sunday evening ebb will be strong.",
-    "conditions": "rough become severe Saturday evening with breakers",
-    "seas": "12 or 14 ft building to 16 to 20 ft Saturday evening",
+    "issued": "2026-12-27T16:16:00+00:00",
+    "text": "...SMALL CRAFT ADVISORY IN EFFECT THROUGH MONDAY AFTERNOON... Combined seas 16 to 20 ft Sunday morning, decreasing to 12 to 14 ft Sunday evening into Monday. Bar conditions severe with sneakers, becoming rough. Maximum ebb currents will occur around 700 PM Sunday, 745 AM and 745 PM Monday. The Sunday evening ebb will be strong.",
+    "conditions": "severe with sneakers, becoming rough",
+    "seas": "16 to 20 ft Sunday morning, decreasing to 12 to 14 ft Sunday evening into Monday",
     "ebb": "evening ebb will be strong"
   },
   "alerts": [
