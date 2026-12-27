@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-27T04:25:46.9563433+00:00",
+  "updated": "2026-12-27T04:35:49.3118879+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "a1021a",
+      "flight": "N164S",
+      "reg": "N164S",
+      "type": "PC12",
+      "cat": "A1",
+      "alt": 14125,
+      "gs": 283.1,
+      "track": 1.82,
+      "rate": -1536,
+      "lat": 46.84904,
+      "lon": -122.90713,
+      "squawk": "4667",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
