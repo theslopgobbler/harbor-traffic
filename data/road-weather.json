@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T16:25:52.0545040+00:00",
+  "updated": "2026-12-27T16:36:13.7558632+00:00",
   "source": "WSDOT Weather Stations",
   "stations": [
     {
@@ -35,14 +35,14 @@
       "name": "State Camp Hill on US 101",
       "lat": 47.1402,
       "lon": -123.8922,
-      "temp": 41.72,
-      "wind": 4,
-      "gust": 8,
-      "dir": "ENE",
+      "temp": 41.9,
+      "wind": 2,
+      "gust": 10,
+      "dir": "ESE",
       "vis": 1,
       "precip": null,
       "humidity": 100,
-      "time": "2026-12-27T16:15:00.0000000+00:00"
+      "time": "2026-12-27T16:30:00.0000000+00:00"
     },
     {
       "id": 2956,
@@ -91,14 +91,14 @@
       "name": "Grand Mound on I-5",
       "lat": 46.80226113,
       "lon": -123.007164104,
-      "temp": 44.6,
-      "wind": 5,
-      "gust": 13,
+      "temp": 44.96,
+      "wind": 7,
+      "gust": 16,
       "dir": "SE",
       "vis": 1,
       "precip": null,
-      "humidity": 90,
-      "time": "2026-12-27T16:15:00.0000000+00:00"
+      "humidity": 88,
+      "time": "2026-12-27T16:30:00.0000000+00:00"
     }
   ]
 }
