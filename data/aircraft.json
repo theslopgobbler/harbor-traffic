@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-27T03:05:48.8949864+00:00",
+  "updated": "2026-12-27T03:15:51.6889860+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "a7daa1",
-      "flight": "N605JG",
-      "reg": "N605JG",
-      "type": "BE30",
-      "cat": "A1",
-      "alt": 7125,
-      "gs": 280.7,
-      "track": 10.47,
-      "rate": -1280,
-      "lat": 46.95543,
-      "lon": -122.78732,
-      "squawk": "7343",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
