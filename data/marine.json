@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-27T00:36:04.9629046+00:00",
+  "updated": "2026-12-27T00:45:51.4372732+00:00",
   "buoy": {
     "station": "46211",
     "name": "Grays Harbor buoy",
-    "time": "2026-12-26T23:26:00.0000000+00:00",
-    "waveFt": 19.0,
+    "time": "2026-12-26T23:56:00.0000000+00:00",
+    "waveFt": 18.7,
     "periodS": 14.0,
     "dirDeg": 261.0,
     "waterF": 54.1
@@ -79,6 +79,12 @@
     },
     {
       "event": "Hazardous Seas Warning",
+      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Coastal waters from Cape Falcon to Cape Foulweather OR out 10 nm; Coastal waters from Cape Foulweather to Florence OR out 10 nm",
+      "ends": "2026-12-27T18:00:00+00:00",
+      "headline": "Hazardous Seas Warning issued December 26 at 2:00PM PST until December 27 at 10:00AM PST by NWS Portland OR"
+    },
+    {
+      "event": "Hazardous Seas Warning",
       "area": "Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm; Waters from Cape Falcon to Cape Foulweather OR from 10 to 60 nm; Waters from Cape Foulweather to Florence OR from 10 to 60 nm",
       "ends": "2026-12-27T15:00:00+00:00",
       "headline": "Hazardous Seas Warning issued December 26 at 2:00PM PST until December 27 at 7:00AM PST by NWS Portland OR"
@@ -94,12 +100,6 @@
       "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Coastal waters from Cape Falcon to Cape Foulweather OR out 10 nm; Coastal waters from Cape Foulweather to Florence OR out 10 nm",
       "ends": "2026-12-28T18:00:00+00:00",
       "headline": "Gale Watch issued December 26 at 2:00PM PST until December 28 at 10:00AM PST by NWS Portland OR"
-    },
-    {
-      "event": "Hazardous Seas Warning",
-      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Coastal waters from Cape Falcon to Cape Foulweather OR out 10 nm; Coastal waters from Cape Foulweather to Florence OR out 10 nm",
-      "ends": "2026-12-27T18:00:00+00:00",
-      "headline": "Hazardous Seas Warning issued December 26 at 2:00PM PST until December 27 at 10:00AM PST by NWS Portland OR"
     },
     {
       "event": "Gale Warning",
