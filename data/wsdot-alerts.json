@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T04:05:49.8329241+00:00",
+  "updated": "2026-12-27T04:15:49.5874062+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -448,27 +448,6 @@
           47.29942
         ]
       ]
-    },
-    {
-      "id": 732140,
-      "kind": "work",
-      "category": "Road work",
-      "priority": "High",
-      "headline": "Road work on I-5 southbound at milepost 107.87 near Lilly Rd SE beginning at 6:36 pm on December 26, 2026 until about 8:00 pm.",
-      "description": "",
-      "link": null,
-      "road": "005",
-      "roadLabel": "I-5",
-      "direction": "S",
-      "milepost": 107.87,
-      "lat": 47.04437733,
-      "lon": -122.844311769,
-      "lat2": 0,
-      "lon2": 0,
-      "county": "Thurston",
-      "start": "2026-12-27T02:36:00.0000000+00:00",
-      "end": "2026-12-27T04:00:00.0000000+00:00",
-      "updated": "2026-12-27T02:38:05.7200000+00:00"
     },
     {
       "id": 698912,
