@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-27T00:26:06.1316199+00:00",
+  "updated": "2026-12-27T00:36:04.9629046+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
       "hex": "a9f83d",
-      "flight": "N741WH",
+      "flight": "",
       "reg": "N741WH",
       "type": "C25C",
       "cat": "A2",
@@ -13,9 +13,9 @@
       "track": null,
       "rate": null,
       "lat": 46.97483,
-      "lon": -122.8981,
-      "squawk": null,
-      "emergency": null,
+      "lon": -122.89812,
+      "squawk": "4057",
+      "emergency": "none",
       "mil": false
     }
   ]
