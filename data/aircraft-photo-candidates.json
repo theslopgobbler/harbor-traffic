@@ -118,7 +118,7 @@
     "Cessna Citation XLS+": "2026-12-28T15:45:51.3388001+00:00",
     "Bombardier Challenger 605": "2026-12-28T19:06:03.395187+00:00",
     "Raytheon Aircraft Company King Air B350": "2026-12-28T19:35:51.9569611+00:00",
-    "Gulfstream Aerospace GV": "2026-10-29T20:45:59.9080827+00:00",
+    "Gulfstream Aerospace GV": "2026-12-28T20:55:48.9584960+00:00",
     "Textron Aviation Citation Sovereign+": "2026-10-29T23:06:00.4280711+00:00",
     "Boeing KC-135R": "2026-10-30T00:26:00.874158+00:00",
     "Bombardier CRJ 900": "2026-10-30T01:05:53.9656658+00:00",
@@ -23063,7 +23063,35 @@
       "date": "2017-06-14 15:20",
       "caption": "Bellanca 7KCAB at Gloucestershire Staverton,14/06/17.",
       "found": "2026-12-28T20:25:49.5288416+00:00"
+    },
+    {
+      "model": "Gulfstream Aerospace GV",
+      "file": "File:N533GV GULFSTREAM AEROSPACE GV-SP G550 STN 280123 A.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:N533GV_GULFSTREAM_AEROSPACE_GV-SP_G550_STN_280123_A.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/N533GV_GULFSTREAM_AEROSPACE_GV-SP_G550_STN_280123_A.jpg/960px-N533GV_GULFSTREAM_AEROSPACE_GV-SP_G550_STN_280123_A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 425,
+      "author": "kitmasterbloke",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2023-01-28",
+      "caption": "Aerozone morning at London Stansted - January overcast and rather grey with a surface temperature of 3C. The UAE Globemaster II was already in and the 767 was hangared, but as the morning wore on things got busier wit...",
+      "found": "2026-12-28T20:55:48.9584960+00:00"
+    },
+    {
+      "model": "Gulfstream Aerospace GV",
+      "file": "File:Private, B-LDL, Gulfstream Aerospace GV-SP (43614978084).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Private,_B-LDL,_Gulfstream_Aerospace_GV-SP_(43614978084).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Private%2C_B-LDL%2C_Gulfstream_Aerospace_GV-SP_%2843614978084%29.jpg/960px-Private%2C_B-LDL%2C_Gulfstream_Aerospace_GV-SP_%2843614978084%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Anna Zvereva from Tallinn, Estonia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2018-07-08 18:27",
+      "caption": "Private, B-LDL, Gulfstream Aerospace GV-SP",
+      "found": "2026-12-28T20:55:48.9584960+00:00"
     }
   ],
-  "updated": "2026-12-28T20:45:49.3623253+00:00"
+  "updated": "2026-12-28T20:55:48.9584960+00:00"
 }
