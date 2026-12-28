@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-28T07:45:52.3380588+00:00",
+  "updated": "2026-12-28T07:55:48.4581380+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "a9c9cd",
-      "flight": "RFS728",
-      "reg": "N73MH",
-      "type": "C172",
-      "cat": "A1",
-      "alt": 8075,
-      "gs": 156.7,
-      "track": 12.53,
-      "rate": -256,
-      "lat": 47.44391,
-      "lon": -122.83649,
-      "squawk": "4742",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
