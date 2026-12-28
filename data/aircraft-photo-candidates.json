@@ -391,7 +391,9 @@
     "Maule M-5 210C Rocket": "2026-12-27T21:05:45.8457975+00:00",
     "Bellanca 7ECA": "2026-12-27T21:35:50.551028+00:00",
     "Bartlett William T JR LANCAIR 235": "2026-12-27T22:25:50.4870045+00:00",
-    "Beech 23": "2026-12-27T23:05:51.4579251+00:00"
+    "Beech 23": "2026-12-27T23:05:51.4579251+00:00",
+    "Beech B95": "2026-12-28T17:55:52.8831942+00:00",
+    "Cessna 150": "2026-12-28T17:55:52.8831942+00:00"
   },
   "candidates": [
     {
@@ -22933,7 +22935,119 @@
       "date": "2026-05-17 09:44:26",
       "caption": "N3799Q Beech V35 Bonanza, Georgetown, CA 05-16-26",
       "found": "2026-12-25T19:35:56.8082105+00:00"
+    },
+    {
+      "model": "Beech B95",
+      "file": "File:Beechcraft B95 Travel Air 3-view line drawing.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Beechcraft_B95_Travel_Air_3-view_line_drawing.png",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Beechcraft_B95_Travel_Air_3-view_line_drawing.png/960px-Beechcraft_B95_Travel_Air_3-view_line_drawing.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 1141,
+      "author": "Beech Aircraft Corporation",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "15 March 1968",
+      "caption": "A 3-view line drawing of the Beechcraft B95 Travel Air.",
+      "found": "2026-12-28T17:55:52.8831942+00:00"
+    },
+    {
+      "model": "Beech B95",
+      "file": "File:N9628R 1959 Beech B95 Travel Air s n TD-304 (50600361062).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:N9628R_1959_Beech_B95_Travel_Air_s_n_TD-304_(50600361062).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/N9628R_1959_Beech_B95_Travel_Air_s_n_TD-304_%2850600361062%29.jpg/960px-N9628R_1959_Beech_B95_Travel_Air_s_n_TD-304_%2850600361062%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 499,
+      "author": "Tomás Del Coro from Fabulous Las Vegas, Nevada, USA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2011-03-31 04:34",
+      "caption": "Las Vegas - McCarran International (LAS / KLAS) USA - Nevada, March 31, 2011 Photo: Tomás Del Coro",
+      "found": "2026-12-28T17:55:52.8831942+00:00"
+    },
+    {
+      "model": "Cessna 150",
+      "file": "File:Cessna 150J D-EJLP at Portimão Airport 24-8-2014.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_150J_D-EJLP_at_Portim%C3%A3o_Airport_24-8-2014.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Cessna_150J_D-EJLP_at_Portim%C3%A3o_Airport_24-8-2014.jpg/960px-Cessna_150J_D-EJLP_at_Portim%C3%A3o_Airport_24-8-2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 540,
+      "author": "Robbie Klinkenberg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2014-08-24 12:59:01",
+      "caption": "Cessna 150J D-EJLP at Portimão Airport",
+      "found": "2026-12-28T17:55:52.8831942+00:00"
+    },
+    {
+      "model": "Cessna 150",
+      "file": "File:Cessna 150M Commuter AN1559987.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_150M_Commuter_AN1559987.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Cessna_150M_Commuter_AN1559987.jpg/960px-Cessna_150M_Commuter_AN1559987.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 692,
+      "author": "Alan Lebeda",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "23 May 2009",
+      "caption": "",
+      "found": "2026-12-28T17:55:52.8831942+00:00"
+    },
+    {
+      "model": "Cessna 150",
+      "file": "File:Cessna 150 in a hot day (6812078163).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_150_in_a_hot_day_(6812078163).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Cessna_150_in_a_hot_day_%286812078163%29.jpg/960px-Cessna_150_in_a_hot_day_%286812078163%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "Jáder Reis from Londrina, Brasil",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2011-07-31 14:40",
+      "caption": "Cessna 150 in a hot day",
+      "found": "2026-12-28T17:55:52.8831942+00:00"
+    },
+    {
+      "model": "Cessna 150",
+      "file": "File:Letouny C150 a C172 na letišti Příbram.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Letouny_C150_a_C172_na_leti%C5%A1ti_P%C5%99%C3%ADbram.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Letouny_C150_a_C172_na_leti%C5%A1ti_P%C5%99%C3%ADbram.jpg/960px-Letouny_C150_a_C172_na_leti%C5%A1ti_P%C5%99%C3%ADbram.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 709,
+      "author": "Tschermaak",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "2026-08-07 07:34:03",
+      "caption": "Letouny Cessna 150 OK-OKF a Cessna 172 OK-OKB před hangáry OKAir",
+      "found": "2026-12-28T17:55:52.8831942+00:00"
+    },
+    {
+      "model": "Cessna 150",
+      "file": "File:NASW Cessna 150.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:NASW_Cessna_150.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/NASW_Cessna_150.jpg/960px-NASW_Cessna_150.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "Smallbones",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "2017-07-03 10:19:18",
+      "caption": "Cessna 150 at Naval Air Station Wildwood museum in Rio Grande, New Jersey",
+      "found": "2026-12-28T17:55:52.8831942+00:00"
+    },
+    {
+      "model": "Cessna 150",
+      "file": "File:Parked Cessna 150.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Parked_Cessna_150.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Parked_Cessna_150.jpg/960px-Parked_Cessna_150.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 1280,
+      "author": "Carl homer d",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "date": "2024-07-09 09:17:57",
+      "caption": "Cessna 150 parked in a hangar",
+      "found": "2026-12-28T17:55:52.8831942+00:00"
     }
   ],
-  "updated": "2026-12-28T17:45:52.6107360+00:00"
+  "updated": "2026-12-28T17:55:52.8831942+00:00"
 }
