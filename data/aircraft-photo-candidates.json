@@ -394,7 +394,8 @@
     "Beech 23": "2026-12-27T23:05:51.4579251+00:00",
     "Beech B95": "2026-12-28T17:55:52.8831942+00:00",
     "Cessna 150": "2026-12-28T17:55:52.8831942+00:00",
-    "Mooney M.20K Model 231": "2026-12-28T19:06:03.395187+00:00"
+    "Mooney M.20K Model 231": "2026-12-28T19:06:03.395187+00:00",
+    "Champion 7KCAB": "2026-12-28T20:25:49.5288416+00:00"
   },
   "candidates": [
     {
@@ -23048,7 +23049,21 @@
       "date": "2024-07-09 09:17:57",
       "caption": "Cessna 150 parked in a hangar",
       "found": "2026-12-28T17:55:52.8831942+00:00"
+    },
+    {
+      "model": "Champion 7KCAB",
+      "file": "File:G-AYXU (35266761832).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:G-AYXU_(35266761832).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/G-AYXU_%2835266761832%29.jpg/960px-G-AYXU_%2835266761832%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 573,
+      "author": "Alec Wilson from Khon Kaen, Thailand",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2017-06-14 15:20",
+      "caption": "Bellanca 7KCAB at Gloucestershire Staverton,14/06/17.",
+      "found": "2026-12-28T20:25:49.5288416+00:00"
     }
   ],
-  "updated": "2026-12-28T20:15:46.8675466+00:00"
+  "updated": "2026-12-28T20:25:49.5288416+00:00"
 }
