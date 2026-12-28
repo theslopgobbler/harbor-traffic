@@ -397,7 +397,8 @@
     "Mooney M.20K Model 231": "2026-12-28T19:06:03.395187+00:00",
     "Champion 7KCAB": "2026-12-28T20:25:49.5288416+00:00",
     "Jones Dennis M RV6-A": "2026-12-28T21:45:46.3630552+00:00",
-    "Bingelis Antoni RV-6": "2026-12-28T23:15:49.2911433+00:00"
+    "Bingelis Antoni RV-6": "2026-12-28T23:15:49.2911433+00:00",
+    "Cessna 140A": "2026-12-28T23:45:48.3268464+00:00"
   },
   "candidates": [
     {
@@ -23093,7 +23094,91 @@
       "date": "2018-07-08 18:27",
       "caption": "Private, B-LDL, Gulfstream Aerospace GV-SP",
       "found": "2026-12-28T20:55:48.958496+00:00"
+    },
+    {
+      "model": "Cessna 140A",
+      "file": "File:Cessna 140A (N9477A, cn 15298) (7-29-2023).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_140A_(N9477A,_cn_15298)_(7-29-2023).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Cessna_140A_%28N9477A%2C_cn_15298%29_%287-29-2023%29.jpg/960px-Cessna_140A_%28N9477A%2C_cn_15298%29_%287-29-2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2023-07-29",
+      "caption": "Cessna 140A at 2023 EAA AirVenture Oshkosh, Wittman Regional Airport.",
+      "found": "2026-12-28T23:45:48.3268464+00:00"
+    },
+    {
+      "model": "Cessna 140A",
+      "file": "File:Cessna 140A (N9651A, cn 15481) (4-12-2024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_140A_(N9651A,_cn_15481)_(4-12-2024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Cessna_140A_%28N9651A%2C_cn_15481%29_%284-12-2024%29.jpg/960px-Cessna_140A_%28N9651A%2C_cn_15481%29_%284-12-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-04-12",
+      "caption": "Cessna 140A N9651A at 2024 Sun 'n Fun, Lakeland Linder International Airport.",
+      "found": "2026-12-28T23:45:48.3268464+00:00"
+    },
+    {
+      "model": "Cessna 140A",
+      "file": "File:Cessna 140A N1145D.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_140A_N1145D.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Cessna_140A_N1145D.jpg/960px-Cessna_140A_N1145D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "kitmasterbloke",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2020-03-27",
+      "caption": "Back in January, I was able to visit the amazing Pima Air &amp; Space Museum in Tucson, Arizona. This fabulous collection contains nearly 300 aircraft from the very smallest Bedejet to the largest B52 Stratofortess. I...",
+      "found": "2026-12-28T23:45:48.3268464+00:00"
+    },
+    {
+      "model": "Cessna 140A",
+      "file": "File:Cessna 140A N1155D (4722763978).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_140A_N1155D_(4722763978).jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Cessna_140A_N1155D_%284722763978%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 960,
+      "h": 517,
+      "author": "Bill Larkins",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2010-06-21 16:12",
+      "caption": "A beautiful new Cessna in June 1952.",
+      "found": "2026-12-28T23:45:48.3268464+00:00"
+    },
+    {
+      "model": "Cessna 140A",
+      "file": "File:Cessna 140A ‘N140NT’ (50510087538).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_140A_%E2%80%98N140NT%E2%80%99_(50510087538).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Cessna_140A_%E2%80%98N140NT%E2%80%99_%2850510087538%29.jpg/960px-Cessna_140A_%E2%80%98N140NT%E2%80%99_%2850510087538%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Alan Wilson from Peterborough, Cambs, UK",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2020-08-20 16:37",
+      "caption": "c/n 15396 Built 1950 Goodwood Airfield, Chichester, West Sussex, UK 20th August 2020",
+      "found": "2026-12-28T23:45:48.3268464+00:00"
+    },
+    {
+      "model": "Cessna 140A",
+      "file": "File:Unidentified Cessna 140A at Beaumont Fly-out 2017 (37852588791).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Unidentified_Cessna_140A_at_Beaumont_Fly-out_2017_(37852588791).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Unidentified_Cessna_140A_at_Beaumont_Fly-out_2017_%2837852588791%29.jpg/960px-Unidentified_Cessna_140A_at_Beaumont_Fly-out_2017_%2837852588791%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "William Suter from Bluffton, OH, USA",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "2017-09-22",
+      "caption": "IMG_0082",
+      "found": "2026-12-28T23:45:48.3268464+00:00"
     }
   ],
-  "updated": "2026-12-28T23:35:50.0624160+00:00"
+  "updated": "2026-12-28T23:45:48.3268464+00:00"
 }
