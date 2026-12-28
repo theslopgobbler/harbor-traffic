@@ -1,23 +1,7 @@
 {
-  "updated": "2026-12-28T02:15:46.0566930+00:00",
+  "updated": "2026-12-28T02:25:50.0782613+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
-    {
-      "hex": "a89caa",
-      "flight": "GFY2112",
-      "reg": "N654MA",
-      "type": "RV12",
-      "cat": "A1",
-      "alt": 3925,
-      "gs": 110.0,
-      "track": 262.16,
-      "rate": -384,
-      "lat": 47.03105,
-      "lon": -123.71306,
-      "squawk": "1200",
-      "emergency": "none",
-      "mil": false
-    },
     {
       "hex": "abd613",
       "flight": "N8618W",
@@ -25,11 +9,11 @@
       "type": "P28B",
       "cat": "A1",
       "alt": 5400,
-      "gs": 96.4,
-      "track": 185.36,
-      "rate": -64,
-      "lat": 47.34288,
-      "lon": -122.85118,
+      "gs": 93.0,
+      "track": 206.84,
+      "rate": 0,
+      "lat": 47.07774,
+      "lon": -122.88057,
       "squawk": "1200",
       "emergency": "none",
       "mil": false
