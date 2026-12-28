@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T14:25:47.6520516+00:00",
+  "updated": "2026-12-28T14:35:47.5789253+00:00",
   "source": "WSDOT Weather Stations",
   "stations": [
     {
@@ -9,26 +9,26 @@
       "lon": -123.0971,
       "temp": 32.36,
       "wind": 1,
-      "gust": 5,
-      "dir": "SW",
+      "gust": 3,
+      "dir": "NW",
       "vis": 1,
       "precip": null,
       "humidity": 100,
-      "time": "2026-12-28T14:00:00.0000000+00:00"
+      "time": "2026-12-28T14:15:00.0000000+00:00"
     },
     {
       "id": 2280,
       "name": "Cosmopolis Hill on US 101",
       "lat": 46.9343,
       "lon": -123.7282,
-      "temp": 40.1,
-      "wind": 4,
-      "gust": 13,
+      "temp": 40.46,
+      "wind": 5,
+      "gust": 10,
       "dir": "NNW",
       "vis": 1,
       "precip": null,
       "humidity": 100,
-      "time": "2026-12-28T14:00:00.0000000+00:00"
+      "time": "2026-12-28T14:15:00.0000000+00:00"
     },
     {
       "id": 2281,
@@ -36,69 +36,69 @@
       "lat": 47.1402,
       "lon": -123.8922,
       "temp": 45.86,
-      "wind": 3,
-      "gust": 12,
-      "dir": "SSE",
+      "wind": 2,
+      "gust": 10,
+      "dir": "SE",
       "vis": 1,
       "precip": null,
       "humidity": 63,
-      "time": "2026-12-28T14:00:00.0000000+00:00"
+      "time": "2026-12-28T14:15:00.0000000+00:00"
     },
     {
       "id": 2956,
       "name": "Queets on US 101",
       "lat": 47.5358,
       "lon": -124.333,
-      "temp": 46.4,
+      "temp": 45.14,
       "wind": 2,
-      "gust": 11,
-      "dir": "NNE",
+      "gust": 4,
+      "dir": "NNW",
       "vis": 1,
       "precip": null,
-      "humidity": 86,
-      "time": "2026-12-28T14:00:00.0000000+00:00"
+      "humidity": 93,
+      "time": "2026-12-28T14:15:00.0000000+00:00"
     },
     {
       "id": 2957,
       "name": "Oyster Bay Rd on US 101",
       "lat": 47.0849,
       "lon": -123.0331,
-      "temp": 34.34,
-      "wind": 2,
+      "temp": 33.8,
+      "wind": 1,
       "gust": 4,
-      "dir": "W",
+      "dir": "SW",
       "vis": 1,
       "precip": null,
       "humidity": 100,
-      "time": "2026-12-28T14:00:00.0000000+00:00"
+      "time": "2026-12-28T14:15:00.0000000+00:00"
     },
     {
       "id": 2958,
       "name": "Pt. Grenville on SR 109",
       "lat": 47.3029,
       "lon": -124.2504,
-      "temp": 49.28,
-      "wind": 4,
-      "gust": 15,
-      "dir": "E",
+      "temp": 48.56,
+      "wind": 2,
+      "gust": 10,
+      "dir": "NE",
       "vis": 1,
       "precip": null,
-      "humidity": 61,
-      "time": "2026-12-28T14:00:00.0000000+00:00"
+      "humidity": 60,
+      "time": "2026-12-28T14:15:00.0000000+00:00"
     },
     {
       "id": 3776,
       "name": "Grand Mound on I-5",
       "lat": 46.80226113,
       "lon": -123.007164104,
-      "temp": 32.36,
-      "wind": 2,
-      "gust": 4,
-      "dir": "E",
+      "temp": 32.0,
+      "wind": 1,
+      "gust": 3,
+      "dir": "NNE",
       "vis": 1,
       "precip": null,
       "humidity": 100,
-      "time": "2026-12-28T14:00:00.0000000+00:00"
+      "time": "2026-12-28T14:15:00.0000000+00:00"
     }
   ]
 }
