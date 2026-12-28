@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T16:55:57.9487470+00:00",
+  "updated": "2026-12-28T17:06:03.0017271+00:00",
   "buoy": {
     "station": "46211",
     "name": "Grays Harbor buoy",
@@ -8,5 +8,74 @@
     "periodS": 13.0,
     "dirDeg": 234.0,
     "waterF": 52.7
-  }
+  },
+  "bar": {
+    "issued": "2026-12-28T09:05:00+00:00",
+    "text": "...SMALL CRAFT ADVISORY IN EFFECT THROUGH TUESDAY MORNING... Combined seas 10 to 12 ft Sunday, increasing to 14 to 16 ft Monday. Bar conditions rough becoming severe with sneakers. Maximum ebb currents will occur around 745 AM Monday, 745 PM Monday, and 845 AM Tuesday.",
+    "conditions": "rough becoming severe with sneakers",
+    "seas": "10 to 12 ft Sunday, increasing to 14 to 16 ft Monday",
+    "ebb": null
+  },
+  "alerts": [
+    {
+      "event": "Small Craft Advisory",
+      "area": "Grays Harbor Bar",
+      "ends": "2026-12-29T15:00:00+00:00",
+      "headline": "Small Craft Advisory issued December 28 at 8:21AM PST until December 29 at 7:00AM PST by NWS Seattle WA"
+    },
+    {
+      "event": "Gale Watch",
+      "area": "Coastal Waters From Cape Flattery To James Island Out 10 Nm; Coastal Waters From James Island To Point Grenville Out 10 Nm; Coastal Waters From Cape Flattery To James Island 10 To 60 Nm; Waters From James Island To Point Grenville 10 To 60 Nm; Coastal Waters From Point Grenville To Cape Shoalwater 10 To 60 Nm",
+      "ends": "2026-12-30T03:00:00+00:00",
+      "headline": "Gale Watch issued December 28 at 8:21AM PST until December 29 at 7:00PM PST by NWS Seattle WA"
+    },
+    {
+      "event": "Small Craft Advisory",
+      "area": "Coastal Waters From Point Grenville To Cape Shoalwater Out 10 Nm",
+      "ends": "2026-12-29T15:00:00+00:00",
+      "headline": "Small Craft Advisory issued December 28 at 8:21AM PST until December 29 at 7:00AM PST by NWS Seattle WA"
+    },
+    {
+      "event": "Small Craft Advisory",
+      "area": "Coastal Waters From Cape Flattery To James Island Out 10 Nm; Coastal Waters From James Island To Point Grenville Out 10 Nm; Coastal Waters From Cape Flattery To James Island 10 To 60 Nm; Waters From James Island To Point Grenville 10 To 60 Nm; Coastal Waters From Point Grenville To Cape Shoalwater 10 To 60 Nm",
+      "ends": "2026-12-29T15:00:00+00:00",
+      "headline": "Small Craft Advisory issued December 28 at 8:21AM PST until December 29 at 7:00AM PST by NWS Seattle WA"
+    },
+    {
+      "event": "Gale Warning",
+      "area": "Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm; Waters from Cape Falcon to Cape Foulweather OR from 10 to 60 nm; Waters from Cape Foulweather to Florence OR from 10 to 60 nm",
+      "ends": "2026-12-28T20:00:00+00:00",
+      "headline": "Gale Warning issued December 28 at 7:58AM PST until December 28 at 12:00PM PST by NWS Portland OR"
+    },
+    {
+      "event": "Gale Warning",
+      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Coastal waters from Cape Falcon to Cape Foulweather OR out 10 nm; Coastal waters from Cape Foulweather to Florence OR out 10 nm",
+      "ends": "2026-12-28T20:00:00+00:00",
+      "headline": "Gale Warning issued December 28 at 7:58AM PST until December 28 at 12:00PM PST by NWS Portland OR"
+    },
+    {
+      "event": "Storm Watch",
+      "area": "Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm; Waters from Cape Falcon to Cape Foulweather OR from 10 to 60 nm; Waters from Cape Foulweather to Florence OR from 10 to 60 nm",
+      "ends": "2026-12-30T00:00:00+00:00",
+      "headline": "Storm Watch issued December 28 at 7:58AM PST until December 29 at 4:00PM PST by NWS Portland OR"
+    },
+    {
+      "event": "Gale Watch",
+      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Coastal waters from Cape Falcon to Cape Foulweather OR out 10 nm; Coastal waters from Cape Foulweather to Florence OR out 10 nm",
+      "ends": "2026-12-30T00:00:00+00:00",
+      "headline": "Gale Watch issued December 28 at 7:58AM PST until December 29 at 4:00PM PST by NWS Portland OR"
+    },
+    {
+      "event": "Hazardous Seas Warning",
+      "area": "Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm; Waters from Cape Falcon to Cape Foulweather OR from 10 to 60 nm; Waters from Cape Foulweather to Florence OR from 10 to 60 nm",
+      "ends": "2026-12-29T12:00:00+00:00",
+      "headline": "Hazardous Seas Warning issued December 28 at 7:58AM PST until December 29 at 4:00AM PST by NWS Portland OR"
+    },
+    {
+      "event": "Hazardous Seas Warning",
+      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Coastal waters from Cape Falcon to Cape Foulweather OR out 10 nm; Coastal waters from Cape Foulweather to Florence OR out 10 nm",
+      "ends": "2026-12-29T12:00:00+00:00",
+      "headline": "Hazardous Seas Warning issued December 28 at 7:58AM PST until December 29 at 4:00AM PST by NWS Portland OR"
+    }
+  ]
 }
