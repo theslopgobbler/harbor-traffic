@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T17:16:10.3752485+00:00",
+  "updated": "2026-12-28T17:25:49.2539792+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,12 +8,28 @@
       "reg": "N296PL",
       "type": "C172",
       "cat": "A1",
-      "alt": 1425,
-      "gs": 91.0,
-      "track": 215.61,
-      "rate": 0,
-      "lat": 47.29014,
-      "lon": -122.94546,
+      "alt": 2450,
+      "gs": 98.9,
+      "track": 298.38,
+      "rate": 640,
+      "lat": 47.30049,
+      "lon": -122.89327,
+      "squawk": "1200",
+      "emergency": "none",
+      "mil": false
+    },
+    {
+      "hex": "a47aed",
+      "flight": "N388VR",
+      "reg": "N388VR",
+      "type": "VR7",
+      "cat": "A1",
+      "alt": 2600,
+      "gs": 88.2,
+      "track": 86.1,
+      "rate": 384,
+      "lat": 47.25802,
+      "lon": -122.83349,
       "squawk": "1200",
       "emergency": "none",
       "mil": false
