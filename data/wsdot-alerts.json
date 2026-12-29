@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T20:45:39.8616804+00:00",
+  "updated": "2026-12-29T20:55:47.8290782+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -365,6 +365,48 @@
       ]
     },
     {
+      "id": 692593,
+      "kind": "work",
+      "category": "Maintenance",
+      "priority": "High",
+      "headline": "Reduced speeds and one-way alternating traffic controlled by a signal is in place until further notice on US 101 near Cedar Creek at milepost 165.",
+      "description": "",
+      "link": null,
+      "road": "101",
+      "roadLabel": "US 101",
+      "direction": "B",
+      "milepost": 164.95,
+      "lat": 47.710427666,
+      "lon": -124.410772805,
+      "lat2": 0,
+      "lon2": 0,
+      "county": null,
+      "start": "2026-04-03T13:36:00.0000000+00:00",
+      "end": "2026-12-31T16:00:00.0000000+00:00",
+      "updated": "2026-04-03T13:43:00.9300000+00:00"
+    },
+    {
+      "id": 732378,
+      "kind": "other",
+      "category": "Trees down",
+      "priority": "Highest",
+      "headline": "Trees down on SR 109 both directions at milepost 26.07 near Roosevelt Beach Rd beginning at 12:49 pm on December 29, 2026 until further notice.",
+      "description": "",
+      "link": null,
+      "road": "109",
+      "roadLabel": "SR 109",
+      "direction": "B",
+      "milepost": 26.07,
+      "lat": 47.175447844,
+      "lon": -124.193905274,
+      "lat2": 0,
+      "lon2": 0,
+      "county": "Grays Harbor",
+      "start": "2026-12-29T20:49:00.0000000+00:00",
+      "end": null,
+      "updated": "2026-12-29T20:53:38.3030000+00:00"
+    },
+    {
       "id": 693084,
       "kind": "work",
       "category": "Construction",
@@ -406,27 +448,6 @@
           47.29942
         ]
       ]
-    },
-    {
-      "id": 692593,
-      "kind": "work",
-      "category": "Maintenance",
-      "priority": "High",
-      "headline": "Reduced speeds and one-way alternating traffic controlled by a signal is in place until further notice on US 101 near Cedar Creek at milepost 165.",
-      "description": "",
-      "link": null,
-      "road": "101",
-      "roadLabel": "US 101",
-      "direction": "B",
-      "milepost": 164.95,
-      "lat": 47.710427666,
-      "lon": -124.410772805,
-      "lat2": 0,
-      "lon2": 0,
-      "county": null,
-      "start": "2026-04-03T13:36:00.0000000+00:00",
-      "end": "2026-12-31T16:00:00.0000000+00:00",
-      "updated": "2026-04-03T13:43:00.9300000+00:00"
     },
     {
       "id": 698910,
