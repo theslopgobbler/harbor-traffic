@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T18:05:35.1845583+00:00",
+  "updated": "2026-12-29T18:15:42.1324049+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -450,27 +450,6 @@
       "updated": "2026-10-27T17:29:08.9430000+00:00"
     },
     {
-      "id": 732335,
-      "kind": "work",
-      "category": "Road work",
-      "priority": "High",
-      "headline": "Road work on SR 3 both directions at milepost 2.46 near Goldsborough Creek beginning at 8:46 am on December 29, 2026 until about 2:00 pm.",
-      "description": "",
-      "link": null,
-      "road": "003",
-      "roadLabel": "SR 3",
-      "direction": "B",
-      "milepost": 2.46,
-      "lat": 47.20937446,
-      "lon": -123.100765879,
-      "lat2": 0,
-      "lon2": 0,
-      "county": "Mason",
-      "start": "2026-12-29T16:46:00.0000000+00:00",
-      "end": "2026-12-29T22:00:00.0000000+00:00",
-      "updated": "2026-12-29T16:47:27.7330000+00:00"
-    },
-    {
       "id": 732334,
       "kind": "work",
       "category": "Road work",
@@ -490,6 +469,27 @@
       "start": "2026-12-29T16:36:00.0000000+00:00",
       "end": "2026-12-30T01:00:00.0000000+00:00",
       "updated": "2026-12-29T16:38:33.5770000+00:00"
+    },
+    {
+      "id": 732335,
+      "kind": "work",
+      "category": "Road work",
+      "priority": "High",
+      "headline": "Road work on SR 3 both directions at milepost 2.46 near Goldsborough Creek beginning at 8:46 am on December 29, 2026 until about 2:00 pm.",
+      "description": "",
+      "link": null,
+      "road": "003",
+      "roadLabel": "SR 3",
+      "direction": "B",
+      "milepost": 2.46,
+      "lat": 47.20937446,
+      "lon": -123.100765879,
+      "lat2": 0,
+      "lon2": 0,
+      "county": "Mason",
+      "start": "2026-12-29T16:46:00.0000000+00:00",
+      "end": "2026-12-29T22:00:00.0000000+00:00",
+      "updated": "2026-12-29T16:47:27.7330000+00:00"
     },
     {
       "id": 698912,
