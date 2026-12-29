@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T18:15:42.1324049+00:00",
+  "updated": "2026-12-29T18:25:43.7754882+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -206,6 +206,49 @@
       ]
     },
     {
+      "id": 693084,
+      "kind": "work",
+      "category": "Construction",
+      "priority": "Medium",
+      "headline": "The temporary traffic lights on SR 109 near Canyon Way have been removed for winter. Travelers will see a temporary speed limit of 40 mph between mileposts 36.19 and 36.63. The new speed limit is enforceable as soon as signs are uncovered. Work is scheduled to resume in spring 2027. Read more on the project webpage.",
+      "description": "",
+      "link": "https://wsdot.wa.gov/construction-planning/search-projects/sr-109-ocean-city-taholah-remove-fish-barriers",
+      "road": "109",
+      "roadLabel": "SR 109",
+      "direction": "B",
+      "milepost": 36.3,
+      "lat": 47.298400431,
+      "lon": -124.245612655,
+      "lat2": 47.299438615,
+      "lon2": -124.247091536,
+      "county": null,
+      "start": "2026-04-08T14:05:00.0000000+00:00",
+      "end": "2026-12-31T15:05:00.0000000+00:00",
+      "updated": "2026-11-20T20:35:39.9670000+00:00",
+      "path": [
+        [
+          -124.2456,
+          47.2984
+        ],
+        [
+          -124.24624,
+          47.29884
+        ],
+        [
+          -124.24674,
+          47.29919
+        ],
+        [
+          -124.24706,
+          47.29942
+        ],
+        [
+          -124.24706,
+          47.29942
+        ]
+      ]
+    },
+    {
       "id": 705229,
       "kind": "work",
       "category": "Construction",
@@ -365,49 +408,6 @@
       ]
     },
     {
-      "id": 693084,
-      "kind": "work",
-      "category": "Construction",
-      "priority": "Medium",
-      "headline": "The temporary traffic lights on SR 109 near Canyon Way have been removed for winter. Travelers will see a temporary speed limit of 40 mph between mileposts 36.19 and 36.63. The new speed limit is enforceable as soon as signs are uncovered. Work is scheduled to resume in spring 2027. Read more on the project webpage.",
-      "description": "",
-      "link": "https://wsdot.wa.gov/construction-planning/search-projects/sr-109-ocean-city-taholah-remove-fish-barriers",
-      "road": "109",
-      "roadLabel": "SR 109",
-      "direction": "B",
-      "milepost": 36.3,
-      "lat": 47.298400431,
-      "lon": -124.245612655,
-      "lat2": 47.299438615,
-      "lon2": -124.247091536,
-      "county": null,
-      "start": "2026-04-08T14:05:00.0000000+00:00",
-      "end": "2026-12-31T15:05:00.0000000+00:00",
-      "updated": "2026-11-20T20:35:39.9670000+00:00",
-      "path": [
-        [
-          -124.2456,
-          47.2984
-        ],
-        [
-          -124.24624,
-          47.29884
-        ],
-        [
-          -124.24674,
-          47.29919
-        ],
-        [
-          -124.24706,
-          47.29942
-        ],
-        [
-          -124.24706,
-          47.29942
-        ]
-      ]
-    },
-    {
       "id": 692593,
       "kind": "work",
       "category": "Maintenance",
@@ -450,27 +450,6 @@
       "updated": "2026-10-27T17:29:08.9430000+00:00"
     },
     {
-      "id": 732334,
-      "kind": "work",
-      "category": "Road work",
-      "priority": "High",
-      "headline": "Road work on SR 507 eastbound at milepost 17.85 near Military Rd SE beginning at 8:36 am on December 29, 2026 until about 5:00 pm.",
-      "description": "",
-      "link": null,
-      "road": "507",
-      "roadLabel": "SR 507",
-      "direction": "E",
-      "milepost": 17.85,
-      "lat": 46.860809549,
-      "lon": -122.78126518,
-      "lat2": 0,
-      "lon2": 0,
-      "county": "Thurston",
-      "start": "2026-12-29T16:36:00.0000000+00:00",
-      "end": "2026-12-30T01:00:00.0000000+00:00",
-      "updated": "2026-12-29T16:38:33.5770000+00:00"
-    },
-    {
       "id": 732335,
       "kind": "work",
       "category": "Road work",
@@ -490,6 +469,27 @@
       "start": "2026-12-29T16:46:00.0000000+00:00",
       "end": "2026-12-29T22:00:00.0000000+00:00",
       "updated": "2026-12-29T16:47:27.7330000+00:00"
+    },
+    {
+      "id": 732334,
+      "kind": "work",
+      "category": "Road work",
+      "priority": "High",
+      "headline": "Road work on SR 507 eastbound at milepost 17.85 near Military Rd SE beginning at 8:36 am on December 29, 2026 until about 5:00 pm.",
+      "description": "",
+      "link": null,
+      "road": "507",
+      "roadLabel": "SR 507",
+      "direction": "E",
+      "milepost": 17.85,
+      "lat": 46.860809549,
+      "lon": -122.78126518,
+      "lat2": 0,
+      "lon2": 0,
+      "county": "Thurston",
+      "start": "2026-12-29T16:36:00.0000000+00:00",
+      "end": "2026-12-30T01:00:00.0000000+00:00",
+      "updated": "2026-12-29T16:38:33.5770000+00:00"
     },
     {
       "id": 698912,
