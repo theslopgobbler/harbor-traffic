@@ -417,7 +417,7 @@
     "352006548": "2026-12-29T05:05:41.3287225+00:00",
     "538010248": "2026-12-29T05:05:41.3287225+00:00",
     "538006508": "2026-12-29T08:45:36.996365+00:00",
-    "367513230": "2026-11-29T09:05:18.282541+00:00",
+    "367513230": "2026-12-29T09:05:40.1932041+00:00",
     "538012818": "2026-11-29T12:45:19.5999074+00:00",
     "538006443": "2026-11-29T12:45:19.5999074+00:00",
     "368001030": "2026-11-29T16:55:21.7432323+00:00",
@@ -9521,7 +9521,22 @@
       "date": "2016-12-31 14:35:24",
       "caption": "Car carrier Grand Pace entering the inner harbour of the Port of Fremantle , Western Australia, at the conclusion of a voyage from Melbourne. Next destination: Busan, South Korea.",
       "found": "2026-12-27T06:35:53.2738535+00:00"
+    },
+    {
+      "mmsi": "367513230",
+      "ship": "WILLAMETTE",
+      "file": "File:Guided-missile destroyer USS Sampson (DDG 102) arrives to celebrate Portland Fleet Week during the 103rd annual Rose Festival.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Guided-missile_destroyer_USS_Sampson_(DDG_102)_arrives_to_celebrate_Portland_Fleet_Week_during_the_103rd_annual_Rose_Festival.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Guided-missile_destroyer_USS_Sampson_%28DDG_102%29_arrives_to_celebrate_Portland_Fleet_Week_during_the_103rd_annual_Rose_Festival.jpg/1280px-Guided-missile_destroyer_USS_Sampson_%28DDG_102%29_arrives_to_celebrate_Portland_Fleet_Week_during_the_103rd_annual_Rose_Festival.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 1280,
+      "h": 850,
+      "author": "Mass Communication Specialist 2nd Class Maebel Tinoko.",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "2010-06-03",
+      "caption": "Sailors man the rails aboard the guided-missile destroyer USS Sampson (DDG 102) as the ship arrives to help celebrate Portland Fleet Week festivities during the city's 103rd annual Rose Festival. Navy warships have be...",
+      "found": "2026-12-29T09:05:40.1932041+00:00"
     }
   ],
-  "updated": "2026-12-29T08:55:46.9843761+00:00"
+  "updated": "2026-12-29T09:05:40.1932041+00:00"
 }
