@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T23:45:43.4033299+00:00",
+  "updated": "2026-12-29T23:55:38.5784360+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,12 +8,12 @@
       "reg": "N6268D",
       "type": "C172",
       "cat": "A1",
-      "alt": 3200,
-      "gs": 66.8,
-      "track": 286.53,
+      "alt": 3100,
+      "gs": 70.0,
+      "track": 111.8,
       "rate": 0,
-      "lat": 46.87134,
-      "lon": -122.97086,
+      "lat": 46.89514,
+      "lon": -122.96475,
       "squawk": "1200",
       "emergency": "none",
       "mil": false
