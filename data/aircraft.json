@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-29T02:25:47.6427162+00:00",
+  "updated": "2026-12-29T02:35:51.9157259+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "aca75a",
-      "flight": "GFY4914",
-      "reg": "N914US",
-      "type": "DA40",
-      "cat": "A1",
-      "alt": 3375,
-      "gs": 104.6,
-      "track": 54.33,
-      "rate": 128,
-      "lat": 47.26296,
-      "lon": -123.04736,
-      "squawk": "4610",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
