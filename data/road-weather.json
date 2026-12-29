@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T23:55:52.4043402+00:00",
+  "updated": "2026-12-29T00:05:51.6144033+00:00",
   "source": "WSDOT Weather Stations",
   "stations": [
     {
@@ -7,28 +7,28 @@
       "name": "Rock Candy Mountain on SR 8",
       "lat": 47.0338,
       "lon": -123.0971,
-      "temp": 49.64,
-      "wind": 3,
-      "gust": 7,
-      "dir": "WSW",
+      "temp": 47.66,
+      "wind": 4,
+      "gust": 13,
+      "dir": "SSW",
       "vis": 1,
       "precip": null,
-      "humidity": 75,
-      "time": "2026-12-28T23:30:00.0000000+00:00"
+      "humidity": 84,
+      "time": "2026-12-28T23:45:00.0000000+00:00"
     },
     {
       "id": 2280,
       "name": "Cosmopolis Hill on US 101",
       "lat": 46.9343,
       "lon": -123.7282,
-      "temp": 45.5,
+      "temp": 45.32,
       "wind": 3,
-      "gust": 9,
-      "dir": "ESE",
+      "gust": 5,
+      "dir": "E",
       "vis": 1,
       "precip": null,
       "humidity": null,
-      "time": "2026-12-28T23:30:00.0000000+00:00"
+      "time": "2026-12-28T23:45:00.0000000+00:00"
     },
     {
       "id": 2281,
@@ -36,13 +36,13 @@
       "lat": 47.1402,
       "lon": -123.8922,
       "temp": 45.32,
-      "wind": 5,
-      "gust": 8,
+      "wind": 2,
+      "gust": 6,
       "dir": "SE",
       "vis": 1,
       "precip": null,
       "humidity": 98,
-      "time": "2026-12-28T23:30:00.0000000+00:00"
+      "time": "2026-12-28T23:45:00.0000000+00:00"
     },
     {
       "id": 2956,
@@ -50,27 +50,27 @@
       "lat": 47.5358,
       "lon": -124.333,
       "temp": 46.94,
-      "wind": 1,
-      "gust": 3,
-      "dir": "ENE",
+      "wind": 0,
+      "gust": 2,
+      "dir": "E",
       "vis": 1,
       "precip": null,
       "humidity": 98,
-      "time": "2026-12-28T23:30:00.0000000+00:00"
+      "time": "2026-12-28T23:45:00.0000000+00:00"
     },
     {
       "id": 2957,
       "name": "Oyster Bay Rd on US 101",
       "lat": 47.0849,
       "lon": -123.0331,
-      "temp": 51.98,
-      "wind": 5,
+      "temp": 51.26,
+      "wind": 4,
       "gust": 14,
       "dir": "SW",
       "vis": 1,
       "precip": null,
-      "humidity": 68,
-      "time": "2026-12-28T23:30:00.0000000+00:00"
+      "humidity": 71,
+      "time": "2026-12-28T23:45:00.0000000+00:00"
     },
     {
       "id": 2958,
@@ -84,21 +84,21 @@
       "vis": 1,
       "precip": null,
       "humidity": null,
-      "time": "2026-12-28T23:30:00.0000000+00:00"
+      "time": "2026-12-28T23:45:00.0000000+00:00"
     },
     {
       "id": 3776,
       "name": "Grand Mound on I-5",
       "lat": 46.80226113,
       "lon": -123.007164104,
-      "temp": 51.62,
+      "temp": 51.8,
       "wind": 11,
-      "gust": 19,
+      "gust": 23,
       "dir": "SSE",
       "vis": 1,
       "precip": null,
-      "humidity": 59,
-      "time": "2026-12-28T23:30:00.0000000+00:00"
+      "humidity": 61,
+      "time": "2026-12-28T23:45:00.0000000+00:00"
     }
   ]
 }
