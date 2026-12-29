@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T17:05:53.6073492+00:00",
+  "updated": "2026-12-29T17:15:52.2285648+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -511,27 +511,6 @@
       "start": "2026-05-20T20:52:00.0000000+00:00",
       "end": "2026-12-31T21:52:00.0000000+00:00",
       "updated": "2026-10-27T17:24:59.6700000+00:00"
-    },
-    {
-      "id": 732317,
-      "kind": "work",
-      "category": "Road work",
-      "priority": "High",
-      "headline": "Road work on US 12 westbound at milepost 9.0 near Devonshire Rd beginning at 7:46 am on December 29, 2026 until about 9:00 am.",
-      "description": "",
-      "link": null,
-      "road": "012",
-      "roadLabel": "US 12",
-      "direction": "W",
-      "milepost": 9.0,
-      "lat": 46.976570634,
-      "lon": -123.629858986,
-      "lat2": 0,
-      "lon2": 0,
-      "county": "Grays Harbor",
-      "start": "2026-12-29T15:46:00.0000000+00:00",
-      "end": "2026-12-29T17:00:00.0000000+00:00",
-      "updated": "2026-12-29T15:48:14.2300000+00:00"
     },
     {
       "id": 631745,
