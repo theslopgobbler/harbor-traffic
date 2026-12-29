@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T21:55:38.3526550+00:00",
+  "updated": "2026-12-29T22:05:38.3749848+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -490,27 +490,6 @@
       "start": "2026-05-20T20:52:00.0000000+00:00",
       "end": "2026-12-31T21:52:00.0000000+00:00",
       "updated": "2026-10-27T17:24:59.6700000+00:00"
-    },
-    {
-      "id": 732362,
-      "kind": "work",
-      "category": "Road work",
-      "priority": "High",
-      "headline": "Road work on US 101 both directions at milepost 187.5 beginning at 11:20 am on December 29, 2026 until about 2:30 pm.",
-      "description": "",
-      "link": null,
-      "road": "101",
-      "roadLabel": "US 101",
-      "direction": "B",
-      "milepost": 187.5,
-      "lat": 47.905033051,
-      "lon": -124.389136282,
-      "lat2": 0,
-      "lon2": 0,
-      "county": "Clallam",
-      "start": "2026-12-29T19:20:00.0000000+00:00",
-      "end": "2026-12-29T22:30:00.0000000+00:00",
-      "updated": "2026-12-29T19:22:13.7670000+00:00"
     },
     {
       "id": 631745,
