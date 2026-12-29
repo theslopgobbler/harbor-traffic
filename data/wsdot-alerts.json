@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T01:15:49.4070193+00:00",
+  "updated": "2026-12-29T01:19:33.3827222+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -429,6 +429,27 @@
       "updated": "2026-04-03T13:43:00.9300000+00:00"
     },
     {
+      "id": 732286,
+      "kind": "collision",
+      "category": "Collision",
+      "priority": "Highest",
+      "headline": "Reported Collision on US 101 southbound at milepost 353.05 near SE Old Olympic Hwy beginning at 5:13 pm on December 28, 2026 until further notice. The left lane is blocked.",
+      "description": "",
+      "link": null,
+      "road": "101",
+      "roadLabel": "US 101",
+      "direction": "S",
+      "milepost": 353.05,
+      "lat": 47.136267304,
+      "lon": -123.094920287,
+      "lat2": 0,
+      "lon2": 0,
+      "county": "Mason",
+      "start": "2026-12-29T01:13:00.0000000+00:00",
+      "end": null,
+      "updated": "2026-12-29T01:15:52.0130000+00:00"
+    },
+    {
       "id": 698910,
       "kind": "work",
       "category": "Construction",
@@ -454,7 +475,7 @@
       "kind": "collision",
       "category": "Collision",
       "priority": "Highest",
-      "headline": "Collision on SR 109 northbound at milepost 8 near Gray Gables Ln beginning at 4:00 pm on December 28, 2026 until further notice. The northbound lane is blocked.",
+      "headline": "Collision on SR 109 northbound at milepost 8 near Gray Gables Ln beginning at 4:00 pm on December 28, 2026 until further notice. Alternating traffic.",
       "description": "",
       "link": null,
       "road": "109",
@@ -468,28 +489,7 @@
       "county": "Grays Harbor",
       "start": "2026-12-29T00:00:00.0000000+00:00",
       "end": null,
-      "updated": "2026-12-29T00:11:42.5530000+00:00"
-    },
-    {
-      "id": 732286,
-      "kind": "collision",
-      "category": "Collision",
-      "priority": "Highest",
-      "headline": "Reported Collision on US 101 southbound at milepost 353.05 near SE Old Olympic Hwy beginning at 5:13 pm on December 28, 2026 until further notice.",
-      "description": "",
-      "link": null,
-      "road": "101",
-      "roadLabel": "US 101",
-      "direction": "S",
-      "milepost": 353.05,
-      "lat": 47.136267304,
-      "lon": -123.094920287,
-      "lat2": 0,
-      "lon2": 0,
-      "county": "Mason",
-      "start": "2026-12-29T01:13:00.0000000+00:00",
-      "end": null,
-      "updated": "2026-12-29T01:14:59.5330000+00:00"
+      "updated": "2026-12-29T01:17:12.5000000+00:00"
     },
     {
       "id": 698912,
