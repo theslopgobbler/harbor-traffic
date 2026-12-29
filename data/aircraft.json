@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T15:15:37.5502809+00:00",
+  "updated": "2026-12-29T15:25:37.7264050+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,12 +8,12 @@
       "reg": "N1831K",
       "type": "L8",
       "cat": "A1",
-      "alt": 1300,
-      "gs": 53.6,
-      "track": 194.04,
-      "rate": 16,
-      "lat": 47.50388,
-      "lon": -122.75203,
+      "alt": 3300,
+      "gs": 131.9,
+      "track": 22.29,
+      "rate": 0,
+      "lat": 47.54343,
+      "lon": -122.71069,
       "squawk": "1200",
       "emergency": "none",
       "mil": false
