@@ -123,7 +123,7 @@
     "Boeing KC-135R": "2026-12-29T00:35:56.0514656+00:00",
     "Bombardier CRJ 900": "2026-12-29T01:15:49.4070193+00:00",
     "Piper PA-46-600TP M600/SLS": "2026-12-29T19:55:38.4933911+00:00",
-    "Boeing 777 300ER": "2026-10-30T21:25:54.6458962+00:00",
+    "Boeing 777 300ER": "2026-12-29T21:35:35.6924038+00:00",
     "Embraer Phenom 100": "2026-10-30T23:15:53.7642205+00:00",
     "Epic Aircraft Company Epic E1000": "2026-10-31T03:35:52.9805371+00:00",
     "Bombardier Challenger 650": "2026-10-31T18:35:26.3231826+00:00",
@@ -400,7 +400,8 @@
     "Bingelis Antoni RV-6": "2026-12-28T23:15:49.2911433+00:00",
     "Cessna 140A": "2026-12-28T23:45:48.3268464+00:00",
     "Boeing 737NG 8CT/W": "2026-12-29T00:35:56.0514656+00:00",
-    "Silvaire LUSCOMBE 8E": "2026-12-29T15:15:37.5502809+00:00"
+    "Silvaire LUSCOMBE 8E": "2026-12-29T15:15:37.5502809+00:00",
+    "Turpen Kenneth P RV-8": "2026-12-29T21:35:35.6924038+00:00"
   },
   "candidates": [
     {
@@ -23180,7 +23181,35 @@
       "date": "2017-09-22",
       "caption": "IMG_0082",
       "found": "2026-12-28T23:45:48.3268464+00:00"
+    },
+    {
+      "model": "Boeing 777 300ER",
+      "file": "File:Boeing 777-300ER, Geneva Airport, Le Grand-Saconnex (BL7C0540).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Boeing_777-300ER,_Geneva_Airport,_Le_Grand-Saconnex_(BL7C0540).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Boeing_777-300ER%2C_Geneva_Airport%2C_Le_Grand-Saconnex_%28BL7C0540%29.jpg/960px-Boeing_777-300ER%2C_Geneva_Airport%2C_Le_Grand-Saconnex_%28BL7C0540%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Matti Blume",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2018-05-28",
+      "caption": "Emirates Boeing 777-300ER at Geneva Airport",
+      "found": "2026-12-29T21:35:35.6924038+00:00"
+    },
+    {
+      "model": "Boeing 777 300ER",
+      "file": "File:Japan Airlines 777 Engine Failure on Departure (2 of 2) (51599589068).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Japan_Airlines_777_Engine_Failure_on_Departure_(2_of_2)_(51599589068).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Japan_Airlines_777_Engine_Failure_on_Departure_%282_of_2%29_%2851599589068%29.jpg/960px-Japan_Airlines_777_Engine_Failure_on_Departure_%282_of_2%29_%2851599589068%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 600,
+      "author": "Glenn Beltz from Goleta, CA, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "date": "15 October 2021, 14:31 (according to Exif data)",
+      "caption": "This was JAL flight 15, departing from LAX runway 25R on 15 October 2021. I was not paying much attention and was conversing with people at the viewing area at Imperial Hill. But I caught the smoke out of the corner o...",
+      "found": "2026-12-29T21:35:35.6924038+00:00"
     }
   ],
-  "updated": "2026-12-29T21:25:42.8970673+00:00"
+  "updated": "2026-12-29T21:35:35.6924038+00:00"
 }

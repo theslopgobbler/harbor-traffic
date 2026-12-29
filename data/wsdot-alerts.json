@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T21:25:42.8970673+00:00",
+  "updated": "2026-12-29T21:35:35.6924038+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -204,27 +204,6 @@
           47.6917
         ]
       ]
-    },
-    {
-      "id": 732378,
-      "kind": "other",
-      "category": "Trees down",
-      "priority": "Highest",
-      "headline": "Trees down on SR 109 both directions at milepost 26.07 near Roosevelt Beach Rd beginning at 12:49 pm on December 29, 2026 until further notice.",
-      "description": "",
-      "link": null,
-      "road": "109",
-      "roadLabel": "SR 109",
-      "direction": "B",
-      "milepost": 26.07,
-      "lat": 47.175447844,
-      "lon": -124.193905274,
-      "lat2": 0,
-      "lon2": 0,
-      "county": "Grays Harbor",
-      "start": "2026-12-29T20:49:00.0000000+00:00",
-      "end": null,
-      "updated": "2026-12-29T20:53:38.3030000+00:00"
     },
     {
       "id": 705229,
