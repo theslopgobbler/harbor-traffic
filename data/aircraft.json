@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T06:35:35.1193681+00:00",
+  "updated": "2026-12-30T06:45:42.9380900+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,12 +8,12 @@
       "reg": null,
       "type": null,
       "cat": "A7",
-      "alt": 1100,
-      "gs": 61.3,
-      "track": 5.62,
-      "rate": -832,
-      "lat": 46.9655,
-      "lon": -122.90405,
+      "alt": 1875,
+      "gs": 130.7,
+      "track": 60.69,
+      "rate": 0,
+      "lat": 47.02414,
+      "lon": -122.80511,
       "squawk": "1200",
       "emergency": "none",
       "mil": true
