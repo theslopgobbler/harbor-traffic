@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T16:55:33.2133200+00:00",
+  "updated": "2026-12-30T17:05:32.3013268+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,12 +8,12 @@
       "reg": "N478KN",
       "type": "C182",
       "cat": "A1",
-      "alt": 5675,
-      "gs": 129.5,
-      "track": 23.2,
-      "rate": 0,
-      "lat": 47.26497,
-      "lon": -123.03692,
+      "alt": 4650,
+      "gs": 122.5,
+      "track": 27.19,
+      "rate": -64,
+      "lat": 47.58835,
+      "lon": -122.80419,
       "squawk": "4643",
       "emergency": "none",
       "mil": false
@@ -24,31 +24,15 @@
       "reg": "16-20892",
       "type": "H60",
       "cat": "A7",
-      "alt": 3675,
-      "gs": 116.3,
-      "track": 11.41,
-      "rate": 64,
-      "lat": 47.10002,
-      "lon": -122.97694,
+      "alt": 2675,
+      "gs": 94.1,
+      "track": 132.85,
+      "rate": 0,
+      "lat": 47.27184,
+      "lon": -122.7544,
       "squawk": "4615",
       "emergency": "none",
       "mil": true
-    },
-    {
-      "hex": "aae5c7",
-      "flight": "N801CA",
-      "reg": "N801CA",
-      "type": "SR22",
-      "cat": "A1",
-      "alt": 5175,
-      "gs": 193.1,
-      "track": 314.37,
-      "rate": 0,
-      "lat": 47.95377,
-      "lon": -122.93873,
-      "squawk": "1200",
-      "emergency": "none",
-      "mil": false
     }
   ]
 }
