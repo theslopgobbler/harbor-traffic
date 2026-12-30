@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T15:35:31.8519382+00:00",
+  "updated": "2026-12-30T15:45:40.8082537+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -204,6 +204,27 @@
           47.6917
         ]
       ]
+    },
+    {
+      "id": 692593,
+      "kind": "work",
+      "category": "Maintenance",
+      "priority": "High",
+      "headline": "Reduced speeds and one-way alternating traffic controlled by a signal is in place until further notice on US 101 near Cedar Creek at milepost 165.",
+      "description": "",
+      "link": null,
+      "road": "101",
+      "roadLabel": "US 101",
+      "direction": "B",
+      "milepost": 164.95,
+      "lat": 47.710427666,
+      "lon": -124.410772805,
+      "lat2": 0,
+      "lon2": 0,
+      "county": null,
+      "start": "2026-04-03T13:36:00.0000000+00:00",
+      "end": "2026-12-31T16:00:00.0000000+00:00",
+      "updated": "2026-04-03T13:43:00.9300000+00:00"
     },
     {
       "id": 698910,
@@ -616,27 +637,6 @@
       ]
     },
     {
-      "id": 692593,
-      "kind": "work",
-      "category": "Maintenance",
-      "priority": "High",
-      "headline": "Reduced speeds and one-way alternating traffic controlled by a signal is in place until further notice on US 101 near Cedar Creek at milepost 165.",
-      "description": "",
-      "link": null,
-      "road": "101",
-      "roadLabel": "US 101",
-      "direction": "B",
-      "milepost": 164.95,
-      "lat": 47.710427666,
-      "lon": -124.410772805,
-      "lat2": 0,
-      "lon2": 0,
-      "county": null,
-      "start": "2026-04-03T13:36:00.0000000+00:00",
-      "end": "2026-12-31T16:00:00.0000000+00:00",
-      "updated": "2026-04-03T13:43:00.9300000+00:00"
-    },
-    {
       "id": 698912,
       "kind": "work",
       "category": "Construction",
@@ -677,6 +677,141 @@
       "start": "2025-01-13T18:36:00.0000000+00:00",
       "end": "2026-12-31T18:36:00.0000000+00:00",
       "updated": "2025-01-13T18:39:15.4830000+00:00"
+    },
+    {
+      "id": 732470,
+      "kind": "work",
+      "category": "Road work",
+      "priority": "High",
+      "headline": "Road work on SR 107 both directions from milepost 5 near South St to milepost 6 near Melbourne Rd [North-End] beginning at 7:36 am on December 30, 2026 until about 4:30 pm.",
+      "description": "",
+      "link": null,
+      "road": "107",
+      "roadLabel": "SR 107",
+      "direction": "B",
+      "milepost": 5.0,
+      "lat": 46.944109362,
+      "lon": -123.631239391,
+      "lat2": 46.950449676,
+      "lon2": -123.612852375,
+      "county": "Grays Harbor",
+      "start": "2026-12-30T15:36:00.0000000+00:00",
+      "end": "2026-12-31T00:30:00.0000000+00:00",
+      "updated": "2026-12-30T15:42:42.3270000+00:00",
+      "path": [
+        [
+          -123.6312,
+          46.9441
+        ],
+        [
+          -123.6309,
+          46.94412
+        ],
+        [
+          -123.63048,
+          46.94414
+        ],
+        [
+          -123.63014,
+          46.94417
+        ],
+        [
+          -123.62973,
+          46.94422
+        ],
+        [
+          -123.62915,
+          46.94432
+        ],
+        [
+          -123.62801,
+          46.94455
+        ],
+        [
+          -123.62748,
+          46.94466
+        ],
+        [
+          -123.62565,
+          46.94503
+        ],
+        [
+          -123.62497,
+          46.94517
+        ],
+        [
+          -123.62423,
+          46.94534
+        ],
+        [
+          -123.62324,
+          46.94552
+        ],
+        [
+          -123.62211,
+          46.94575
+        ],
+        [
+          -123.62199,
+          46.94577
+        ],
+        [
+          -123.62184,
+          46.9458
+        ],
+        [
+          -123.62033,
+          46.94614
+        ],
+        [
+          -123.61963,
+          46.94643
+        ],
+        [
+          -123.61931,
+          46.94656
+        ],
+        [
+          -123.61778,
+          46.9474
+        ],
+        [
+          -123.61763,
+          46.94748
+        ],
+        [
+          -123.61633,
+          46.94821
+        ],
+        [
+          -123.61562,
+          46.94858
+        ],
+        [
+          -123.61416,
+          46.94946
+        ],
+        [
+          -123.61358,
+          46.94984
+        ],
+        [
+          -123.61315,
+          46.95014
+        ],
+        [
+          -123.61294,
+          46.95034
+        ],
+        [
+          -123.6129,
+          46.9504
+        ],
+        [
+          -123.6129,
+          46.9504
+        ]
+      ]
     },
     {
       "id": 584226,
