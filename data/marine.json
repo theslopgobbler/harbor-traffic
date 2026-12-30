@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T20:25:52.6138397+00:00",
+  "updated": "2026-12-30T20:35:33.1739540+00:00",
   "buoy": {
     "station": "46211",
     "name": "Grays Harbor buoy",
@@ -10,10 +10,10 @@
     "waterF": 52.9
   },
   "bar": {
-    "issued": "2026-12-30T16:52:00+00:00",
-    "text": "...SMALL CRAFT ADVISORY IN EFFECT THROUGH THIS EVENING... Combined seas 12 to 15 ft. Bar conditions rough to severe. Maximum ebb currents will occur around 945 AM Wednesday, 945 PM Wednesday, and 1045 AM Thursday.",
-    "conditions": "rough to severe",
-    "seas": "12 to 15 ft",
+    "issued": "2026-12-30T20:26:00+00:00",
+    "text": "...SMALL CRAFT ADVISORY IN EFFECT UNTIL 10 PM PST THIS EVENING... Combined seas 11 to 14 ft. Bar conditions rough. Maximum ebb currents will occur around 945 PM Wednesday, 1045 AM Thursday, and 1045 PM Thursday.",
+    "conditions": "rough",
+    "seas": "11 to 14 ft",
     "ebb": null
   },
   "alerts": [
