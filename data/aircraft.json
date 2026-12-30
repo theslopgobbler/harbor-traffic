@@ -1,23 +1,7 @@
 {
-  "updated": "2026-12-30T17:55:37.5442404+00:00",
+  "updated": "2026-12-30T18:05:30.5119421+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
-    {
-      "hex": "a9c785",
-      "flight": "N7291Q",
-      "reg": "N7291Q",
-      "type": "C182",
-      "cat": "A1",
-      "alt": 4675,
-      "gs": 109.6,
-      "track": 26.57,
-      "rate": 64,
-      "lat": 47.30289,
-      "lon": -122.92138,
-      "squawk": "1200",
-      "emergency": "none",
-      "mil": false
-    },
     {
       "hex": "abae94",
       "flight": "N8518W",
@@ -25,12 +9,28 @@
       "type": "R22",
       "cat": "A7",
       "alt": 0,
-      "gs": 1.6,
+      "gs": 0.8,
       "track": 336.8,
       "rate": null,
       "lat": 46.96719,
-      "lon": -122.89692,
-      "squawk": null,
+      "lon": -122.89696,
+      "squawk": "1200",
+      "emergency": "none",
+      "mil": false
+    },
+    {
+      "hex": "a9c785",
+      "flight": "N7291Q",
+      "reg": "N7291Q",
+      "type": "C182",
+      "cat": "A1",
+      "alt": 1975,
+      "gs": 79.5,
+      "track": 39.9,
+      "rate": 768,
+      "lat": 47.50269,
+      "lon": -122.75402,
+      "squawk": "1200",
       "emergency": "none",
       "mil": false
     }
