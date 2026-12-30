@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T23:25:32.7931036+00:00",
+  "updated": "2026-12-30T23:35:31.7954135+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,13 +8,45 @@
       "reg": "N1861J",
       "type": "P28A",
       "cat": "A1",
-      "alt": 1800,
-      "gs": 111.1,
-      "track": 357.94,
+      "alt": 1000,
+      "gs": 67.0,
+      "track": 178.29,
       "rate": null,
-      "lat": 46.67203,
-      "lon": -123.00058,
+      "lat": 46.68026,
+      "lon": -122.98309,
       "squawk": "1200",
+      "emergency": "none",
+      "mil": false
+    },
+    {
+      "hex": "a51e0e",
+      "flight": "N429LF",
+      "reg": "N429LF",
+      "type": "B429",
+      "cat": "A7",
+      "alt": 2100,
+      "gs": 120.3,
+      "track": 218.59,
+      "rate": 528,
+      "lat": 47.34448,
+      "lon": -122.97725,
+      "squawk": "0336",
+      "emergency": "none",
+      "mil": false
+    },
+    {
+      "hex": "ad3fd7",
+      "flight": "N953AL",
+      "reg": "N953AL",
+      "type": "EC35",
+      "cat": "A7",
+      "alt": 975,
+      "gs": 70.6,
+      "track": 195.61,
+      "rate": 576,
+      "lat": 46.97,
+      "lon": -122.90124,
+      "squawk": "5543",
       "emergency": "none",
       "mil": false
     }
