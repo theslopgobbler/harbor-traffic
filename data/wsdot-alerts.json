@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T12:55:43.3405797+00:00",
+  "updated": "2026-12-30T13:05:42.2986656+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -206,6 +206,27 @@
       ]
     },
     {
+      "id": 692593,
+      "kind": "work",
+      "category": "Maintenance",
+      "priority": "High",
+      "headline": "Reduced speeds and one-way alternating traffic controlled by a signal is in place until further notice on US 101 near Cedar Creek at milepost 165.",
+      "description": "",
+      "link": null,
+      "road": "101",
+      "roadLabel": "US 101",
+      "direction": "B",
+      "milepost": 164.95,
+      "lat": 47.710427666,
+      "lon": -124.410772805,
+      "lat2": 0,
+      "lon2": 0,
+      "county": null,
+      "start": "2026-04-03T13:36:00.0000000+00:00",
+      "end": "2026-12-31T16:00:00.0000000+00:00",
+      "updated": "2026-04-03T13:43:00.9300000+00:00"
+    },
+    {
       "id": 698910,
       "kind": "work",
       "category": "Construction",
@@ -225,6 +246,193 @@
       "start": "2026-05-20T20:40:00.0000000+00:00",
       "end": "2026-12-31T21:40:00.0000000+00:00",
       "updated": "2026-10-27T17:29:08.9430000+00:00"
+    },
+    {
+      "id": 732381,
+      "kind": "work",
+      "category": "Maintenance",
+      "priority": "Medium",
+      "headline": "Wednesday, Dec. 30: Travelers in both directions of US 101 between Bay Center Dike Road (milepost 42.3) and Niawiakum River (milepost 43.7) will take turns moving through a single lane from 8 a.m. to 3 p.m., for debris removal. Flaggers will direct travelers through the area. Plan ahead and expect delays.",
+      "description": "",
+      "link": null,
+      "road": "101",
+      "roadLabel": "US 101",
+      "direction": "B",
+      "milepost": 42.3,
+      "lat": 46.610259405,
+      "lon": -123.915033708,
+      "lat2": 46.628478568,
+      "lon2": -123.923020848,
+      "county": null,
+      "start": "2026-12-30T13:00:00.0000000+00:00",
+      "end": "2026-12-30T23:00:00.0000000+00:00",
+      "updated": "2026-12-29T21:45:00.7270000+00:00",
+      "path": [
+        [
+          -123.91502,
+          46.6103
+        ],
+        [
+          -123.91465,
+          46.61121
+        ],
+        [
+          -123.91453,
+          46.61153
+        ],
+        [
+          -123.91448,
+          46.61168
+        ],
+        [
+          -123.91442,
+          46.61187
+        ],
+        [
+          -123.91432,
+          46.61225
+        ],
+        [
+          -123.91425,
+          46.61261
+        ],
+        [
+          -123.91419,
+          46.6131
+        ],
+        [
+          -123.91418,
+          46.61348
+        ],
+        [
+          -123.91418,
+          46.61382
+        ],
+        [
+          -123.91423,
+          46.61435
+        ],
+        [
+          -123.91432,
+          46.61491
+        ],
+        [
+          -123.91442,
+          46.61536
+        ],
+        [
+          -123.91453,
+          46.6157
+        ],
+        [
+          -123.91463,
+          46.61598
+        ],
+        [
+          -123.91474,
+          46.61626
+        ],
+        [
+          -123.91496,
+          46.61668
+        ],
+        [
+          -123.91518,
+          46.61704
+        ],
+        [
+          -123.91561,
+          46.61771
+        ],
+        [
+          -123.91583,
+          46.61798
+        ],
+        [
+          -123.91656,
+          46.61874
+        ],
+        [
+          -123.91714,
+          46.61926
+        ],
+        [
+          -123.91781,
+          46.61976
+        ],
+        [
+          -123.91835,
+          46.62012
+        ],
+        [
+          -123.91958,
+          46.62095
+        ],
+        [
+          -123.92021,
+          46.62142
+        ],
+        [
+          -123.92088,
+          46.62196
+        ],
+        [
+          -123.92133,
+          46.62242
+        ],
+        [
+          -123.92139,
+          46.6225
+        ],
+        [
+          -123.9218,
+          46.623
+        ],
+        [
+          -123.9221,
+          46.62339
+        ],
+        [
+          -123.9224,
+          46.62395
+        ],
+        [
+          -123.92268,
+          46.62453
+        ],
+        [
+          -123.92289,
+          46.62509
+        ],
+        [
+          -123.92303,
+          46.62567
+        ],
+        [
+          -123.92316,
+          46.62655
+        ],
+        [
+          -123.92317,
+          46.62722
+        ],
+        [
+          -123.92311,
+          46.62787
+        ],
+        [
+          -123.92304,
+          46.62836
+        ],
+        [
+          -123.923,
+          46.6285
+        ],
+        [
+          -123.923,
+          46.6285
+        ]
+      ]
     },
     {
       "id": 705229,
@@ -427,27 +635,6 @@
           47.29942
         ]
       ]
-    },
-    {
-      "id": 692593,
-      "kind": "work",
-      "category": "Maintenance",
-      "priority": "High",
-      "headline": "Reduced speeds and one-way alternating traffic controlled by a signal is in place until further notice on US 101 near Cedar Creek at milepost 165.",
-      "description": "",
-      "link": null,
-      "road": "101",
-      "roadLabel": "US 101",
-      "direction": "B",
-      "milepost": 164.95,
-      "lat": 47.710427666,
-      "lon": -124.410772805,
-      "lat2": 0,
-      "lon2": 0,
-      "county": null,
-      "start": "2026-04-03T13:36:00.0000000+00:00",
-      "end": "2026-12-31T16:00:00.0000000+00:00",
-      "updated": "2026-04-03T13:43:00.9300000+00:00"
     },
     {
       "id": 698912,
