@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-30T05:45:34.7686062+00:00",
+  "updated": "2026-12-30T05:55:37.4342492+00:00",
   "buoy": {
     "station": "46211",
     "name": "Grays Harbor buoy",
-    "time": "2026-12-30T04:56:00.0000000+00:00",
-    "waveFt": 12.5,
+    "time": "2026-12-30T05:26:00.0000000+00:00",
+    "waveFt": 11.5,
     "periodS": 14.0,
     "dirDeg": 233.0,
-    "waterF": 54.0
+    "waterF": 54.1
   },
   "bar": {
     "issued": "2026-12-30T01:53:00+00:00",
@@ -42,16 +42,16 @@
       "headline": "Gale Warning issued December 29 at 6:01PM PST until December 30 at 7:00PM PST by NWS Portland OR"
     },
     {
-      "event": "Small Craft Advisory",
-      "area": "Grays Harbor Bar",
-      "ends": "2026-12-31T06:00:00+00:00",
-      "headline": "Small Craft Advisory issued December 29 at 5:58PM PST until December 30 at 10:00PM PST by NWS Seattle WA"
-    },
-    {
       "event": "Gale Warning",
       "area": "Coastal Waters From Cape Flattery To James Island Out 10 Nm; Coastal Waters From James Island To Point Grenville Out 10 Nm; Coastal Waters From Point Grenville To Cape Shoalwater Out 10 Nm",
       "ends": "2026-12-31T06:00:00+00:00",
       "headline": "Gale Warning issued December 29 at 5:58PM PST until December 30 at 10:00PM PST by NWS Seattle WA"
+    },
+    {
+      "event": "Small Craft Advisory",
+      "area": "Grays Harbor Bar",
+      "ends": "2026-12-31T06:00:00+00:00",
+      "headline": "Small Craft Advisory issued December 29 at 5:58PM PST until December 30 at 10:00PM PST by NWS Seattle WA"
     },
     {
       "event": "Gale Warning",
