@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-30T03:35:39.8308813+00:00",
+  "updated": "2026-12-30T03:45:38.9159423+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "a54aae",
+      "flight": "ASA602",
+      "reg": "N440AS",
+      "type": "B739",
+      "cat": "A3",
+      "alt": 12675,
+      "gs": 350.7,
+      "track": 255.13,
+      "rate": 1344,
+      "lat": 47.30942,
+      "lon": -122.79,
+      "squawk": "6601",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
