@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T23:15:36.7392195+00:00",
+  "updated": "2026-12-30T23:25:32.7931036+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -9,11 +9,11 @@
       "type": "P28A",
       "cat": "A1",
       "alt": 1800,
-      "gs": 108.5,
-      "track": 337.22,
+      "gs": 111.1,
+      "track": 357.94,
       "rate": null,
-      "lat": 46.6283,
-      "lon": -123.06384,
+      "lat": 46.67203,
+      "lon": -123.00058,
       "squawk": "1200",
       "emergency": "none",
       "mil": false
