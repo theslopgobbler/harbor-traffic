@@ -127,7 +127,7 @@
     "Embraer Phenom 100": "2026-12-29T23:25:40.1924189+00:00",
     "Epic Aircraft Company Epic E1000": "2026-12-30T03:45:38.9159423+00:00",
     "Bombardier Challenger 650": "2026-12-30T18:35:30.38931+00:00",
-    "Bell UH-1H Iroquois": "2026-10-31T22:35:27.5915466+00:00",
+    "Bell UH-1H Iroquois": "2026-12-30T22:45:29.2246783+00:00",
     "Boeing 777 9": "2026-10-31T23:35:24.0477505+00:00",
     "Cessna Citation M2": "2026-11-01T01:45:27.336521+00:00",
     "Beech 1900 D": "2026-11-01T02:45:28.3662878+00:00",
@@ -23213,7 +23213,77 @@
       "date": "15 October 2021, 14:31 (according to Exif data)",
       "caption": "This was JAL flight 15, departing from LAX runway 25R on 15 October 2021. I was not paying much attention and was conversing with people at the viewing area at Imperial Hill. But I caught the smoke out of the corner o...",
       "found": "2026-12-29T21:35:35.6924038+00:00"
+    },
+    {
+      "model": "Bell UH-1H Iroquois",
+      "file": "File:Bell Huey UH-1H Iroquois - ZU-ELP.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Bell_Huey_UH-1H_Iroquois_-_ZU-ELP.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Bell_Huey_UH-1H_Iroquois_-_ZU-ELP.jpg/960px-Bell_Huey_UH-1H_Iroquois_-_ZU-ELP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 590,
+      "author": "Christopher Griner",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2010-04-24 07:02:51",
+      "caption": "Bell Huey UH-1H Iroquois - ZU-ELP in US Army scheme at Cape Town Waterfront Heliport in Cape Town, South Africa.",
+      "found": "2026-12-30T22:45:29.2246783+00:00"
+    },
+    {
+      "model": "Bell UH-1H Iroquois",
+      "file": "File:Bell UH-1H Iroquois 3-view line drawing.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Bell_UH-1H_Iroquois_3-view_line_drawing.png",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Bell_UH-1H_Iroquois_3-view_line_drawing.png/960px-Bell_UH-1H_Iroquois_3-view_line_drawing.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 773,
+      "author": "Headquarters, Department of the Army",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "1986-12-01",
+      "caption": "A 3-view line drawing of the Bell UH-1H and UH-1V Iroquois.",
+      "found": "2026-12-30T22:45:29.2246783+00:00"
+    },
+    {
+      "model": "Bell UH-1H Iroquois",
+      "file": "File:Bell UH-1H Iroquois profile silhouette.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Bell_UH-1H_Iroquois_profile_silhouette.png",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/19/Bell_UH-1H_Iroquois_profile_silhouette.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 960,
+      "h": 286,
+      "author": "Greg Goebel",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "2001-12-07",
+      "caption": "UH-1H",
+      "found": "2026-12-30T22:45:29.2246783+00:00"
+    },
+    {
+      "model": "Bell UH-1H Iroquois",
+      "file": "File:Bell UH-1H Iroquois ‘0-10126’ (65-10126).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Bell_UH-1H_Iroquois_%E2%80%980-10126%E2%80%99_(65-10126).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Bell_UH-1H_Iroquois_%E2%80%980-10126%E2%80%99_%2865-10126%29.jpg/960px-Bell_UH-1H_Iroquois_%E2%80%980-10126%E2%80%99_%2865-10126%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "HawkeyeUK",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2015-05-07 14:22:45",
+      "caption": "c/n 5170 Built in 1966 as a UH-1D-BF with the US military serial 65-10126. Carried out four combat tours in Vietnam during which it flew over 2,500 hours. Converted to UH-1H standard in 1977 and flew with National Gua...",
+      "found": "2026-12-30T22:45:29.2246783+00:00"
+    },
+    {
+      "model": "Bell UH-1H Iroquois",
+      "file": "File:Salvadoran Air Force UH-1H in 2015.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Salvadoran_Air_Force_UH-1H_in_2015.png",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Salvadoran_Air_Force_UH-1H_in_2015.png/960px-Salvadoran_Air_Force_UH-1H_in_2015.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 646,
+      "author": "Staff Sgt. Clifford Coy",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "2015-04-30",
+      "caption": "Salvadoran Air Force UH-1H in 2015",
+      "found": "2026-12-30T22:45:29.2246783+00:00"
     }
   ],
-  "updated": "2026-12-30T22:35:25.9986170+00:00"
+  "updated": "2026-12-30T22:45:29.2246783+00:00"
 }
