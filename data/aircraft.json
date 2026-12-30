@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-30T15:45:40.8082537+00:00",
+  "updated": "2026-12-30T15:55:31.3635227+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "aa98a4",
+      "flight": "ASA121",
+      "reg": "N782HA",
+      "type": "B789",
+      "cat": "A5",
+      "alt": 14150,
+      "gs": 365.1,
+      "track": 248.64,
+      "rate": 2109,
+      "lat": 47.28115,
+      "lon": -122.89969,
+      "squawk": "6637",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
