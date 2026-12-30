@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T13:55:29.8114667+00:00",
+  "updated": "2026-12-30T14:05:34.5077405+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -9,11 +9,11 @@
       "type": "EC35",
       "cat": "A7",
       "alt": 3300,
-      "gs": 145.4,
-      "track": 352.09,
-      "rate": -64,
-      "lat": 46.59227,
-      "lon": -122.81287,
+      "gs": 144.2,
+      "track": 9.98,
+      "rate": 0,
+      "lat": 47.00354,
+      "lon": -122.88524,
       "squawk": "5543",
       "emergency": "none",
       "mil": false
