@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T00:55:41.3376998+00:00",
+  "updated": "2026-12-30T01:05:40.9480516+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,12 +8,12 @@
       "reg": "N46FF",
       "type": "C172",
       "cat": "A1",
-      "alt": 4600,
-      "gs": 93.5,
-      "track": 63.98,
-      "rate": -512,
-      "lat": 47.1373,
-      "lon": -123.45378,
+      "alt": 1975,
+      "gs": 82.3,
+      "track": 73.77,
+      "rate": 896,
+      "lat": 47.23691,
+      "lon": -123.13298,
       "squawk": "4637",
       "emergency": "none",
       "mil": false
