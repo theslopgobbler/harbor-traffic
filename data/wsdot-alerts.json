@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T17:45:41.6359452+00:00",
+  "updated": "2026-12-30T17:55:37.5442404+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -677,6 +677,27 @@
       "start": "2025-01-13T18:36:00.0000000+00:00",
       "end": "2026-12-31T18:36:00.0000000+00:00",
       "updated": "2025-01-13T18:39:15.4830000+00:00"
+    },
+    {
+      "id": 732492,
+      "kind": "work",
+      "category": "Road work",
+      "priority": "High",
+      "headline": "Road work on SR 507 eastbound at milepost 17.85 near Military Rd SE beginning at 9:47 am on December 30, 2026 until about 5:00 pm.",
+      "description": "",
+      "link": null,
+      "road": "507",
+      "roadLabel": "SR 507",
+      "direction": "E",
+      "milepost": 17.85,
+      "lat": 46.860809549,
+      "lon": -122.78126518,
+      "lat2": 0,
+      "lon2": 0,
+      "county": "Thurston",
+      "start": "2026-12-30T17:47:00.0000000+00:00",
+      "end": "2026-12-31T01:00:00.0000000+00:00",
+      "updated": "2026-12-30T17:48:01.5900000+00:00"
     },
     {
       "id": 732479,
