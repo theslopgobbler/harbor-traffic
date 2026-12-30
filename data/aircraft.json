@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-30T00:27:44.4761485+00:00",
+  "updated": "2026-12-30T00:35:40.4430212+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
-      "hex": "a82ffb",
-      "flight": "N6268D",
-      "reg": "N6268D",
+      "hex": "a597c5",
+      "flight": "RFS717",
+      "reg": "N46FF",
       "type": "C172",
       "cat": "A1",
-      "alt": 1900,
-      "gs": 82.3,
-      "track": 49.93,
-      "rate": null,
-      "lat": 46.94197,
-      "lon": -122.89074,
-      "squawk": "1200",
+      "alt": 4750,
+      "gs": 104.1,
+      "track": 258.37,
+      "rate": 0,
+      "lat": 47.19857,
+      "lon": -123.00314,
+      "squawk": "4637",
       "emergency": "none",
       "mil": false
     }
