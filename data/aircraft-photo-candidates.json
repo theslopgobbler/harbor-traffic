@@ -406,7 +406,8 @@
     "Cessna 180C": "2026-12-30T18:55:31.6780045+00:00",
     "Textron Aviation Citation XLS Gen2": "2026-12-30T19:35:29.3631286+00:00",
     "Airbus Helicopters EC135 P3": "2026-12-30T21:05:47.7905789+00:00",
-    "Maule M-5 235C Lunar Rocket": "2026-12-31T18:15:33.6114579+00:00"
+    "Maule M-5 235C Lunar Rocket": "2026-12-31T18:15:33.6114579+00:00",
+    "Cessna 170": "2026-12-31T20:15:45.8968787+00:00"
   },
   "candidates": [
     {
@@ -23312,7 +23313,91 @@
       "date": "1914",
       "caption": "Identifier : realbillysundayl00brow ( find matches ) Title : The real Billy Sunday; the life and work of Rev. William Ashley Sunday, D. D., the baseball evangelist Year : 1914 ( 1910s ) Authors : Brown, Elijah P., 184...",
       "found": "2026-12-31T02:55:27.1294815+00:00"
+    },
+    {
+      "model": "Cessna 170",
+      "file": "File:(1954) Fig.184 Liberian Cartographic Service - Cessna 170 aircraft.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:(1954)_Fig.184_Liberian_Cartographic_Service_-_Cessna_170_aircraft.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/67/%281954%29_Fig.184_Liberian_Cartographic_Service_-_Cessna_170_aircraft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 960,
+      "h": 865,
+      "author": "National Oceanic and Atmospheric Administration, National Ocean Survey,",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "1954",
+      "caption": "Photograph “Liberian Cartographic Service - Cessna 170 aircraft”. Illustration from A history of flying and photography in the Photogrammetry Division of the National Ocean Survey, 1919-79 / John T. Smith, Jr. A histo...",
+      "found": "2026-12-31T20:15:45.8968787+00:00"
+    },
+    {
+      "model": "Cessna 170",
+      "file": "File:Cessna170B orange.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna170B_orange.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Cessna170B_orange.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 960,
+      "h": 638,
+      "author": "John Karns",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "date": "2005-05-07",
+      "caption": "Cessna 170B",
+      "found": "2026-12-31T20:15:45.8968787+00:00"
+    },
+    {
+      "model": "Cessna 170",
+      "file": "File:HK-430-G Cessna 170 (4607246781).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:HK-430-G_Cessna_170_(4607246781).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/HK-430-G_Cessna_170_%284607246781%29.jpg/960px-HK-430-G_Cessna_170_%284607246781%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Pablo Andrés Ortega Chávez",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "2010-05-14 18:48:18",
+      "caption": "Ayúdenme con esta, no estoy seguro de que sea un C170.",
+      "found": "2026-12-31T20:15:45.8968787+00:00"
+    },
+    {
+      "model": "Cessna 170",
+      "file": "File:HK-430-G Cessna 170 (4607857262).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:HK-430-G_Cessna_170_(4607857262).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/HK-430-G_Cessna_170_%284607857262%29.jpg/960px-HK-430-G_Cessna_170_%284607857262%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Pablo Andrés Ortega Chávez",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "2010-05-14 18:48:20",
+      "caption": "Ayúdenme con esta, no estoy seguro de que sea un C170.",
+      "found": "2026-12-31T20:15:45.8968787+00:00"
+    },
+    {
+      "model": "Cessna 170",
+      "file": "File:N2366D Cessna 170 (29959588272).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:N2366D_Cessna_170_(29959588272).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/N2366D_Cessna_170_%2829959588272%29.jpg/960px-N2366D_Cessna_170_%2829959588272%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "James from Cheltenham, Gloucestershire",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2016-10-02 16:26",
+      "caption": "At Gloucestershire Airport.",
+      "found": "2026-12-31T20:15:45.8968787+00:00"
+    },
+    {
+      "model": "Cessna 170",
+      "file": "File:N5709C KFZY Approach 7.22.22.png",
+      "page": "https://commons.wikimedia.org/wiki/File:N5709C_KFZY_Approach_7.22.22.png",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/N5709C_KFZY_Approach_7.22.22.png/960px-N5709C_KFZY_Approach_7.22.22.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Cosmicaster1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2022-07-22",
+      "caption": "N5709C During it's approach to the Oswego County Airport in Volney, New York",
+      "found": "2026-12-31T20:15:45.8968787+00:00"
     }
   ],
-  "updated": "2026-12-31T20:05:27.0654084+00:00"
+  "updated": "2026-12-31T20:15:45.8968787+00:00"
 }
