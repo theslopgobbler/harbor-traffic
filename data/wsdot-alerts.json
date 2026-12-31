@@ -1,7 +1,28 @@
 {
-  "updated": "2026-12-31T23:15:26.8036094+00:00",
+  "updated": "2026-12-31T23:25:25.6375714+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
+    {
+      "id": 631745,
+      "kind": "work",
+      "category": "Maintenance",
+      "priority": "Medium",
+      "headline": "The climbing lane on northbound US 101 approaching Cosi Hill is closed.",
+      "description": "",
+      "link": null,
+      "road": "101",
+      "roadLabel": "US 101",
+      "direction": "N",
+      "milepost": 77.3,
+      "lat": 46.922830762,
+      "lon": -123.718605673,
+      "lat2": 0,
+      "lon2": 0,
+      "county": null,
+      "start": "2025-01-13T18:36:00.0000000+00:00",
+      "end": "2027-12-31T18:36:00.0000000+00:00",
+      "updated": "2026-12-31T18:51:03.5870000+00:00"
+    },
     {
       "id": 693084,
       "kind": "work",
@@ -280,27 +301,6 @@
       ]
     },
     {
-      "id": 732623,
-      "kind": "collision",
-      "category": "Collision",
-      "priority": "Highest",
-      "headline": "Collision on I-5 southbound at milepost 102 beginning at 2:39 pm on December 31, 2026 until further notice. The right lane is blocked.",
-      "description": "",
-      "link": null,
-      "road": "005",
-      "roadLabel": "I-5",
-      "direction": "S",
-      "milepost": 102.0,
-      "lat": 46.989811251,
-      "lon": -122.919492354,
-      "lat2": 0,
-      "lon2": 0,
-      "county": "Thurston",
-      "start": "2026-12-31T22:39:00.0000000+00:00",
-      "end": null,
-      "updated": "2026-12-31T22:41:09.3300000+00:00"
-    },
-    {
       "id": 732603,
       "kind": "work",
       "category": "Maintenance",
@@ -341,27 +341,6 @@
       "start": "2026-04-03T13:36:00.0000000+00:00",
       "end": "2027-12-31T16:00:00.0000000+00:00",
       "updated": "2026-12-31T17:46:32.5470000+00:00"
-    },
-    {
-      "id": 631745,
-      "kind": "work",
-      "category": "Maintenance",
-      "priority": "Medium",
-      "headline": "The climbing lane on northbound US 101 approaching Cosi Hill is closed.",
-      "description": "",
-      "link": null,
-      "road": "101",
-      "roadLabel": "US 101",
-      "direction": "N",
-      "milepost": 77.3,
-      "lat": 46.922830762,
-      "lon": -123.718605673,
-      "lat2": 0,
-      "lon2": 0,
-      "county": null,
-      "start": "2025-01-13T18:36:00.0000000+00:00",
-      "end": "2027-12-31T18:36:00.0000000+00:00",
-      "updated": "2026-12-31T18:51:03.5870000+00:00"
     }
   ]
 }
