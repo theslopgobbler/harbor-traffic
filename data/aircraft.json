@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-31T03:35:46.9248708+00:00",
+  "updated": "2026-12-31T03:45:32.9494282+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "ad2573",
-      "flight": "SWA3832",
-      "reg": "N946WN",
-      "type": "B737",
-      "cat": "A3",
-      "alt": 12850,
-      "gs": 355.6,
-      "track": 253.5,
-      "rate": 3392,
-      "lat": 47.30499,
-      "lon": -122.80454,
-      "squawk": "1656",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
