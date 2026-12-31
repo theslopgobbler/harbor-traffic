@@ -1,22 +1,5 @@
 {
-  "updated": "2026-12-31T01:15:30.7119748+00:00",
+  "updated": "2026-12-31T01:25:28.6662601+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "a21771",
-      "flight": "KEN46",
-      "reg": "N234AW",
-      "type": "PC12",
-      "cat": "A1",
-      "alt": 12050,
-      "gs": 279.2,
-      "track": 41.22,
-      "rate": -1024,
-      "lat": 47.07237,
-      "lon": -122.77356,
-      "squawk": "4650",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
