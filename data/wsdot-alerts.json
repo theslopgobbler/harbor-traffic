@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T18:45:32.3424648+00:00",
+  "updated": "2026-12-31T18:55:39.4555128+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -204,6 +204,27 @@
       "updated": "2026-12-31T16:39:29.6470000+00:00"
     },
     {
+      "id": 732603,
+      "kind": "work",
+      "category": "Maintenance",
+      "priority": "Medium",
+      "headline": "From 7 a.m. to 3 p.m. Tuesday, Jan. 5, US 101 will reduce to one lane approaching milepost 72 near Artic. Travelers can expect stops of up to 15 minutes while crews make pavement repairs.",
+      "description": "",
+      "link": null,
+      "road": "101",
+      "roadLabel": "US 101",
+      "direction": "B",
+      "milepost": 72.0,
+      "lat": 46.851529765,
+      "lon": -123.716329777,
+      "lat2": 0,
+      "lon2": 0,
+      "county": null,
+      "start": "2026-12-31T18:51:00.0000000+00:00",
+      "end": "2027-01-05T17:00:00.0000000+00:00",
+      "updated": "2026-12-31T18:53:45.7230000+00:00"
+    },
+    {
       "id": 692593,
       "kind": "work",
       "category": "Maintenance",
@@ -244,6 +265,27 @@
       "start": "2026-05-20T20:52:00.0000000+00:00",
       "end": "2026-12-31T21:52:00.0000000+00:00",
       "updated": "2026-10-27T17:24:59.6700000+00:00"
+    },
+    {
+      "id": 631745,
+      "kind": "work",
+      "category": "Maintenance",
+      "priority": "Medium",
+      "headline": "The climbing lane on northbound US 101 approaching Cosi Hill is closed.",
+      "description": "",
+      "link": null,
+      "road": "101",
+      "roadLabel": "US 101",
+      "direction": "N",
+      "milepost": 77.3,
+      "lat": 46.922830762,
+      "lon": -123.718605673,
+      "lat2": 0,
+      "lon2": 0,
+      "county": null,
+      "start": "2025-01-13T18:36:00.0000000+00:00",
+      "end": "2027-12-31T18:36:00.0000000+00:00",
+      "updated": "2026-12-31T18:51:03.5870000+00:00"
     },
     {
       "id": 732599,
