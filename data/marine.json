@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-31T07:45:30.8203296+00:00",
+  "updated": "2026-12-31T07:55:29.3484217+00:00",
   "buoy": {
     "station": "46211",
     "name": "Grays Harbor buoy",
-    "time": "2026-12-31T06:56:00.0000000+00:00",
+    "time": "2026-12-31T07:26:00.0000000+00:00",
     "waveFt": 12.8,
-    "periodS": 11.0,
-    "dirDeg": 239.0,
+    "periodS": 13.0,
+    "dirDeg": 268.0,
     "waterF": 53.6
   },
   "bar": {
@@ -19,13 +19,13 @@
   "alerts": [
     {
       "event": "Hazardous Seas Warning",
-      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Coastal waters from Cape Falcon to Cape Foulweather OR out 10 nm; Coastal waters from Cape Foulweather to Florence OR out 10 nm",
+      "area": "Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm; Waters from Cape Falcon to Cape Foulweather OR from 10 to 60 nm; Waters from Cape Foulweather to Florence OR from 10 to 60 nm",
       "ends": "2027-01-01T12:00:00+00:00",
       "headline": "Hazardous Seas Warning issued December 30 at 8:14PM PST until January 1 at 4:00AM PST by NWS Portland OR"
     },
     {
       "event": "Hazardous Seas Warning",
-      "area": "Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm; Waters from Cape Falcon to Cape Foulweather OR from 10 to 60 nm; Waters from Cape Foulweather to Florence OR from 10 to 60 nm",
+      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Coastal waters from Cape Falcon to Cape Foulweather OR out 10 nm; Coastal waters from Cape Foulweather to Florence OR out 10 nm",
       "ends": "2027-01-01T12:00:00+00:00",
       "headline": "Hazardous Seas Warning issued December 30 at 8:14PM PST until January 1 at 4:00AM PST by NWS Portland OR"
     },
