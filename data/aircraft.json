@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T03:15:50.7702984+00:00",
+  "updated": "2026-12-31T03:25:31.2407660+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -9,12 +9,28 @@
       "type": "GLF4",
       "cat": "A7",
       "alt": 2200,
-      "gs": 93.7,
-      "track": 186.75,
-      "rate": -64,
-      "lat": 46.88141,
-      "lon": -122.77827,
+      "gs": 108.6,
+      "track": 185.82,
+      "rate": 128,
+      "lat": 46.60857,
+      "lon": -122.82166,
       "squawk": "0307",
+      "emergency": "none",
+      "mil": false
+    },
+    {
+      "hex": "a5bb1b",
+      "flight": "ASA202",
+      "reg": "N469AS",
+      "type": "B739",
+      "cat": "A3",
+      "alt": 13050,
+      "gs": 357.1,
+      "track": 252.73,
+      "rate": 2048,
+      "lat": 47.30722,
+      "lon": -122.8001,
+      "squawk": "6671",
       "emergency": "none",
       "mil": false
     }
