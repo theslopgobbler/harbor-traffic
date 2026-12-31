@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-31T04:35:34.4213371+00:00",
+  "updated": "2026-12-31T04:45:26.8971162+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
-      "hex": "a5ee13",
-      "flight": "UAL2754",
-      "reg": "N481UA",
-      "type": "A320",
+      "hex": "a2a686",
+      "flight": "ASA408",
+      "reg": "N270AK",
+      "type": "B739",
       "cat": "A3",
-      "alt": 13700,
-      "gs": 333.0,
-      "track": 249.06,
-      "rate": 2304,
-      "lat": 47.29779,
-      "lon": -122.83944,
-      "squawk": "6622",
+      "alt": 14925,
+      "gs": 385.4,
+      "track": 324.83,
+      "rate": 2944,
+      "lat": 47.59845,
+      "lon": -122.84292,
+      "squawk": "3577",
       "emergency": "none",
       "mil": false
     }
