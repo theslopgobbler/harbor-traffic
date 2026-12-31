@@ -130,7 +130,7 @@
     "Bell UH-1H Iroquois": "2026-12-30T22:45:29.2246783+00:00",
     "Boeing 777 9": "2026-12-30T23:35:31.7954135+00:00",
     "Cessna Citation M2": "2026-12-31T01:45:41.3341293+00:00",
-    "Beech 1900 D": "2026-11-01T02:45:28.3662878+00:00",
+    "Beech 1900 D": "2026-12-31T02:55:27.1294815+00:00",
     "Cessna Citation I": "2026-11-01T18:25:25.7500538+00:00",
     "Sikorsky MH-60T Jayhawk": "2026-11-01T18:35:26.6447517+00:00",
     "Bell 206L Long Ranger": "2026-11-01T22:25:27.2455992+00:00",
@@ -23283,7 +23283,35 @@
       "date": "2015-04-30",
       "caption": "Salvadoran Air Force UH-1H in 2015",
       "found": "2026-12-30T22:45:29.2246783+00:00"
+    },
+    {
+      "model": "Beech 1900 D",
+      "file": "File:The century book of gardening; a comprehensive work for every lover of the garden (1900) (20589525205).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:The_century_book_of_gardening;_a_comprehensive_work_for_every_lover_of_the_garden_(1900)_(20589525205).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/The_century_book_of_gardening%3B_a_comprehensive_work_for_every_lover_of_the_garden_%281900%29_%2820589525205%29.jpg/960px-The_century_book_of_gardening%3B_a_comprehensive_work_for_every_lover_of_the_garden_%281900%29_%2820589525205%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 1224,
+      "author": "Internet Archive Book Images",
+      "license": "No restrictions",
+      "licenseUrl": "https://www.flickr.com/commons/usage/",
+      "date": "1900",
+      "caption": "Title : The century book of gardening; a comprehensive work for every lover of the garden Identifier : centurybookofgar00cook ( find matches ) Year : 1900 ( 1900s ) Authors : Cook, E. T. (Ernest Thomas), 1867-1915, ed...",
+      "found": "2026-12-31T02:55:27.1294815+00:00"
+    },
+    {
+      "model": "Beech 1900 D",
+      "file": "File:The real Billy Sunday; the life and work of Rev. William Ashley Sunday, D. D., the baseball evangelist (1914) (14764233285).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:The_real_Billy_Sunday;_the_life_and_work_of_Rev._William_Ashley_Sunday,_D._D.,_the_baseball_evangelist_(1914)_(14764233285).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/The_real_Billy_Sunday%3B_the_life_and_work_of_Rev._William_Ashley_Sunday%2C_D._D.%2C_the_baseball_evangelist_%281914%29_%2814764233285%29.jpg/960px-The_real_Billy_Sunday%3B_the_life_and_work_of_Rev._William_Ashley_Sunday%2C_D._D.%2C_the_baseball_evangelist_%281914%29_%2814764233285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 1626,
+      "author": "Brown, Elijah P., 1842-",
+      "license": "No restrictions",
+      "licenseUrl": "https://www.flickr.com/commons/usage/",
+      "date": "1914",
+      "caption": "Identifier : realbillysundayl00brow ( find matches ) Title : The real Billy Sunday; the life and work of Rev. William Ashley Sunday, D. D., the baseball evangelist Year : 1914 ( 1910s ) Authors : Brown, Elijah P., 184...",
+      "found": "2026-12-31T02:55:27.1294815+00:00"
     }
   ],
-  "updated": "2026-12-31T02:45:27.1235072+00:00"
+  "updated": "2026-12-31T02:55:27.1294815+00:00"
 }
