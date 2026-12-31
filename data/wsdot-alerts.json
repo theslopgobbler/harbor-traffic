@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T01:45:41.3341293+00:00",
+  "updated": "2026-12-31T01:55:29.6252783+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
     {
@@ -448,27 +448,6 @@
       "start": "2026-05-20T20:40:00.0000000+00:00",
       "end": "2026-12-31T21:40:00.0000000+00:00",
       "updated": "2026-10-27T17:29:08.9430000+00:00"
-    },
-    {
-      "id": 732533,
-      "kind": "collision",
-      "category": "Collision",
-      "priority": "Highest",
-      "headline": "Collision on I-5 southbound at milepost 103 near Trosper Rd beginning at 3:33 pm on December 30, 2026 until further notice. The right lane is blocked.",
-      "description": "",
-      "link": null,
-      "road": "005",
-      "roadLabel": "I-5",
-      "direction": "S",
-      "milepost": 103.0,
-      "lat": 47.002816805,
-      "lon": -122.910599572,
-      "lat2": 0,
-      "lon2": 0,
-      "county": "Thurston",
-      "start": "2026-12-30T23:33:00.0000000+00:00",
-      "end": null,
-      "updated": "2026-12-30T23:34:36.8030000+00:00"
     },
     {
       "id": 698912,
