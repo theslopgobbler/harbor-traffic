@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-31T17:55:39.5712319+00:00",
+  "updated": "2026-12-31T18:05:30.2901324+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
-      "hex": "ac2f38",
-      "flight": "N8841M",
-      "reg": "N8841M",
-      "type": "BE35",
+      "hex": "aa95c8",
+      "flight": "N781RV",
+      "reg": "N781RV",
+      "type": "RV8",
       "cat": "A1",
-      "alt": 975,
-      "gs": 81.8,
-      "track": 212.52,
-      "rate": -512,
-      "lat": 47.50456,
-      "lon": -122.75123,
+      "alt": 2700,
+      "gs": 181.0,
+      "track": 23.0,
+      "rate": -874,
+      "lat": 47.06085,
+      "lon": -123.36381,
       "squawk": "1200",
-      "emergency": "none",
+      "emergency": null,
       "mil": false
     }
   ]
