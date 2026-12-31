@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-31T12:45:33.1067956+00:00",
+  "updated": "2026-12-31T12:55:29.0177212+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "a5c899",
+      "flight": "ASA49",
+      "reg": "N472AS",
+      "type": "B739",
+      "cat": "A3",
+      "alt": 12800,
+      "gs": 397.5,
+      "track": 38.05,
+      "rate": -1216,
+      "lat": 47.06194,
+      "lon": -122.79025,
+      "squawk": "3733",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
