@@ -133,7 +133,7 @@
     "Beech 1900 D": "2026-12-31T02:55:27.1294815+00:00",
     "Cessna Citation I": "2026-12-31T18:25:28.3236676+00:00",
     "Sikorsky MH-60T Jayhawk": "2026-12-31T18:35:36.5917299+00:00",
-    "Bell 206L Long Ranger": "2026-11-01T22:25:27.2455992+00:00",
+    "Bell 206L Long Ranger": "2026-12-31T22:35:29.9484774+00:00",
     "Lockheed C-5M Galaxy": "2026-11-01T23:45:27.2618169+00:00",
     "Airbus A319 131": "2026-11-02T01:45:27.7035468+00:00",
     "Textron Aviation 208 B EX": "2026-11-02T18:45:27.3722707+00:00",
@@ -23397,7 +23397,35 @@
       "date": "2022-07-22",
       "caption": "N5709C During it's approach to the Oswego County Airport in Volney, New York",
       "found": "2026-12-31T20:15:45.8968787+00:00"
+    },
+    {
+      "model": "Bell 206L Long Ranger",
+      "file": "File:Bell 206L-4 LongRanger IV (N401FW, cn 52327) (4-9-2024).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Bell_206L-4_LongRanger_IV_(N401FW,_cn_52327)_(4-9-2024).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Bell_206L-4_LongRanger_IV_%28N401FW%2C_cn_52327%29_%284-9-2024%29.jpg/960px-Bell_206L-4_LongRanger_IV_%28N401FW%2C_cn_52327%29_%284-9-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-04-09",
+      "caption": "Bell 206L-4 LongRanger IV N401FW at 2024 Sun 'n Fun, Lakeland Linder International Airport.",
+      "found": "2026-12-31T22:35:29.9484774+00:00"
+    },
+    {
+      "model": "Bell 206L Long Ranger",
+      "file": "File:Bell 206L LongRanger N33PP FDK MD2.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Bell_206L_LongRanger_N33PP_FDK_MD2.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bell_206L_LongRanger_N33PP_FDK_MD2.jpg/960px-Bell_206L_LongRanger_N33PP_FDK_MD2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 576,
+      "author": "Acroterion",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2023-08-05",
+      "caption": "1983 Bell 206L N33PP of the U.S. Park Police at Frederick Municipal Airport, Maryland, USA",
+      "found": "2026-12-31T22:35:29.9484774+00:00"
     }
   ],
-  "updated": "2026-12-31T22:25:26.4206378+00:00"
+  "updated": "2026-12-31T22:35:29.9484774+00:00"
 }
