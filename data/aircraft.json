@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-31T04:25:38.4356094+00:00",
+  "updated": "2026-12-31T04:35:34.4213371+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "a5ee13",
+      "flight": "UAL2754",
+      "reg": "N481UA",
+      "type": "A320",
+      "cat": "A3",
+      "alt": 13700,
+      "gs": 333.0,
+      "track": 249.06,
+      "rate": 2304,
+      "lat": 47.29779,
+      "lon": -122.83944,
+      "squawk": "6622",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
