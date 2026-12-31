@@ -1,5 +1,22 @@
 {
-  "updated": "2026-12-31T16:45:28.6640839+00:00",
+  "updated": "2026-12-31T16:55:38.4306252+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "adb58a",
+      "flight": "N9824V",
+      "reg": "N9824V",
+      "type": "C172",
+      "cat": "A1",
+      "alt": 2300,
+      "gs": 72.1,
+      "track": 203.72,
+      "rate": null,
+      "lat": 46.84445,
+      "lon": -122.97107,
+      "squawk": "1200",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
