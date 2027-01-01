@@ -1,7 +1,82 @@
 {
-  "updated": "2027-01-01T08:55:22.6444315+00:00",
+  "updated": "2027-01-01T09:05:24.8278142+00:00",
   "source": "WSDOT Highway Alerts",
   "alerts": [
+    {
+      "id": 732604,
+      "kind": "work",
+      "category": "Maintenance",
+      "priority": "Medium",
+      "headline": "From 9 a.m. to 2 p.m. Wednesday, Jan. 6, the left lane of I-5 will close approaching Martin Way in Lacey. Travelers can expect reduced speeds and congestion approaching the work zone.",
+      "description": "",
+      "link": null,
+      "road": "005",
+      "roadLabel": "I-5",
+      "direction": "B",
+      "milepost": 108.9,
+      "lat": 47.046799144,
+      "lon": -122.823000927,
+      "lat2": 47.049326841,
+      "lon2": -122.817812592,
+      "county": null,
+      "start": "2026-12-31T18:53:00.0000000+00:00",
+      "end": "2027-01-06T17:00:00.0000000+00:00",
+      "updated": "2026-12-31T18:57:11.9230000+00:00",
+      "path": [
+        [
+          -122.823,
+          47.0468
+        ],
+        [
+          -122.82298,
+          47.0468
+        ],
+        [
+          -122.82261,
+          47.04688
+        ],
+        [
+          -122.82224,
+          47.04696
+        ],
+        [
+          -122.82187,
+          47.04706
+        ],
+        [
+          -122.82154,
+          47.04716
+        ],
+        [
+          -122.82076,
+          47.04747
+        ],
+        [
+          -122.82016,
+          47.04776
+        ],
+        [
+          -122.81933,
+          47.04828
+        ],
+        [
+          -122.81882,
+          47.04863
+        ],
+        [
+          -122.81797,
+          47.04923
+        ],
+        [
+          -122.81784,
+          47.04932
+        ],
+        [
+          -122.81784,
+          47.04932
+        ]
+      ]
+    },
     {
       "id": 693084,
       "kind": "work",
@@ -201,81 +276,6 @@
         [
           -124.25011,
           47.8099
-        ]
-      ]
-    },
-    {
-      "id": 732604,
-      "kind": "work",
-      "category": "Maintenance",
-      "priority": "Medium",
-      "headline": "From 9 a.m. to 2 p.m. Wednesday, Jan. 6, the left lane of I-5 will close approaching Martin Way in Lacey. Travelers can expect reduced speeds and congestion approaching the work zone.",
-      "description": "",
-      "link": null,
-      "road": "005",
-      "roadLabel": "I-5",
-      "direction": "B",
-      "milepost": 108.9,
-      "lat": 47.046799144,
-      "lon": -122.823000927,
-      "lat2": 47.049326841,
-      "lon2": -122.817812592,
-      "county": null,
-      "start": "2026-12-31T18:53:00.0000000+00:00",
-      "end": "2027-01-06T17:00:00.0000000+00:00",
-      "updated": "2026-12-31T18:57:11.9230000+00:00",
-      "path": [
-        [
-          -122.823,
-          47.0468
-        ],
-        [
-          -122.82298,
-          47.0468
-        ],
-        [
-          -122.82261,
-          47.04688
-        ],
-        [
-          -122.82224,
-          47.04696
-        ],
-        [
-          -122.82187,
-          47.04706
-        ],
-        [
-          -122.82154,
-          47.04716
-        ],
-        [
-          -122.82076,
-          47.04747
-        ],
-        [
-          -122.82016,
-          47.04776
-        ],
-        [
-          -122.81933,
-          47.04828
-        ],
-        [
-          -122.81882,
-          47.04863
-        ],
-        [
-          -122.81797,
-          47.04923
-        ],
-        [
-          -122.81784,
-          47.04932
-        ],
-        [
-          -122.81784,
-          47.04932
         ]
       ]
     },
