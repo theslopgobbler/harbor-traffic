@@ -292,7 +292,11 @@
       for (let dy = -ECHO_R; dy <= ECHO_R; dy++) for (let dx = -ECHO_R; dx <= ECHO_R; dx++) {
         const X = px + dx, Y = py + dy;
         if (X < 0 || Y < 0 || X > 255 || Y > 255) continue; // (the edge of a tile: the part on this tile is enough)
-        all++; if (d[(Y * 256 + X) * 4 + 3] > 0) hit++;
+        // (Jan 1: only colored echoes count. The radar's faint gray and tan returns are mist, drizzle aloft or ground
+        // clutter; they sat over Aberdeen for days and kept the map drawing rain under a dry sky. Colored means the
+        // blue-green scale and up, roughly light rain that reaches the ground: channels 100+ apart)
+        all++; const i = (Y * 256 + X) * 4;
+        if (d[i + 3] > 0 && Math.max(d[i], d[i + 1], d[i + 2]) - Math.min(d[i], d[i + 1], d[i + 2]) >= 100) hit++;
       }
       return all ? hit / all : null;
     } catch (e) { echoTiles.clear(); console.warn('radar check', e); return null; }
