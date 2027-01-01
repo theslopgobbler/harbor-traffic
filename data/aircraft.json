@@ -1,22 +1,5 @@
 {
-  "updated": "2027-01-01T03:55:34.5913879+00:00",
+  "updated": "2027-01-01T04:05:30.7113479+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "a1c0fb",
-      "flight": "N212AL",
-      "reg": "N212AL",
-      "type": "PC12",
-      "cat": "A1",
-      "alt": 3050,
-      "gs": 228.0,
-      "track": 9.34,
-      "rate": -512,
-      "lat": 47.31258,
-      "lon": -122.8044,
-      "squawk": "1720",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
