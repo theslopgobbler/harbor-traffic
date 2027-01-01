@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T09:35:36.9888958+00:00",
+  "updated": "2027-01-01T09:45:28.5283143+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,12 +8,12 @@
       "reg": "N954AL",
       "type": "EC35",
       "cat": "A7",
-      "alt": 1675,
-      "gs": 123.5,
-      "track": 158.63,
-      "rate": 0,
-      "lat": 47.82623,
-      "lon": -122.712,
+      "alt": 1250,
+      "gs": 82.4,
+      "track": 209.05,
+      "rate": -320,
+      "lat": 47.51848,
+      "lon": -122.73869,
       "squawk": "5546",
       "emergency": "none",
       "mil": false
