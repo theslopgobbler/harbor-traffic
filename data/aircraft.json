@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T02:05:28.5566772+00:00",
+  "updated": "2027-01-01T02:15:38.1678312+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -9,11 +9,11 @@
       "type": "C206",
       "cat": "A1",
       "alt": 2500,
-      "gs": 86.7,
-      "track": 262.71,
-      "rate": 125,
-      "lat": 47.07362,
-      "lon": -122.74873,
+      "gs": 87.2,
+      "track": 244.9,
+      "rate": -3,
+      "lat": 47.06822,
+      "lon": -122.77476,
       "squawk": "5523",
       "emergency": "none",
       "mil": false
@@ -24,12 +24,12 @@
       "reg": "N91FF",
       "type": "C172",
       "cat": "A1",
-      "alt": 1675,
-      "gs": 91.7,
-      "track": 251.57,
-      "rate": 64,
-      "lat": 47.46401,
-      "lon": -122.73052,
+      "alt": 1625,
+      "gs": 81.9,
+      "track": 109.98,
+      "rate": -128,
+      "lat": 47.4765,
+      "lon": -122.76679,
       "squawk": "1200",
       "emergency": "none",
       "mil": false
