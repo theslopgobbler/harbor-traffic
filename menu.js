@@ -12,7 +12,10 @@
   // what's new: newest first, in plain words (add one whenever something people would notice goes out)
   // (kept general on purpose: a line of what got better, not every detail)
   const NEWS = [
+    ['Jan 1', 'Weather stops raining on sunny days, and the radar is back.'],
+    ['Jan 1', 'Bus holidays now show up, so you know when there’s no service.'],
     ['Dec 27', 'Aircraft tracking repaired.'],
+    ['Dec 21', 'Hoquiam gets its own view, and TV mode scrolls smoother and is easier on screens.'],
     ['Dec 21', 'Sharper weather radar again, and it steps aside when you zoom in close.'],
     ['Dec 21', 'Sorry: during Sunday’s snow the map didn’t warn about icy roads the way it should have. Winter weather and other driving hazards now show in a banner across the top of the map, and icy spots show up sooner.'],
     ['Nov 14', 'Slow traffic now shows on a lot more roads, downtowns included.'],

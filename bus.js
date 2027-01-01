@@ -1547,7 +1547,32 @@
   map.on('zoomend', groupBuses);
 
   // no buses out: when the first ones come back (from the timetable; it loads the first time it's needed)
+  // Grays Harbor Transit's holidays, when no buses run at all (from ghtransit.com): New Year's Day, Memorial Day,
+  // July 4th, Labor Day, Thanksgiving and Christmas. (Jan 1 2027: the list just said no buses reporting and promised
+  // first buses at the usual time)
+  function ghtHoliday(d) {
+    const y = d.getFullYear(), m = d.getMonth(), day = d.getDate(), dow = d.getDay();
+    const nth = (mo, wd, k) => { const f = new Date(y, mo, 1).getDay(); return 1 + ((wd - f + 7) % 7) + (k - 1) * 7; };
+    const lastMon = (mo) => { const last = new Date(y, mo + 1, 0); return last.getDate() - ((last.getDay() + 6) % 7); };
+    if (m === 0 && day === 1) return "NEW YEAR'S DAY";
+    if (m === 4 && dow === 1 && day === lastMon(4)) return 'MEMORIAL DAY';
+    if (m === 6 && day === 4) return 'THE 4TH OF JULY';
+    if (m === 8 && day === nth(8, 1, 1)) return 'LABOR DAY';
+    if (m === 10 && day === nth(10, 4, 4)) return 'THANKSGIVING';
+    if (m === 11 && day === 25) return 'CHRISTMAS';
+    return null;
+  }
+  function holidayItem() {
+    const now = new Date(), today = ghtHoliday(now);
+    if (today) return { li: `<li class="k-work"><div class="t">🚌 NO BUS SERVICE TODAY</div><div class="m">GRAYS HARBOR TRANSIT DOESN'T RUN ON ${today}. REGULAR SERVICE RESUMES TOMORROW.</div></li>`,
+      tick: `No bus service today for ${today.toLowerCase().replace(/(^|\s)\S/g, (c) => c.toUpperCase())}`, today: true };
+    const t = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1), tom = now.getHours() >= 12 && ghtHoliday(t);
+    if (tom) return { li: `<li class="k-work"><div class="t">🚌 NO BUS SERVICE TOMORROW</div><div class="m">GRAYS HARBOR TRANSIT DOESN'T RUN ON ${tom}.</div></li>`,
+      tick: `No bus service tomorrow for ${tom.toLowerCase().replace(/(^|\s)\S/g, (c) => c.toUpperCase())}`, today: false };
+    return null;
+  }
   function serviceOverItem() {
+    if (ghtHoliday(new Date())) return ''; // (the holiday notice above says it)
     if (!times) { loadTimes().then(() => renderList()); return '<li class="empty">NO BUSES REPORTING RIGHT NOW</li>'; }
     const n = timesValue && nextDeparture(timesValue, null);
     const late = new Date().getHours() >= 18 || new Date().getHours() < 4;
@@ -1556,10 +1581,11 @@
   function renderList() {
     const box = $('#busBox');
     if (!box) return;
-    const items = [];
+    const items = [], hol = holidayItem();
+    if (hol) items.push(hol.li);
     for (const a of siteAlerts?.alerts || []) items.push(`<li class="k-work"><div class="t">🚌 ${a.route ? 'ROUTE ' + esc(a.route) + (a.name ? ' ' + esc(a.name.toUpperCase()) : '') : 'SERVICE ALERT'}</div><div class="m">${esc(a.text)}</div></li>`);
     for (const n of notices) items.push(`<li class="k-work"><div class="t">🚌 ROUTE NOTICE</div><div class="m">${esc(n)}</div></li>`);
-    if (!items.length && siteAlerts?.status) items.push(`<li class="empty">${esc(siteAlerts.status.toUpperCase())}</li>`);
+    if (items.length === (hol ? 1 : 0) && siteAlerts?.status && !hol?.today) items.push(`<li class="empty">${esc(siteAlerts.status.toUpperCase())}</li>`);
     const active = Object.values(routes).filter((r) => r.active);
     const counts = {};
     for (const b of buses) if (!oos(b)) counts[b.route] = (counts[b.route] || 0) + 1;
@@ -1569,7 +1595,7 @@
         <div class="m">${counts[r.id] || 0} BUS${(counts[r.id] || 0) === 1 ? '' : 'ES'} OUT · TAP TO SHOW</div></li>`).join('')
       : !RELAY ? '<li class="empty">LIVE BUSES NEED THE RELAY</li>' : serviceOverItem());
     window.htTicker = window.htTicker || {};
-    window.htTicker.bus = [...(siteAlerts?.alerts || []).map((a) => `${a.route ? 'Route ' + a.route + ': ' : ''}${a.text}`), ...notices].join(' · ');
+    window.htTicker.bus = [...(hol ? [hol.tick] : []), ...(siteAlerts?.alerts || []).map((a) => `${a.route ? 'Route ' + a.route + ': ' : ''}${a.text}`), ...notices].join(' · ');
     window.htTickerRefresh?.();
   }
 
