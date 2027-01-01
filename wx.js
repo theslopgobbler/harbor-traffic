@@ -165,9 +165,10 @@
   }
 
   // ================= radar (Iowa State Mesonet NEXRAD composite; Langley Hill radar covers the coast) =================
-  const RADAR_TILES = 'https://mesonet.agron.iastate.edu/cache/tile.py/1.0.0/nexrad-n0q-900913/{z}/{x}/{y}.png';
+  // (Jan 1: the NWS's radar map service; Iowa State's tiles stopped allowing the map to load them)
+  const RADAR_TILES = 'https://mapservices.weather.noaa.gov/eventdriven/rest/services/radar/radar_base_reflectivity/MapServer/export?bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=256,256&format=png32&transparent=true&f=image';
   let radarOn = qs.has('radar') ? qs.get('radar') !== '0' : !!store.get('ht.radar');
-  const radarUrl = () => `${RADAR_TILES}?v=${Math.floor(Date.now() / 300000)}`; // new URL every 5 min = fresh frame
+  const radarUrl = () => `${RADAR_TILES}&v=${Math.floor(Date.now() / 300000)}`; // new URL every 5 min = fresh frame
   function addRadar() {
     if (map.getSource('radar')) return;
     // (Dec 21: back to the crisp Oct look, zoom-10 tiles at a steady 0.62. The Nov 6 zoom-8 stretch made the cells a
@@ -175,7 +176,7 @@
     // 1000 ft). It dims well before that: full at county view, about 0.25 when the scale reads 2 mi (zoom ~10.1-10.7),
     // 0.16 at 1 mi (~10.7-11.7), under 0.1 by town streets, then off)
     map.addSource('radar', { type: 'raster', tiles: [radarUrl()], tileSize: 256, maxzoom: 10,
-      attribution: 'Radar: NWS NEXRAD via Iowa Environmental Mesonet' });
+      attribution: 'Radar: NWS NEXRAD' });
     map.addLayer({ id: 'radar', type: 'raster', source: 'radar', maxzoom: 14.1,
       layout: { visibility: radarOn ? 'visible' : 'none' },
       paint: { 'raster-opacity': ['interpolate', ['linear'], ['zoom'], 8.5, 0.62, 9.8, 0.4, 10.6, 0.25, 11.6, 0.16, 13, 0.09, 14.1, 0], 'raster-fade-duration': 0, 'raster-contrast': 0.15 } }, 'flow-glow');
@@ -267,39 +268,47 @@
   // where the radar (the same NEXRAD tiles as the radar button) has echoes within about 3 km of a town; a forecast of
   // rain under a clear radar is drawn as cloud. Echoes over a town the forecast called dry are drawn as light rain (or
   // snow, when the forecast mentions it). If the radar can't be read, the forecast decides, as before.
-  const ECHO_Z = 8, ECHO_R = 8; // zoom-8 pixels are about 420 m here: 8 of them each way is about 3 km
-  const echoTiles = new Map();
-  async function echoAt(lat, lon) { // share (0..1) of radar pixels near the spot with an echo, or null
-    try {
-      const n = 2 ** ECHO_Z, x = (lon + 180) / 360 * n, r = lat * Math.PI / 180;
-      const y = (1 - Math.log(Math.tan(r) + 1 / Math.cos(r)) / Math.PI) / 2 * n;
-      const tx = Math.floor(x), ty = Math.floor(y), px = Math.floor((x % 1) * 256), py = Math.floor((y % 1) * 256);
-      const v = Math.floor(Date.now() / 300000), key = `${tx}/${ty}/${v}`;
-      if (!echoTiles.has(key)) {
-        echoTiles.set(key, (async () => {
-          const img = new Image();
-          img.crossOrigin = 'anonymous';
-          img.src = RADAR_TILES.replace('{z}', ECHO_Z).replace('{x}', tx).replace('{y}', ty) + `?v=${v}`;
-          await img.decode();
-          const cv2 = document.createElement('canvas'); cv2.width = cv2.height = 256;
-          const g = cv2.getContext('2d', { willReadFrequently: true }); g.drawImage(img, 0, 0);
-          return g.getImageData(0, 0, 256, 256).data;
-        })());
-        for (const k of echoTiles.keys()) if (!k.endsWith('/' + v)) echoTiles.delete(k);
-      }
-      const d = await echoTiles.get(key);
-      let hit = 0, all = 0;
-      for (let dy = -ECHO_R; dy <= ECHO_R; dy++) for (let dx = -ECHO_R; dx <= ECHO_R; dx++) {
-        const X = px + dx, Y = py + dy;
-        if (X < 0 || Y < 0 || X > 255 || Y > 255) continue; // (the edge of a tile: the part on this tile is enough)
-        // (Jan 1: only colored echoes count. The radar's faint gray and tan returns are mist, drizzle aloft or ground
-        // clutter; they sat over Aberdeen for days and kept the map drawing rain under a dry sky. Colored means the
-        // blue-green scale and up, roughly light rain that reaches the ground: channels 100+ apart)
-        all++; const i = (Y * 256 + X) * 4;
-        if (d[i + 3] > 0 && Math.max(d[i], d[i + 1], d[i + 2]) - Math.min(d[i], d[i + 1], d[i + 2]) >= 100) hit++;
-      }
-      return all ? hit / all : null;
-    } catch (e) { echoTiles.clear(); console.warn('radar check', e); return null; }
+  // (Jan 1: the Iowa State radar server stopped letting pages read its pictures, so this check silently came back
+  // empty. It now reads the National Weather Service's own radar picture instead, which allows it: one image covering
+  // all the towns, fetched once every 5 minutes, about 250 m a pixel. Same radar, same color scale.)
+  const NWS_RADAR = 'https://mapservices.weather.noaa.gov/eventdriven/rest/services/radar/radar_base_reflectivity/MapServer/export';
+  const ECHO_KM = 3;
+  let echoImg = null, echoKey = '';
+  function echoPrep(towns) {
+    const v = Math.floor(Date.now() / 300000);
+    const lats = towns.map((t) => t.lat), lons = towns.map((t) => t.lon);
+    const S = Math.min(...lats) - 0.05, N = Math.max(...lats) + 0.05, W = Math.min(...lons) - 0.07, E = Math.max(...lons) + 0.07;
+    const kx = 111.32 * Math.cos((S + N) / 2 * Math.PI / 180), w = Math.min(1200, Math.round((E - W) * kx / 0.25)), h = Math.min(1200, Math.round((N - S) * 111.32 / 0.25));
+    const key = `${v}/${W.toFixed(2)},${S.toFixed(2)},${E.toFixed(2)},${N.toFixed(2)}`;
+    if (key === echoKey && echoImg) return;
+    echoKey = key;
+    echoImg = (async () => {
+      const img = new Image();
+      img.crossOrigin = 'anonymous';
+      img.src = `${NWS_RADAR}?bbox=${W},${S},${E},${N}&bboxSR=4326&imageSR=4326&size=${w},${h}&format=png32&transparent=true&f=image&v=${v}`;
+      await img.decode();
+      const cv2 = document.createElement('canvas'); cv2.width = w; cv2.height = h;
+      const g = cv2.getContext('2d', { willReadFrequently: true }); g.drawImage(img, 0, 0);
+      return { d: g.getImageData(0, 0, w, h).data, w, h, W, S, E, N, kmX: (E - W) * kx / w, kmY: (N - S) * 111.32 / h };
+    })().catch((e) => { console.warn('radar check', e); echoKey = ''; return null; });
+  }
+  async function echoAt(lat, lon) { // share (0..1) of radar pixels within 3 km of the spot with a real echo, or null
+    const m = await echoImg;
+    if (!m) return null;
+    const px = Math.round((lon - m.W) / (m.E - m.W) * m.w), py = Math.round((m.N - lat) / (m.N - m.S) * m.h);
+    const rx = Math.round(ECHO_KM / m.kmX), ry = Math.round(ECHO_KM / m.kmY);
+    let hit = 0, all = 0;
+    for (let dy = -ry; dy <= ry; dy++) for (let dx = -rx; dx <= rx; dx++) {
+      if ((dx / rx) ** 2 + (dy / ry) ** 2 > 1) continue;
+      const X = px + dx, Y = py + dy;
+      if (X < 0 || Y < 0 || X >= m.w || Y >= m.h) continue;
+      // (only colored echoes count: the faint gray-blue returns are mist, drizzle aloft or ground clutter. Colored
+      // means the bright blue-green scale and up, roughly rain that reaches the ground: channels 108+ apart, which
+      // also skips the faintest blues, drizzle that mostly dries up before it lands)
+      all++; const i = (Y * m.w + X) * 4, d = m.d;
+      if (d[i + 3] > 0 && Math.max(d[i], d[i + 1], d[i + 2]) - Math.min(d[i], d[i + 1], d[i + 2]) >= 108) hit++;
+    }
+    return all ? hit / all : null;
   }
   const FALLING = ['rain', 'storm', 'snow', 'hail'];
   function radarCheck(c, echo, f, temp) {
@@ -322,6 +331,7 @@
   let homeCond = null; // (Aberdeen's, after the radar check: the sky icon)
   async function updateZones({ wx, zonesByTown, nws, towns }) {
     homeCond = null;
+    if (!SIM.length && !previewing) echoPrep(towns);
     // worst conditions among the towns in each NWS forecast zone
     const byZone = {};
     for (const t of towns) {
