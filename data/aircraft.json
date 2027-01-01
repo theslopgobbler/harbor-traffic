@@ -1,5 +1,22 @@
 {
-  "updated": "2027-01-01T04:05:30.7113479+00:00",
+  "updated": "2027-01-01T04:15:48.9545017+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "abccf3",
+      "flight": "GFY865",
+      "reg": "N86ES",
+      "type": "RV12",
+      "cat": "A1",
+      "alt": 4900,
+      "gs": 93.9,
+      "track": 206.57,
+      "rate": 128,
+      "lat": 47.08823,
+      "lon": -122.76295,
+      "squawk": "4627",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
