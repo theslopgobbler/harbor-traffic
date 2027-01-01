@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T04:15:48.9545017+00:00",
+  "updated": "2027-01-01T04:25:36.2470270+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,13 +8,29 @@
       "reg": "N86ES",
       "type": "RV12",
       "cat": "A1",
-      "alt": 4900,
-      "gs": 93.9,
-      "track": 206.57,
-      "rate": 128,
-      "lat": 47.08823,
-      "lon": -122.76295,
+      "alt": 4525,
+      "gs": 99.6,
+      "track": 190.41,
+      "rate": -448,
+      "lat": 46.84763,
+      "lon": -122.93674,
       "squawk": "4627",
+      "emergency": "none",
+      "mil": false
+    },
+    {
+      "hex": "ad1857",
+      "flight": "ASA226",
+      "reg": "N943AK",
+      "type": "B39M",
+      "cat": "A3",
+      "alt": 12650,
+      "gs": 346.8,
+      "track": 319.33,
+      "rate": 2048,
+      "lat": 47.56736,
+      "lon": -122.8175,
+      "squawk": "3506",
       "emergency": "none",
       "mil": false
     }
