@@ -1,12 +1,12 @@
 {
-  "updated": "2027-01-01T03:45:46.1077759+00:00",
+  "updated": "2027-01-01T03:55:34.5913879+00:00",
   "buoy": {
     "station": "46211",
     "name": "Grays Harbor buoy",
-    "time": "2027-01-01T02:56:00.0000000+00:00",
-    "waveFt": 11.2,
-    "periodS": 18.0,
-    "dirDeg": 272.0,
+    "time": "2027-01-01T03:26:00.0000000+00:00",
+    "waveFt": 11.8,
+    "periodS": 17.0,
+    "dirDeg": 274.0,
     "waterF": 52.7
   },
   "bar": {
@@ -43,13 +43,13 @@
     },
     {
       "event": "Small Craft Advisory",
-      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Coastal waters from Cape Falcon to Cape Foulweather OR out 10 nm; Coastal waters from Cape Foulweather to Florence OR out 10 nm",
+      "area": "Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm; Waters from Cape Falcon to Cape Foulweather OR from 10 to 60 nm; Waters from Cape Foulweather to Florence OR from 10 to 60 nm",
       "ends": "2027-01-03T00:00:00+00:00",
       "headline": "Small Craft Advisory issued December 31 at 12:52PM PST until January 2 at 4:00PM PST by NWS Portland OR"
     },
     {
       "event": "Small Craft Advisory",
-      "area": "Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm; Waters from Cape Falcon to Cape Foulweather OR from 10 to 60 nm; Waters from Cape Foulweather to Florence OR from 10 to 60 nm",
+      "area": "Coastal waters from Cape Shoalwater WA to Cape Falcon OR out 10 nm; Coastal waters from Cape Falcon to Cape Foulweather OR out 10 nm; Coastal waters from Cape Foulweather to Florence OR out 10 nm",
       "ends": "2027-01-03T00:00:00+00:00",
       "headline": "Small Craft Advisory issued December 31 at 12:52PM PST until January 2 at 4:00PM PST by NWS Portland OR"
     }
