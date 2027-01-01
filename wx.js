@@ -303,7 +303,14 @@
   }
   const FALLING = ['rain', 'storm', 'snow', 'hail'];
   function radarCheck(c, echo, f, temp) {
-    if (echo == null || SIM.length || previewing) return c;
+    if (SIM.length || previewing) return c;
+    // (Jan 1: the radar server stopped letting pages read its tiles, so the check came back empty and every "Chance
+    // Light Rain" was drawn as rain under a sunny sky. With no radar to go on, only a forecast that says rain is
+    // likely or certain draws it; a mere chance is drawn as cloud)
+    if (echo == null) {
+      if (FALLING.includes(c.kind) && /chance/i.test(f || '') && !/likely/i.test(f || '')) Object.assign(c, { kind: 'none', level: 0, cloud: 2, held: true });
+      return c;
+    }
     // (at or below 34°F the forecast's snow or ice stands even under a clear radar: light snow and freezing drizzle
     // often don't show on it. Dec 20 icy roads were drawn as cloud)
     if (temp != null && temp <= 34 && (c.kind === 'snow' || /freez|sleet|ice/i.test(f || ''))) return c;
