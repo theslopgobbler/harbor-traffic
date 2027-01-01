@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T00:55:34.4483194+00:00",
+  "updated": "2027-01-01T01:05:30.5590952+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,45 +8,13 @@
       "reg": "N5588F",
       "type": "P28A",
       "cat": "A1",
-      "alt": 2775,
-      "gs": 80.3,
-      "track": 149.28,
-      "rate": 0,
-      "lat": 46.94761,
-      "lon": -123.04547,
+      "alt": 2275,
+      "gs": 51.2,
+      "track": 175.52,
+      "rate": -64,
+      "lat": 46.76461,
+      "lon": -122.98755,
       "squawk": "1200",
-      "emergency": "none",
-      "mil": false
-    },
-    {
-      "hex": "a5ac3f",
-      "flight": "GFY4654",
-      "reg": "N465AS",
-      "type": "DA42",
-      "cat": "A1",
-      "alt": 7275,
-      "gs": 121.8,
-      "track": 200.67,
-      "rate": 0,
-      "lat": 46.70046,
-      "lon": -122.95795,
-      "squawk": "4667",
-      "emergency": "none",
-      "mil": false
-    },
-    {
-      "hex": "ad5621",
-      "flight": "ALFT",
-      "reg": "N959AL",
-      "type": "EC35",
-      "cat": "A7",
-      "alt": 825,
-      "gs": 35.4,
-      "track": 208.74,
-      "rate": -128,
-      "lat": 47.50153,
-      "lon": -122.75637,
-      "squawk": "5542",
       "emergency": "none",
       "mil": false
     }
