@@ -1,22 +1,5 @@
 {
-  "updated": "2027-01-01T16:55:26.1301164+00:00",
+  "updated": "2027-01-01T17:05:23.7535773+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "a535ff",
-      "flight": "N435DC",
-      "reg": "N435DC",
-      "type": "LJ45",
-      "cat": "A2",
-      "alt": 9450,
-      "gs": 251.5,
-      "track": 166.9,
-      "rate": -2240,
-      "lat": 47.91435,
-      "lon": -122.82056,
-      "squawk": "7225",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
