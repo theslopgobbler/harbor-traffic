@@ -1,22 +1,5 @@
 {
-  "updated": "2027-01-02T17:05:30.1420437+00:00",
+  "updated": "2027-01-02T17:15:30.2943015+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": [
-    {
-      "hex": "aa5964",
-      "flight": "N766SB",
-      "reg": "N766SB",
-      "type": "SR22",
-      "cat": "A1",
-      "alt": 2775,
-      "gs": 139.4,
-      "track": 81.75,
-      "rate": 512,
-      "lat": 47.44249,
-      "lon": -122.71584,
-      "squawk": "4661",
-      "emergency": "none",
-      "mil": false
-    }
-  ]
+  "aircraft": []
 }
