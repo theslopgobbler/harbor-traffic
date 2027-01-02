@@ -1,5 +1,22 @@
 {
-  "updated": "2027-01-02T17:15:30.2943015+00:00",
+  "updated": "2027-01-02T17:25:43.7826950+00:00",
   "source": "ADS-B via adsb.lol",
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "a455ea",
+      "flight": "ASA899",
+      "reg": "N379HA",
+      "type": "A332",
+      "cat": "A5",
+      "alt": 11100,
+      "gs": 301.5,
+      "track": 264.29,
+      "rate": 768,
+      "lat": 47.31514,
+      "lon": -122.7683,
+      "squawk": "1601",
+      "emergency": "none",
+      "mil": false
+    }
+  ]
 }
