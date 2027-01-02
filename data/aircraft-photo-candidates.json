@@ -422,7 +422,8 @@
     "Cessna T182": "2027-01-01T22:45:31.1505468+00:00",
     "Beech Bonanza A36": "2027-01-01T23:25:30.3601873+00:00",
     "Piper PA-18": "2027-01-01T23:35:29.8502823+00:00",
-    "Wischer Neil O RV8": "2027-01-02T00:05:29.3174897+00:00"
+    "Wischer Neil O RV8": "2027-01-02T00:05:29.3174897+00:00",
+    "Piper PA-30 160 Twin Comanche B": "2027-01-02T01:35:28.4031717+00:00"
   },
   "candidates": [
     {
@@ -23552,7 +23553,91 @@
       "date": "2022-05-11",
       "caption": "Cessna 175 N9249B at Frederick Municipal Airport, Maryland, USA",
       "found": "2027-01-01T22:05:44.7338648+00:00"
+    },
+    {
+      "model": "Piper PA-30 160 Twin Comanche B",
+      "file": "File:Piper PA-30-160 Twin Comanche B, Private JP5952747.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-30-160_Twin_Comanche_B,_Private_JP5952747.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Piper_PA-30-160_Twin_Comanche_B%2C_Private_JP5952747.jpg/960px-Piper_PA-30-160_Twin_Comanche_B%2C_Private_JP5952747.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Pedro Aragão",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "7 April 2007",
+      "caption": "",
+      "found": "2027-01-02T01:35:28.4031717+00:00"
+    },
+    {
+      "model": "Piper PA-30 160 Twin Comanche B",
+      "file": "File:Piper PA-30-160 Twin Comanche B (VH-SER) at Wagga Wagga Airport.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-30-160_Twin_Comanche_B_(VH-SER)_at_Wagga_Wagga_Airport.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Piper_PA-30-160_Twin_Comanche_B_%28VH-SER%29_at_Wagga_Wagga_Airport.jpg/960px-Piper_PA-30-160_Twin_Comanche_B_%28VH-SER%29_at_Wagga_Wagga_Airport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Bidgee",
+      "license": "CC BY-SA 3.0 au",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/au/deed.en",
+      "date": "2020-10-30 11:36:13",
+      "caption": "Piper PA-30-160 Twin Comanche B (VH-SER) at Wagga Wagga Airport.",
+      "found": "2027-01-02T01:35:28.4031717+00:00"
+    },
+    {
+      "model": "Piper PA-30 160 Twin Comanche B",
+      "file": "File:Piper PA-30-160 Twin Comanche B AN0371895.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-30-160_Twin_Comanche_B_AN0371895.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Piper_PA-30-160_Twin_Comanche_B_AN0371895.jpg/960px-Piper_PA-30-160_Twin_Comanche_B_AN0371895.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 736,
+      "author": "Les Rickman",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "21 June 2003",
+      "caption": "",
+      "found": "2027-01-02T01:35:28.4031717+00:00"
+    },
+    {
+      "model": "Piper PA-30 160 Twin Comanche B",
+      "file": "File:Piper PA-30-160 Twin Comanche B AN1335211.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-30-160_Twin_Comanche_B_AN1335211.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Piper_PA-30-160_Twin_Comanche_B_AN1335211.jpg/960px-Piper_PA-30-160_Twin_Comanche_B_AN1335211.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 649,
+      "author": "Andre Wadman",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "16 February 2008",
+      "caption": "Looking nice in these original colours of the sixties.",
+      "found": "2027-01-02T01:35:28.4031717+00:00"
+    },
+    {
+      "model": "Piper PA-30 160 Twin Comanche B",
+      "file": "File:Piper PA-30-160 Twin Comanche B AN1965215.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-30-160_Twin_Comanche_B_AN1965215.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Piper_PA-30-160_Twin_Comanche_B_AN1965215.jpg/960px-Piper_PA-30-160_Twin_Comanche_B_AN1965215.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Andre Wadman",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "17 July 2011",
+      "caption": "Built in 1966.",
+      "found": "2027-01-02T01:35:28.4031717+00:00"
+    },
+    {
+      "model": "Piper PA-30 160 Twin Comanche B",
+      "file": "File:Piper PA-30B Twin Comanche B (N645SD, cn 30-524) (6-24-2023).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-30B_Twin_Comanche_B_(N645SD,_cn_30-524)_(6-24-2023).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Piper_PA-30B_Twin_Comanche_B_%28N645SD%2C_cn_30-524%29_%286-24-2023%29.jpg/960px-Piper_PA-30B_Twin_Comanche_B_%28N645SD%2C_cn_30-524%29_%286-24-2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 720,
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2023-06-24",
+      "caption": "Piper PA-30-160 Twin Comanche B at the 2023 Quad City Air Show, Davenport Municipal Airport.",
+      "found": "2027-01-02T01:35:28.4031717+00:00"
     }
   ],
-  "updated": "2027-01-02T01:25:30.9504923+00:00"
+  "updated": "2027-01-02T01:35:28.4031717+00:00"
 }
