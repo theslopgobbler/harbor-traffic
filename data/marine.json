@@ -1,12 +1,12 @@
 {
-  "updated": "2027-01-02T04:25:31.7445020+00:00",
+  "updated": "2027-01-02T04:35:54.2917358+00:00",
   "buoy": {
     "station": "46211",
     "name": "Grays Harbor buoy",
     "time": "2027-01-02T03:56:00.0000000+00:00",
     "waveFt": 11.2,
     "periodS": 14.0,
-    "dirDeg": null,
+    "dirDeg": 278.0,
     "waterF": 52.3
   },
   "bar": {
