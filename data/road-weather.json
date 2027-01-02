@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T13:35:36.0089571+00:00",
+  "updated": "2027-01-02T13:45:30.8620863+00:00",
   "source": "WSDOT Weather Stations",
   "stations": [
     {
@@ -10,25 +10,25 @@
       "temp": 30.74,
       "wind": 0,
       "gust": 1,
-      "dir": "NE",
+      "dir": "SE",
       "vis": 1,
       "precip": null,
       "humidity": 100,
-      "time": "2027-01-02T13:15:00.0000000+00:00"
+      "time": "2027-01-02T13:30:00.0000000+00:00"
     },
     {
       "id": 2280,
       "name": "Cosmopolis Hill on US 101",
       "lat": 46.9343,
       "lon": -123.7282,
-      "temp": 31.64,
-      "wind": 3,
+      "temp": 31.46,
+      "wind": 4,
       "gust": 5,
       "dir": "E",
       "vis": 0,
       "precip": null,
       "humidity": null,
-      "time": "2027-01-02T13:15:00.0000000+00:00"
+      "time": "2027-01-02T13:30:00.0000000+00:00"
     },
     {
       "id": 2281,
@@ -39,52 +39,52 @@
       "wind": 0,
       "gust": 0,
       "dir": "N",
-      "vis": 0,
+      "vis": 1,
       "precip": null,
       "humidity": 100,
-      "time": "2027-01-02T13:15:00.0000000+00:00"
+      "time": "2027-01-02T13:30:00.0000000+00:00"
     },
     {
       "id": 2956,
       "name": "Queets on US 101",
       "lat": 47.5358,
       "lon": -124.333,
-      "temp": 32.54,
+      "temp": 32.72,
       "wind": 2,
-      "gust": 4,
-      "dir": "ESE",
+      "gust": 5,
+      "dir": "E",
       "vis": 1,
       "precip": null,
       "humidity": 100,
-      "time": "2027-01-02T13:15:00.0000000+00:00"
+      "time": "2027-01-02T13:30:00.0000000+00:00"
     },
     {
       "id": 2957,
       "name": "Oyster Bay Rd on US 101",
       "lat": 47.0849,
       "lon": -123.0331,
-      "temp": 32.0,
-      "wind": 0,
-      "gust": 1,
-      "dir": "NNE",
+      "temp": 32.18,
+      "wind": 1,
+      "gust": 2,
+      "dir": "W",
       "vis": 0,
       "precip": null,
       "humidity": 100,
-      "time": "2027-01-02T13:15:00.0000000+00:00"
+      "time": "2027-01-02T13:30:00.0000000+00:00"
     },
     {
       "id": 2958,
       "name": "Pt. Grenville on SR 109",
       "lat": 47.3029,
       "lon": -124.2504,
-      "temp": 31.46,
-      "wind": 2,
-      "gust": 3,
-      "dir": "N",
+      "temp": 32.18,
+      "wind": 1,
+      "gust": 2,
+      "dir": "NE",
       "vis": 1,
       "precip": null,
       "humidity": null,
-      "time": "2027-01-02T13:15:00.0000000+00:00"
+      "time": "2027-01-02T13:30:00.0000000+00:00"
     },
     {
       "id": 3776,
@@ -92,13 +92,13 @@
       "lat": 46.80226113,
       "lon": -123.007164104,
       "temp": 35.6,
-      "wind": 4,
-      "gust": 10,
-      "dir": "SE",
+      "wind": 3,
+      "gust": 9,
+      "dir": "SSE",
       "vis": 1,
       "precip": null,
       "humidity": 100,
-      "time": "2027-01-02T13:15:00.0000000+00:00"
+      "time": "2027-01-02T13:30:00.0000000+00:00"
     }
   ]
 }
