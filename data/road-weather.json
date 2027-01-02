@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T06:25:30.1781915+00:00",
+  "updated": "2027-01-02T06:35:28.8708237+00:00",
   "source": "WSDOT Weather Stations",
   "stations": [
     {
@@ -7,42 +7,42 @@
       "name": "Rock Candy Mountain on SR 8",
       "lat": 47.0338,
       "lon": -123.0971,
-      "temp": 35.78,
+      "temp": 35.6,
       "wind": 0,
-      "gust": 1,
-      "dir": "NNE",
+      "gust": 2,
+      "dir": "NE",
       "vis": 1,
       "precip": null,
       "humidity": 99,
-      "time": "2027-01-02T06:00:00.0000000+00:00"
+      "time": "2027-01-02T06:15:00.0000000+00:00"
     },
     {
       "id": 2280,
       "name": "Cosmopolis Hill on US 101",
       "lat": 46.9343,
       "lon": -123.7282,
-      "temp": 39.74,
-      "wind": 0,
+      "temp": 39.56,
+      "wind": 1,
       "gust": 1,
       "dir": "E",
       "vis": 1,
       "precip": null,
       "humidity": null,
-      "time": "2027-01-02T06:00:00.0000000+00:00"
+      "time": "2027-01-02T06:15:00.0000000+00:00"
     },
     {
       "id": 2281,
       "name": "State Camp Hill on US 101",
       "lat": 47.1402,
       "lon": -123.8922,
-      "temp": 34.34,
+      "temp": 33.98,
       "wind": 0,
       "gust": 0,
       "dir": "N",
       "vis": 0,
       "precip": null,
       "humidity": 100,
-      "time": "2027-01-02T06:00:00.0000000+00:00"
+      "time": "2027-01-02T06:15:00.0000000+00:00"
     },
     {
       "id": 2956,
@@ -52,53 +52,53 @@
       "temp": 37.04,
       "wind": 1,
       "gust": 2,
-      "dir": "NE",
+      "dir": "ENE",
       "vis": 1,
       "precip": null,
       "humidity": 99,
-      "time": "2027-01-02T06:00:00.0000000+00:00"
+      "time": "2027-01-02T06:15:00.0000000+00:00"
     },
     {
       "id": 2957,
       "name": "Oyster Bay Rd on US 101",
       "lat": 47.0849,
       "lon": -123.0331,
-      "temp": 38.12,
+      "temp": 37.76,
       "wind": 2,
       "gust": 3,
-      "dir": "SSW",
+      "dir": "W",
       "vis": 1,
       "precip": null,
       "humidity": 100,
-      "time": "2027-01-02T06:00:00.0000000+00:00"
+      "time": "2027-01-02T06:15:00.0000000+00:00"
     },
     {
       "id": 2958,
       "name": "Pt. Grenville on SR 109",
       "lat": 47.3029,
       "lon": -124.2504,
-      "temp": 38.12,
-      "wind": 2,
+      "temp": 37.94,
+      "wind": 1,
       "gust": 4,
-      "dir": "NE",
+      "dir": "N",
       "vis": 1,
       "precip": null,
       "humidity": null,
-      "time": "2027-01-02T06:00:00.0000000+00:00"
+      "time": "2027-01-02T06:15:00.0000000+00:00"
     },
     {
       "id": 3776,
       "name": "Grand Mound on I-5",
       "lat": 46.80226113,
       "lon": -123.007164104,
-      "temp": 36.5,
-      "wind": 1,
-      "gust": 2,
-      "dir": "ENE",
+      "temp": 35.6,
+      "wind": 2,
+      "gust": 3,
+      "dir": "NE",
       "vis": 1,
       "precip": null,
       "humidity": 100,
-      "time": "2027-01-02T06:00:00.0000000+00:00"
+      "time": "2027-01-02T06:15:00.0000000+00:00"
     }
   ]
 }
