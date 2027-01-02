@@ -1,13 +1,13 @@
 {
-  "updated": "2027-01-02T13:45:30.8620863+00:00",
+  "updated": "2027-01-02T13:55:27.7618531+00:00",
   "buoy": {
     "station": "46211",
     "name": "Grays Harbor buoy",
-    "time": "2027-01-02T12:56:00.0000000+00:00",
+    "time": "2027-01-02T13:26:00.0000000+00:00",
     "waveFt": 9.2,
-    "periodS": 15.0,
-    "dirDeg": 288.0,
-    "waterF": 52.7
+    "periodS": 13.0,
+    "dirDeg": 285.0,
+    "waterF": 52.9
   },
   "bar": {
     "issued": "2027-01-02T10:02:00+00:00",
@@ -36,16 +36,16 @@
       "headline": "Small Craft Advisory issued January 2 at 2:02AM PST until January 2 at 12:00PM PST by NWS Seattle WA"
     },
     {
-      "event": "Small Craft Advisory",
-      "area": "Grays Harbor Bar",
-      "ends": "2027-01-03T12:00:00+00:00",
-      "headline": "Small Craft Advisory issued January 2 at 2:02AM PST until January 3 at 4:00AM PST by NWS Seattle WA"
-    },
-    {
       "event": "Gale Warning",
       "area": "Coastal Waters From Cape Flattery To James Island 10 To 60 Nm; Waters From James Island To Point Grenville 10 To 60 Nm; Coastal Waters From Point Grenville To Cape Shoalwater 10 To 60 Nm",
       "ends": "2027-01-03T12:00:00+00:00",
       "headline": "Gale Warning issued January 2 at 2:02AM PST until January 3 at 4:00AM PST by NWS Seattle WA"
+    },
+    {
+      "event": "Small Craft Advisory",
+      "area": "Grays Harbor Bar",
+      "ends": "2027-01-03T12:00:00+00:00",
+      "headline": "Small Craft Advisory issued January 2 at 2:02AM PST until January 3 at 4:00AM PST by NWS Seattle WA"
     },
     {
       "event": "Gale Warning",
