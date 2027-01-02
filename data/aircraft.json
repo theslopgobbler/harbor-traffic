@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T18:15:30.1192671+00:00",
+  "updated": "2027-01-02T18:25:30.2894682+00:00",
   "source": "ADS-B via adsb.lol",
   "aircraft": [
     {
@@ -8,13 +8,29 @@
       "reg": "N979BV",
       "type": "C172",
       "cat": "A1",
-      "alt": 3800,
-      "gs": 94.4,
-      "track": 185.47,
-      "rate": 0,
-      "lat": 47.0645,
-      "lon": -122.88926,
+      "alt": 3475,
+      "gs": 88.1,
+      "track": 195.14,
+      "rate": 64,
+      "lat": 46.8197,
+      "lon": -122.9612,
       "squawk": "4645",
+      "emergency": "none",
+      "mil": false
+    },
+    {
+      "hex": "ab2f9d",
+      "flight": "RFS729",
+      "reg": "N82MH",
+      "type": "C172",
+      "cat": "A1",
+      "alt": 4175,
+      "gs": 102.4,
+      "track": 279.55,
+      "rate": 128,
+      "lat": 47.26793,
+      "lon": -122.79356,
+      "squawk": "4722",
       "emergency": "none",
       "mil": false
     }
