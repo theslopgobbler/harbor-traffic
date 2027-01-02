@@ -140,8 +140,8 @@
     "Cessna Citation CJ1": "2027-01-01T20:45:26.2993702+00:00",
     "Bell 505 Jet Ranger X": "2027-01-01T23:35:29.8502823+00:00",
     "Raytheon Aircraft Company Premier IA": "2027-01-02T15:25:31.4877707+00:00",
-    "Hawker Beechcraft Corp Hawker 4000": "2026-11-03T16:05:54.1372806+00:00",
-    "Bell 205A-1": "2026-11-03T16:15:28.9454314+00:00",
+    "Hawker Beechcraft Corp Hawker 4000": "2027-01-02T16:15:29.0495027+00:00",
+    "Bell 205A-1": "2027-01-02T16:15:29.0495027+00:00",
     "Boeing P-8A Poseidon": "2026-11-03T19:16:01.3484828+00:00",
     "Boeing 737NG 800/W": "2026-11-03T19:56:03.7676485+00:00",
     "Bell UH-1V Iroquois": "2026-11-03T21:25:41.4152709+00:00",
@@ -23637,7 +23637,35 @@
       "date": "2023-06-24",
       "caption": "Piper PA-30-160 Twin Comanche B at the 2023 Quad City Air Show, Davenport Municipal Airport.",
       "found": "2027-01-02T01:35:28.4031717+00:00"
+    },
+    {
+      "model": "Bell 205A-1",
+      "file": "File:Bell 205A-1, Heli-Inter AN1417893.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Bell_205A-1,_Heli-Inter_AN1417893.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Bell_205A-1%2C_Heli-Inter_AN1417893.jpg/960px-Bell_205A-1%2C_Heli-Inter_AN1417893.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 640,
+      "author": "Alain Rioux",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "11 June 2008",
+      "caption": "No forest fires in the region meant this workhorse was sitting idle. The hanging paint brush from the instrument panel is used I imagine to remove the dust collecting while flying in and out of the bush. Thanks to the...",
+      "found": "2027-01-02T16:15:29.0495027+00:00"
+    },
+    {
+      "model": "Bell 205A-1",
+      "file": "File:Bell 205A-1 AN0268407.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Bell_205A-1_AN0268407.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Bell_205A-1_AN0268407.jpg/960px-Bell_205A-1_AN0268407.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 960,
+      "h": 624,
+      "author": "Ted Quackenbush",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "date": "30 July 2002",
+      "caption": "",
+      "found": "2027-01-02T16:15:29.0495027+00:00"
     }
   ],
-  "updated": "2027-01-02T16:05:28.1401623+00:00"
+  "updated": "2027-01-02T16:15:29.0495027+00:00"
 }
